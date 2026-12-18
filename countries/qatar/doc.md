@@ -193,6 +193,8 @@ The only cash pay guaranteed is the basic wage, at least QR 1,000 (about Tk 34,0
 - Women housemaids: QR 1,000 to 1,200, with food and housing (2025) [W0040].
 - Audited World Cup sites (2022), the best case: average gross pay of QR 2,063 (about Tk 70,000) a month, overtime included [QD0011].
 - Jobs on BMET's posted Qatar letters (2024-25): helpers QR 1,000, cleaners QR 1,000 to 1,400, drivers QR 2,000, welders QR 1,980 to 2,100, housemaids QR 1,100 to 1,500 (Work visa: company worker, Step 1, item 3) [QL0004, QL0006, QL0008, QL0009].
+- Security guards, on video: QR 1,600 basic for a fixed 12 hours with no overtime pay and one day off a month, sitting inside with air conditioning [WK0015]; where overtime is paid, guards pass QR 2,000, he says [WK0016] (Shakil, at a villa compound, March 2025) [WK0006, WK0007, WK0008]. A Nepali guard got QR 1,800 with food inside it, and kept about QR 1,500, but in his second month his 8 hours became 12 and his weekly day off stopped; he was told the extra would be paid, but not how much [WK0014] (Samar007 Vlogs, July 2024) [WK0009, WK0011, WK0010].
+- A Nepali cleaner on the Doha metro: QR 1,200 basic plus two hours' overtime a day, with food, transport and laundry given, 12 hours in all with two hours' break, and four days off a month [WK0017, WK0018] (Gulf2Europe Consultantcy, May 2023) [WK0012, WK0013].
 
 Overtime hours are often "forgotten" in pay, or part of the pay is given in cash outside the bank transfer [QD0014, QD0013]. The employer may not deduct for housing, may take at most 10% of the wage for a loan, and all deductions together may not pass 50% (Work visa: company worker, Pay and deductions) [L0087, L0021].
 
@@ -201,10 +203,10 @@ Overtime hours are often "forgotten" in pay, or part of the pay is given in cash
 > - How many overtime hours a month do most Bangladeshi workers get?
 
 **How workers live**
-The employer either houses and feeds you or pays a QR 500 housing and a QR 300 food allowance on top of the basic wage; a worker in a labour camp with meals gets QR 1,000 unless he earns overtime [L0211, L0074]. The legal minimum for shared rooms (space per bed, bedding, lockers, air conditioning, bathrooms per worker) is in Work visa: company worker (see Housing, food and health care), and the summer midday work ban in the same section (see Hours, rest and leave). How crowded Bangladeshis' rooms really are, what food costs and what a working day looks like from the camp are not yet described here.
+The employer either houses and feeds you or pays a QR 500 housing and a QR 300 food allowance on top of the basic wage; a worker in a labour camp with meals gets QR 1,000 unless he earns overtime [L0211, L0074]. The legal minimum for shared rooms (space per bed, bedding, lockers, air conditioning, bathrooms per worker) is in Work visa: company worker (see Housing, food and health care), and the summer midday work ban in the same section (see Hours, rest and leave). Two camps in the Industrial Area (Sanaiya), seen on video: in May 2025 Russell (Panda Mystery Lab) found one room with two bunk beds for four men and the next with three for six, with the kitchen and toilets down the passage [WK0001, WK0002, WK0003]; in September 2026 every room in Sunil Sharma's camp had four men, its own bathroom, a fridge and air conditioning [WK0004, WK0005]. Working days, job by job: see "What is left at the end of the month" and each job in the Jobs abroad guide.
 
 > **Need to know**
-> - How many men share a room in a typical labour camp in 2026?
+> - How many men share a room in most labour camps in 2026? Two camps on video had four to six.
 > - What does food cost a worker who gets the QR 300 allowance instead of meals?
 > - What time do the buses leave for work?
 
@@ -257,7 +259,7 @@ Since 2020 the law ties you to the employer only to enter Qatar and to keep your
 - **Entering.** A work entry permit is granted only under a contract with the employer recruiting you, and a visa can't be moved, sold or traded [W0031, W0032]. Before your RP is issued, the visa can move to another employer only with MOL's approval [R0028].
 - **Renewing.** The employer alone must renew the RP, within 90 days of its expiry (Work visa: company worker, Step 7, item 2) [W0037, L0100]. If it doesn't, you, not the employer, take the punishment [QE0001].
 - **Quitting.** You give one month's written notice in your first two years and two months after that, or leave at once with full end-of-service gratuity if the employer breaks the contract or the law [L0006, L0007, L0010].
-- **Changing employer.** No NOC (no-objection certificate) is needed; you apply to MOL while your RP is valid or expired less than 90 days (or later, if it expired for reasons beyond your control: see An expired RP) [RX0001], the new employer's registration must be active, and MOL decides after the current employer is told and may comment (If you want to change employer, item 4) [L0210, R0001, R0002, L0185, L0186]. Most employers hiring inside Qatar still ask for a resignation letter signed by the old employer, which workers call the "release paper" [QE0008, QE0018, F0060]; some old employers charged QR 5,000 to 15,000 (Tk 1.7 to 5.1 lakh) for it, even after the contract had ended [QE0002, QE0012]. Before starting a change, check for an absconding report (see If your employer reports you absent; how to check is still a Need to know there) [L0224].
+- **Changing employer.** No NOC (no-objection certificate) is needed; you apply to MOL while your RP is valid or expired less than 90 days (or later, if it expired for reasons beyond your control: see An expired RP) [RX0001], the new employer's registration must be active, and MOL decides after the current employer is told and may comment (If you want to change employer, item 4) [L0210, R0001, R0002, L0185, L0186]. Most employers hiring inside Qatar still ask for a resignation letter signed by the old employer, which workers call the "release paper" [QE0008, QE0018, F0060]; some old employers charged QR 5,000 to 15,000 (Tk 1.7 to 5.1 lakh) for it, even after the contract had ended [QE0002, QE0012]. Before starting a change, check for an absconding report (see If your employer reports you absent; where to see one is still a Need to know there) [L0224].
 - **Leaving Qatar.** There is no exit permit [L0209]. What holds people back is a passport the employer keeps, dues they lose by leaving, and the ticket: the employer must pay the ticket home only at the end of service, and leaving without serving notice bars a new Qatar work permit for one year [F0061, L0016, L0009]. Workers have been made to sign, by thumbprint, papers saying they received dues they were never paid [H0036]. Domestic workers must tell the employer 72 hours before leaving, which gives an abusive employer time to retaliate [L0214, QE0011].
 
 > **Need to know**
@@ -285,7 +287,7 @@ Stopping work for your employer without the MOL transfer (see If you want to cha
 
 #### An expired RP
 
-If the employer lets your RP lapse, you, not the employer, take the punishment [QE0001]: late renewal costs QR 10 a day up to QR 6,000 (Work visa: company worker, Step 7, item 2) [L0121]. By law you must leave Qatar within 90 days after it expires; staying on is settled at QR 12,000 [L0111, L0120]. Without a valid QID you can't get a health card [L0149]. Qatar's last grace period, three months from 9 February 2025, let people without valid papers leave (see Going home without valid papers) [L0192, L0193].
+If the employer lets your RP lapse, you, not the employer, take the punishment [QE0001]: late renewal costs QR 10 a day up to QR 6,000 (Work visa: company worker, Step 7, item 2) [L0121]. By law you must leave Qatar within 90 days after it expires; staying on is settled at QR 12,000 [L0111, L0120]. If the RP is *cancelled*, you have 14 days, an officer of MOI said on 15 June 2026 (Leaving at the end of the job, item 5) [H0037]. Without a valid QID you can't get a health card [L0149]. Qatar's last grace period, three months from 9 February 2025, let people without valid papers leave (see Going home without valid papers) [L0192, L0193].
 
 **If it was your employer who didn't renew it,** changing employer may still be open after 90 days: the limit doesn't apply when the RP expired for reasons beyond your control [RX0001]. Ask MOL, on its hotline 16505 [W0070], or complain in any of the ways in If you aren't paid, are abused or your passport is taken, item 2. You don't need a paper from the employer to change (see If you want to change employer) [L0210].
 
@@ -298,7 +300,7 @@ If the employer lets your RP lapse, you, not the employer, take the punishment [
 A "free visa", which sellers also call a "freelance" visa, has no job behind it, and the seller stays your sponsor [J0003, QE0019, QE0020]. Why it isn't a legal way to work is in "A free visa lets you work for anyone you like." The sponsor gives no job but stays your legal tie: people already in Qatar pay a sponsor QR 5,000 to 10,000 (Tk 1.7 to 3.4 lakh) for one, and sometimes QR 250 to 500 (Tk 8,500 to 17,000) a month to stay sponsored [QE0019, QE0014]. You still need the sponsor to renew your QID, bring family or cancel the visa, and sellers often shut the company and can't be found when renewal is due (Work visa: company worker, Step 1, item 5, The trap) [QE0020]. Working for anyone else is the same offence as absconding [L0107, L0120, QE0021]. Sellers also demand thousands of riyals to let you change sponsor [QE0022].
 
 > **Need to know**
-> - What does a free-visa sponsor charge for the yearly QID renewal in 2026? One man said QR 2,500 to 3,500 in January 2025 [YT0033].
+> - What does a free-visa sponsor charge for the yearly QID renewal in 2026? The Bangladeshi in Qatar who runs the channel Infory said QR 2,500 to 3,500 in January 2025 [YT0033].
 
 ### What goes wrong most, and what people wrongly believe
 
@@ -358,42 +360,42 @@ Each ends in a QR 12,000 settlement, arrest or deportation [L0120, L0118, QF0015
 
 This comes from 20 videos by 12 makers (2020 to 2026), the comments under them, and the government's clearance counts. Only three workers tell their own story, and one of them is Indian. It shows what can happen, not how often. For driving, see the guide to jobs abroad, Driving in Qatar.
 
-**Is it open?** Far fewer people are being cleared: 6,282 in September 2026, 2,643 in October, 2,662 in November [YT0006, YT0007, YT0008]. October and November together are 73% below the same months of 2025 [YT0083, YT0084]. One man in Qatar said on 5 October that new work visas for Bangladeshis are closed, and that those still arriving hold older ones [YT0068, YT0090]. We found no notice. Pay nothing until you hold a visa number and BMET has checked it [B0014]. Don't let anyone hurry you because "visas are closing" [QH0028].
+**Is it open?** Far fewer people are being cleared: 6,282 in September 2026, 2,643 in October, 2,662 in November [YT0006, YT0007, YT0008]. October and November together are 73% below the same months of 2025 [YT0083, YT0084]. The man in Qatar who runs the channel K Danger2 said on 5 October that new work visas for Bangladeshis are closed, and that those still arriving hold older ones [YT0068, YT0090]. We found no notice. Pay nothing until you hold a visa number and BMET has checked it [B0014]. Don't let anyone hurry you because "visas are closing" [QH0028].
 
 **"Supervisor", "foreman" or "manager" on the visa**
 
 In 2026, 11,389 people were cleared for Qatar as supervisors or foremen and 4,051 as managers, directors or owners [YT0001]. The counts show the name on the form. They don't show what work anyone did. Some do that work. We think many do not, but nobody has counted.
 
 - **The names change too fast.** Managers were 11 of 1,768 people in April 2023 and 2,920 of 8,325 that November [YT0003, YT0004]. Supervisors and foremen were 2,108 in July 2026 and 149 in November [YT0005, YT0008]. Real jobs rarely change that fast. Why the names do, the counts can't say.
-- **Some people report it.** In comments we couldn't check, a man with "civil engineer" on his visa said he is no engineer [YT0017], and a "development manager" said his agency told him he would deliver food [YT0018]. Neither said he had started work. A man who sends workers abroad said in December 2025 that men with titles like accountant do building labour [YT0011].
-- **Why, perhaps:** Qatar approves workers by number, job and nationality [W0023]. The same man says a person sending a visa may use an approval in another job's name because he has none for the real one (2023) [YT0015].
+- **Some people report it.** In comments we couldn't check, a man with "civil engineer" on his visa said he is no engineer [YT0017], and a "development manager" said his agency told him he would deliver food [YT0018]. Neither said he had started work. Rakib Khan, who sends workers abroad, said on his channel Rakib On Camera (December 2025) that men with titles like accountant do building labour [YT0011].
+- **Why, perhaps:** Qatar approves workers by number, job and nationality [W0023]. Rakib Khan also says a person sending a visa may use an approval in another job's name because he has none for the real one (on his other channel, tGal, September 2023) [YT0015].
 
-**Don't accept a wrong title for its benefits.** It won't bring your family: that needs a technical or specialised job and QR 10,000 a month, or QR 6,000 with family housing [E0058]. Some titles can take a car licence and others can't, but the list changes and isn't published [QM0014]. Qatar asks for education certificates that match the job [W0028]. The man who sends workers abroad says police can fine, jail or send home someone found in other work [YT0012]; we couldn't confirm this for a man working for his own sponsor.
+**Don't accept a wrong title for its benefits.** It won't bring your family: that needs a technical or specialised job and QR 10,000 a month, or QR 6,000 with family housing [E0058]. Some titles can take a car licence and others can't, but the list changes and isn't published [QM0014]. Qatar asks for education certificates that match the job [W0028]. Rakib Khan says police can fine, jail or send home someone found in other work [YT0012]; we couldn't confirm this for a man working for his own sponsor.
 
 **What it costs to go**
 
 - People pay Tk 4 to 10 lakh (December 2025) [B0169]. In June 2026 brokers were reported taking Tk 4 to 6 lakh for visas where nobody had checked the employer or the pay. Many of those workers found no company [QD0029].
-- **A free visa is illegal to buy and to work on** [W0080]. Working for anyone but your sponsor can cost QR 12,000 and deportation [L0120, L0118], and if you aren't paid you have no legal claim [W0082]. The price was Tk 4 to 7 lakh in May 2026 [N0027]. A Dhaka agency selling them says finding work is not its job [YT0029].
-- **House work:** the family normally pays for the visa. Whoever brings you takes the money, says a shop worker (2023) [YT0076].
+- **A free visa is illegal to buy and to work on** [W0080]. Working for anyone but your sponsor can cost QR 12,000 and deportation [L0120, L0118], and if you aren't paid you have no legal claim [W0082]. The price was Tk 4 to 7 lakh in May 2026 [N0027]. Khan Jobs, a Dhaka agency selling them, says on its channel (June 2026) finding work is not its job [YT0029].
+- **House work:** the family normally pays for the visa. Whoever brings you takes the money, says a shop worker in Qatar (Shafikur view, February 2023) [YT0076].
 
 **What people find on a free visa**
 
-- **Little work.** A man living there says jobs go through people you know [YT0042] and thousands of Bangladeshis are without work (July 2026) [YT0043]. He advises against coming this way [YT0089]. You may get 20 days of work in 30, he says [YT0045]. Another says those who do find work through a labour supplier get QR 100 a day or more [YT0036], often paid after two or three months (2025) [YT0037].
+- **Little work.** Johirul, a Bangladeshi living there, says jobs go through people you know [YT0042] and thousands of Bangladeshis are without work (Johirul Network, July 2026) [YT0043]. He advises against coming this way [YT0089]. You may get 20 days of work in 30, he says [YT0045]. The man in Qatar who runs Infory says those who do find work through a labour supplier get QR 100 a day or more [YT0036], often paid after two or three months (January 2025) [YT0037].
 - **Costs that don't stop.** Room, food and pocket money take QR 1,000 a month, work or no work [YT0041]. Some companies take about QR 2,500 to 3,500 a year for the residence card [YT0033]. The official fees are about QR 1,200 [L0138], and renewing it is the sponsor's duty [W0037].
-- **A false salary.** One man says free-visa companies make the worker hand over QR 1,800, so that it looks as if they pay him (2025) [YT0034]. Don't pay. Your wage must come from your employer [L0088]. A firm that asks for this is not paying you for a job, and the record will say you were paid.
+- **A false salary.** The man who runs Infory says free-visa companies make the worker hand over QR 1,800, so that it looks as if they pay him (January 2025) [YT0034]. Don't pay. Your wage must come from your employer [L0088]. A firm that asks for this is not paying you for a job, and the record will say you were paid.
 
 **Pay for a month**
 
 | Job | Pay | Hours |
 |---|---|---|
-| Building helper (2025) | QR 1,300 with food money [YT0060] | 8; another man says two more bring QR 250 to 290 [YT0065] |
-| Mason (2025) | QR 1,800 to 1,900 [YT0062] | not said |
-| Electrician who knows the whole job (2025) | QR 2,200 [YT0061] | not said |
-| Supermarket (2026) | QR 1,200 to 1,300, basic pay [YT0067] | long, he says [YT0086] |
-| Car washer (2025) | QR 1,000 [YT0081]; tips QR 500 to 600, by luck [YT0070] | 12 [YT0080] |
-| Coffee shop, an Indian man (2023) | QR 1,800 with food money; QR 100 of it is for giving up his one day off a month [YT0074, YT0087] | 9; at first 12 [YT0073] |
+| Building helper (Probashi Raihan, filmed on a site, August 2025) | QR 1,300 with food money [YT0060] | 8; the man who runs K Danger2 says two more bring QR 250 to 290 (February 2026) [YT0065] |
+| Mason (Probashi Raihan, August 2025) | QR 1,800 to 1,900 [YT0062] | not said |
+| Electrician who knows the whole job (Probashi Raihan, August 2025) | QR 2,200 [YT0061] | not said |
+| Supermarket (K Danger2, September 2026) | QR 1,200 to 1,300, basic pay [YT0067] | long, he says [YT0086] |
+| Car washer, who told it to the maker of Infory (January 2025) | QR 1,000 [YT0081]; tips QR 500 to 600, by luck [YT0070] | 12 [YT0080] |
+| Coffee shop, an Indian worker interviewed by Samar007 Vlogs (February 2023) | QR 1,800 with food money; QR 100 of it is for giving up his one day off a month [YT0074, YT0087] | 9; at first 12 [YT0073] |
 
-The law allows 10 hours at most, overtime included [L0027], so the car washer works too long for the lowest legal wage. A trade adds about QR 200 to 900 a month, by two men's figures [YT0062, YT0061, YT0085].
+The law allows 10 hours at most, overtime included [L0027], so the car washer works too long for the lowest legal wage. A trade adds about QR 200 to 900 a month, by the figures of Probashi Raihan and K Danger2 [YT0062, YT0061, YT0085].
 
 **What is left for a company helper,** if you paid Tk 5 lakh (about QR 14,700). The room is free. QR 300 for food and QR 150 for small things are our guesses.
 
@@ -407,19 +409,19 @@ When work is short you get eight hours [YT0066]. Interest can take much of this 
 
 We give no payback time for a free visa. It is illegal work, and one QR 12,000 settlement [L0120] is more than a year of what is left even with 20 days of work a month (about QR 750). With 10 days of work you lose about QR 250 a month.
 
-**What decides it.** We think it is whether a real employer needs you and pays you himself. The coffee shop owner paid for the man's visa [YT0075]; an uncle knew him [YT0088]. The car washer is paid every month [YT0082]. This rests on two men's cases and on what the others warn about.
+**What decides it.** We think it is whether a real employer needs you and pays you himself. The coffee shop owner paid for the man's visa [YT0075]; an uncle knew him [YT0088]. The car washer is paid every month [YT0082]. This rests on the cases of those two, the Indian coffee shop worker and the car washer, and on what the others warn about.
 
 **Before you pay**
 
-1. Read the job and the company on the visa printout and in the contract (see Work visa: company worker, Step 1, item 5). If it isn't the job you were promised, don't sign the contract at the visa centre and don't take the medical. One man says cancelling after the medical costs money [YT0016].
+1. Read the job and the company on the visa printout and in the contract (see Work visa: company worker, Step 1, item 5). If it isn't the job you were promised, don't sign the contract at the visa centre and don't take the medical. Rakib Khan, who sends workers abroad, says cancelling after the medical costs money (his channel tGal, September 2023) [YT0016].
 2. Ask: who pays my salary, who pays for my residence card, and where will I work? Talk to a worker there.
 3. "We'll change the title later": who does it, and who pays? (See Changing the job title on the permit.)
 
 **If you are already there**
 
-- **Not paid? Don't wait.** Complain within a month of a missed wage [F0030]. The law also lets you ask to change employer, and it names no waiting time [L0067]. A company owner says one of his workers was given a cheque by the court two years after filing (2022) [YT0059]. See If you aren't paid, are abused or your passport is taken.
-- **Changing company:** the law lets you apply in the first year, even in probation, with one month's written notice [L0122, L0004]. Two video makers say such requests are now rejected [YT0047, YT0051]; one says his information is unofficial [YT0052]. We found no such rule. One man says a first change costs QR 2,250 (2026) [YT0048]; he doesn't say who gets it. Ask for a receipt.
-- **Tell your employer in writing before you apply, and keep working until the change is approved.** The Ministry tells him anyway [L0186]. A man whose company takes transfers said in 2021 that many who applied without telling the sponsor were reported as runaways [YT0055]. He says requests without the sponsor's paper do pass when the firm is blocked, has cases or doesn't pay on time [YT0056]. See If you want to change employer.
+- **Not paid? Don't wait.** Complain within a month of a missed wage [F0030]. The law also lets you ask to change employer, and it names no waiting time [L0067]. A company owner in Qatar says one of his workers was given a cheque by the court two years after filing (SRP A2Z, September 2022) [YT0059]. See If you aren't paid, are abused or your passport is taken.
+- **Changing company:** the law lets you apply in the first year, even in probation, with one month's written notice [L0122, L0004]. Two Bangladeshis in Qatar say such requests are now rejected: Johirul (Johirul Network, August 2026) and the man who runs Infory (November 2025) [YT0047, YT0051]; the second says his information is unofficial [YT0052]. We found no such rule. Johirul says a first change costs QR 2,250 (August 2026) [YT0048]; he doesn't say who gets it. Ask for a receipt.
+- **Tell your employer in writing before you apply, and keep working until the change is approved.** The Ministry tells him anyway [L0186]. A man in Qatar whose company takes transfers said in March 2021 (SRP A2Z) that many who applied without telling the sponsor were reported as runaways [YT0055]. He says requests without the sponsor's paper do pass when the firm is blocked, has cases or doesn't pay on time [YT0056]. See If you want to change employer.
 
 > **Need to know**
 > - Are new work visas for Bangladeshis stopped, and why have clearances fallen since October 2026?
@@ -499,7 +501,7 @@ There are two ways in: a licensed Bangladeshi agency selects you from BMET's dat
 
    **If it fails:** call the OEP hotline, 09614445271 [B0003], or Probash-Bondhu, the 24-hour call centre of the Wage Earners' Welfare Board (WEWB, the Ministry's welfare body for migrant workers and their families): 16135 free in Bangladesh, +8809610102030 from abroad [B0069, B0172].
 
-2. **Learn a trade if you need one.** Qatar requires a training and test certificate from a centre accredited by MOL only for certain professions, which MOL lists on its website [L0073]. On 18 May 2026 Qatar's Labour Minister said Qatar wants workers from 5 specific TTCs in four trades: electrician, plumber, air-conditioning (AC) technician and welding [M0059, M0060]; which TTCs, and how a worker applies for these jobs, are not yet known (Need to know below). Food handlers can also take the Food Handler Licensing Examination of Qatar's Ministry of Public Health (MoPH) before travel, at accredited centres in several countries listed on MoPH's website; it is optional and not needed for recruitment, and a pass means no re-test in Qatar for the professional practice licence [D0029, D0030].
+2. **Learn a trade if you need one.** Which one, where, and whether it pays: Skills and training guide. Qatar requires a training and test certificate from a centre accredited by MOL only for certain professions, which MOL lists on its website [L0073]. On 18 May 2026 Qatar's Labour Minister said Qatar wants workers from 5 specific TTCs in four trades: electrician, plumber, air-conditioning (AC) technician and welding [M0059, M0060]; which TTCs, and how a worker applies for these jobs, are not yet known (Need to know below). Food handlers can also take the Food Handler Licensing Examination of Qatar's Ministry of Public Health (MoPH) before travel, at accredited centres in several countries listed on MoPH's website; it is optional and not needed for recruitment, and a pass means no re-test in Qatar for the professional practice licence [D0029, D0030].
 
    > **Need to know**
    > - Which five TTCs did Qatar's minister name?
@@ -807,10 +809,10 @@ QVC offers no jobs of any kind and warns against people posing as its agents [W0
 ### Step 5: Check the visa yourself
 
 1. **On MOI's Visa Inquiry.** It follows up work visa applications and shows issued visas, which you can print or reprint online; printing fees vary by visa type [W0062, V0057, V0058, U0005]. This check doesn't prove the job is real (see Step 1, item 5, sub-step 1) [QH0025].
-   1. Open MOI's portal, Inquiries > Visa Services (portal.moi.gov.qa/wps/portal/MOIInternet/services/inquiries/visaservices), and choose Visa Inquiry; the form is at fees2.moi.gov.qa/moipay/visa/inquiry?language=en [W0062, V0057].
+   1. Open MOI's portal, Inquiries > Visa Services (portal.moi.gov.qa/wps/portal/MOIInternet/services/inquiries/visaservices), and choose Visa Inquiry ("Visa Inquiry and Printing", as filmed in October 2026); the form is at fees2.moi.gov.qa/moipay/visa/inquiry?language=en [W0062, V0057, GV0002].
    2. If it opens in Arabic, choose رقم السمة (visa number) or رقم جواز السفر (passport number) [V0059]. A search by application number (رقم الطلب) also needs the sponsor's Qatar ID (QID) number and the application date [V0059].
    3. Type the number, select the nationality, type the image code (ادخل الرمز) and press استعلم (Inquire) [V0059, W0064].
-   4. Read the latest status; for a rejected application the Remarks icon shows the reasons [W0063]. A valid result shows your name, nationality, passport number, date of birth, gender, visa type, stay duration, issue date, validity, visa status, passport validity and sponsor details [N0034]. The online result may not show the job. Read it on the visa printout and in the contract. "Valid To Use" means issued and you can travel; "Ready To Print", approved but the sponsor must pay; "Under Process" or "Under Outside Process", not finished; other statuses include "Rejected", "Visa Expired" and "Cancelled"; "Sorry, Requested Visa Not Found" means not processed yet or wrong details typed [N0035, N0036].
+   4. Read the latest status; for a rejected application the Remarks icon shows the reasons [W0063]. A valid result shows your name, nationality, passport number, date of birth, gender, visa type, stay duration, issue date, validity, visa status, passport validity and sponsor details [N0034]. In a recording of October 2026 the result also showed the job title [GV0001]. If yours doesn't, read the job on the visa printout and in the contract. "Valid To Use" means issued and you can travel; "Ready To Print", approved but the sponsor must pay; "Under Process" or "Under Outside Process", not finished; other statuses include "Rejected", "Visa Expired" and "Cancelled"; "Sorry, Requested Visa Not Found" means not processed yet or wrong details typed [N0035, N0036].
 
       > **Need to know**
       > - What is MOI's own description of the result fields and statuses [W0063]?
@@ -822,7 +824,7 @@ QVC offers no jobs of any kind and warns against people posing as its agents [W0
    > **Need to know**
    > - What web address or app name does BMET use for its visa check [B0014]?
 
-3. **Check it is a work visa.** The work visa types QVC Bangladesh handles are listed in Step 3 [M0021]. A Hayya e-visa never allows work [V0024]; its checker, hayya.qa/en/visa-inquiry, takes the Entry Reference Number, or passport number and nationality [V0054]. For Hayya visas sold as work visas, see Tourist visa: Hayya A1, Scams (for switching a visit visa to work, see Changing visa type) [V0128].
+3. **Check it is a work visa, and whose.** A printed work visa shows the visa number, issue date, application number, validity, purpose, visa type, length of residence, your name, nationality, passport number, date of birth, the sponsor's name and your job [GV0005]. Look at the last two. The presenter of the channel Infory, a Bangladeshi in Qatar, said in January 2025 that a visa for people who will have to find their own work usually carries a big job title, such as general supervisor, mandoob or accountant, while a direct hire's visa carries the job he is coming to do [GV0003, GV0004]. It is only his sign, and a visa with an ordinary job title can still be a bought one or a labour-supply company's: how to tell is in Step 1, item 5 [QH0025, F0027]. The work visa types QVC Bangladesh handles are listed in Step 3 [M0021]. A Hayya e-visa never allows work [V0024]; its checker, hayya.qa/en/visa-inquiry, takes the Entry Reference Number, or passport number and nationality [V0054]. For Hayya visas sold as work visas, see Tourist visa: Hayya A1, Scams (for switching a visit visa to work, see Changing visa type) [V0128].
 
 4. **Check the dates.** For nationalities set in MOI's visa system, the visa can't be printed or used until you and the employer have signed the contract (Step 3, item 3) [R0020, W0065], and you must enter Qatar within 90 days of its issue (Step 3, item 5) [R0027].
 
@@ -922,7 +924,13 @@ Qatari government websites end in gov.qa; look-alikes such as gov-qa.com are use
 
 3. **Keep your passport.** The employer must give it back once the residence procedures are done, unless you ask in writing for it to be kept, and must hand it over whenever you ask [W0034, L0098]; keeping it against this rule is punishable by a fine of up to QR 25,000 [W0035, L0099]. What happens in practice and where to complain are under Your passport [F0022, F0061, L0144].
 
-4. **Get your contract.** Open MOL's "Portal for Printing Employment Contracts" on Hukoomi (hukoomi.gov.qa/en/services/request-ecopy-of-employment-contract), enter your QID or visa number and mobile number, then the code sent by SMS, and click "Login"; it is free [W0070]. The contract is often not online, so collect a hard copy from the company's PRO, manager or HR [W0086, L0172]. If the job or pay differs from the contract, the dispute goes first to MOL for amicable settlement (see If you aren't paid, are abused or your passport is taken, item 2) [L0052]; one worker promised a welder's job at QR 2,500 was put on a desert farm at QR 800 [W0102].
+4. **Get your contract.** There are two places to look. The older one, which is free, is MOL's "Portal for Printing Employment Contracts" on Hukoomi (hukoomi.gov.qa/en/services/request-ecopy-of-employment-contract): enter your QID or visa number and mobile number, then the code sent by SMS, and click "Login" [W0070]. If you changed employer lately, look on MOL's newer e-services site, as the channel Qatar Probash কথা showed in February 2025. It said the older site holds only older contracts [GV0009]:
+   1. Make a NAS account first (Step 7, item 6). On mol.gov.qa choose "Individuals", open any service there, such as the attestation of a work contract, and press "Apply" [GV0006].
+   2. Choose "Labors and Individuals" and log in with NAS [GV0006].
+   3. Open "My Requests" and press "Search": your contracts appear, each with its status [GV0007].
+   4. When one is approved, open it and download it. An approved contract has both signatures or the company's stamp, and MOL's QR code at the bottom; a paper without the QR code is only a draft [GV0008].
+
+   The contract is often not online, so collect a hard copy from the company's PRO, manager or HR [W0086, L0172]. If the job or pay differs from the contract, the dispute goes first to MOL for amicable settlement (see If you aren't paid, are abused or your passport is taken, item 2) [L0052]; one worker promised a welder's job at QR 2,500 was put on a desert farm at QR 800 [W0102].
 
 5. **Get a SIM card.** At Vodafone Qatar a prepaid line needs your passport or a valid QID and a postpaid line a QID; documents are checked electronically and prepaid activation takes up to 2 minutes [X0039]. Its My Vodafone App sells a SIM or eSIM after checking your passport or QID by face recognition, and delivers a physical SIM free [X0041]. At Ooredoo a Hala (prepaid) SIM costs QR 35, or is free from its eShop, with 30 days' validity; a top-up of QR 10 or more within the 30 days keeps the line [X0042]. Once you have the QID, put the line under it: Metrash registration needs the number under your own QID with the QID expiry updated, and after a new connection or a change of ownership you wait a week before registering [X0040]. Ooredoo charges QR 50 to transfer ownership, free if you update your QID and register for Ooredoo Mobile Money [X0043].
 
@@ -937,10 +945,17 @@ Qatari government websites end in gov.qa; look-alikes such as gov-qa.com are use
    3. Complete the mobile verification and set security options [M0050, M0051, M0052].
    4. If activation fails, check your QID details and registered mobile number, then contact MOI [M0054, X0040].
 
+   To log in, as filmed in March 2025: tap the top right corner and choose "English", type your QID number and password, press "Login", type the code that comes by SMS, then "Accept" the legal terms [GV0024]. People who used Metrash2 kept their old password [GV0025].
+
+   **Make a NAS account too.** NAS (the National Authentication System, also called Tawtheeq) is the government login you need to see your contract, file a labour complaint, change employer or look for a travel ban [GV0006, L0187, GV0013]. It is made on nas.gov.qa; these steps are from a video of June 2026 [GV0021]:
+   1. Press "Register new user", then "Qatari citizens and residents", and type your QID and mobile number [GV0021].
+   2. Type the code sent to your phone, then set a password of at least 6 characters with a number and a small letter [GV0022].
+   3. Use a number that is in your own name. If it isn't, the account is made but doesn't work until you call NAS [GV0023].
+
    Hukoomi support: contact@hukoomi.qa, +974 44069999 [M0048].
 
    > **Need to know**
-   > - What are MOI's official Metrash registration steps?
+   > - How does someone who never had Metrash2 set a first Metrash password: in the app, at a machine or at a service centre?
 
 7. **Get your wages into a bank account.** If you are on a monthly or annual wage, it is due on the 1st of each month and must be paid within seven days into your account at a financial institution in Qatar through WPS [L0088, L0019]; other workers' wages are due every two weeks [K0001]. At QIB (Qatar Islamic Bank), for example, the employer opens the salary account for workers earning up to QR 5,000 [X0045, L0207, L0208]:
    1. The employer enters your QID and mobile number on the bank's WPS portal and uploads your ID documents [X0045, L0207, L0208].
@@ -1014,7 +1029,7 @@ People or firms in Qatar take large sums promising to move migrants to Europe or
 
 #### If the agency cheats you
 
-This is for an agency that takes money and doesn't send you, or sends you to a different job.
+This is for an agency that takes money and doesn't send you, or sends you to a different job. What people really get back, the court deadlines and what not to do: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
 
 1. **Write down the facts:** who took the money, from whom, when and how much; a Ministry joint secretary said in 2025 that action follows when these are given [A0012].
 2. **Complain to BMET.** Address a self-explanatory application with your proof to BMET's Director General and file it at the workers' complaint cell; it is free and meant to be settled within 30 working days [B0016]. BMET forms an inquiry committee, holds a hearing and recommends a decision to the Ministry, which decides [B0016, B0017].
@@ -1263,7 +1278,7 @@ Your wage is late if it isn't in your Qatar bank account by the dates in Step 7,
 > **Need to know**
 > - Does MOL charge anything for a complaint [L0052, L0053]?
 
-1. **Keep your proof.** MOL's Labour Complaint Form asks for a copy of your employment contract (in Arabic) and your ID card [E0055]. An inspector may also ask for payslips, contracts or bank statements; bring copies of your passport and QID and the company's full name, location and the manager's or mandoob's (PRO's) contacts [L0197].
+1. **Keep your proof.** MOL's Labour Complaint Form asks for a copy of your employment contract (in Arabic) and your ID card [E0055]. An inspector may also ask for payslips, contracts or bank statements; bring copies of your passport and QID and the company's full name, location and the manager's or mandoob's (PRO's) contacts [L0197]. Print the bank statement that shows the missing months and your messages with the company about pay [GV0032].
 2. **Complain to MOL** in any of these ways:
    - **Hotline:** MOL's 24/7 hotline answers in Arabic and English with translators for other languages [R0023, E0051].
 
@@ -1272,15 +1287,14 @@ Your wage is late if it isn't in your Qatar bank account by the dates in Step 7,
 
    - **Kiosk:** one of the 11 electronic complaint kiosks at labour ministry branches, working in 11 languages including Bengali [L0213, R0021, L0196].
    - **SMS:** send "5" followed by your QID or visa number to 92727 [F0014, L0194].
-   - **Online:** MOL's Unified Platform for Complaints and Whistleblowers [R0023]:
-     1. Log in with your QID or visa number and mobile number, or through NAS (the National Authentication System, Qatar's government login), and enter the one-time code [L0198, F0016].
+   - **Online:** MOL's Unified Platform for Complaints and Whistleblowers, free: mol.gov.qa/En/services/Pages/ServiceDetails.aspx?itemid=7 [R0023, F0019, GV0034].
+     1. Press "Submit A Complaint (Login As Individual)" [GV0031]. Log in with your QID or visa number and mobile number, or through NAS (the National Authentication System, Qatar's government login), and enter the one-time code [L0198, F0016].
      2. Fill in the employer's details, the type of violation and your documents; the form asks whether you agree to referral to the committee if MOL can't settle it [L0198, E0055].
-     3. You get a complaint number and updates by SMS and email; check its status with the establishment registration number, complaint number and year [L0198, L0199, F0019]. Workers report statuses such as "Notice sent" and "Sent to committee" [F0020].
+     3. You get a complaint number and updates by SMS and email; check its status at mol.gov.qa/En/services/Pages/ServiceDetails.aspx?itemid=47 with the establishment registration number, complaint number and year [L0198, L0199, F0019]. Workers report statuses such as "Notice sent" and "Sent to committee" [F0020].
 
      Anyone can also file a "public report" of a labour-law violation on the platform with only a mobile number; inspectors check it, and the sender isn't told the outcome [F0017].
 
-     > **Need to know**
-     > - What is the web address of MOL's online complaint platform [R0023]?
+   - **In person:** the Labour Department offices in the Industrial Area (Sanaiya) and Al-Shahaniya, Sunday to Thursday, 7:30 am to 12:30 pm [GV0030]. Workers call the Sanaiya office the "labour court", and drivers know it by that name [GV0026]. A Bangladeshi worker whose company wouldn't release him tells how it was (Information billal, March 2026): come at 4 or 4:30 in the morning, because the line gets long; the guard asks what your problem is and puts you in the right line; upstairs you hand over your papers, and he managed without Arabic [GV0027, GV0028]. He says the office cancelled his agreement within two minutes [GV0029]. It was one visit, so yours may go differently.
 
 3. **What MOL must do.** It tries to settle the dispute within 7 days and presents the result within the next 7 days; an agreed settlement is written down, signed and enforceable like a court order [L0053]. If there is no settlement, or a side rejects it or doesn't answer, MOL must refer the dispute within 3 working days to the Labour Dispute Settlement Committee [L0054]. Filing the request stops the legal time limit on your claim while these steps run [L0056].
 4. **The Labour Dispute Settlement Committee.** By law it decides within three weeks of the first hearing; in practice in 2024 cases often took several months, up to a year, and workers with a verdict often still weren't paid [L0058, F0055, F0056]. Each is chaired by a Court of First Instance judge, with an MOL representative and an accounting expert [L0062]. The hearing is set within 7 working days of referral, and both sides are told at least 3 days before [L0055]. You may appear in person or authorise any representative, who need not be a relative [L0063]. Any document not in Arabic needs a certified Arabic translation from a licensed translation office [L0064]. If you brought the case and neither you nor your representative attend any hearing, the committee may strike it out once it has confirmed you were properly told about the first hearing [L0065]. Its decisions are enforceable at once [L0059, L0057]. Either side can appeal to the Court of Appeal within 15 days, counted from the decision if you were present or from the day after you were notified if you were absent; the appeal doesn't stop enforcement unless the court orders it, and the court decides within 30 days of its first hearing [L0060]. There is no time limit for enforcement, and court papers are all in Arabic [F0055, F0056]. Workers who can't find new jobs while their case is pending often leave Qatar without resolving it [L0222].
@@ -1327,12 +1341,16 @@ The legal consequence (the QR 12,000 settlement or prosecution, then deportation
    > **Need to know**
    > - Can an employer still file an absconding report after a worker has complained to MOL, as the government said in 2016 it could not [L0217]?
 
-2. **Contest it at once.** Go to the Niyabah (prosecution) court inside the CEID building, ask for the form for a grievance against the absconding report, fill it in typed, attach your ID, timesheet and agreement, and attend the hearing date you are given [L0173, K0003].
+2. **Contest it at once, but don't go alone or unprepared.** The office that looks into a report, MOI's Search and Follow-up Department, is also the one where people surrender to be sent home [L0143, L0176]. If you have worked for someone else, or your RP has run out, you may not walk out again: leaving the employer is an offence settled at QR 12,000, and people found working for another company have been detained [L0107, L0120, QH0036].
+   - *First* call the Embassy's labour wing (item 4) and file the MOL complaint online.
+   - *Then* go with someone who knows where you are. Take your passport or QID copy, contract, timesheet, bank statement and the complaint receipt.
+
+   The channel Gulf Desk Hindi said in December 2026 that you can't cancel a report yourself in Metrash, and that a labour complaint alone doesn't remove it: the department has to look into it [GV0033, GV0034]. Migrant-Rights.org found in 2023 that workers had to contest it there in person [F0034]. A video maker in Qatar said in March 2022 that the residence prosecution has a counter in that office: go there at once and explain [YT0079]. To object formally, go to the Niyabah (prosecution) court inside the CEID building, ask for the form for a grievance against the absconding report, fill it in typed, attach your ID, timesheet and agreement, and attend the hearing date you are given [L0173, K0003].
 3. **If you are already working elsewhere,** you can surrender with a valid passport at the "Musallami Anfusahum" surrender section of the Search and Follow-up Department and apply to go home; the officer tells you when you may return; without a valid passport (see Going home without valid papers) [L0176].
 4. **Ask the Embassy's labour wing** for advice and help; its contacts are in If you aren't paid, are abused or your passport is taken, item 8 [L0162, L0158].
 
 > **Need to know**
-> - How does a worker check whether a report has been filed (for example in Metrash) [L0143, L0147]?
+> - Where does a worker see an absconding report against him? Metrash and MOI's site show travel bans, and the prosecution's site shows cases, but we found no page that shows the report itself [GV0010, GV0020, GV0035]. A travel ban in Metrash can be a sign of one: Doha Guides names absconding among the causes of a ban [GV0056].
 
 **In practice**
 Employers have misused absconding reports to block job changes, used MOL's "Leave Country Notice" option to cancel workers' QIDs (which the worker could lift only in person at a labour office), and avoided paying gratuity by claiming the worker had absconded; leaving to escape abuse still counts as absconding (see What ties you to the employer) [F0033, F0035, F0036, F0023].
@@ -1351,7 +1369,7 @@ Since 2020 you can move to another employer without your current employer's cons
 **Notice**
 During probation, give the current employer one month's written notice; the new employer compensates it for the ticket and recruitment fees, up to two months' basic salary [L0004]. After probation, notice is one month during your first two years of work and two months after that [L0006, L0007]. If you give less, you pay the employer your basic wage for the part not given [L0008]. The current employer can waive or shorten the notice on MOL's platform [L0191].
 
-1. **Check first:** your RP must be valid or expired less than 90 days ago, unless it expired for reasons beyond your control (see An expired RP) [R0002, RX0001], and no absconding report must have been filed against you (see If your employer reports you absent) [F0060, L0224].
+1. **Check first:** your RP must be valid or expired less than 90 days ago, unless it expired for reasons beyond your control (see An expired RP) [R0002, RX0001], and no absconding report must have been filed against you (see If your employer reports you absent) [F0060, L0224]. Move before the RP is *cancelled*, not after: the advisory firm Vialto said in June 2026 that once it is cancelled no transfer inside Qatar is allowed, and you must be hired again from abroad [H0043]. The travel site Wego says you can still finish the move within the 14 days after cancellation [GV0050]. Ask MOL before you count on that (16505) [W0070].
 
    > **Need to know**
    > - What is MOL's official eligibility list, beyond press reports that MOL requires no ban on you or the company, an active registration for the new employer, no other change request pending, no non-compete restriction, a valid QID and a local mobile number in your own name [L0185, L0188]?
@@ -1359,11 +1377,12 @@ During probation, give the current employer one month's written notice; the new 
 
 2. **Apply:** log in to MOL's Individuals Portal through NAS (the new employer uses the Establishments Portal); either you or the new employer can file [L0187, L0188]. Choose My Services, then Change of employer within the labour market, then Apply; choose the employer types, enter the new contract and submit; "Request Submitted Successfully" appears [L0189].
 3. **If the new employer files,** you get an SMS and have three days to approve it in My Requests, or it is rejected automatically [L0190].
-4. **What follows:** the current employer is told and may comment, MOL decides, the new contract is authenticated, the notice period runs and MOI then updates your RP [L0186].
+4. **What follows:** the current employer is told and may comment, MOL decides, the new contract is authenticated, the notice period runs and MOI then updates your RP [L0186]. The presenter of MEXCREATIONTV in Qatar said in March 2026 that if the employer doesn't answer within 30 days MOL goes on without him, and that a refusal can stop the change [GV0038]. He gives two other things that stop it: a phone number that isn't registered on your own QID, because you never get MOL's message, and a clause in your contract against working for a competitor, such as another limousine company [GV0039, GV0040].
 
 > **Need to know**
 > - What is MOL's official change-employer guide [R0001]?
-> - Is there any fee for changing employer [R0001]? One man says QR 2,250 for a first change (2026) [YT0048].
+> - Is there any fee for changing employer [R0001]? Johirul, a Bangladeshi living in Qatar, says QR 2,250 for a first change (Johirul Network, August 2026) [YT0048].
+> - Does MOL refuse a change before one year with the employer? The rules we have name no such limit, but the channels MEXCREATIONTV (March 2026) and Stories by Belal (April 2026), both in Qatar, say so [R0003, GV0036, GV0037].
 
 **If it is blocked**
 Complain to MOL as in If you aren't paid, are abused or your passport is taken, item 2 [L0052]; unpaid workers have a right to move (If you aren't paid, are abused or your passport is taken, item 6) [L0067]. In practice, workers are still often asked for a signed resignation letter or an NOC from their employer, and some employers retaliated by cancelling the visa or filing an absconding report during the notice period [F0021, L0205, F0060]. Some workers were forced to leave Qatar and re-enter on a new visa [F0037].
@@ -1383,17 +1402,37 @@ When the contract ends, the employer must pay everything you are owed and send y
    > **Need to know**
    > - Must MOL approve the end of the contract before MOI cancels the RP, as the advisory firm Deloitte reported in 2025, adding that cancellation then takes 5 to 7 working days [H0009, H0010]?
 
-5. **Leave in time.** By law you must leave Qatar within 90 days after your RP expires or is cancelled (Need to know below) [L0111, S0034]; not leaving is an offence settled at QR 12,000 (see What can get you jailed or deported) [L0120].
+5. **Leave within 14 days of the day your RP is cancelled.** Captain Ali Ahmed Ali al-Kuwari of MOI's Airport Passports Department said so at an MOI webinar on 15 June 2026: "Earlier it was 30 days, but currently it is two weeks." After that the fine is QR 10 a day [H0037, H0006, GV0042]. The days run from the date of cancellation, not from the day you hear of it [GV0051]. So ask the company for that date in writing, and once you have resigned or been dismissed, look at your RP in Metrash every few days. The advisory firm Vialto says staying past the 14 days may also bring a ban on coming back [H0043].
+
+   The residence law itself still says 90 days after an RP expires or is cancelled, and not leaving by then is settled at QR 12,000 (see What can get you jailed or deported) [L0111, S0034, L0120]. Don't count on the 90 days once the RP is cancelled: the airport department's officer says 14 [H0037].
+
+   **If your RP has only expired,** not been cancelled, the employer can still renew it within 90 days, and you can still ask to change employer in that time, or later if it expired for reasons beyond your control (see An expired RP) [L0100, R0002, RX0001]. The officer spoke only of a cancelled RP, but the law firm Fragomen says the 14 days count after expiry too, so act at once [H0037, GV0048].
 
    > **Need to know**
-   > - Does MOI now allow only 14 days after cancellation, given that an officer of MOI's Airport Passports Department was reported in June 2026 as saying people must leave within 14 days of cancellation and pay QR 10 a day after that, and an advisory firm says staying past 14 days may lead to a ban on future entry [H0037, H0006, H0043]?
+   > - Has MOI put the 14 days in writing, and do they also count after an RP expires? Fragomen said in June 2026 that it was unclear whether the change is permanent [GV0048, GV0049].
 
 6. **Clear fines and travel bans.** An unpaid MOI settlement stops you leaving unless a guarantor undertakes to pay (see What can get you jailed or deported) [L0117]. Overstay fines, traffic fines and other dues can be paid in Metrash before you go to the airport, and anyone with a travel ban must follow up with the department that issued it to have it lifted [H0038, H0007].
 
+   **See if you have a travel ban,** well before you buy the ticket. It is free, and it needs your own login:
+   - *In Metrash:* open "Enquiry Service", choose "Travel Ban" as the "Service Type", then "Queries" (filmed by Faisal Ahmad, October 2025) [GV0010]. The website Doha Guides (March 2025) finds it under the person icon at the top right [GV0019]. "No data found for this search" means no ban is recorded [GV0011].
+   - *On MOI's site:* portal.moi.gov.qa > "E-Services" > "Inquiries" > the travel ban inquiry, then log in with Tawtheeq (NAS) or Qatar Digital Identity (filmed by MEXCREATIONTV in July 2026 on a page translated from Arabic, so the words can differ) [GV0012, GV0013]. It lists each ban on your ID number and the authority that ordered it [GV0015].
+   - *By phone:* the Supreme Judiciary Council, 55788372, 44597769 or 44597777 (numbers given in March 2022) [H0011].
+
+   Write down the authority and the case number. To find the case behind it, use the Public Prosecution's report inquiry or the Council's case search [GV0018]. The channel Tech Solution By TYEUB filmed the Public Prosecution's site in January 2026: after a NAS login it lists the person's reports [GV0020].
+
+   **How it is lifted.** Only the authority that ordered it, or a court, can lift it, writes the Qatari lawyer Faysel Al-Mohannadi (Qatar Tribune, November 2026) [GV0016]:
+   - *Debt:* the judge cancels it when you pay, pay the money into court or give enough security; his decision can be appealed within ten working days [GV0017, GV0054].
+   - *Police or prosecution case:* ask the prosecution office that issued it. You can also object to the court, which must decide within 15 days. The ban ends after six months unless it is renewed [GV0052].
+   - *Bounced cheque:* once you settle with the holder the case ends, and you can ask for the ban to be lifted [GV0053].
+
+   Keep every receipt, and look again before you travel. Trying to leave with a ban is a crime [GV0055].
+
+   **With a cancelled QID, or from Bangladesh,** the online checks won't open. Try the Supreme Judiciary Council's WhatsApp, 44597777 (+974), which the lawyer says answers inquiries [GV0018].
+
+   **Scam:** people take money to "check" or "remove" a ban. Nobody can look it up without your login, and no login removes a ban: only the authority or the court does [GV0013, GV0014, GV0016]. Never give anyone your password.
+
    > **Need to know**
-   > - What is the official way to check for a travel ban [H0011, M0049]?
-   > - What is the official way to lift a travel ban [H0011, M0049]?
-   > - Do travel bans show in Metrash [H0011, M0049]?
+   > - Does the Council's WhatsApp answer someone whose QID is cancelled [GV0018]?
 
 7. **Declare cash and gold.** Anyone leaving or entering Qatar with cash, bearer instruments such as cheques or traveller's cheques, precious metals such as gold, or precious stones worth QR 50,000 or more must declare the value to the Customs officer and fill in the Customs form; the same applies to sending them with another person, by shipping or by mail [X0022]. If you don't, Customs seizes them, asks where they came from, may detain you and hand you to MOI, and refers the case to the Public Prosecution [X0023]. Deliberately not declaring, declaring falsely or refusing to explain the source carries up to 3 years in prison, or a fine of QR 100,000-500,000 or double the value carried, whichever is more [X0024].
 
@@ -1476,7 +1515,7 @@ A household recruits through a licensed recruitment office, or directly from abr
    4. Download and print the certificate online [E0036]. It is valid 2 years for a first departure; if it is 2 to 3 years old you do a 3-day refresher, and if older, the full course again; returnees with at least a year abroad do the 3-day refresher [E0036].
 
    > **Need to know**
-   > - What is the housekeeping course fee in taka? [E0029]
+   > - Is the housekeeping course fee the same at every centre? Keraniganj TTC charged Tk 8,770 in July 2026, with a bed and food (Skills and training guide, For women) [E0029].
    > - Does the course replace the compulsory 3-day PDO, which BMET lists separately? [B0006]
 
 ### Step 3: Choose an approved agency
@@ -1643,7 +1682,7 @@ In danger, call 999; for trafficking or a shelter, call 16044 (If you aren't pai
 Claims under the Domestic Workers Law or the contract expire 1 year after the contract ends or you leave [E0026].
 
 **No Bangladesh safe house in Qatar**
-WEWB runs safe houses only in Saudi Arabia, Oman, Jordan, Libya and Lebanon [E0046]. For those countries a family applies free to WEWB, directly or through the expatriate welfare section of the DC's office or the DEMO, and WEWB writes to the embassy; call centre 16135, +8809610102030 from abroad [E0047].
+WEWB runs safe houses only in Saudi Arabia, Oman, Jordan, Libya and Lebanon [E0046]; in September 2026 the state minister named only Riyadh, Jeddah and Muscat [WN0001]. For those countries a family applies free to WEWB, directly or through the expatriate welfare section of the DC's office or the DEMO, and WEWB writes to the embassy; call centre 16135, +8809610102030 from abroad [E0047].
 
 > **Need to know**
 > - Does WEWB act on a family's request for a worker in Qatar? [E0046]
@@ -1660,6 +1699,7 @@ You don't need your employer's NOC to change employer, though whether MOL's e-se
 
 > **Need to know**
 > - Does MOL's change-of-employer e-service accept domestic workers, logging in under "Labors and Individuals"? [S0056, R0001]
+> - Can a household worker really move without the employer's agreement? Belal, a Bangladeshi in Qatar (Stories by Belal), said in April 2026 that people who work in a house can't [GV0041].
 > - What notice must a domestic worker give when changing employer? [R0001]
 
 #### Leaving at the end of the job and going home on leave
@@ -2695,6 +2735,8 @@ You'll need:
    - Al Dar Exchange: 7.52%, same day, cash pickup [B0123].
    - Western Union: 7.70%, online by debit card, under an hour [B0123].
 3. **Send.** For bKash, go to a partner branch or agent with the receiver's bKash number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer [B0125]. Banks in Bangladesh credit remittances within 3 days at most [H0017].
+
+   **From your phone, with Ooredoo Money** (filmed by Sulaiman Insights, April 2026): "Send Money" > "Add a new recipient" > "International Transfer" > "Bangladesh". For bKash choose "Digital Wallet" and an exchange house such as Gulf Exchange [GV0043]. Pick bKash, type the number, the name exactly as on the account, the relation and the place of birth, and the 4-digit code that comes to you [GV0044]. Each transfer costs QR 20, whatever the amount, so one bigger transfer costs less than two small ones [GV0045]. The app was redesigned in September 2026, the channel Qatar BD Tips shows: it now lists each exchange house's rate for the day, the highest first (Tk 33.67 for QR 1 in that video), and keeps the receipt under history [GV0046, GV0047].
 4. **The family collects.** bKash money can be cashed out at BRAC Bank and City Bank ATM booths, among others, for Tk 7 per thousand [B0125].
 
 > **Need to know**
@@ -2859,7 +2901,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 
 1. **Treatment and pay.** The employer pays for treatment and full pay for up to six months, then half pay until recovery or permanent disability is established [L0046].
 2. **Compensation in Qatar.** Permanent total disability counts as death; partial disability is a percentage under the Labour Law's Schedule 2 [L0047]. The employer pays within 15 days of the disability being established [L0050]. If worker and employer disagree on a medical question, MOL refers it to the competent medical body, whose decision is final [L0051]. Nothing is paid if the worker injured himself on purpose, was under drugs or alcohol that caused the injury, deliberately broke safety rules, or refused treatment without good reason [L0048]. The claim lapses one year after the final medical report [L0049]. A Bangladeshi worker blinded in a work accident said his case against the employer was dismissed and he got nothing [H0015].
-3. **Going home sick or injured.** The Embassy visits hospitals and, at the hospital's or relatives' request, arranges repatriation of poor and sick Bangladeshis [L0166]. On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission [B0083]. A free ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0080].
+3. **Going home sick or injured.** The Embassy visits hospitals and, at the hospital's or relatives' request, arranges repatriation of poor and sick Bangladeshis [L0166]. On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission [B0083]. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0080]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. **Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports and prescriptions, a bank statement, a copy of the arrival stamp and the passport [B0081, B0082].
 5. **The insurance.** It pays 100% of Tk 10 lakh for total permanent disability, and for partial disability [H0050, GD0001, B0057]:
    - 90%: whole arm or leg.
@@ -2885,7 +2927,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
    Take these to the Embassy labour wing for its NOC, then take that NOC to the Hamad Hospital mortuary, which sends the body home [L0179, B0144].
 3. **Body home or burial in Qatar.** The employer pays to prepare and send the body home if the family asks; if it doesn't, the labour ministry does it at the employer's cost [L0018]. The employer first needs the Embassy's NOC; in exceptional cases the Embassy arranges repatriation with relatives, the community or WEWB [L0163, B0152]. Under the residence law the recruiter pays for burial in Qatar or, if an heir asks, transport home [L0110]. Burial in Qatar needs the same papers plus a local-burial NOC from the hospital's Public Health Department, the heirs' certificate and the heirs' no-objection letter [B0145].
 4. **The family in Bangladesh can ask for help.** WEWB takes the family's choice (body home or burial in Qatar) to the Embassy and follows the case until the body arrives, free [B0084, B0085]. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status (passport, work permit, smart card or Qatar ID) and the death certificate; free, 7 working days [B0027]. Probash-Bondhu: 16135, +8809610102030 from abroad [B0069].
-5. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once, collectable within 3 months [B0076, B0077]. A free ambulance from Dhaka and Chattogram airports is available on request [B0080]. You'll need [B0077, B0076]:
+5. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once, collectable within 3 months [B0076, B0077]. The Board's ambulance from Dhaka and Chattogram airports is available on request [B0080]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. You'll need [B0077, B0076]:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
    - The NID of the wife, father or mother.

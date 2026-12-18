@@ -1,56 +1,53 @@
-Step-by-step guides for people in Bangladesh who want to work abroad, one doc per destination country. Every sentence is cited.
+# Working abroad from Bangladesh
 
-Countries:
+When people in Bangladesh want to work abroad, much of what they hear comes from someone who earns money if they go. We are collecting what is true in one place: what it costs, what the job pays, how to tell a false visa from a real one, and what to do when something goes wrong. A bot answers from it in Bangla, by text or voice.
 
-- [Saudi Arabia](countries/saudi-arabia/) (draft, under review)
-- [Malaysia](countries/malaysia/) (draft, under review)
-- [Qatar](countries/qatar/) (draft, under review)
-- [United Arab Emirates](countries/united-arab-emirates/) (draft, under review)
-- [Maldives](countries/maldives/) (draft, under review)
-- [Kuwait](countries/kuwait/) (draft, under review)
-- [Italy](countries/italy/) (draft, under review)
-- [Kyrgyzstan](countries/kyrgyzstan/) (draft, under review)
-- [Cambodia](countries/cambodia/) (draft, under review)
-- [Singapore](countries/singapore/) (draft, under review)
-- [Oman](countries/oman/) (draft, under review)
-- [Jordan](countries/jordan/) (draft, under review)
-- [South Korea](countries/south-korea/) (draft, under review)
-- [Japan](countries/japan/) (draft, under review)
-- [Brunei](countries/brunei/) (draft, under review)
-- [Germany](countries/germany/) (first version, 17 Dec 2026: study, skilled work, training, the Opportunity Card, family)
-- [United States](countries/united-states/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
-- [Canada](countries/canada/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
-- [United Kingdom](countries/united-kingdom/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
-- [India](countries/india/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
-- [Lebanon](countries/lebanon/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
-- [Greece](countries/greece/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
+This is the work of the BRAC Student AI Solutions Lab (BSAISL), where undergraduate engineers and their mentors work on real problems at BRAC. BRAC IT funds and runs it.
 
-For all countries:
+## What it does
 
-- [Recruiting agencies](agencies/): the most active licensed agencies, by country, with cited red flags
-- [Frequently asked questions](global/faq/): the questions people ask most before, during and after working abroad
-- [Dalal scams](global/dalal-scams/): the tricks brokers and fake agencies use, how to spot each, and where to complain
-- [Departure bottlenecks](global/departure/): passports, police clearance, the Gulf medical, BMET clearance, offloading and bribes at the airport, refused entry and deportation
-- [Illegal routes](global/illegal-routes/): the irregular routes people are sold, how they end, and the law and help in Bangladesh
-- [Sending money home](global/money/): ways to send and what each costs, the incentive, exchange rates, hundi, the Wage Earners' Development Bond and the Probashi Card
-- [Services for migrants and their families](global/services/): training, loans, the Welfare Board, help in a war or disaster, deaths abroad, reintegration
-- [Other destinations](global/other-destinations/): 23 countries with no doc of their own yet, from Prothom Alo reporting
+A man is asked for Tk 6 lakh to go to Fiji for construction work. He asks the bot whether he should go. Part of its answer, put into English:
 
-Each country and global folder has the same files:
+> Don't say yes today at Tk 6 lakh. The High Commission puts the whole cost of going to Fiji at Tk 2 to 2.5 lakh, and never more than Tk 2.75 lakh. You are being asked for more than double.
+>
+> Ask for the number of the permit letter, and check it yourself at immihub.immigration.gov.fj, under Permit Letter Verification.
+>
+> Do you know a building trade, and how many years have you done it?
 
-- README.md and the .docx: the doc. GitHub shows README.md when you open the folder.
-- doc.md: the doc's text with citations. The only file edited by hand; README.md and the .docx are built from it.
-- facts.csv: every fact in the doc, with the exact quote that proves it and the source it comes from.
-- sources.csv and sources: every source used. The sources folder keeps a saved copy of each page or PDF, so the evidence survives if a link breaks.
-- questions.md: every open question in the doc (its "Need to know" blocks), grouped by section, for insiders and officials to answer.
-- notes.md: research notes, conflicts between sources, known minor issues and pages we couldn't download.
+Those figures are in [our part on Fiji](global/other-destinations/README.md#fiji), each with a link to the page it came from. The bot has no public address yet. Its code is in [navigator-bot](navigator-bot/).
 
-Elsewhere:
+## The guides
 
-- tools: scripts that save sources, check each quote against its saved copy, and build the doc (numbered headings, linked references and a .pdf if LibreOffice is installed)
-- official-pdfs and data: Bangladesh-side documents and BMET's recruiting-agency list
-- datasets: raw collections behind the docs, such as the Prothom Alo migration archive, with the scripts that built them
-- LOG.md: what has been done, by whom, how it was checked, what was tried and dropped, and what is open
-- CLAUDE.md: the rules every doc follows
-- PROMPT.md: the message to paste into Claude Code to start a new country
-- plans.md: bigger pieces of work we're thinking through before starting
+**By subject:** [which job and which country](global/jobs/), [brokers' tricks and getting money back](global/dalal-scams/), [recruiting agencies](agencies/), [skills and training](global/skills/), [passport, medical, clearance and airport](global/departure/), [women going abroad](global/women/), [money](global/money/), [loans, the Welfare Board and emergencies](global/services/), [coming home](global/coming-home/), [illegal routes and how they end](global/illegal-routes/), [common questions](global/faq/)
+
+**Gulf and Middle East:** [Saudi Arabia](countries/saudi-arabia/), [United Arab Emirates](countries/united-arab-emirates/), [Qatar](countries/qatar/), [Kuwait](countries/kuwait/), [Oman](countries/oman/), [Jordan](countries/jordan/), [Lebanon](countries/lebanon/)
+
+**Asia:** [Malaysia](countries/malaysia/), [Singapore](countries/singapore/), [Maldives](countries/maldives/), [Japan](countries/japan/), [South Korea](countries/south-korea/), [Brunei](countries/brunei/), [Cambodia](countries/cambodia/), [India](countries/india/), [Kyrgyzstan](countries/kyrgyzstan/)
+
+**Europe and North America:** [Italy](countries/italy/), [Greece](countries/greece/), [Germany](countries/germany/), [United Kingdom](countries/united-kingdom/), [United States](countries/united-states/), [Canada](countries/canada/)
+
+**Everywhere else:** about 40 more countries, from Fiji to Romania, in [other destinations](global/other-destinations/)
+
+Each guide is also there as a Word file, in the same folder.
+
+## Can you trust it?
+
+Every guide is built from laws, government sites, newspapers, studies and more than 800 YouTube videos, many of them people telling their own story. The small number after a sentence opens its source: **[12]** is official, **[N12]** is a newspaper, study, NGO or video. We keep a copy of each source and the exact words we relied on.
+
+What to be careful about:
+
+- AI did most of the research, writing and checking. Few people who have made the journey have read it yet.
+- We haven't rung the phone numbers to check them.
+- Videos show what can happen, not how often. Some people who make them sell visas.
+- Rules and prices change. Check with BMET or the embassy before anyone pays.
+- Where we don't know, the guide says **Need to know**.
+
+## How you can help
+
+If you have worked abroad, run a recruiting agency, or help migrants at an embassy or an NGO, pick the guide you know best and read one part. Tell us what is wrong, or answer one of the questions marked **Need to know**.
+
+[Open an issue](https://github.com/FiazAbrar/bsaisl-migration-knowledge-base/issues/new) and name the guide and the sentence. Bangla is fine. This page is public, so leave out names, phone numbers and passport numbers.
+
+## Working on it
+
+In each guide's folder, edit only `doc.md`. The README and the Word file are built from it, `facts.csv` holds the proof for each fact, and `sources/` holds the saved pages. Start with [CLAUDE.md](CLAUDE.md) for the rules and [METHOD.md](METHOD.md) for how a guide is researched and checked. Read [KB-STRUCTURE.md](KB-STRUCTURE.md) before you rename or move anything, because the bot depends on it. [LOG.md](LOG.md) records every change.

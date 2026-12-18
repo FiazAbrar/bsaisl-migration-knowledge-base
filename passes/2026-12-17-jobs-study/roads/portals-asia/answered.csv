@@ -1,0 +1,29 @@
+guide,question,answered,fact ids
+malaysia,Who gives the worker the VDR application number?,yes,AV0002: it is printed on the calling paper
+malaysia,Where does a worker find their ePass number?,yes,"AV0013, AV0014"
+malaysia,Where is its sticker number printed?,yes,AV0008
+malaysia,Where is the list of the 51 centres approved by 19 November 2026 published?,half,"AV0019, AV0021: FWCMS's page; whether it is the Ministry's own list is not known"
+malaysia,How do you check a MiGRAMS slip is real?,half,AV0016-AV0018: shown in September 2026; a login page on 17 December
+malaysia,Does the WFW app cost anything?,yes,AV0024
+malaysia,Does the WFW app work in Bangla?,half,AV0025: the App Store lists only English
+malaysia,How does a worker find out about an absence report or blacklisting?,half,"W0066 (ePass check shows a cancelled pass), AV0048, AV0049"
+malaysia,How long is the ban after leaving under PRM 2.0?,half,"AV0041, AV0042, AV0046: two people in Malaysia; nothing official"
+malaysia,Where does IMI publish the list of appointed PVIP agencies?,yes,AV0026
+malaysia,"What does the remittance receipt show, such as a tracking reference?",half,"AV0055, AV0057: a PDF receipt and a tracking page; whether it prints a number is not seen"
+malaysia,How long does money sent to bKash from Malaysia take to arrive?,yes,AV0056
+malaysia,Where can a worker buy the ticket home safely?,half,"AV0039, AV0040: what to ask for, not where"
+malaysia,Where is the official list of Labour Office addresses?,no,the labour department's site did not open
+malaysia,What can a worker do if a WFW complaint gets no response?,no,no video by a worker who used WFW
+maldives,What does the Work Permit Verification result show?,yes,AV0001 (status words for a missing report still open)
+maldives,Does Maldives Immigration have a public check for a work e-Visa by passport number?,yes,"AV0003, AV0004"
+maldives,What does the entry pass document look like?,half,AV0002
+maldives,Can a worker check an entry pass itself?,half,"AV0002: it carries the work permit number, which can be checked"
+maldives,Can the visitor check the eVisa's validity himself?,half,AV0003: the page exists; whether a visitor visa shows is not known
+maldives,How does a worker find out that a missing report has been filed?,no,
+jordan,"Can a worker check her own Jordan work visa on eservices.moi.gov.jo, and with which number?",yes,AV0001-AV0006; the site did not open for us
+jordan,How does a worker check their own work permit and residence permit expiry online?,no,no video found
+jordan,How can a worker find out whether an absconding report has been filed against them?,no,no video found
+singapore,Can a claimant without Singpass file a TADM claim in person?,no,TWC2 2018 only
+singapore,How can a worker check whether he is barred from returning to Singapore?,no,
+south-korea,Can a Bangladeshi check a Korean visa's validity online on the Korea Visa Portal?,no,the page sends visitors to a login
+south-korea,Can a worker check that a recommendation was really issued for them?,no,

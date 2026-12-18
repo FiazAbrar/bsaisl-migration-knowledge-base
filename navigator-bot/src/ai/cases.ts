@@ -33,7 +33,7 @@ const plain = (text: string) => text.replace(/(?<=\d),(?=\d)/g, "");
  * so each is split, and endings are dropped ("detained" also finds "detention depot" through "detain", "cleaner"
  * finds "cleaning").
  */
-function termsOf(phrases: readonly string[]): RegExp[] {
+export function termsOf(phrases: readonly string[]): RegExp[] {
   const terms = new Set<string>();
   for (const word of plain(phrases.join(" ").toLowerCase()).split(/[^\p{L}\p{N}-]+/u)) {
     if (word.length < 3 || COMMON.has(word)) continue;

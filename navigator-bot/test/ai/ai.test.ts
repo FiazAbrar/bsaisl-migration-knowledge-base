@@ -13,11 +13,11 @@ import {
 import { createMemoryUpdater, fitProfile, profileOutput } from "../../src/ai/memory.ts";
 import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { figuresIn, statusToldFor, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
+import { profileCard } from "../../src/conversation/context.ts";
 import type { Database } from "../../src/db/client.ts";
 import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
-import { profileCard } from "../../src/conversation/context.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 
@@ -375,8 +375,12 @@ describe("AiAnswerer", () => {
     expect(JSON.stringify(again.filter((m) => m.role === "system"))).toContain("999999");
     // The draft is not in the conversation, so the model can't answer it as if the person had written it.
     expect(JSON.stringify(again)).not.toContain("999,999");
-    expect(again.filter((m) => m.role !== "system")).toHaveLength(1);
-    expect(JSON.stringify(again.at(-1))).toContain("fee?");
+    // What it looked up is, so it needn't be looked up twice.
+    expect(again.filter((m) => m.role !== "system").map((m) => m.role)).toEqual([
+      "user",
+      "assistant",
+      "tool",
+    ]);
     expect(answer.trace?.retried).toBe(true);
     expect(answer.trace?.unsupported).toEqual([]);
   });

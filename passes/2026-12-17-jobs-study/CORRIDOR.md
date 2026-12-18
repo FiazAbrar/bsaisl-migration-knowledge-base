@@ -1,5 +1,7 @@
 # How to do one corridor from what people say, start to finish
 
+**Hard rule: no paid API** (OpenRouter or any other) unless the job can't be done without it and Abrar has said yes to that run and its price. Read, sort, check and write yourself.
+
 For the person or agent given one corridor. The question: **what really happens to people who go, and what decides whether it goes well?** Assume every claim is false until you have a reason to believe it. Videos are where you get ideas and see what the official pages never say. The conclusion is yours. Read `ROAD.md` (step 7, the mistakes checkers keep finding) and `SOURCING.md` first. This file wins where they differ. Work from this folder. Don't commit. Never put a project or personal name in a web request.
 
 1. **Read our guide on the country first,** all of "Background" and the main work visa, so you know what we already say. Write down for yourself what it can't answer.
@@ -43,3 +45,11 @@ Final message, under 300 words: what surprised you, the conclusion you reached a
 - **Take no detail out of a guide.** Update a fact when you found a better or newer one, and say since when. What is still true stays.
 - The transcript's clock can run slow in long videos. Check a time against YouTube's captions before you log it.
 - If the country has no guide of its own, facts go in `global/other-destinations/`, and your draft must fit its headings there. Several people may log facts in that folder at once: use the prefix you are given.
+
+## The rule on sources (Abrar, 17 December 2026; it applies to everything)
+
+- **A source we can link is enough.** A video, a news report, a study or an official page: if it says it and we cite it (a video with its minute), it can go in. Don't wait for a court, a government or a second source, and don't drop something because only one person says it.
+- **Say it plainly, and say who says it.** "Jamuna TV showed in March 2026 that X Overseas took Tk 4 lakh each and gave false visas. Don't pay them." No "alleged", no padding. **Never just "one man says" or "a presenter says".** Say who he is, where, and in which video: "A welder in Dammam says ... (Probashi Bangla Vlog, September 2026) [YT0012]". Who: the job and the place, or the name if it is his own channel or he is a public person; a worker filmed by others is told by job and place, not by name. In a part where the same person speaks again, introduce him once, then "the same welder".
+- **Name agencies, companies and employers** for what the source shows they did. Make sure it is the right one (RL number, exact name).
+- **Take no true detail out of a guide.** Update what is old and say since when. Every transcript stays whole.
+- What doesn't change: the quote must really be in the source; a newer or official source wins over an older one where they differ, and we say so; a private victim's name, phone or address isn't needed; a guide never teaches an irregular route or how to forge.

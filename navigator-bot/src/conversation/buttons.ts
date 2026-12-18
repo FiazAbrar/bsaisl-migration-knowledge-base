@@ -96,7 +96,7 @@ export function followUpChoices(text: string): Choice[] {
   const paragraphs = text
     .split(/\n\s*\n/)
     .map((p) => p.trim())
-    .filter((p) => p && !/^\**\s*(সূত্র|source)\s*:/iu.test(p));
+    .filter((p) => p && !/^(?:🎥|\**\s*(?:সূত্র|source)\s*:)/iu.test(p));
   const last = paragraphs.at(-1) ?? "";
   const marks = [...last.matchAll(BOLD_DIGIT)];
   const digits = marks.map((m) => m[2]);

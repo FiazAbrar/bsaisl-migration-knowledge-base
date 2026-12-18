@@ -5,10 +5,10 @@
  * - `#` is the guide's title; every `##`..`######` heading starts a section whose path is its parent
  *   headings plus itself ("Work visa > Step 1 > Documents"). Text before the first heading is "Introduction".
  * - Citations like `[A0123, N0045]` are removed. When only news or NGO sources back a sentence it is marked
- *   "(news report)", and when only YouTube videos do, "(YouTube video)": one person's word, or a seller's. One that
- *   also cites an official source is "(partly news report)" or "(partly YouTube video)", followed by the news
- *   facts' own claims ("; only this is reported: «…»"), so the official rest of the sentence still reads as
- *   official. A year is added when the newest source, official or not, is older than 2025.
+ *   "(news report)", and when only YouTube videos do, "(video, worker)": who speaks (videos.ts). One that also
+ *   cites an official source is "(partly news report)" or "(partly video, worker)", followed by the unofficial facts'
+ *   own claims ("; only this is reported: «…»"), so the official rest of the sentence still reads as official. A year
+ *   is added when the newest source, official or not, is older than 2025.
  * - A `> **Need to know**` block becomes OPEN QUESTIONS, which the bot must never state as fact.
  * - Sections longer than MAX_WORDS are split into parts.
  */
@@ -20,12 +20,14 @@ const HEADING_RE = /^(#{1,6})\s+(.*?)\s*$/;
 
 export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state these as facts):";
 
-/** For each fact id: its source type ("official", "news", ...), the year of its page and what it claims. */
+/**
+ * For each fact id: its source type ("official", "news", ...), the year of its page, for a video who speaks, and what
+ * it claims.
+ */
 export type FactKinds = ReadonlyMap<
   string,
-  { sourceType: string; year: string; video?: boolean; claim?: string }
+  { sourceType: string; year: string; speaker?: string; claim?: string }
 >;
-
 /** The news facts' claims a "partly" marker names. They are left out when a section's length is counted. */
 const NAMED_PARTS = /; only this is (?:reported|from the video): «[^»]*»(?:; «[^»]*»)*/g;
 
@@ -83,7 +85,10 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
   const old = year && Number(year) < 2025 ? year : "";
   const unofficial = found.filter((k) => !k.sourceType.startsWith("official"));
   if (unofficial.length === 0) return old ? ` (${old})` : "";
-  const kind = unofficial.every((k) => k.video) ? "YouTube video" : "news report";
+  const video = unofficial.every((k) => k.speaker !== undefined);
+  const kind = video
+    ? ["video", unofficial.find((k) => k.speaker)?.speaker].filter(Boolean).join(", ")
+    : "news report";
   // A sentence backed by both an official source and a report is "partly" a report: the citation can't say which
   // part is which. Unmarked, Oman's "book on wafid.com; the medical should cost no more than Tk 8,500 to 9,000"
   // (the Wafid site and a newspaper) led the bot to call the newspaper's figure the government's limit; marked as a
@@ -97,8 +102,7 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
     ? unofficial.map((k) => (k.claim ?? "").replace(/[«»]/g, '"').replace(/\s+/g, " ").trim()).filter(Boolean)
     : [];
   if (claims.length === 0) return ` (${dated})`;
-  const which = kind === "YouTube video" ? "from the video" : "reported";
-  return ` (${dated}; only this is ${which}: ${claims.map((c) => `«${c}»`).join("; ")})`;
+  return ` (${dated}; only this is ${video ? "from the video" : "reported"}: ${claims.map((c) => `«${c}»`).join("; ")})`;
 }
 
 /** A section's markdown as plain text, the fact ids it cites, and whether it holds open questions. */

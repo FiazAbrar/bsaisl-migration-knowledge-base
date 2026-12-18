@@ -21,6 +21,9 @@ const SHARED_BN: Record<string, string> = {
   money: "দেশে টাকা পাঠানো",
   "other-destinations": "অন্যান্য দেশ",
   services: "প্রবাসীদের সেবা",
+  skills: "কাজ শেখা ও প্রশিক্ষণ",
+  women: "বিদেশগামী নারী",
+  "coming-home": "দেশে ফেরা",
 };
 const COUNTRY_BN = new Map(DISPLAY.map(([slug, , bn]) => [slug, bn]));
 
@@ -38,9 +41,8 @@ export function guideNameBn(kb: KnowledgeBase, slug: string): string {
   return `BRAC ${name} গাইড`;
 }
 
-// The model's line: "সূত্র: [212, 230]", maybe in bold, maybe with "[212] [230]", or with no brackets at all.
-const ID_LINE =
-  /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:?[ \t]*\**[ \t]*((?:\[[\d,\s]+\][ \t,;]*)+|\d+(?:[ \t]*,[ \t]*\d+)*)[ \t]*$/mu;
+// The model's line: "সূত্র: [212, 230]", maybe in bold, maybe with "[212] [230]" or no brackets at all.
+const ID_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:?[ \t]*\**[ \t]*([[\], \t;]*\d[[\]\d, \t;]*)$/mu;
 
 // The same line written with names: "সূত্র: BRAC সৌদি আরব গাইড › Current situation".
 const NAME_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:[ \t]*\**[ \t]*(?=.*(?:BRAC|›|গাইড|guide))(.+)$/mu;

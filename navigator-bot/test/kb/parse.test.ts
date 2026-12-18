@@ -31,16 +31,18 @@ describe("citationMarker", () => {
     expect(citationMarker(["A0004", "N0002"], kinds)).toBe(" (partly news report)");
     expect(citationMarker(["A0004", "N0003"], kinds)).toBe(" (partly news report, 2023)");
   });
-  it("marks what only YouTube videos say, so it isn't taken for a news report", () => {
-    const videos = new Map<string, { sourceType: string; year: string; video?: boolean }>([
+  it("says who speaks in a video", () => {
+    const videos: FactKinds = new Map<string, NonNullable<ReturnType<FactKinds["get"]>>>([
       ...kinds,
-      ["V0001", { sourceType: "news", year: "2026", video: true }],
-      ["V0002", { sourceType: "news", year: "2022", video: true }],
+      ["V0001", { sourceType: "news", year: "2026", speaker: "worker" }],
+      ["V0002", { sourceType: "news", year: "2022", speaker: "seller" }],
+      ["V0003", { sourceType: "news", year: "2026", speaker: "" }],
     ]);
-    expect(citationMarker(["V0001"], videos)).toBe(" (YouTube video)");
-    expect(citationMarker(["V0002"], videos)).toBe(" (YouTube video, 2022)");
+    expect(citationMarker(["V0001"], videos)).toBe(" (video, worker)");
+    expect(citationMarker(["V0002"], videos)).toBe(" (video, seller, 2022)");
+    expect(citationMarker(["V0003"], videos)).toBe(" (video)");
     expect(citationMarker(["V0001", "N0002"], videos)).toBe(" (news report)");
-    expect(citationMarker(["V0001", "A0001"], videos)).toBe(" (partly YouTube video)");
+    expect(citationMarker(["V0001", "A0001"], videos)).toBe(" (partly video, worker)");
   });
   it("drops unknown ids", () => {
     expect(citationMarker(["Z9999"], kinds)).toBe("");
@@ -71,7 +73,7 @@ describe("a sentence backed by an official source and a news report", () => {
     ],
     ["A0022", { sourceType: "official", year: "2022", claim: "The legal cap is Tk 1 lakh" }],
     ["N0003", { sourceType: "news", year: "2023", claim: "Workers paid «up to» Tk 5 lakh" }],
-    ["V0001", { sourceType: "news", year: "2026", video: true, claim: "One worker paid Tk 4 lakh" }],
+    ["V0001", { sourceType: "news", year: "2026", speaker: "worker", claim: "One worker paid Tk 4 lakh" }],
   ]);
   const line =
     "Since October 2025 the wage written in a new or updated Qiwa contract can be collected directly through Najiz, " +
@@ -94,7 +96,7 @@ describe("a sentence backed by an official source and a news report", () => {
       ' (partly news report, 2023; only this is reported: «Workers paid "up to" Tk 5 lakh»)',
     );
     expect(citationMarker(["SV0102", "V0001"], najiz)).toBe(
-      " (partly YouTube video; only this is from the video: «One worker paid Tk 4 lakh»)",
+      " (partly video, worker; only this is from the video: «One worker paid Tk 4 lakh»)",
     );
     // News only, or official only: nothing to name.
     expect(citationMarker(["SV0107"], najiz)).toBe(" (news report)");

@@ -1,0 +1,16 @@
+guide,question,answered,fact ids
+italy,"What does a forged nulla osta sold in Dhaka typically get wrong (protocol number, SUI name, QR code)?",half,"EV0012, EV0011, EV0018 (nobody says what is wrong on the paper; how to check it is now step by step)"
+italy,"In 2026, how many days pass between registering a nulla osta on the webform and getting the appointment email?",half,EV0019 (one man's range; reworded)
+italy,"What login does a Bangladeshi worker need to claim NASpI on inps.it, and do patronati charge to file it?",half,"EV0052, EV0049, EV0050 (login answered; the fee stays open)"
+italy,How does a seasonal worker log in to SIISL without SPID?,half,EV0049 (reworded)
+italy,Can a worker check an Italian visa sticker's number online?,no,(no video or page found)
+italy,"What is VFS's service charge in Taka for an Italian Schengen visa in 2026, and how long is the wait?",no,(VFS's site refused us)
+italy,"How do undocumented Bangladeshis get the STP card, and at which counters in Rome and Milan?",no,(no Bangla video found; ASL Roma 3's paper gives 404)
+japan,"Where can a Bangladeshi check online whether a school is on ISA's notified list, its rating, and MEXT certification?",half,"EV0034, EV0035 (the list is found; the rating and an English MEXT search are not)"
+japan,How long is a student COE valid for entering Japan?,yes,EV0037 (three months from the date printed on it: ISA, June 2022)
+united-kingdom,"Can a worker ask UKVI or the employer to confirm a CoS reference number is genuine before applying, and how?",half,"EV0003, EV0002 (the employer: yes, with a message; UKVI unknown)"
+kyrgyzstan,What does a genuine Unified Permit's QR code open?,half,"EV0001, EV0002 (known for the e-visa only; question kept)"
+brunei,"Will BOESL show a worker the attested visa and contract before he buys the pay order, and how can he confirm it?",no,EV0001 (new: only NLMS account holders can look up an LD)
+other-destinations,Romania: how can someone check a permit or visa?,half,"EV0004, EV0005, EV0007 (not an old question; visa yes, permit not surely)"
+germany,How many weeks pass between sending the application in the portal and getting a VFS date?,no,(two long videos could not be downloaded)
+cambodia,Can a worker check that a work permit number is genuine?,no,(the one video found is about e-visas)

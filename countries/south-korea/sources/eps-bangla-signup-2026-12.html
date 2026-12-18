@@ -1,0 +1,2644 @@
+
+
+
+
+
+
+
+<script type="text/javascript" src='/js/egovframework/com/cmm/showModalDialog.js'></script>
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+	<!-- Render in IE7 mode -->
+	<meta name="robots" content="noindex, nofollow" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+	<meta http-equiv="Content-Script-Type" content="text/javascript" />
+	<meta http-equiv="Content-Style-Type" content="text/css" />
+	<title>Employment Permit System</title>
+	<!-- 2015-09-22 -->
+	<link rel="stylesheet" type="text/css" href="/comm/css/foreign/layout.css" />
+	<link rel="stylesheet" type="text/css" href="/comm/css/foreign/sub.css" />
+	
+	<script type="text/javascript" src="/comm/js/comm/common.js"></script>
+	<script type="text/javascript" src="/comm/js/common.js"></script>
+	<script type="text/javascript" src="/comm/js/string.js"></script>
+	<script type="text/javascript" src="/comm/js/jquery-1.4.2.js"></script>
+	
+	<script type="text/javascript">
+	
+	//언어변경
+	function fncMoveService(){
+		$("#header-form").submit();
+	}
+	
+	//로그인 팝업
+	function fnPopLogin(){
+		 window.open("", "loginPopup", "width=450,height=360,scrollbars=yes", true);
+		 $("#header-form").attr("action","/eo/pop/login.eo");
+		 $("#header-form").attr("target","loginPopup");
+		 $("#header-form").submit();
+	}
+	
+	//즐겨찾기
+	function fncBookMark() {
+		
+		if('' == 'Y'){
+			alert("You have to use it after changing your password.");
+			return false;
+		}
+		
+		var title = document.title;
+		var url = window.location.href;
+		//파이어폭스~!
+	 	if (window.sidebar) {
+			window.sidebar.addPanel(title, url,"");
+		}
+		//익스플로어
+		else if( window.external ) {
+			window.external.AddFavorite( url, title);
+		}
+	}
+	
+	function fncLogin(){
+	    var sKorTestNo = $("#sKorTestNo").val();
+	    var sFnrwRecvNo = $("#sFnrwRecvNo").val();
+	    
+	    if(sKorTestNo == "" ){
+	        alert("You are required to enter one of 'ID.'");
+	        $("#sKorTestNo").focus();
+	        return false;
+	        
+	    } else if(sFnrwRecvNo == ""){
+	        alert("You are required to enter one of 'PassWord.'.");
+	        $("#sFnrwRecvNo").focus();
+	        return false;
+	        
+	    }else{
+	    	
+			var data = $("#header-form").serialize();
+			$.ajax({
+				type : "post",
+				url : "/eo/langLogin.eo",
+				data :data, 
+				dataType: "json",
+				success : function(data){
+					if("SUCC" == data.result){
+						location.reload();
+					}else if("FAIL" == data.result){
+						alert(data.crrMsg);
+					}else if("BLOCK" == data.result){
+						alert(data.crrMsg);
+						location.href="/eo/mypage/findIDnPW.eo?pgID=P_000000021&langCD=bd&menuID=10033";
+					}else{
+						alert(data.crrMsg);
+					}
+				},
+				error : function (request, status, error){
+					alert("code : " + request.status + "\r\n message : " + request.responseText+ "\r\n error : " + error);
+				}
+					
+			});	
+			
+			
+	    }
+	}
+
+	//Mother Tongue Service > Select Country
+	$(window).load(function(){
+		
+		$(".sel_nation ul li").click(function(idx) {
+			var langCd = $(this).attr("data-lang");
+			$("#langCD").val(langCd);
+			$("#selNatUl").toggleClass("action");
+			$(this).siblings().removeClass("first");
+			$(this).addClass("first");
+			
+		});
+	
+		/*gnb 컨트롤*/
+		$("#menu > li > a").mouseover(function() {
+			$("#menu > li").find(".menu_sub").hide();
+			$("#menu > li").eq($(this).parent().index()).find(".menu_sub").show();
+		});
+		$("#menu > li > a").mouseout(function() {
+			$("#menu > li").find(".menu_sub").hide();
+		});
+	
+		$("#menu > li").find(".menu_sub").mouseover(function(){$(this).show();});
+		$("#menu > li").find(".menu_sub").mouseout(function(){$(this).hide();});
+	
+	
+		/*lnb 서브메뉴 선택시 상위메뉴 active*/
+		$("ul[id^='lnbSub_']").each(function(){
+			var idx = this.id.replace("lnbSub_", "");
+			if($(this).find("a").size() > 0){
+				$(this).find("a").each(function(){
+					if($(this).attr("class") == "active"){
+						$("li[id^='lnb_"+idx+"'").find("a").addClass("active");
+					}
+				});
+			}
+		});
+	});
+	
+	function natGoMenuUrl(url) {
+		if('' == 'Y'){
+			alert("You have to use it after changing your password.");
+		}else{
+			location.href=url;
+		}
+	}
+	
+	</script>
+	
+</head>
+<body>
+	<!-- 언어별 코드 및 이름 -->
+	
+	
+	
+	
+	
+	
+	
+	<!-- 언어별 class 설정 -->
+	
+		
+		
+		
+		
+		
+		
+		
+	
+
+	<div id="wrap">
+		<div id="header">
+			<form id="header-form" name="header-form" action="/eo/mypage/join/step1.eo" >
+				<input type='hidden' id="langCD" name='langCD' value="bd" />
+				<input type='hidden' id="menuID" name='menuID' value="10034" />
+				<input type='hidden' id="pgID" name='pgID' value="P_000000023" />
+				<input type='hidden' id="sKorTestNo" name='sKorTestNo' />
+				<input type='hidden' id="sFnrwRecvNo" name='sFnrwRecvNo' />
+				<!-- 개인정보처리방침 파라미터. -->
+				<input type='hidden' id="contVer" name='contVer' value="" />
+				
+				<input type='hidden' id="pwdNoChgYn" name='pwdNoChgYn' value="" />
+				
+				
+				<div class="top">
+					<div class="lay_guide">
+						<h1>
+							<a href="javascript:natGoMenuUrl('/eo/langMain.eo?langCD=bd')">
+								<img src="/comm/img/foreign/comm/h1_logo.gif" alt="EPS(Employment Permit System)" />
+							</a>
+						</h1>
+						<div class="unb">
+							<p class="util">
+								
+									
+									
+										
+											<a href="/eo/pop/login.eo?langCD=bd" onclick="fnPopLogin();return false;" class="login">Login</a>
+										
+										 
+										<a href="javascript:natGoMenuUrl('/eo/main.eo?langCD=bd')">Home</a>
+										<a href="#wrap" onclick="fncBookMark();">Favorite</a>
+									
+								
+	
+								<div class="top_select">
+									<div class="sel_nation">
+										<ul class="" id="selNatUl">
+											
+												<li class="kr " data-lang="kr" ><a href="javascript:void(0);">Korea</a></li>
+											
+												<li class="bd first" data-lang="bd" ><a href="javascript:void(0);">Bangladesh</a></li>
+											
+												<li class="ca " data-lang="ca" ><a href="javascript:void(0);">Cambodia</a></li>
+											
+												<li class="cht " data-lang="cht" ><a href="javascript:void(0);">China(繁體)</a></li>
+											
+												<li class="chs " data-lang="chs" ><a href="javascript:void(0);">China(简体)</a></li>
+											
+												<li class="in " data-lang="in" ><a href="javascript:void(0);">Indonesia</a></li>
+											
+												<li class="kz " data-lang="kz" ><a href="javascript:void(0);">Kyrgyzstan</a></li>
+											
+												<li class="mo " data-lang="mo" ><a href="javascript:void(0);">Mongolia</a></li>
+											
+												<li class="my " data-lang="my" ><a href="javascript:void(0);">Myanmar</a></li>
+											
+												<li class="do " data-lang="do" ><a href="javascript:void(0);">Timor-Leste</a></li>
+											
+												<li class="uz " data-lang="uz" ><a href="javascript:void(0);">Uzbekistan</a></li>
+											
+												<li class="ph " data-lang="ph" ><a href="javascript:void(0);">Philippines</a></li>
+											
+												<li class="sl " data-lang="sl" ><a href="javascript:void(0);">Sri lanka</a></li>
+											
+												<li class="th " data-lang="th" ><a href="javascript:void(0);">Thailand</a></li>
+											
+												<li class="np " data-lang="np" ><a href="javascript:void(0);">Nepal</a></li>
+											
+												<li class="pa " data-lang="pa" ><a href="javascript:void(0);">Pakistan</a></li>
+											
+												<li class="vi " data-lang="vi" ><a href="javascript:void(0);">Vietnam</a></li>
+											
+												<li class="lo " data-lang="lo" ><a href="javascript:void(0);">Laos</a></li>
+											
+										</ul>
+									</div>
+									<a href="javascript:void(0);" class="btn_go" onclick="fncMoveService();"><img src="/comm/img/foreign/btn_go.gif" alt="Go"/></a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				<!-- Top Menu -->
+				
+
+
+<div id="gnb">
+	<h2 class="tit_guide">main menu</h2>
+	<div class="lay_guide">
+
+		
+		
+		
+			
+		<ul class="menu f_bd" id="menu">
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+				
+		 			
+		 			
+					<li class="menu01">
+						<a href="javascript:natGoMenuUrl('/eo/KrnTstrs.eo?pgID=P_000000010&menuID=10001&langCD=bd')" class="active "><i></i>
+							সদস্য
+						</a>								
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+		 			
+		 			
+		 			<div class="menu_sub" style="display: none;">
+					<ul class="nowrap">
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/KrnTstrs.eo?pgID=P_000000010&menuID=10006&langCD=bd')"><i></i>
+								EPS-TOPIK স্কোর দেখুন
+							</a>
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/EntProgCk.eo?pgID=P_000000015&menuID=10008&langCD=bd')" class=""><i></i>
+								অভিবাসন প্রক্রিয়া অবলোকন
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/IscrrCrtfc.eo?pgID=P_000000016&menuID=10009&langCD=bd')" class=""><i></i>
+								অভিজ্ঞতা সনদপত্র ইস্যু
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/ChcrtWrkrs.eo?pgID=P_000000017&menuID=10010&langCD=bd')" class=""><i></i>
+								কোরিয়া ফেরত শ্রমিকের অবস্থান অনুসন্ধান
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/Brkr.eo?pgID=P_000000018&menuID=10011&langCD=bd')" class=""><i></i>
+								দূর্নীতি / দালাল সম্পর্কে রিপোর্ট
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/mypage/privacyPolicy.eo?pgID=P_000000092&menuID=10035&langCD=bd')" class=""><i></i>
+								আমার পেইজ
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+					
+
+			 					</li>
+			 				</ul>
+			 			</div>
+		 			</li>				
+					<li class="menu01">
+						<a href="javascript:natGoMenuUrl('/eo/StaySprt.eo?pgID=P_000000027&menuID=10002&langCD=bd')" class=" "><i></i>
+							সাহায্য
+						</a>
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+		 			
+		 			
+		 			<div class="menu_sub" style="display: none;">
+					<ul class="nowrap">
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/StaySprt.eo?pgID=P_000000027&menuID=10013&langCD=bd')"><i></i>
+								cÖevm c„ô‡cvlY ‡cÖvMvg ej‡Z wK eySvq ?
+							</a>
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/RtrnSprt.eo?pgID=P_000000028&menuID=10014&langCD=bd')" class=""><i></i>
+								¯^‡`k cÖZ¨veZ©b c„ô‡cvlKZv †cÖvMÖvg ej‡Z wK eyhvq?
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/TxtBkSprt.eo?pgID=P_000000029&menuID=10015&langCD=bd')" class=""><i></i>
+								Textbook for EPS-TOPIK
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/FAQ.eo?pgID=P_000000031&menuID=10016&langCD=bd')" class=""><i></i>
+								প্রায়শঃ জিজ্ঞাসিত প্রশ্ন
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+					
+
+			 					</li>
+			 				</ul>
+			 			</div>
+		 			</li>				
+					<li class="menu01">
+						<a href="javascript:natGoMenuUrl('/eo/EmplyPrsykTst.eo?pgID=P_000000035&menuID=10003&langCD=bd')" class=" "><i></i>
+							PvKwi cvIqvi cÖwµqv
+						</a>
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+		 			
+		 			
+		 			<div class="menu_sub" style="display: none;">
+					<ul class="nowrap">
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/EmplyPrsykTst.eo?pgID=P_000000035&menuID=10017&langCD=bd')"><i></i>
+								ইপিএস-কোরিয়ান ভাষা পরীক্ষা
+							</a>
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/JobAplct.eo?pgID=P_000000036&menuID=10018&langCD=bd')" class=""><i></i>
+								PvKwii Av‡e`b
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/EnctmLbrcn.eo?pgID=P_000000037&menuID=10019&langCD=bd')" class=""><i></i>
+								kªgPyw³‡Z ¯^v¶i
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/PreemTrnng.eo?pgID=P_000000038&menuID=10020&langCD=bd')" class=""><i></i>
+								wcÖwjwgbvwi †Uªwbs
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/EntKr.eo?pgID=P_000000039&menuID=10021&langCD=bd')" class=""><i></i>
+								‡Kvwiqvq cÖ‡ek
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+					
+
+			 					</li>
+			 				</ul>
+			 			</div>
+		 			</li>				
+					<li class="menu01">
+						<a href="javascript:natGoMenuUrl('/eo/LglRyt.eo?pgID=P_000000040&menuID=10004&langCD=bd')" class=" "><i></i>
+							AwaKvi I KZ©e¨
+						</a>
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+		 			
+		 			
+		 			<div class="menu_sub" style="display: none;">
+					<ul class="nowrap">
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/LglRyt.eo?pgID=P_000000040&menuID=10022&langCD=bd')"><i></i>
+								AvBbMZ AwaKvi
+							</a>
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/LglObl.eo?pgID=P_000000041&menuID=10023&langCD=bd')" class=""><i></i>
+								AvBbMZ KZ©e¨
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/SclInsrn.eo?pgID=P_000000042&menuID=10024&langCD=bd')" class=""><i></i>
+								4cÖKvi cÖavb mvgvwRK wegv
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+					
+
+			 					</li>
+			 				</ul>
+			 			</div>
+		 			</li>				
+					<li class="menu01">
+						<a href="javascript:natGoMenuUrl('/eo/IntrdEmplrm.eo?pgID=P_000000043&menuID=10005&langCD=bd')" class=" "><i></i>
+							mvigg©
+						</a>
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+		 			
+		 			
+		 			<div class="menu_sub" style="display: none;">
+					<ul class="nowrap">
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/IntrdEmplrm.eo?pgID=P_000000043&menuID=10025&langCD=bd')"><i></i>
+								BwcGm cwiwPwZ
+							</a>
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/SlcinPrcdr.eo?pgID=P_000000044&menuID=10026&langCD=bd')" class=""><i></i>
+								we‡`wk kªwgK (E-9) wbe©vPb I Avg`vwb cÖwµqv
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/FrminPlcs.eo?pgID=P_000000045&menuID=10027&langCD=bd')" class=""><i></i>
+								BwcGm Gi cÖavb 4cÖKvi wegvi Z_¨
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/RtcstInsrn.eo?pgID=P_000000046&menuID=10036&langCD=bd')" class=""><i></i>
+								BwcGm Gi 4wU wegvi cÖKvi wfwËK Z_¨
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+					
+					
+						</li>
+						<li>
+							<a href="javascript:natGoMenuUrl('/eo/MnfctIndst.eo?pgID=P_000000050&menuID=10040&langCD=bd')" class=""><i></i>
+								BÛvw÷ª UvBc cwiwPwZ
+							</a>
+				
+				
+				
+
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+				
+				
+				
+				
+				
+			
+		
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+			
+			
+			
+				
+				
+			
+			
+			
+			
+				
+				
+								
+				
+				
+				
+				
+
+				
+								</li>
+							</ul>
+						</div>
+					</li>
+				
+				
+				
+				
+				
+			
+		
+		
+		</ul>
+
+	</div>
+</div>
+
+
+
+				<!-- /Top Menu -->
+	
+			</form>
+		</div>
+	</div>
+
+
+<script type="text/javascript">
+	function fncMoveMain(){
+		location.href="/eo/langMain.eo?langCD=bd";
+	}
+</script>
+
+<!-- LNB IMG -->
+
+<!-- //LNB IMG -->
+
+<div id="container">
+	
+	
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+		
+	
+
+	
+
+	
+
+
+
+	
+	
+
+
+<p class="location f_bd">Home <span class="f_base"> &gt;</span> সদস্য <span class="f_base"> &gt;</span> <strong class=""> Sign up </strong></p>
+
+<div id="lnb" class="f_bd">
+
+	<h2 class="member">
+		সদস্য
+	</h2>
+	<ul>
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+				
+				
+				
+				
+				
+				
+						<li><a class="  "  href="javascript:natGoMenuUrl('/eo/KrnTstrs.eo?pgID=P_000000010&langCD=bd&menuID=10006')">EPS-TOPIK স্কোর দেখুন</a></li>			
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="   "  href="javascript:natGoMenuUrl('/eo/EntProgCk.eo?pgID=P_000000015&langCD=bd&menuID=10008')">অভিবাসন প্রক্রিয়া অবলোকন</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="   "  href="javascript:natGoMenuUrl('/eo/IscrrCrtfc.eo?pgID=P_000000016&langCD=bd&menuID=10009')">অভিজ্ঞতা সনদপত্র ইস্যু</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="   "  href="javascript:natGoMenuUrl('/eo/ChcrtWrkrs.eo?pgID=P_000000017&langCD=bd&menuID=10010')">কোরিয়া ফেরত শ্রমিকের অবস্থান অনুসন্ধান</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="   "  href="javascript:natGoMenuUrl('/eo/Brkr.eo?pgID=P_000000018&langCD=bd&menuID=10011')">দূর্নীতি / দালাল সম্পর্কে রিপোর্ট</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+				
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="active   "  href="javascript:natGoMenuUrl('/eo/mypage/privacyPolicy.eo?pgID=P_000000092&menuID=10035&langCD=bd&menuID=10012')">আমার পেইজ</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+					<ul class="sub">
+						
+							
+								<li><a class=""  href="javascript:natGoMenuUrl('/eo/mypage/findIDnPW.eo?pgID=P_000000021&langCD=bd&menuID=10033')">Find ID/PW</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+				
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="active   "  href="javascript:natGoMenuUrl('/eo/mypage/join/step1.eo?pgID=P_000000023&langCD=bd&menuID=10034')">Sign up</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="   "  href="javascript:natGoMenuUrl('/eo/mypage/privacyPolicy.eo?pgID=P_000000092&langCD=bd&menuID=10035')">PrivacyPolicyView</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+			
+				
+				
+				
+				
+				
+			
+			
+			
+			
+			
+				
+				
+				
+						
+							
+								<li><a class="   "  href="javascript:natGoMenuUrl('/eo/mypage/chgPW.eo?pgID=P_000000093&langCD=bd&menuID=10078')">Change PW/Delete ID</a></li>
+							
+							
+						
+				
+				
+				
+				
+				
+				
+				
+			
+			
+		
+		
+	</ul>
+</div>
+
+	<!-- contents -->
+	<div id="contents" class="f_bd">
+		<form id="joinForm" name="joinForm" action="/eo/mypage/join/step2.eo" method="post">
+			<input type='hidden' name='pgID' value="P_000000068"/>
+			<input type='hidden' name='menuID' value="10034"/>
+			<input type='hidden' name='langCD' value="bd"/>
+	
+			<h3>সাইন আপ</h3>
+			<div class="con_contain01">
+				<div class="box_typeA">
+					<p class="box_typeA_in">সাইন আপ</p>
+					<strong class="box_title">নিজ পরিচয়ের সত্যতা যাচাই<span class="colr_red">*</span></strong>
+					<ul>
+						<li><input type="radio" id="selfCert01" name="selfCert" value="A" checked /> <label for="selfCert01">ইপিএস-টপিক আইডি + পাসপোর্ট নাম্বার বা জাতীয় পরিচয়পত্র নাম্বার</label></li>
+						<li><input type="radio" id="selfCert02" name="selfCert" value="B" /> <label for="selfCert02">জন্ম তারিখ + পাসপোর্ট নাম্বার বা জাতীয় পরিচয়পত্র নাম্বার</label></li>
+					</ul>
+				</div>
+				<ul class="mt20">
+					<li>※ 1. ইপিএস-টপিক আইডি : ১৬ সংখ্যার সিরিয়াল নাম্বার এবং মার্কশীট নাম্বার যা ইপিএস-টপিক এর ফলাফল ঘোষণার সময় ইস্যূ করা হয়েছে<br/>&nbsp;&nbsp; (e.g. 0012011P20000001)</li>
+					<li>2. পাসপোর্ট নাম্বার বা জাতীয় পরিচয়পত্র নাম্বারঃ ইপিএস-টপিক রেজিস্ট্রেশন ফর্মে যে নাম্বারটি ব্যাবহার করা হয়েছিল</li>
+				</ul>
+				<div class="btn_group f_right">
+					<div class="btn purple row"><button type="submit">পরবর্তী</button></div>
+					<div class="btn purple"><button type="button" onclick="fncMoveMain();">বাতিল</button></div>
+				</div>
+				<hr class="clear" />
+			</div>
+		</form>
+		
+	</div>
+	<!-- //contents -->
+	
+</div>
+<!-- footer -->
+
+<div id="footer">
+	<div class="lay_guide">
+		<span class="logo">
+			
+				
+				
+					<img src="/comm/img/foreign/logo_moel.gif" alt="고용노동부">
+					<img src="/comm/img/foreign/logo_keis.gif" alt="한국고용정보원">
+					<p class="copyright">Copyright @ 2015 Ministry of Employment and Labor. All Rights Reserved.</p>
+					<div class="info"><a href="/eo/mypage/privacyPolicy.eo?pgID=P_000000092&langCD=bd&menuID=10035">Privacy Policy(EPS)</a></div>
+				
+			
+		</span>
+	</div>
+</div>
+<!-- //footer -->

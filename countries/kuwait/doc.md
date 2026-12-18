@@ -156,6 +156,13 @@ The Embassy's minimum monthly salaries for new visas from 1 August 2025, for an 
 
 Workers already in Kuwait are not covered, and employers may pay more [B0187, M0014]. Before this, most Bangladeshis worked for cleaning companies at KD 75 a month [N0068]. On that pay about 90% of Bangladeshis on such visas took illegal part-time work after their shift, which gets some sent home (see What can get you jailed or deported) [N0072, N0074].
 
+What men told video makers there:
+
+- **Cleaner, new, government contract:** he paid Tk 8 lakh and came for KD 75, about Tk 30,000. The KD 90 rule was made but not applied yet, it was said, and he doesn't think three years will bring his money back; four, it was said [WK0026] (Monir Mirza Eid, November 2025) [WK0001, WK0002, WK0003, WK0004].
+- **Office cleaner, there since 2024:** KD 98 for 10 hours a day; about Tk 30,000 is left after food. He has asked for 16 hours ever since and can't get it under his contract; some companies give it, he says [WK0028]. He sat 10 to 15 days without work at first [WK0027] (NK Ismail Vlogs, November 2026) [WK0005, WK0006, WK0007].
+- **Restaurant helper, six months there:** KD 140 and food, for 12 to 13 hours with no day off, and leave only for serious illness [WK0029]. A cook who knows everything gets KD 350 to 400 for 11 hours (Monir Mirza Eid, November 2024) [WK0009, WK0023, WK0008, WK0010, WK0011, WK0012].
+- **Welder, seven months there:** KD 180 and KD 25 for food, for 8 hours, always on time; he paid about Tk 7 lakh, and sat three or four months before the company began training him (BD Jahangir Vlog, September 2026) [WK0014, WK0015, WK0016, WK0013, WK0017].
+
 > **Need to know**
 > - What does a KD 90 government-contract cleaner take home in 2026 after food, and do companies give food or a food allowance?
 
@@ -217,28 +224,28 @@ This comes from videos of 14 people telling their own story (2024 to 2026), ten 
 
 **What it costs, and who gets the money**
 
-- **Cleaner on a government contract (akud hukuma, আকুদ হুকুমা):** men paid Tk 7 lakh [YT0043, YT0045, YT0087] to Tk 9 lakh [YT0011]. Two who came in 2025 paid Tk 8 and 8.5 lakh [YT0018, YT0023]. Others now speak of up to Tk 12 lakh [YT0101, YT0067].
-- **Women cleaners:** Tk 5 to 5.5 lakh, one says (September 2026) [YT0097].
-- **Who takes it:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says a businessman there since 1991 [YT0100].
+- **Cleaner on a government contract (akud hukuma, আকুদ হুকুমা):** a hospital cleaner and a doctor's messenger told Probashi Bangla Vlog in June 2024 they paid Tk 7 lakh [YT0043, YT0045]. Another hospital cleaner told BD Jahangir Vlog the same in August 2025 [YT0087]. A cleaner interviewed on that channel in April 2026 paid Tk 9 lakh [YT0011]. Two who came in 2025 paid Tk 8 and 8.5 lakh (interviewed by Monir Mirza Eid, November 2025) [YT0018, YT0023]. A businessman there since 1991 (interviewed by The Business Standard, October 2025) and two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) now speak of up to Tk 12 lakh [YT0101, YT0067].
+- **Women cleaners:** Tk 5 to 5.5 lakh, says a woman cleaner a year and a half there (interviewed by Monir Mirza Eid, September 2026) [YT0097].
+- **Who takes it:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says a Bangladeshi businessman there since 1991 (interviewed by The Business Standard, October 2025) [YT0100].
 - **It is a crime for the buyer too:** up to a year in prison, a fine of up to KD 1,000, or both. You are exempt if you report it [L0416, L0415].
 
 **What they found**
 
-Four men who came together in 2025, all in one video:
+Four cleaners who came together in 2025, all in one video (interviewed by Monir Mirza Eid, November 2025):
 
 - **Lower pay:** one was promised KD 120 for eight hours, another KD 90. Both get KD 75 [YT0019, YT0020, YT0107, YT0024].
 - **Late pay:** after three months these two had been paid KD 39 and KD 36 in all [YT0021, YT0024].
 - **No residence card:** the group still had none after three months [YT0026].
-- **Knowing the seller is no guarantee:** one man's visa came from his father's friend [YT0025].
+- **Knowing the seller is no guarantee:** the visa of one of the four came from his father's friend [YT0025].
 
 From others:
 
-- **One reason, a presenter says:** the visa seller kept the money, so the company won't take the worker [YT0032].
-- **One got what he was promised:** a hospital cleaner says the job and the pay matched what he was told (2024) [YT0002, YT0115].
+- **One reason, says the presenter of Voice Of Probashi (October 2025):** the visa seller kept the money, so the company won't take the worker [YT0032].
+- **One got what he was promised:** a hospital cleaner says the job and the pay matched what he was told (interviewed by Probashi Bangla Vlog, June 2024) [YT0002, YT0115].
 
 **Side work**
 
-Brokers use it to fill the gap. One man was told Tk 1 to 1.5 lakh a month. He says people find side work only after many days of looking, at their own risk [YT0091, YT0092]. It goes to people with a trade, or with their own people there [YT0010, YT0070]. It is a crime, and you can be sent home (see Working for someone else and visa trading).
+Brokers use it to fill the gap. A hospital cleaner two years in Kuwait (interviewed by BD Jahangir Vlog, August 2025) was told Tk 1 to 1.5 lakh a month. He says people find side work only after many days of looking, at their own risk [YT0091, YT0092]. It goes to people with a trade, or with their own people there [YT0010, YT0070]. It is a crime, and you can be sent home (see Working for someone else and visa trading).
 
 **Pay for a month**
 
@@ -252,13 +259,13 @@ Brokers use it to fill the gap. One man was told Tk 1 to 1.5 lakh a month. He sa
 | Welder | KD 180–200 | KD 250–300 [YT0118] |
 | Food delivery | | KD 120, and KD 20 for food [YT0079] |
 
-One presenter's figures (August 2026). For new visas the Embassy asks for more than KD 75 (see What the job pays).
+These are the figures of the presenter of BD Jahangir Vlog, who lives there (August 2026). For new visas the Embassy asks for more than KD 75 (see What the job pays).
 
 **What is left**
 
-Food is KD 20 to 30 [YT0089, YT0048]. A room, if the company gives none, is about KD 20 [YT0039]. Companies also take KD 120 a year from workers for the residence, two men say [YT0069]. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), Step 7) [W0021, W0027, W0030].
+Food is KD 20 to 30 [YT0089, YT0048]. A room, if the company gives none, is about KD 20 [YT0039]. Companies also take KD 120 a year from workers for the residence, say two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) [YT0069]. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), Step 7) [W0021, W0027, W0030].
 
-Two cleaners on KD 75 say what they send home: one about Tk 20,000 a month (2024) [YT0044]; the other finds even that hard (2025) [YT0090].
+Two cleaners on KD 75 say what they send home: a hospital cleaner about Tk 20,000 a month (interviewed by Probashi Bangla Vlog, June 2024) [YT0044]; another, two years there, finds even that hard (interviewed by BD Jahangir Vlog, August 2025) [YT0090].
 
 For a visa of Tk 8 lakh (our guess for all three), with a room given, food at KD 30 and no loan interest:
 
@@ -276,12 +283,12 @@ The price against the basic pay, and that is settled before you fly. On KD 75, w
 
 **Other visas**
 
-The ambassador calls the "free visa" a fraud (October 2026) [YT0112].
+Bangladesh's ambassador in Kuwait calls the "free visa" a fraud (Jamuna TV, October 2026) [YT0112].
 
-- **Sold on soun ahli (শোন আহলি):** one man had no work after a month [YT0053]. A presenter says trained welders, electricians and AC technicians needn't worry about finding work [YT0055]. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed [YT0113]. The residence must be with the company you really work for [YT0114].
-- **Sold on khadem (house visa):** a guard earning at most KD 150 [YT0038] pays KD 900 to 1,000 every two years to renew [YT0036]. If caught, nothing protects him [YT0040].
+- **Sold on soun ahli (শোন আহলি):** a man there wrote to Asikul, who lives in Kuwait and makes videos, that he had no work after a month (Life in Kuwait with Asikul, October 2025) [YT0053]. Asikul says trained welders, electricians and AC technicians needn't worry about finding work [YT0055]. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed [YT0113]. The residence must be with the company you really work for [YT0114].
+- **Sold on khadem (house visa):** a security guard two and a half years there, earning at most KD 150 (interviewed by BD Jahangir Vlog, January 2026) [YT0038], pays KD 900 to 1,000 every two years to renew [YT0036]. If caught, nothing protects him [YT0040].
 - **House visas, new ones:** reported closed to Bangladeshis (see Who can go now). Don't pay for one. The Embassy attests a house visa only with the sponsor or his attorney there [D0024].
-- **Farm (majra, মাজরা):** KD 100 with food and room, says a man who may be selling (2024) [YT0060]. In Abdali there is no bank, so your pay goes home through your sponsor [YT0063].
+- **Farm (majra, মাজরা):** KD 100 with food and room, says the man who runs Tushar Mia 16, who may be selling (June 2024) [YT0060]. In Abdali there is no bank, so your pay goes home through your sponsor [YT0063].
 
 **Before you pay**
 
@@ -302,8 +309,8 @@ Carry food money for three months, about KD 90: that is what the food in our sum
 
 > **Need to know**
 > - What on the visa shows a government contract?
-> - What do cooks and shop workers really earn, and for what hours?
-> - Are cleaners who came after August 2025 really paid KD 90?
+> - What do shop workers really earn, and for what hours?
+> - Are cleaners paid KD 90 by now? One who came about August 2025 was still on KD 75 that November (see What the job pays).
 > - Were workers paid while work was stopped in the 2026 war?
 
 ## Visas not open to Bangladeshis
@@ -333,7 +340,7 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
 
    **If it fails:** call the OEP hotline, 09614445271 [B0046].
 
-2. **Learn a trade if you can.** BMET lists every TTC (Technical Training Centre) and IMT (Institute of Marine Technology), with contacts, on its website [B0040]. A skilled trade carries a higher Embassy minimum salary: KD 150 (about Tk 60,500) for a mason, electrician, plumber, painter, welder or mechanic, against KD 90 (about Tk 36,300) for a cleaner or general labourer (KD is the Kuwaiti dinar; KD 1 = about Tk 403) [M0022, M0021, M0020, G0002].
+2. **Learn a trade if you can.** Which one, where, and whether it pays: Skills and training guide. BMET lists every TTC (Technical Training Centre) and IMT (Institute of Marine Technology), with contacts, on its website [B0040]. A skilled trade carries a higher Embassy minimum salary: KD 150 (about Tk 60,500) for a mason, electrician, plumber, painter, welder or mechanic, against KD 90 (about Tk 36,300) for a cleaner or general labourer (KD is the Kuwaiti dinar; KD 1 = about Tk 403) [M0022, M0021, M0020, G0002].
 
    > **Need to know**
    > - Does Kuwait or BMET require a skill test or NSDA (National Skills Development Authority) certificate from Bangladeshi Article 18 workers (drivers, electricians, cooks) before the visa or clearance?
@@ -415,7 +422,7 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
 5. **Never sign a second contract or a blank paper in Kuwait** (your rights under the contract are in Your rights at work) [W0076].
 
 > **Need to know**
-> - Does PAM require the employer to upload a signed employment contract on Ashal (PAM's employer portal) for a first work permit, and can the worker see it anywhere?
+> - Does PAM require the employer to upload a signed employment contract on Ashal (PAM's employer portal) for a first work permit? The worker can see his work permit with his salary in Sahel (see Your residence permit, item 5), but we found no page that shows him the contract [GV0008].
 > - Is there a standard PAM contract form for Article 18 workers, and in which languages?
 
 ### Step 3: The employer gets your work permit and visa
@@ -488,7 +495,7 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
    > - Which Wafid centres in Dhaka, Chattogram and Sylhet take Kuwait-bound workers, and what do they charge in 2026?
    > - Does the employer or the worker pay the Wafid fee for Kuwait in practice?
 
-2. **Check the visa is real before you pay the rest.** BMET does not check Kuwaiti visas online, and MOI's online visa enquiry is for visit visas, so check the visa through the offices that must have handled it [B0087, W0060, K0071, K0072].
+2. **Check the visa is real before you pay the rest.** BMET does not check Kuwaiti visas online, so check the visa through the offices that must have handled it, and try its number on MOI's site yourself (item 2, sub-step 5) [B0087, GV0001]. The Bangladeshi who runs the channel KUWAIT INfORMATION tells how people are caught (April 2026): the broker sends a copy of the visa, they pay the rest, and the airport finds that no visa was ever issued [GV0004].
 
    You'll need: a copy of the visa, the demand letter and the BMET permission letter if there is one (Step 1, item 3) [B0087, B0180].
 
@@ -496,12 +503,13 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
    2. Take the visa and demand letter to your DEMO or to BMET for the free check (Step 1, item 5) [B0087, B0093].
    3. Ask the agency which processing agency in Dhaka is handling your visa: every Kuwait work visa must pass through one of the agencies the Kuwait Embassy in Dhaka authorises, at least 10 of them [N0002, N0003].
    4. Ask for the Bangladesh Embassy in Kuwait's attestation of the demand letter (company visa) or of the single visa (Step 1, item 4): a company recruiting Bangladeshis must have it [B0112, B0101].
-   5. Online, MOI's residency e-services page (moi.gov.kw/main/eservices/residence) lists "Enquire Visa Application Status", but its links go to kuwaitvisa.moi.gov.kw, which handles tourist, family, business and government visit visas, and rnt.moi.gov.kw [W0060, K0072, K0071]. MOI Residency Affairs answers on 25582960, 25582961, 97288200 and 97288211 [W0061].
+   5. Try the number online, free. MOI's residency page (moi.gov.kw/main/eservices/residence) links a visa status enquiry, استعلام عن حالة التأشيرة, at rnt.moi.gov.kw/esrv/VisaStat.do [GV0001]. Type the number printed on the paper under "Visa Application Number", copy the code from the picture and press "Submit" (filmed April 2026) [GV0002]. The page answers "Invalid Visa Application Number" when the number is missing or isn't one it knows; the man who filmed it (KUWAIT INfORMATION, April 2026) had no visa to try [GV0003]. Try each number on the paper. If all give that answer, don't pay the rest yet: ask the employer for the right number and call MOI Residency Affairs (below). The other site on that page, kuwaitvisa.moi.gov.kw, handles only tourist, family, business and government visit visas [W0060, K0072, K0071]. MOI Residency Affairs answers on 25582960, 25582961, 97288200 and 97288211 [W0061].
 
-   **Scams:** a worker who came through a Bangladeshi agency to Kuwait Oil Al Naseef Company was told on arrival that his visa was fake, that he still owed money for it, and that he would be sent home unless the broker paid [K0050]. The Kuwait Embassy in Dhaka gave journalists only an email address for questions and did not answer them [K0051].
+   **Scams:** the YouTube channel BijoyLifeKuwait asks people to send their visa copy on Messenger so he can "check" it (September 2026) [GV0005]. The copy carries your passport number, and the check above needs nobody's help [GV0005, GV0002]. A worker who came through a Bangladeshi agency to Kuwait Oil Al Naseef Company was told on arrival that his visa was fake, that he still owed money for it, and that he would be sent home unless the broker paid [K0050]. The Kuwait Embassy in Dhaka gave journalists only an email address for questions and did not answer them [K0051].
 
    > **Need to know**
-   > - Is there any official way (MOI page, Sahel, the Kuwait Embassy in Dhaka, the Bangladesh Embassy in Kuwait) for a worker in Bangladesh to confirm an Article 18 entry visa by its number?
+   > - Does the Kuwait Embassy in Dhaka, or the Bangladesh Embassy in Kuwait, confirm an Article 18 visa by its number when a worker asks?
+   > - What does MOI's visa status page show for a genuine Article 18 entry visa, and which number on the paper does it want? The only recording we found had no real visa to try [GV0003].
    > - What does a genuine Article 18 entry visa printout look like in 2026 (visa number, QR code, sponsor's name, profession), and what do the fakes sold in Bangladesh get wrong?
    > - Is the list of Kuwait-Embassy-authorised processing agencies published anywhere?
 
@@ -607,6 +615,12 @@ You have two months from entry to finish the residence procedures below; otherwi
 - **Buying a residence or trading permits:** in November 2026 Kuwait's Criminal Court jailed a Bangladeshi sanitation worker for four years with hard labour for trading residence permits through a company, forgery and bribery; the company was fined KD 10,000 per worker and lost its licence [N0056, N0057].
 
 #### If an agency or broker takes your money
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
+
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
 
 1. **Call the Probashi call centre,** 16135 (toll free, run by the Wage Earners' Welfare Board) [B0047].
 2. **Complain in writing, with evidence, to BMET's Director General:** it is free and decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd [B0096]. The Ministry's monitoring wing asks for clear details of who took the money, when and how much [B0201].
@@ -732,7 +746,14 @@ Your residence (iqama) is recorded on your Civil ID card, issued by PACI (the Pu
 2. **Check your fingerprints are enrolled** in Sahel (see Step 7: After arrival, item 3) [W0065].
 3. **If your residence expires or is cancelled,** call Residency Affairs on 25582960, 25582961, 97288200 or 97288211, or go to your governorate's Residency Affairs office, called Jawazat (see Step 7: After arrival, item 7) [W0061, W0082].
 4. **Check your residence on Sahel.** It shows your residence (iqama) expiry, health insurance status, work permit details and government and court notices, and takes fee and fine payments [PK0046, PK0047].
-5. **If you are trafficked or held against your will,** call MOI's Public Moral Protection and Anti-Human Trafficking department on 25589648, 25589655 or 25589696 [W0062].
+5. **See what salary PAM has on your work permit (izn amal, إذن عمل).** This costs KD 1 in Sahel; the steps are from a video of March 2025 by the channel Giva talks [GV0007, GV0009]:
+   1. Set the app to Arabic: the permit can't be downloaded in the English version [GV0010].
+   2. Open Services, then the Public Authority of Manpower (القوى العاملة) [GV0007]. From here the video only points with arrows, so look for إذن عمل (work permit) in the list. Choose the version with salary details, the first of the two, and submit [GV0008].
+   3. Pay KD 1 by K-Net, go back through the same menus, open the receipt and download the permit [GV0009, GV0011].
+
+   Compare the salary on it with your contract and with what reaches your bank. If they differ, this paper is your proof at PAM (see If you aren't paid, item 1).
+6. **Look for fines on your residence or an old visa.** On moi.gov.kw/main/eservices/residence/fines-enquiry, in Arabic, choose إقامة (residence) or تأشيرة (visa), type your Civil ID number and press إستعلم (enquire) [GV0006].
+7. **If you are trafficked or held against your will,** call MOI's Public Moral Protection and Anti-Human Trafficking department on 25589648, 25589655 or 25589696 [W0062].
 
 > **Need to know**
 > - What does each residence and work-permit status shown in Sahel mean for an Article 18 worker?
@@ -774,6 +795,8 @@ In November 2026 a Kuwaiti criminal court sentenced a Bangladeshi to death for t
 
 #### Traffic
 
+Check a fine yourself before the company takes it from your pay. The Bangladeshi of KUWAIT INfORMATION, who drives for a company, said in June 2026 that companies cut the money without saying which fine it was [GV0028]. On moi.gov.kw's traffic page choose "Pay Violations", then "Individuals" for fines on you, or "companies" with the company's unified number from the car's papers [GV0029]. The company's page lists every fine with the car's plate number, so look for your own plate [GV0031].
+
 Most low-wage workers can't get a private driving licence: it needs two years' residence, a KD 600 salary and a university degree, with exceptions such as drivers of government bodies who hold a valid licence, and household workers who change to driver after two years with the same sponsor [W0054, W0055, W0085]. Drivers of private companies are not named in the exceptions [W0055, W0085]. Under the traffic law in force since April 2025, driving without a valid licence costs KD 75, or up to 3 months in jail and KD 150 to 300 in court [L0390, L0391]. Running a red light is a felony with up to 3 years and up to KD 1,000, and using a phone while driving costs KD 75 [L0390]. Police arrest drivers under drink or drugs, drivers who injure or kill someone, and drivers who flee an accident [L0392]. Carrying passengers without a permit is a serious offence [L0394, L0289]. A foreigner can be deported for a single serious traffic offence after an investigation; 15 were deported this way in May to July 2025 [L0395, L0290]. In October 2026 the Interior Minister said 300 delivery workers had been deported for violations in a few days [L0354].
 
 #### Debts and travel bans
@@ -792,7 +815,7 @@ Private debts lead to court travel bans that stop you leaving Kuwait: the Minist
 
 PAM handles claims for unpaid wages, end-of-service pay, leave pay, overtime, unfair dismissal, work injury, and a release or cancellation of residence [L0357, L0362]. You must go to PAM first; only PAM sends the case to court [L0188]. A worker's court case is free of court fees [L0077]. Claims can't be heard more than one year after the contract ends [L0076]. Your wage may not be paid more than seven days after the due date [L0035]. If the employer doesn't pay, you may quit without notice and keep your full end-of-service pay [L0022, L0023]. Staying away for 7 days in a row without an acceptable reason lets the employer treat you as resigned and report you absent (see If your employer reports you absent) [L0015, L0323].
 
-1. **Keep your proof.** Keep your contract, bank statements showing what was and wasn't paid, and messages with the company about pay [L0360].
+1. **Keep your proof.** Keep your contract, bank statements showing what was and wasn't paid, and messages with the company about pay [L0360]. Look at Sahel's notifications too: since February 2026 PAM tells a worker there when less than his wage was paid in, how much was cut and why [L0355]. If the reason is false, that message is part of your proof.
 2. **File a labour complaint at PAM.** Go in person to the PAM labour relations department that holds your employer's file (usually the governorate office where your residence was stamped) and ask to file a labour complaint (shakwa amaliya, শাকওয়া আমালিয়া) [L0363, L0092, L0357]. The PAM office in Hawally is in Jabriya, Block 6, Street 104, Building 7 [L0356].
 
    You'll need: a copy of your work permit, the contract and your proof from item 1 [L0093, L0360].
@@ -801,10 +824,16 @@ PAM handles claims for unpaid wages, end-of-service pay, leave pay, overtime, un
    2. You get a complaint number by SMS [L0364].
    3. PAM sets a hearing and tells both sides the date, time and the investigator's name [L0365].
 
+   **By phone, if you can't go:**
+   - PAM's "Report to Us" service in Sahel, reported on 30 July 2026, takes a worker's report that the company breaks the labour law [GV0012]. It is a report, so for money owed to you also file the complaint itself.
+   - PAM said in August 2024 that a private-sector worker can file a labour dispute online, but we found no page or film that shows where [GV0013]. If you can't find it, go in person (above): looking up a complaint is not filing one, and your one year keeps running [L0076].
+   - To *follow* a complaint already filed, on PAM's website: the "Easy" service, then "Inquire about Labor Complaints", then "Start Service" [GV0014]. News about the case comes by SMS to the number registered with PAM, so keep that number [GV0015]. The grievance service that opened in Sahel in April 2026 is something else: it is for Kuwaitis' employment support [L0355].
+   - For abuse or a kept passport, Sahel also takes complaints to the National Diwan for Human Rights since December 2025: open Services, search "human rights", and attach your proof [GV0016, GV0017].
+
    **What to say:** "I want to file a labour complaint (shakwa amaliya) against [company name], file number [number]. My contract salary is KD [amount]. I have not been paid for [months] / I am paid only KD [amount]. I also claim overtime and leave pay." [L0357, L0362]
 
    > **Need to know**
-   > - Is there now an online or Sahel route for an Article 18 worker's labour complaint, and what is it called on screen (the April 2026 Sahel service is for Kuwaitis' employment-support grievances) [L0355]?
+   > - What does Sahel show, screen by screen, when an Article 18 worker files a wage complaint? We found the services named but no recording of one being filed [GV0012, GV0013].
    > - What are the addresses and phone numbers of PAM's labour relations departments in Capital, Farwaniya, Ahmadi, Jahra and Mubarak Al-Kabeer?
 
 3. **Go to the hearing.** The investigator tries to settle the dispute; if there is no settlement, PAM must send the case to court within one month [L0365, L0080]. Some employers don't answer PAM's calls, to drag the case out [L0258].
@@ -836,7 +865,7 @@ PAM's enforcement has tightened: in October 2026 it said it had suspended the fi
 
 If you stay away from work without an acceptable reason for 7 days in a row or 20 days in a year, the employer may treat you as having resigned [L0015]. It can then file an absence report (ghiyab, which workers call "absconding" or a "case"), which must reach MOI within 15 days of your first day absent [L0323]. Since March 2026 the employer files it online on PAM's Ashal portal (PAM's online system for employers), and you get an alert in the Ashal app [L0321]. The employer must take the printed report to MOI's Residency Affairs Directorate within 3 working days [L0322]. Some employers file false reports after a worker asks for his pay, and visa traders file them to free the visa for resale [L0361, L0324]. The case often appears in the system 15 to 20 days after filing [L0098].
 
-1. **Watch for the alert** in the Ashal app [L0321].
+1. **Watch for the alert, and look yourself.** The alert comes in the Ashal app, and PAM also sends an SMS to the number registered with it [L0321, GV0015]. In February 2026 PAM said it was working with Sahel to send alerts about absences there too [GV0030]. A guide site updated in December 2026 gives this check: in Sahel open the Public Authority for Manpower, then "Inquiry Services", then "Check Absconding", and enter your Civil ID; PAM's website has the same enquiry [GV0018, GV0019]. Look every few weeks, and always after a quarrel about pay: Rajeev Oommen, who makes videos for Malayalis in Kuwait, told in May 2026 of a friend's friend who learned of his report only when police checked his card on the way to work [GV0020, GV0021].
 2. **Object within 60 days.** Go to the PAM labour relations department that holds your employer's file and object that the absence was justified or wrongly reported [L0321, L0325]. Bring proof: medical certificates, travel documents, a resignation you sent, messages with the employer, and proof you were unpaid (see If you aren't paid, item 1) [L0272, L0360].
 3. **Ask the employer to withdraw it.** The employer can cancel the report on PAM's portal [L0327]. A joint PAM and MOI panel may drop a report the employer withdraws or that is malicious, fraudulent or filed in error [L0326].
 4. **File your own complaint for unpaid wages at the same time** (see If you aren't paid, item 2), because the court can throw out a false absconding report filed after you asked for your pay [L0234].
@@ -844,7 +873,7 @@ If you stay away from work without an acceptable reason for 7 days in a row or 2
 6. **If it can't be cleared,** a worker with an absence case who has his passport can surrender to the deportation authorities with a ticket; once deported he can't return (see Going home without valid papers) [L0098, L0099].
 
 > **Need to know**
-> - Where in Sahel or Ashal does a worker see an absence report against him, and what does the alert say?
+> - Is "Check Absconding" still under "Inquiry Services" in Sahel, and what does it and the alert say when there is a report? We have only a guide site's word for it [GV0018].
 > - Is the 60-day objection window counted from the alert or the report date, and is the older 30-day and 60-day staging still used [L0321, L0292]?
 > - Can an absent worker be arrested while his objection is pending, and does he lose his indemnity?
 
@@ -883,11 +912,14 @@ On an open-ended contract either side gives at least three months' written notic
    You'll need: a smartphone with Sahel (in English or Arabic only), your Civil ID, and your departure and return dates [L0309, L0318].
 
    1. Open Sahel, go to Services, choose Public Authority of Manpower, then Expatriate Workers Services, then Exit Permit [L0311, L0309].
-   2. Enter your departure and return dates and submit, no earlier than 7 days and no later than 24 hours before you fly [L0309, L0310].
+   2. Choose a single-trip or a multiple-trip permit (since January 2026) [GV0022]. Enter your departure and return dates and submit, no earlier than 7 days and no later than 24 hours before you fly [L0309, L0310].
    3. Your employer approves it on Sahel Business or Ashal [L0306].
-   4. Once approved, the permit is valid for 7 days; print it or show it in Sahel at the airport [L0313, L0314].
+   4. Once approved, it arrives under "Notifications" in Sahel [GV0026]. A single-trip permit is valid for 7 days; print it or show it in Sahel at the airport [L0313, L0314].
+   5. Look again before you leave for the airport. The employer can pause or cancel an approval, and the permit doesn't clear a travel ban for unpaid fines or a court case [GV0024, GV0025].
 
-   **If you have no smartphone or it's an emergency:** the employer can apply for you on Sahel Business or Ashal; how fast you get it depends on how fast the employer approves [L0312, L0315].
+   The permit is free: pay no agent for it, says the channel AimGulf (December 2026) [GV0023].
+
+   **If you have no smartphone or it's an emergency:** the employer can apply for you on Sahel Business or Ashal (on PAM's site: "Expatriate worker services", then "Issuing a departure permit") [GV0027]; how fast you get it depends on how fast the employer approves [L0312, L0315].
 
    **If it fails:** if the employer refuses or delays, complain to the PAM labour relations unit that holds the company's file [L0307]. There is no limit on how many permits you can get in a year [L0308]. Sponsors of "free visa" workers have been reported charging about KD 50 for an exit permit [L0317].
 
@@ -1056,7 +1088,7 @@ Complain in this order [D0107, D0101, D0098, D0044]:
 - **Women:** the government shelter in Jleeb Al-Shuyoukh housed 1,252 women in the first half of 2025 [D0077]. Women come referred by PAM or an embassy, or on their own; residents keep their phones and can go out [D0078, D0079].
 - **Men:** PAM's shelter in Hawally (opened 23 February 2025, 200 to 300 places) takes domestic and company workers, walk-in or referred, even if they have broken the residence or labour law [D0073, D0074, D0075].
 - **What a shelter does for you:** once you are admitted, the employer cannot file an absconding report, and you can change employer or go home without the old sponsor's approval [D0080]. If no final absconding report was filed, you stay until the dispute is settled and then choose to go home or pursue the case [D0076].
-- **No Bangladesh safe house in Kuwait:** the Wage Earners' Welfare Board (WEWB) runs safe houses only in Saudi Arabia, Oman, Jordan, Libya and Lebanon [D0112].
+- **No Bangladesh safe house in Kuwait:** the Wage Earners' Welfare Board (WEWB) runs safe houses only in Saudi Arabia, Oman, Jordan, Libya and Lebanon [D0112]; in September 2026 the state minister named only Riyadh, Jeddah and Muscat [WN0001].
 
 > **Need to know**
 > - What is the women's shelter's phone number, and does it take Bangladeshi women who came illegally on khaddama visas? [D0077, D0013]
@@ -1608,7 +1640,7 @@ Since January 2025 the CBK has told banks to open accounts for every customer, i
 > **Need to know**
 > - Which Kuwaiti banks open salary accounts for Article 18 workers earning KD 75-120 in 2026, with what minimum balance and monthly fee?
 > - What does a worker do when the employer pays the salary into the bank and asks for part of it back in cash, and how common is it?
-> - How does a worker check from his own side (bank statement, Sahel, Ashal) that the salary PAM sees matches the salary in his contract?
+> - Besides the notice about a cut, can a worker see each month's transfer in Sahel? [L0355] His work permit shows only the agreed salary (see Your residence permit, item 5) [GV0008].
 
 ### Step by step: sending through an exchange company
 
@@ -1746,6 +1778,8 @@ The old deportation prison at Talha in Jleeb Al-Shuyoukh closed in 2024; detaine
 
 Deportation can come before a wage case is settled: in July 2025, 127 Bangladeshis who gathered at Fintas police station to complain about five months' unpaid wages were deported without being allowed to collect their belongings [U0055, U0056, U0057]. Workers often go home without wages or end-of-service pay owed in a pending case [U0104].
 
+The same company, Captech, had paid up eight months before, when the men went to the Bangladesh Embassy instead: it called the owner in, in November 2024, and the late pay was paid, the Embassy told Channel 24 [WK0018]. In July 2025, unpaid since March and after asking the company again and again [WK0024], they went on strike without telling it [WK0019], and on the 27th went to Fintas police station themselves to complain [WK0025]. The police held them for the strike, which is against the law in Kuwait [WK0020]. Only then did the owner offer one month's pay at once and the rest in three parts. They refused and were sent to the deportation centre [WK0021]. The Embassy counts four unpaid months, the news five. So if you aren't paid: PAM and the Embassy the same day, no strike, and not the police as a group.
+
 **If you might be deported, in this order:**
 1. **File the wage complaint at PAM, not the police** (see If you aren't paid) [U0112, U0059].
 2. **Tell the Embassy's Labour Wing at once** (see Contacts in Kuwait); in the Fintas case it appealed to MOI, PAM and the Ministry of Social Affairs to halt the deportations, and the workers were deported anyway [U0111, U0055].
@@ -1795,7 +1829,7 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 #### Steps in Bangladesh after a death
 
 1. **Claim from the employer through the Ministry of Expatriates' Welfare:** the next of kin applies to aswelfare@probashi.gov.bd with proof of being next of kin, the employer's details and the amounts owed, and the Ministry writes to the Embassy [B0097].
-2. **Receive the body.** A free ambulance takes the body from Dhaka or Chattogram airport on request (see Coming home) [B0071].
+2. **Receive the body.** The Board's ambulance takes the body from Dhaka or Chattogram airport on request (see Coming home) [B0071]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 3. **Claim the Welfare Board's Tk 3 lakh** [B0131].
 
 > **Need to know**
@@ -1835,7 +1869,7 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
   > **Need to know**
   > - Does Dhaka customs apply the "one item from the list" limit, so that a worker bringing a TV and 100 g of gold pays duty on one of them, and what does a TR certificate add?
 
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports help returnees, take complaints of abuse or cheating, and give women returning within a year after abuse or fraud Tk 5,000 cash [B0073, B0074, B0090]. A free ambulance takes injured, sick or dead workers from Dhaka and Chattogram airports: Dhaka desk +8802 8901040, 01404 413388; Chattogram 01913631797; Sylhet desk 01558277904 [B0071, B0091].
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports help returnees, take complaints of abuse or cheating, and give women returning within a year after abuse or fraud Tk 5,000 cash [B0073, B0074, B0090]. The Board's ambulance takes injured, sick or dead workers from Dhaka and Chattogram airports: Dhaka desk +8802 8901040, 01404 413388; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists); Sylhet desk 01558277904 [B0071, B0091]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 - **A place to stay.** The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of BMET clearance or Welfare Board membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) [B0075]. The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off with the same proof [B0076].
 - **Legal help for your family at home,** such as protecting its property: apply to the Welfare Board directly, through the Deputy Commissioner's expatriate welfare branch or the DEMO (District Employment and Manpower Office) [B0077].
 - **Business loan:** Probashi Kallyan Bank's (PKB, the government bank for migrants) rehabilitation loan, up to Tk 50 lakh (Tk 3 lakh without collateral), 9% over up to 10 years, at the branch for the project's area with a trade licence and tax return papers; fees 0.5% processing (max Tk 15,000) and 0.5% documentation [B0034, B0035, B0036].
@@ -1863,6 +1897,7 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 
 ### Contacts in Kuwait
 
+- **Emergency:** 112 for police, ambulance and fire [TR0002].
 - **Bangladesh Embassy:** Messila, Block 7, Street 16, Villa 91 and 93; P.O. Box 26607, Safat 13084; +965 23900913; mission.kuwait@mofa.gov.bd [B0140, B0165, B0141, B0142]. Sunday to Thursday 8 am to 4 pm; attestation counters 8 am to 2 pm [B0150, B0168]. Closed on Fridays and Saturdays, on all Bangladesh public holidays and on all Kuwait public holidays, a Kuwait-based social worker wrote in October 2025 [PK0023].
   - Ambassador: Major General Syed Tareq Hossain (March 2026) [PK0035].
   - Labour Wing: Counsellor Md. Shoaib-ul-Islam Tarafder; +965 23910920; labourwing.kuwaitemb.bd@gmail.com [B0146, B0144, B0143].

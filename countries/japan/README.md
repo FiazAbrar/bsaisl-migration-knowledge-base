@@ -2,7 +2,7 @@
 
 # Japan: migration guide
 
-Sources checked up to 17 Dec 2026.
+Sources checked up to 18 Dec 2026.
 
 How to go to Japan from Bangladesh, visa by visa, step by step, for Bangladesh passport holders, as of November 2026. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
@@ -271,7 +271,7 @@ Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 
 ### 1.2 Your first five steps
 
 1. Learn Japanese and pass JFT-Basic (Tk 3,800) or JLPT N4 ([Step 2: Learn Japanese and pass JFT-Basic or JLPT N4](#step-2-learn-japanese-and-pass-jft-basic-or-jlpt-n4)) <sup>[7](#o7)</sup>.
-2. Pass your field's skills test, Tk 800 to 2,700 in Dhaka ([Step 3: Pass the skills test for your field](#step-3-pass-the-skills-test-for-your-field)) <sup>[7](#o7)</sup>.
+2. Pass your field's skills test, Tk 800 to 3,200 in Dhaka ([Step 3: Pass the skills test for your field](#step-3-pass-the-skills-test-for-your-field)) <sup>[7](#o7)</sup>.
 3. Register on OEP, BMET's online system, and get an e-passport, Tk 4,025 for 5 years ([Step 4: Register on OEP and get your passport and police clearance](#step-4-register-on-oep-and-get-your-passport-and-police-clearance)) <sup>[8](#o8), [9](#o9)</sup>.
 4. Find an employer, and have BMET check any demand letter free before you pay anyone ([Step 5: Find the employer](#step-5-find-the-employer)) <sup>[10](#o10), [11](#o11)</sup>.
 5. Get the visa at VFS Global, the embassy's visa centre in Dhaka (free; VFS charges BDT 2,090), then do the 3-day orientation and get BMET clearance ([Step 8: The visa at the Japanese Embassy, then BMET clearance](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance)) <sup>[12 (2024)](#o12), [N2](#n2), [11](#o11)</sup>.
@@ -280,7 +280,7 @@ Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 
 
 ### 1.3 What it really costs
 
-The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 <sup>[7](#o7), [N2](#n2), [13](#o13), [14](#o14), [11](#o11), [N3](#n3)</sup>. People in videos from 2025 and 2026 speak of Tk 5 to 11 lakh for work visas and at most Tk 12 to 14 lakh for the student road; few of them paid it themselves (see [What people who went say](#what-people-who-went-say)) <sup>[N4](#n4), [11:44](https://www.youtube.com/watch?v=20WWOkkXqhU&t=704s), [11:52](https://www.youtube.com/watch?v=20WWOkkXqhU&t=712s), [12:04](https://www.youtube.com/watch?v=20WWOkkXqhU&t=724s), [N5](#n5), [3:22](https://www.youtube.com/watch?v=WiJxdBhrzdc&t=202s), [N6](#n6), [15:53](https://www.youtube.com/watch?v=HIleeNdVh0g&t=953s), [N7](#n7), [3:50](https://www.youtube.com/watch?v=ithyw8cJ5CU&t=230s)</sup>. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person <sup>[N8 (2019)](#n8)</sup>. Pay agencies only by bank, into their own account, and keep receipts <sup>[14](#o14)</sup>.
+The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 <sup>[7](#o7), [N2](#n2), [13](#o13), [14](#o14), [11](#o11), [N3](#n3)</sup>. Four channels, in videos from 2025 and 2026 (Japan Bangladesh Vlog, Medul From Zero, Real Japan Experience and Abdexplores), speak of Tk 5 to 11 lakh for work visas and at most Tk 12 to 14 lakh for the student road; few of them paid it themselves (see [What people who went say](#what-people-who-went-say)) <sup>[N4](#n4), [11:44](https://www.youtube.com/watch?v=20WWOkkXqhU&t=704s), [11:52](https://www.youtube.com/watch?v=20WWOkkXqhU&t=712s), [12:04](https://www.youtube.com/watch?v=20WWOkkXqhU&t=724s), [N5](#n5), [3:22](https://www.youtube.com/watch?v=WiJxdBhrzdc&t=202s), [N6](#n6), [15:53](https://www.youtube.com/watch?v=HIleeNdVh0g&t=953s), [N7](#n7), [3:50](https://www.youtube.com/watch?v=ithyw8cJ5CU&t=230s)</sup>. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person <sup>[N8 (2019)](#n8)</sup>. Pay agencies only by bank, into their own account, and keep receipts <sup>[14](#o14)</sup>.
 
 <a id="three-scams-to-watch-for"></a>
 
@@ -344,7 +344,7 @@ Japan is open to Bangladeshi workers on 17 December 2026, except for restaurant 
 #### 2.2.3 Who qualifies
 
 - *Japanese.* SSW (i) needs JLPT N4 or the JFT-Basic (Japan Foundation Test for Basic Japanese) <sup>[3](#o3)</sup>. In Bangladesh the JLPT (Japanese-Language Proficiency Test) is run by the Japanese Universities Alumni Association in Bangladesh (JUAAB) at Farmgate, Dhaka, for Tk 3,060 at the December 2025 sitting; JFT-Basic costs Tk 3,800 <sup>[43](#o43), [7](#o7)</sup>. JFT-Basic is scored from 10 to 250: 200 or more is A2.2, the SSW level; 175 to 199 is A2.1; 145 to 174 is A1 <sup>[44](#o44)</sup>. ESD needs A1 (JFT-Basic or JLPT N5) or an equivalent course before work starts <sup>[26](#o26)</sup>.
-- *Skills.* SSW (i) also needs the skills test for the field <sup>[3](#o3)</sup>. In Bangladesh, Prometric (the company that runs most SSW tests) offers the care test (Tk 1,600), the agriculture test (Tk 2,700) and the construction test (Tk 800), plus JFT-Basic, at two centres in Dhaka, in Dhanmondi and Banani (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[7](#o7), [45](#o45)</sup>. Building cleaning and automobile transportation tests also had Bangladesh dates in November and December 2026; for other fields the test must be taken in Japan or another country <sup>[27](#o27), [3](#o3)</sup>. A worker who completed technical intern training (ii) is exempt from the SSW tests in the same field <sup>[46](#o46)</sup>.
+- *Skills.* SSW (i) also needs the skills test for the field <sup>[3](#o3)</sup>. In Bangladesh, Prometric (the company that runs most SSW tests) offers the care tests (two, probably Tk 1,600 each), the agriculture test (Tk 2,700) and the construction test (Tk 800), plus JFT-Basic, at two centres in Dhaka, in Dhanmondi and Banani (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[7](#o7), [45](#o45)</sup>. Building cleaning and automobile transportation tests also had Bangladesh dates in November and December 2026; for other fields the test must be taken in Japan or another country <sup>[27](#o27), [3](#o3)</sup>. A worker who completed technical intern training (ii) is exempt from the SSW tests in the same field <sup>[46](#o46)</sup>.
 - *Education and age.* The 2019 ministry guideline for interns sent by private agencies required SSC and age 18 to 35, and BMET keeps a databank of candidates who finished TTC Japanese courses <sup>[N12 (2019)](#n12)</sup>.
 
 > **Need to know**
@@ -565,13 +565,13 @@ The problems Bangladeshis meet are paying brokers for jobs that do not exist, in
 
 This comes from 21 YouTube videos on 15 channels, January 2024 to November 2026. Seven people tell their own story: six came as students, one works in a care house. The rest are presenters and sellers. No technical intern or SSW worker here tells us their own pay, and nobody who was sent home speaks. It can't show how often things happen.
 
-"The agency owner" is one man in Japan with two Japanese centres in Bangladesh. He sells the student road and work-visa courses, and still warns against borrowing for the student road.
+"The agency owner" is one Bangladeshi in Japan, who runs the channel Japan Bangladesh Vlog (videos of September and October 2026) and has two Japanese centres in Bangladesh. He sells the student road and work-visa courses, and still warns against borrowing for the student road.
 
 **What it costs now**
 
-- **Student:** at most Tk 12 to 14 lakh with the first year's fees, say two men in one video (April 2026) <sup>[N7](#n7), [3:50](https://www.youtube.com/watch?v=ithyw8cJ5CU&t=230s)</sup>. The agency owner's own charge is Tk 80,000, after the visa <sup>[N46](#n46), [0:20](https://www.youtube.com/watch?v=0D6jWezIUfw&t=20s)</sup>.
-- **Technical intern:** a new intern told the agency owner he had spent Tk 5 lakh in all <sup>[N4](#n4), [11:44](https://www.youtube.com/watch?v=20WWOkkXqhU&t=704s)</sup>. A presenter says Tk 7 to 10 lakh <sup>[N5](#n5), [3:22](https://www.youtube.com/watch?v=WiJxdBhrzdc&t=202s)</sup>. The agency owner has heard of Tk 11 lakh <sup>[N4](#n4), [11:52](https://www.youtube.com/watch?v=20WWOkkXqhU&t=712s)</sup>. The government's 2019 rule for interns was no cost at all <sup>[N12 (2019)](#n12)</sup>.
-- **SSW:** Tk 5 to 7 lakh, says an engineer in Japan (2025); at least Tk 6 to 7 lakh, says the agency owner <sup>[N6](#n6), [15:53](https://www.youtube.com/watch?v=HIleeNdVh0g&t=953s), [N4](#n4), [12:04](https://www.youtube.com/watch?v=20WWOkkXqhU&t=724s)</sup>. Neither man paid it himself.
+- **Student:** at most Tk 12 to 14 lakh with the first year's fees, say two Bangladeshis who came as students about four years ago (Abdexplores, April 2026) <sup>[N7](#n7), [3:50](https://www.youtube.com/watch?v=ithyw8cJ5CU&t=230s)</sup>. The agency owner's own charge is Tk 80,000, after the visa <sup>[N46](#n46), [0:20](https://www.youtube.com/watch?v=0D6jWezIUfw&t=20s)</sup>.
+- **Technical intern:** a new intern told the agency owner he had spent Tk 5 lakh in all <sup>[N4](#n4), [11:44](https://www.youtube.com/watch?v=20WWOkkXqhU&t=704s)</sup>. The presenter of Medul From Zero says Tk 7 to 10 lakh (June 2026) <sup>[N5](#n5), [3:22](https://www.youtube.com/watch?v=WiJxdBhrzdc&t=202s)</sup>. The agency owner has heard of Tk 11 lakh <sup>[N4](#n4), [11:52](https://www.youtube.com/watch?v=20WWOkkXqhU&t=712s)</sup>. The government's 2019 rule for interns was no cost at all <sup>[N12 (2019)](#n12)</sup>.
+- **SSW:** Tk 5 to 7 lakh, says an engineer in Japan who makes videos (Real Japan Experience, July 2025); at least Tk 6 to 7 lakh, says the agency owner <sup>[N6](#n6), [15:53](https://www.youtube.com/watch?v=HIleeNdVh0g&t=953s), [N4](#n4), [12:04](https://www.youtube.com/watch?v=20WWOkkXqhU&t=724s)</sup>. Neither man paid it himself.
 
 In June 2026 the head of a government training centre gave Tk 1,48,500 as the approved cost for workers <sup>[N3](#n3)</sup>. If you are asked for more, don't pay until BMET has checked it.
 
@@ -583,11 +583,11 @@ In June 2026 the head of a government training centre gave Tk 1,48,500 as the ap
 
 **What students found**
 
-It can go well. One man came in 2018 after a polytechnic diploma, studied Japanese and then cars, and now works for a car company <sup>[N48 (2024)](#n48), [2:50](https://www.youtube.com/watch?v=E0WRnGLboAs&t=170s), [5:07](https://www.youtube.com/watch?v=E0WRnGLboAs&t=307s)</sup>. Fees and rules were different then. After HSC, expect at least four years of study, says the agency owner <sup>[N46](#n46), [3:27](https://www.youtube.com/watch?v=0D6jWezIUfw&t=207s)</sup>.
+It can go well. A Bangladeshi (Tanbeers Tabi, February 2024) came in 2018 after a polytechnic diploma, studied Japanese and then cars, and now works for a car company <sup>[N48 (2024)](#n48), [2:50](https://www.youtube.com/watch?v=E0WRnGLboAs&t=170s), [5:07](https://www.youtube.com/watch?v=E0WRnGLboAs&t=307s)</sup>. Fees and rules were different then. After HSC, expect at least four years of study, says the agency owner <sup>[N46](#n46), [3:27](https://www.youtube.com/watch?v=0D6jWezIUfw&t=207s)</sup>.
 
-Some find work within a month, but many need three or four, he says <sup>[N49](#n49), [3:14](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=194s)</sup>. With N5 you can do almost nothing, says one who came to Osaka <sup>[N50 (2024)](#n50), [4:53](https://www.youtube.com/watch?v=bxINFTk79lQ&t=293s)</sup>. New workers don't get the full 28 hours: one earned ¥50,000 in his first month and paid ¥35,000 rent <sup>[N51](#n51), [2:05](https://www.youtube.com/watch?v=gZ9LtZaX6lU&t=125s), [3:06](https://www.youtube.com/watch?v=gZ9LtZaX6lU&t=186s), [3:12](https://www.youtube.com/watch?v=gZ9LtZaX6lU&t=192s)</sup>.
+Some find work within a month, but many need three or four, the agency owner says <sup>[N49](#n49), [3:14](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=194s)</sup>. With N5 you can do almost nothing, says a language student in Osaka (Moazz in japan, January 2024) <sup>[N50 (2024)](#n50), [4:53](https://www.youtube.com/watch?v=bxINFTk79lQ&t=293s)</sup>. New workers don't get the full 28 hours: a new student in a restaurant (Resist Mahedi, August 2025) earned ¥50,000 in his first month and paid ¥35,000 rent <sup>[N51](#n51), [2:05](https://www.youtube.com/watch?v=gZ9LtZaX6lU&t=125s), [3:06](https://www.youtube.com/watch?v=gZ9LtZaX6lU&t=186s), [3:12](https://www.youtube.com/watch?v=gZ9LtZaX6lU&t=192s)</sup>.
 
-The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owner <sup>[N49](#n49), [3:52](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=232s), [4:19](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=259s)</sup>. A student there since 2023 says ¥130,000 to 150,000 <sup>[N52](#n52), [4:58](https://www.youtube.com/watch?v=mGJFesV_CJY&t=298s)</sup>. Living in a shared room costs ¥50,000 to 70,000 <sup>[N49](#n49), [6:09](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=369s), [N52](#n52), [3:43](https://www.youtube.com/watch?v=mGJFesV_CJY&t=223s)</sup>.
+The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owner <sup>[N49](#n49), [3:52](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=232s), [4:19](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=259s)</sup>. Mahabub, a student there since 2023, says (Mahabub IN Japan, June 2025) ¥130,000 to 150,000 <sup>[N52](#n52), [4:58](https://www.youtube.com/watch?v=mGJFesV_CJY&t=298s)</sup>. Living in a shared room costs ¥50,000 to 70,000 <sup>[N49](#n49), [6:09](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=369s), [N52](#n52), [3:43](https://www.youtube.com/watch?v=mGJFesV_CJY&t=223s)</sup>.
 
 **A student's first year** (¥1,000 is about Tk 782 <sup>[1](#o1)</sup>; the months of work are our guess)
 
@@ -598,7 +598,7 @@ The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owne
 | Second year's fee <sup>[N49](#n49), [8:16](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=496s)</sup> | ¥750,000 | ¥750,000 | ¥800,000 |
 | Short | ¥100,000 (Tk 78,000) | ¥520,000 (Tk 4.1 lakh) | ¥750,000 (Tk 5.9 lakh) |
 
-Most of these figures come from one man, the agency owner. Health insurance and setting up a room are not counted, so the real gap is bigger. The student there since 2023 is more hopeful, but he counts no months without work.
+Most of these figures come from one man, the agency owner. Health insurance and setting up a room are not counted, so the real gap is bigger. Mahabub, the student there since 2023, is more hopeful, but he counts no months without work.
 
 After language school it gets harder. A vocational college costs about ¥1,300,000 in the first year <sup>[63](#o63)</sup>. Twelve months at ¥130,000, less your living, leaves about ¥780,000. You would be about ¥520,000 (Tk 4.1 lakh) short again.
 
@@ -620,7 +620,7 @@ Then the fee is lost and the debt stays. If your sum only works with more hours,
 
 **What interns keep**
 
-**This sum rests on one man's talk with four or five interns, and on prices told second-hand. Use it to test your own numbers, not as what will happen.** The interns told him in 2025 that they save ¥50,000 to 80,000 a month <sup>[N54](#n54), [10:22](https://www.youtube.com/watch?v=ywwdTMizzFM&t=622s)</sup>.
+**This sum rests on one engineer's talk with four or five interns (Real Japan Experience, May 2025), and on prices told second-hand. Use it to test your own numbers, not as what will happen.** The interns told him that they save ¥50,000 to 80,000 a month <sup>[N54](#n54), [10:22](https://www.youtube.com/watch?v=ywwdTMizzFM&t=622s)</sup>.
 
 | | Goes well | Goes badly |
 |---|---|---|
@@ -633,7 +633,7 @@ You may save little for the first six months to a year, says the agency owner <s
 
 Check the pay you are offered: 160 hours at the lowest minimum wage is about ¥174,000 before deductions <sup>[28](#o28)</sup>.
 
-**The intern road is closing.** A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 <sup>[25](#o25)</sup>. The COE alone takes four to five months after the contract, says a presenter <sup>[N55](#n55), [2:05](https://www.youtube.com/watch?v=Tbvacwuzkvo&t=125s)</sup>. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. If you are only starting Japanese, plan for SSW or the new system, ESD, where fees to the sending organisation may not pass two months' basic pay <sup>[53](#o53)</sup>.
+**The intern road is closing.** A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 <sup>[25](#o25)</sup>. The COE alone takes four to five months after the contract, says the presenter of Medul From Zero (June 2026) <sup>[N55](#n55), [2:05](https://www.youtube.com/watch?v=Tbvacwuzkvo&t=125s)</sup>. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. If you are only starting Japanese, plan for SSW or the new system, ESD, where fees to the sending organisation may not pass two months' basic pay <sup>[53](#o53)</sup>.
 
 **What decides it**
 
@@ -648,11 +648,11 @@ A worker road has no school fee and allows full-time work. But you first study f
    - The restaurant test for SSW (i) is not being held in any country, and no date is set for either to start again <sup>[6](#o6)</sup>.
    - If you applied before 13 April, you aren't refused, but you may wait long. On 10 December 2026 Japan was at those received by 4 March <sup>[4](#o4)</sup>.
    - If you already hold SSW for restaurant work, you can renew and change to another restaurant <sup>[4](#o4)</sup>.
-2. <a id="what-people-who-went-say-item-2"></a>**Don't hand over your passport, certificates or money for an interview.** Some agencies take them, with Tk 50,000, and no interview comes, says a man in Japan who follows the trade <sup>[N56](#n56), [6:03](https://www.youtube.com/watch?v=FbOUaFP52wM&t=363s)</sup>.
-3. <a id="what-people-who-went-say-item-3"></a>**Pay an SSW agency after the visa, not before.** The same man in Japan says money normally changes hands after the COE or the visa <sup>[N56](#n56), [3:34](https://www.youtube.com/watch?v=FbOUaFP52wM&t=214s)</sup>. A COE doesn't guarantee a visa <sup>[66 (2023)](#o66)</sup>. If the agency wants money at the COE, first get the contract, the amount and the refund rule in writing. Pay by bank into the agency's own account and keep receipts <sup>[14](#o14)</sup>.
-4. <a id="what-people-who-went-say-item-4"></a>**Never use a made-up bank statement.** One man wrote in 2024 that he was asked Tk 30,000 for one <sup>[N57 (2024)](#n57), [4:46](https://www.youtube.com/watch?v=auCuDUCnCnk&t=286s)</sup>. A teacher in Japan said in November 2026 that seven students had just lost their visas over their papers; we couldn't check it <sup>[N58](#n58), [1:38](https://www.youtube.com/watch?v=kgPVnxH6ZTk&t=98s)</sup>. Japan can cancel your visa for it <sup>[64](#o64)</sup>.
+2. <a id="what-people-who-went-say-item-2"></a>**Don't hand over your passport, certificates or money for an interview.** Some agencies take them, with Tk 50,000, and no interview comes, says the man in Japan who runs Mirza no Nikki and follows the trade (March 2026) <sup>[N56](#n56), [6:03](https://www.youtube.com/watch?v=FbOUaFP52wM&t=363s)</sup>.
+3. <a id="what-people-who-went-say-item-3"></a>**Pay an SSW agency after the visa, not before.** The man who runs Mirza no Nikki says money normally changes hands after the COE or the visa <sup>[N56](#n56), [3:34](https://www.youtube.com/watch?v=FbOUaFP52wM&t=214s)</sup>. A COE doesn't guarantee a visa <sup>[66 (2023)](#o66)</sup>. If the agency wants money at the COE, first get the contract, the amount and the refund rule in writing. Pay by bank into the agency's own account and keep receipts <sup>[14](#o14)</sup>.
+4. <a id="what-people-who-went-say-item-4"></a>**Never use a made-up bank statement.** A Bangladeshi wrote in 2024 that he was asked Tk 30,000 for one; the channel Just Bidyut read it out (October 2024) <sup>[N57 (2024)](#n57), [4:46](https://www.youtube.com/watch?v=auCuDUCnCnk&t=286s)</sup>. Tanvir, who teaches Japanese in Japan, said in November 2026 (Tanvir Sensei) that seven students had just lost their visas over their papers; we couldn't check it <sup>[N58](#n58), [1:38](https://www.youtube.com/watch?v=kgPVnxH6ZTk&t=98s)</sup>. Japan can cancel your visa for it <sup>[64](#o64)</sup>.
 5. <a id="what-people-who-went-say-item-5"></a>**Student:** choose a fee of ¥700,000 to 750,000 a year <sup>[N49](#n49), [8:16](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=496s)</sup>. Carry living money for four months, about ¥280,000 (Tk 2.2 lakh). Have someone who can pay up to ¥520,000 (Tk 4.1 lakh) of the second year's fee without a loan.
-6. <a id="what-people-who-went-say-item-6"></a>**Don't go on a tourist visa to work.** It is illegal <sup>[N1](#n1)</sup>. A student tells of a young man who paid over Tk 15 lakh and is stuck <sup>[N7](#n7), [1:35](https://www.youtube.com/watch?v=ithyw8cJ5CU&t=95s)</sup>.
+6. <a id="what-people-who-went-say-item-6"></a>**Don't go on a tourist visa to work.** It is illegal <sup>[N1](#n1)</sup>. One of the two men on Abdexplores (April 2026) tells of a young man he knows who paid over Tk 15 lakh and is stuck <sup>[N7](#n7), [1:35](https://www.youtube.com/watch?v=ithyw8cJ5CU&t=95s)</sup>.
 
 **If you have already paid or gone**
 
@@ -710,9 +710,9 @@ The order is: pass the Japanese test and the skills test, find an employer and s
 #### 4.1.2 What you pay
 
 - **Japanese test:** JFT-Basic BDT 3,800 at Prometric in Dhaka, or the JLPT at Tk 4,356 (December 2026) <sup>[7](#o7), [74](#o74)</sup>.
-- **Skills test:** at Prometric in Dhaka, BDT 1,600 for the long-term care evaluation test (skills/Japanese), BDT 2,700 for agriculture and BDT 800 for construction; an e-wallet adds about 2% <sup>[7](#o7), [75](#o75)</sup>.
+- **Skills test:** at Prometric in Dhaka, BDT 1,600 for a long-term care test (there are two, so count on BDT 3,200), BDT 2,700 for agriculture and BDT 800 for construction <sup>[7](#o7)</sup>. An e-wallet added about 2%, but none works since August 2026 <sup>[75](#o75), [76](#o76)</sup>.
 - **Visa:** the Japanese visa is free for Bangladeshis, but VFS Global charges a service charge of BDT 2,090 in cash <sup>[12 (2024)](#o12), [N2](#n2)</sup>.
-- **Bangladesh side:** the passport ([Step 4, item 2: Get a passport](#step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-2)), police clearance ([Step 4, item 3: Police clearance, if asked](#step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-3)), the pre-departure orientation fee ([Step 8, item 2: Do the pre-departure orientation (PDO)](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-2)) and BMET clearance fees ([Step 8, item 3: Get BMET clearance (the smart card)](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-3)) <sup>[9](#o9), [76](#o76), [11](#o11), [13](#o13)</sup>.
+- **Bangladesh side:** the passport ([Step 4, item 2: Get a passport](#step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-2)), police clearance ([Step 4, item 3: Police clearance, if asked](#step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-3)), the pre-departure orientation fee ([Step 8, item 2: Do the pre-departure orientation (PDO)](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-2)) and BMET clearance fees ([Step 8, item 3: Get BMET clearance (the smart card)](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-3)) <sup>[9](#o9), [77](#o77), [11](#o11), [13](#o13)</sup>.
 
 > **Need to know**
 > - Who pays the air ticket to Japan for an SSW worker: is it set by any Japanese rule or the Bangladesh Japan guideline, or left to the contract?
@@ -731,7 +731,7 @@ When the SSW agreement was signed in 2019, workers going to Japan were to pay no
 
 #### 4.1.4 How to pay
 
-Pay any agency only through the bank, into the agency's own account, and keep every receipt <sup>[14](#o14)</sup>. Test fees are paid to Prometric online when you book, by card or e-wallet (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[75](#o75), [77](#o77)</sup>.
+Pay any agency only through the bank, into the agency's own account, and keep every receipt <sup>[14](#o14)</sup>. Test fees are paid to Prometric online when you book, by card (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[75](#o75), [78](#o78)</sup>. E-wallets stopped working in August 2026 <sup>[76](#o76)</sup>.
 
 <a id="step-1-check-you-qualify-and-choose-your-field"></a>
 
@@ -757,15 +757,15 @@ Pay any agency only through the bank, into the agency's own account, and keep ev
    - wood industry;
    - linen supply (added in January 2026) <sup>[10](#o10)</sup>;
    - warehousing and resource circulation (added in January 2026; they start only once preparations are complete) <sup>[10](#o10)</sup>.
-3. <a id="step-1-check-you-qualify-and-choose-your-field-item-3"></a>**Extra rules in some fields:** nursing care needs the Nursing Care Japanese Language Evaluation Test as well as JLPT N4 or JFT-Basic; taxi and bus drivers and train operators need JLPT N3 or higher <sup>[10](#o10), [78](#o78)</sup>.
-4. <a id="step-1-check-you-qualify-and-choose-your-field-item-4"></a>**Which tests are held in Bangladesh:** Bangladesh had November 2026 dates for JFT-Basic and the SSW (i) tests in long-term care, building cleaning, construction, automobile transportation and agriculture, and December dates for all of these tests except agriculture <sup>[27](#o27)</sup>. JFT-Basic runs again in Bangladesh from 1 December 2026 to 15 January 2027 <sup>[62](#o62)</sup>. For other fields, ISA says you can enter Japan on a Temporary Visitor (short-stay) visa and take the test there, or take it in another country that holds it <sup>[3](#o3)</sup>. You can't work on that visa, and a pass doesn't promise a job <sup>[N1](#n1), [62](#o62)</sup>. Sellers also offer test trips to other countries, such as Nepal, Vietnam, Pakistan or India, for Tk 1.5 to 3 lakh, says a man in Japan who follows the trade (March 2026) <sup>[N56](#n56), [4:30](https://www.youtube.com/watch?v=FbOUaFP52wM&t=270s)</sup>.
-5. <a id="step-1-check-you-qualify-and-choose-your-field-item-5"></a>**What SSW (i) does not allow:** no side jobs, no family on SSW (i), and no move to a different field without passing that field's skills test <sup>[3](#o3), [10](#o10), [78](#o78), [27](#o27)</sup>.
+3. <a id="step-1-check-you-qualify-and-choose-your-field-item-3"></a>**Extra rules in some fields:** nursing care needs the Nursing Care Japanese Language Evaluation Test as well as JLPT N4 or JFT-Basic; taxi and bus drivers and train operators need JLPT N3 or higher <sup>[10](#o10), [79](#o79)</sup>.
+4. <a id="step-1-check-you-qualify-and-choose-your-field-item-4"></a>**Which tests are held in Bangladesh:** Bangladesh had November 2026 dates for JFT-Basic and the SSW (i) tests in long-term care, building cleaning, construction, automobile transportation and agriculture, and December dates for all of these tests except agriculture <sup>[27](#o27)</sup>. JFT-Basic runs again in Bangladesh from 1 December 2026 to 15 January 2027 <sup>[62](#o62)</sup>. For other fields, ISA says you can enter Japan on a Temporary Visitor (short-stay) visa and take the test there, or take it in another country that holds it <sup>[3](#o3)</sup>. You can't work on that visa, and a pass doesn't promise a job <sup>[N1](#n1), [62](#o62)</sup>. Sellers also offer test trips to other countries, such as Nepal, Vietnam, Pakistan or India, for Tk 1.5 to 3 lakh, says the man in Japan who runs Mirza no Nikki and follows the trade (March 2026) <sup>[N56](#n56), [4:30](https://www.youtube.com/watch?v=FbOUaFP52wM&t=270s)</sup>.
+5. <a id="step-1-check-you-qualify-and-choose-your-field-item-5"></a>**What SSW (i) does not allow:** no side jobs, no family on SSW (i), and no move to a different field without passing that field's skills test <sup>[3](#o3), [10](#o10), [79](#o79), [27](#o27)</sup>.
 
 <a id="step-2-learn-japanese-and-pass-jft-basic-or-jlpt-n4"></a>
 
 ### 4.3 Step 2: Learn Japanese and pass JFT-Basic or JLPT N4
 
-SSW (i) needs Japanese at level A2.2, shown by passing either the Japan Foundation Test for Basic Japanese (JFT-Basic) at A2.2 or the Japanese-Language Proficiency Test (JLPT) at N4 or higher <sup>[10](#o10), [79](#o79)</sup>. People who completed Technical Intern Training (ii) are exempt from both tests in the same field <sup>[10](#o10), [27](#o27)</sup>. Language is the main barrier: in December 2024, 3,091 people sat JLPT N4 in Bangladesh and 511 passed, a newspaper reported <sup>[N47](#n47)</sup>. In the JFT-Basic of August and September 2026, 1,209 of 2,891 tests in Bangladesh (41.8%) reached the SSW level, about the same as in all countries together (41.3%) <sup>[61](#o61)</sup>. These count tests, not people: someone who fails can sit again after 45 days <sup>[62](#o62)</sup>. BMET's Director General said it takes about six months to learn, and many drop out because they cannot pay their costs that long <sup>[N47](#n47)</sup>.
+SSW (i) needs Japanese at level A2.2, shown by passing either the Japan Foundation Test for Basic Japanese (JFT-Basic) at A2.2 or the Japanese-Language Proficiency Test (JLPT) at N4 or higher <sup>[10](#o10), [80](#o80)</sup>. People who completed Technical Intern Training (ii) are exempt from both tests in the same field <sup>[10](#o10), [27](#o27)</sup>. Language is the main barrier: in December 2024, 3,091 people sat JLPT N4 in Bangladesh and 511 passed, a newspaper reported <sup>[N47](#n47)</sup>. In the JFT-Basic of August and September 2026, 1,209 of 2,891 tests in Bangladesh (41.8%) reached the SSW level, about the same as in all countries together (41.3%) <sup>[61](#o61)</sup>. These count tests, not people: someone who fails can sit again after 45 days <sup>[62](#o62)</sup>. BMET's Director General said it takes about six months to learn, and many drop out because they cannot pay their costs that long <sup>[N47](#n47)</sup>.
 
 <a id="where-to-learn"></a>
 
@@ -779,40 +779,42 @@ SSW (i) needs Japanese at level A2.2, shown by passing either the Japan Foundati
   - *Classes:* from 1 September 2025 at 8 am; in Dhaka, Sunday to Thursday, 8 am to 2 pm <sup>[N63](#n63), [N64](#n64)</sup>.
 - **Private institutes and universities:** more than 200 private language institutes operate, among them Ekush in Mirpur; Dhaka University (its Institute of Modern Languages), Green University and North South University also teach Japanese <sup>[N61](#n61), [N15](#n15), [N65 (2024)](#n65)</sup>.
 - **Barendra University, Rajshahi:** under an agreement signed in September 2026 with SICIP (Skills for Industry Competitiveness and Innovation Program, an Asian Development Bank-funded government skills programme), the university runs ICT training (cloud computing, data engineering, AI and machine learning, network administration) with Japanese taught for jobs in Japan, from October 2026 to July 2028, for 1,200 trainees: 450 at its Rajshahi centre and 750 at its Dhaka centre <sup>[N66](#n66)</sup>. The programme says it is working with employers and recruiting agencies to place trainees <sup>[N66](#n66)</sup>.
-- **Study materials:** the Japan Foundation's "Irodori: Japanese for Life in Japan" coursebook and the free IRODORI online course match JFT-Basic <sup>[79](#o79)</sup>.
+- **Study materials:** the Japan Foundation's "Irodori: Japanese for Life in Japan" coursebook and the free IRODORI online course match JFT-Basic <sup>[80](#o80)</sup>.
+
+TTCs post each intake on the notice board of their own website, a few weeks before. The Bangladesh-German TTC in Dhaka took applications until 15 December 2026 for six months of N5 and N4 together from January 2027, for Tk 1,000 (Skills and training guide, Government training centres (TTCs)).
 
 > **Need to know**
-> - When and how does a TTC announce its next Japanese intake, and where is the current list of TTCs teaching N4?
+> - Where is the current list of TTCs teaching N4?
 
 <a id="jft-basic-in-dhaka"></a>
 
 #### 4.3.2 JFT-Basic in Dhaka
 
-JFT-Basic is a computer-based test of about 50 questions in 60 minutes, held every month as a rule <sup>[44](#o44), [79](#o79)</sup>. Scores run from 10 to 250; 200 or more is A2.2, the SSW level <sup>[44](#o44), [79](#o79)</sup>. Since August 2026 it also reports A1 and A2.1 <sup>[44](#o44)</sup>.
+JFT-Basic is a computer-based test of about 50 questions in 60 minutes, held every month as a rule <sup>[44](#o44), [80](#o80)</sup>. Scores run from 10 to 250; 200 or more is A2.2, the SSW level <sup>[44](#o44), [80](#o80)</sup>. Since August 2026 it also reports A1 and A2.1 <sup>[44](#o44)</sup>.
 
 **Test centres** (both run for Prometric, the test administrator) <sup>[45](#o45)</sup>:
 - **BDJ01, Dhaka Dhanmondi:** New Horizons Computer Learning Center, Momtaz Plaza 3rd Floor, House 7, Road No 4, Dhanmondi, Dhaka 1205.
 - **BDJ02, Dhaka Banani:** American Alumni Association (AAA), Delta Dahlia Tower, 3rd Floor, 36 Kemal Ataturk Avenue, Dhaka 1213.
 
-**Fee:** BDT 3,800, paid when booking by 3D-Secure Visa or Mastercard, or by e-wallet with about 2% extra <sup>[7](#o7), [75](#o75)</sup>.
+**Fee:** BDT 3,800, paid when booking by 3D-Secure Visa or Mastercard <sup>[7](#o7), [75](#o75)</sup>. **bKash, Nagad and other e-wallets don't work now.** They worked from May 2026, with about 2% extra <sup>[81](#o81)</sup>. They stopped in August, and on 17 September Prometric said not to wait for them <sup>[76](#o76)</sup>. You need a credit, debit or prepaid card that can pay in dollars: a dual-currency card with dollars endorsed on it, says the candidate who runs Medul From Zero (September 2026) <sup>[N67](#n67), [0:41](https://www.youtube.com/watch?v=W5PSSItIwEs&t=41s)</sup>. If someone else pays with his card, log in and book yourself. Don't give him your Prometric password: one person may hold only one ID <sup>[62](#o62)</sup>.
 
 You'll need:
-- your passport, the only ID Prometric accepts in Bangladesh <sup>[80](#o80)</sup>;
+- your passport, the only ID Prometric accepts in Bangladesh <sup>[82](#o82)</sup>;
 - a Prometric ID, with your name, passport number and date of birth entered exactly as in the passport <sup>[62](#o62)</sup>.
 
-1. Create a Prometric ID on Prometric's registration website; one person may hold only one <sup>[77](#o77), [62](#o62)</sup>.
-2. Choose the date, venue and start time, and pay <sup>[77](#o77)</sup>. Book by three business days before the test, or four if the test is on a Saturday, Sunday or public holiday <sup>[77](#o77)</sup>. Bookings for tests from 1 December 2026 to 15 January 2027 open on 25 November 2026 and close on 12 January 2027 <sup>[62](#o62)</sup>. Seats are limited and the site may put you in a virtual waiting room <sup>[N67](#n67)</sup>.
+1. Create a Prometric ID on Prometric's registration website; one person may hold only one <sup>[78](#o78), [62](#o62)</sup>. The teacher of Mizu Sensei Nihongo Hub shows it on a phone (August 2026): choose "Others" for nationality, and "No" to taking the exam in Indonesia <sup>[N68](#n68), [4:34](https://www.youtube.com/watch?v=ezAdLwmf7Go&t=274s)</sup>. Then type the two lines of letters and numbers at the bottom of your passport exactly as printed <sup>[83](#o83)</sup>. An expired, damaged or dirty passport isn't accepted <sup>[83](#o83)</sup>. The ID comes by email <sup>[N68](#n68), [11:32](https://www.youtube.com/watch?v=ezAdLwmf7Go&t=692s)</sup>. If you have an older ID, the site may ask you to add your passport details first <sup>[N69](#n69), [1:45](https://www.youtube.com/watch?v=r6-e9ogTVtQ&t=105s)</sup>.
+2. Choose the date, venue and start time, and pay <sup>[78](#o78)</sup>. Book by three business days before the test, or four if the test is on a Saturday, Sunday or public holiday <sup>[78](#o78)</sup>. Bookings for tests from 1 December 2026 to 15 January 2027 open on 25 November 2026 and close on 12 January 2027 <sup>[62](#o62)</sup>. Seats are limited and the site may put you in a virtual waiting room <sup>[N70](#n70)</sup>. Don't refresh or leave that page: you go to the back of the queue <sup>[N67](#n67), [3:12](https://www.youtube.com/watch?v=W5PSSItIwEs&t=192s)</sup>. Once inside you have about 20 minutes to finish <sup>[84](#o84)</sup>. The site is closed every Thursday from 3:30 to 7:00 pm Bangladesh time <sup>[84](#o84)</sup>. On the site a light blue time is free, light green has few places left, red is full and grey can't be booked <sup>[N69](#n69), [6:22](https://www.youtube.com/watch?v=r6-e9ogTVtQ&t=382s), [N71](#n71), [5:25](https://www.youtube.com/watch?v=h9E672yHoOw&t=325s)</sup>.
 3. On the day arrive 30 minutes early with your original passport and the Confirmation Letter; late arrivals cannot sit and there is no refund <sup>[62](#o62)</sup>.
-4. The score shows on screen at the end; the official result notification is on your Prometric "My Page" within 5 business days, and does not expire <sup>[62](#o62), [79](#o79)</sup>.
+4. The score shows on screen at the end; the official result notification is on your Prometric "My Page" within 5 business days, and does not expire <sup>[62](#o62), [80](#o80)</sup>.
 5. If you fail, you cannot sit again for 45 days; once you score 200 or more you cannot retake <sup>[62](#o62)</sup>.
 
-**If it fails:** the Japan Foundation does not handle bookings; contact Prometric's customer service through its Bangladesh inquiry page <sup>[79](#o79)</sup>. Prometric closes the centres for national events, such as on 12 February 2026 for the election, and asks candidates to rebook themselves <sup>[N68](#n68)</sup>.
+**If it fails:** the Japan Foundation does not handle bookings; contact Prometric's customer service through its Bangladesh inquiry page <sup>[80](#o80)</sup>. Prometric closes the centres for national events, such as on 12 February 2026 for the election, and asks candidates to rebook themselves <sup>[N72](#n72)</sup>.
 
 <a id="jlpt-in-dhaka"></a>
 
 #### 4.3.3 JLPT in Dhaka
 
-The JLPT is held in Dhaka twice a year, in July and December by the Japanese Universities Alumni Association in Bangladesh (JUAAB), the local host <sup>[81](#o81)</sup>. The Chief Adviser said in October 2025 that two sittings a year are not enough for the demand <sup>[N36](#n36)</sup>. The December 2026 test is on 6 December 2026, for levels N1 to N5, at a fee of Tk 4,356; registration confirmation opened on 1 September 2026 at 11:00 am <sup>[74](#o74)</sup>. Online results come about two months after the test and the pass/fail notice about three months after <sup>[79](#o79)</sup>.
+The JLPT is held in Dhaka twice a year, in July and December by the Japanese Universities Alumni Association in Bangladesh (JUAAB), the local host <sup>[85](#o85)</sup>. The Chief Adviser said in October 2025 that two sittings a year are not enough for the demand <sup>[N36](#n36)</sup>. The December 2026 test is on 6 December 2026, for levels N1 to N5, at a fee of Tk 4,356; registration confirmation opened on 1 September 2026 at 11:00 am <sup>[74](#o74)</sup>. Online results come about two months after the test and the pass/fail notice about three months after <sup>[80](#o80)</sup>.
 
 1. Create an account on JUAAB's JLPT portal and complete your profile <sup>[74](#o74)</sup>.
 2. When registration opens, confirm your level and pay online <sup>[74](#o74)</sup>.
@@ -824,7 +826,11 @@ The JLPT is held in Dhaka twice a year, in July and December by the Japanese Uni
 
 ### 4.4 Step 3: Pass the skills test for your field
 
-Each field has its own skills test, run by the body the field's ministry appoints <sup>[10](#o10)</sup>. Prometric runs the SSW (i) tests for long-term care, agriculture, food and beverage manufacturing, automobile repair, fishery, construction and accommodation <sup>[82](#o82)</sup>. The SSW (i) food-service test is not being held in any country for now, and no date is set for it to restart <sup>[6](#o6)</sup>. In Bangladesh, the long-term care, construction and agriculture tests are taken at the same Prometric centres and booked the same way as JFT-Basic (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[27](#o27), [45](#o45)</sup>. Building cleaning and automobile transportation tests, which are not on Prometric's list, had dates in Bangladesh in November and December 2026 <sup>[27](#o27), [82](#o82)</sup>. ISA's SSW portal lists every test with its organiser's website <sup>[27](#o27)</sup>. SSW (ii) needs a separate SSW (ii) test, which may require work experience <sup>[27](#o27)</sup>.
+Each field has its own skills test, run by the body the field's ministry appoints <sup>[10](#o10)</sup>. Prometric runs the SSW (i) tests for long-term care, agriculture, food and beverage manufacturing, automobile repair, fishery, construction and accommodation <sup>[86](#o86)</sup>. The SSW (i) food-service test is not being held in any country for now, and no date is set for it to restart <sup>[6](#o6)</sup>. In Bangladesh, the long-term care, construction and agriculture tests are taken at the same Prometric centres and booked the same way as JFT-Basic (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[27](#o27), [45](#o45)</sup>. You choose the test from the list on Prometric's page for your field.
+
+**Care is two tests, so book both** <sup>[N69](#n69), [4:58](https://www.youtube.com/watch?v=r6-e9ogTVtQ&t=298s)</sup>. In the list choose the 60-minute test marked "Bengali" <sup>[N73](#n73), [3:26](https://www.youtube.com/watch?v=GnKI4oMMITQ&t=206s)</sup>, and later the 30-minute Japanese-language test <sup>[N74](#n74), [4:02](https://www.youtube.com/watch?v=rKIMhXTZc1M&t=242s)</sup>. Their codes are JH0-G11J and JH0-J12J <sup>[87](#o87)</sup>. Prometric's price list has one line for both, "Skills/Japanese", Tk 1,600 <sup>[7](#o7)</sup>. You book and pay for them one at a time, so count on Tk 3,200 and look at the price on the screen before you pay. The Bengali test was Tk 1,600 in May 2026 <sup>[N74](#n74), [9:40](https://www.youtube.com/watch?v=rKIMhXTZc1M&t=580s)</sup>. We haven't seen the price of the 30-minute one. Many choose the 60-minute test marked "Japanese" by mistake, say two teachers, Mahim (Learn Nihongo with Mahim Academy, May 2026) and the teacher of Japan SSW Preparation (October 2026) <sup>[N74](#n74), [3:38](https://www.youtube.com/watch?v=rKIMhXTZc1M&t=218s), [N73](#n73), [2:54](https://www.youtube.com/watch?v=GnKI4oMMITQ&t=174s)</sup>. JFT Bangladesh Japan, a channel that books tests for money, does it to its own client in its video (April 2026) <sup>[N69](#n69), [6:33](https://www.youtube.com/watch?v=r6-e9ogTVtQ&t=393s)</sup>. Prometric won't change or cancel a wrong choice, and doesn't return the fee <sup>[83](#o83)</sup>. The skills test in Japanese counts as the same exam as the one in Bengali, so if you fail it you wait 45 days <sup>[87](#o87)</sup>.
+
+Building cleaning and automobile transportation tests, which are not on Prometric's list, had dates in Bangladesh in November and December 2026 <sup>[27](#o27), [86](#o86)</sup>. ISA's SSW portal lists every test with its organiser's website <sup>[27](#o27)</sup>. SSW (ii) needs a separate SSW (ii) test, which may require work experience <sup>[27](#o27)</sup>.
 
 > **Need to know**
 > - Who runs the building cleaning and automobile transportation SSW tests in Dhaka, where, at what fee, and how does a worker book?
@@ -833,7 +839,7 @@ Each field has its own skills test, run by the body the field's ministry appoint
 
 ### 4.5 Step 4: Register on OEP and get your passport and police clearance
 
-1. <a id="step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-1"></a>**Register on OEP.** OEP (the Overseas Employment Platform, BMET's online system) is where you register, book the pre-departure orientation and apply for emigration clearance <sup>[14](#o14), [83](#o83)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
+1. <a id="step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-1"></a>**Register on OEP.** OEP (the Overseas Employment Platform, BMET's online system) is where you register, book the pre-departure orientation and apply for emigration clearance <sup>[14](#o14), [88](#o88)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need <sup>[8](#o8)</sup>:
    - your NID (national identity card);
@@ -844,11 +850,11 @@ Each field has its own skills test, run by the body the field's ministry appoint
    2. Type every detail exactly as on your NID, with no dots in the name, and press "যাচাই করুন" (Verify) <sup>[8](#o8)</sup>.
    3. Enter the OTP (one-time code) sent to your phone, fill in the full form, pay by mobile banking and download your registration card <sup>[8](#o8)</sup>.
 
-   **If it fails:** the OEP hotline, 09614445271 <sup>[84](#o84)</sup>; Probash-Bondhu, the Wage Earners' Welfare Board's 24-hour call centre, 16135 free in Bangladesh or +8809610102030 from abroad <sup>[17](#o17)</sup>.
+   **If it fails:** the OEP hotline, 09614445271 <sup>[89](#o89)</sup>; Probash-Bondhu, the Wage Earners' Welfare Board's 24-hour call centre, 16135 free in Bangladesh or +8809610102030 from abroad <sup>[17](#o17)</sup>.
 
-2. <a id="step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-2"></a>**Get a passport.** Fill in the e-passport form exactly as on your NID; applicants over 20 must use the NID <sup>[85](#o85)</sup>. A 48-page, 5-year e-passport costs Tk 4,025 (regular, within 15 working days), Tk 6,325 (express) or Tk 8,625 (super express); the 10-year one costs Tk 5,750, Tk 8,050 or Tk 10,350 <sup>[9](#o9)</sup>. Pay online through A-Challan, DGePay or ShurjoPay (cards, bKash, Nagad, Rocket and others), or at any bank through A-Challan <sup>[9](#o9)</sup>. Apply at the divisional or regional passport office for your present address, and bring the original NID <sup>[85](#o85)</sup>. The passport is the only ID for the Prometric tests, so get it before you book <sup>[80](#o80)</sup>.
+2. <a id="step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-2"></a>**Get a passport.** Fill in the e-passport form exactly as on your NID; applicants over 20 must use the NID <sup>[90](#o90)</sup>. A 48-page, 5-year e-passport costs Tk 4,025 (regular, within 15 working days), Tk 6,325 (express) or Tk 8,625 (super express); the 10-year one costs Tk 5,750, Tk 8,050 or Tk 10,350 <sup>[9](#o9)</sup>. Pay online through A-Challan, DGePay or ShurjoPay (cards, bKash, Nagad, Rocket and others), or at any bank through A-Challan <sup>[9](#o9)</sup>. Apply at the divisional or regional passport office for your present address, and bring the original NID <sup>[90](#o90)</sup>. The passport is the only ID for the Prometric tests, so get it before you book <sup>[82](#o82)</sup>.
 
-3. <a id="step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-3"></a>**Police clearance, if asked.** Apply at pcc.police.gov.bd with a passport valid at least 3 months and an attested scan of its data page; the police verify you at your present address, and you track it by texting "PCC S \<reference number\>" to 26969 <sup>[76](#o76)</sup>. The portal lists a fee of Tk 1,500 until 20 December 2026 and Tk 1,725 from 21 December 2026; Bangladesh Police's guidance says Tk 500 <sup>[76](#o76), [86](#o86), [87](#o87)</sup>.
+3. <a id="step-4-register-on-oep-and-get-your-passport-and-police-clearance-item-3"></a>**Police clearance, if asked.** Apply at pcc.police.gov.bd with a passport valid at least 3 months and an attested scan of its data page; the police verify you at your present address, and you track it by texting "PCC S \<reference number\>" to 26969 <sup>[77](#o77)</sup>. The portal lists a fee of Tk 1,500 until 20 December 2026 and Tk 1,725 from 21 December 2026; Bangladesh Police's guidance says Tk 500 <sup>[77](#o77), [91](#o91), [92](#o92)</sup>.
 
    > **Need to know**
    > - Does ISA or the Japanese Embassy require a police clearance certificate for an SSW COE or visa, or do only some employers ask for it?
@@ -857,7 +863,7 @@ Each field has its own skills test, run by the body the field's ministry appoint
 
 ### 4.6 Step 5: Find the employer
 
-ISA's process is that people overseas apply to employers directly or through private employment agencies, and the employer may recruit overseas directly or through an intermediary <sup>[10](#o10)</sup>. ISA advises checking whether a sending organisation is licensed and its fees reasonable, where your country requires one <sup>[78](#o78), [3](#o3)</sup>.
+ISA's process is that people overseas apply to employers directly or through private employment agencies, and the employer may recruit overseas directly or through an intermediary <sup>[10](#o10)</sup>. ISA advises checking whether a sending organisation is licensed and its fees reasonable, where your country requires one <sup>[79](#o79), [3](#o3)</sup>.
 
 <a id="through-bmet-and-licensed-agencies"></a>
 
@@ -878,7 +884,7 @@ ISA's process is that people overseas apply to employers directly or through pri
 
 #### 4.6.2 On your own
 
-ISA says that without a sending organisation you can search corporate hiring websites and job fairs for foreign nationals <sup>[78](#o78)</sup>. Its SSW portal lists job events by Japanese ministries, local governments and foreign governments; on 19 November 2026 none was taking applications <sup>[88](#o88)</sup>. The interview can be held with the company directly or through an employment placement company <sup>[46](#o46)</sup>.
+ISA says that without a sending organisation you can search corporate hiring websites and job fairs for foreign nationals <sup>[79](#o79)</sup>. Its SSW portal lists job events by Japanese ministries, local governments and foreign governments; on 19 November 2026 none was taking applications <sup>[93](#o93)</sup>. The interview can be held with the company directly or through an employment placement company <sup>[46](#o46)</sup>.
 
 > **Need to know**
 > - Which Japanese job portals or matching services do Bangladeshi SSW workers actually find employers through, and are any run or approved by a Japanese ministry?
@@ -887,26 +893,29 @@ ISA says that without a sending organisation you can search corporate hiring web
 
 ### 4.7 Step 6: Sign the employment contract
 
-1. <a id="step-6-sign-the-employment-contract-item-1"></a>**Read it before you sign.** The company must give you a written notice of employment conditions; ISA tells workers to check the job, work location and salary <sup>[78](#o78)</sup>.
+1. <a id="step-6-sign-the-employment-contract-item-1"></a>**Read it before you sign.** The company must give you a written notice of employment conditions; ISA tells workers to check the job, work location and salary <sup>[79](#o79)</sup>.
 2. <a id="step-6-sign-the-employment-contract-item-2"></a>**Check the pay.** It must be at least what a Japanese worker doing the same job gets <sup>[10](#o10)</sup>.
 3. <a id="step-6-sign-the-employment-contract-item-3"></a>**Check there is no deposit or penalty.** The worker must not have paid any security deposit or signed any contract setting penalties; this is a condition of the status itself <sup>[10](#o10)</sup>.
 4. <a id="step-6-sign-the-employment-contract-item-4"></a>**Get the advance guidance.** Before the COE application, the employer or its support organisation must explain in person or by video call the working conditions, the job, the immigration procedures and whether any deposit has been collected <sup>[10](#o10), [72](#o72)</sup>.
-5. <a id="step-6-sign-the-employment-contract-item-5"></a>**The medical check.** After the contract the employer arranges a medical check; the medical examination report is one of the COE documents <sup>[10](#o10), [89](#o89)</sup>.
+5. <a id="step-6-sign-the-employment-contract-item-5"></a>**The medical check.** After the contract the employer arranges a medical check; the medical examination report is one of the COE documents <sup>[10](#o10), [94](#o94)</sup>.
 
 <a id="step-7-the-employer-applies-for-your-coe"></a>
 
 ### 4.8 Step 7: The employer applies for your COE
 
-The Certificate of Eligibility (COE) is ISA's certificate that you meet the conditions for SSW; you show it at the embassy and on landing <sup>[10](#o10), [89](#o89)</sup>.
+The Certificate of Eligibility (COE) is ISA's certificate that you meet the conditions for SSW; you show it at the embassy and on landing <sup>[10](#o10), [94](#o94)</sup>.
 
 1. <a id="step-7-the-employer-applies-for-your-coe-item-1"></a>**Who applies:** in principle you, through the staff of your Japanese employer acting as proxy, at the Regional Immigration Services Bureau <sup>[10](#o10), [73](#o73)</sup>.
-2. <a id="step-7-the-employer-applies-for-your-coe-item-2"></a>**What goes in:** the application form (you and the company fill it in), the medical report, your test pass certificates, the support plan and company documents <sup>[89](#o89), [10](#o10)</sup>.
-3. <a id="step-7-the-employer-applies-for-your-coe-item-3"></a>**Cost and time:** free; the standard time is 1 to 3 months <sup>[73](#o73), [78](#o78)</sup>.
+2. <a id="step-7-the-employer-applies-for-your-coe-item-2"></a>**What goes in:** the application form (you and the company fill it in), the medical report, your test pass certificates, the support plan and company documents <sup>[94](#o94), [10](#o10)</sup>.
+3. <a id="step-7-the-employer-applies-for-your-coe-item-3"></a>**Cost and time:** free; the standard time is 1 to 3 months <sup>[73](#o73), [79](#o79)</sup>.
 4. <a id="step-7-the-employer-applies-for-your-coe-item-4"></a>**What you get back:** the COE goes to the employer, which sends it to you for the visa; since 17 March 2023 it can be issued by email <sup>[10](#o10), [73](#o73)</sup>.
 5. <a id="step-7-the-employer-applies-for-your-coe-item-5"></a>**If it is refused:** there is no appeal <sup>[73](#o73)</sup>.
+6. <a id="step-7-the-employer-applies-for-your-coe-item-6"></a>**It is good for three months** from the date printed on it, not from the day you get it <sup>[95 (2022)](#o95)</sup>. Land in Japan within that time. Book VFS as soon as you have it.
+
+**Check it is real:** we found no public website where you can check a COE by its number. Ask the company itself, with a phone number or email from its own website, if it applied for you and when. **For work or study: no COE, no visa.** Mithun, a Bangladeshi in Japan (Japan & Technology, January 2025), tells of a friend who left school after the primary classes and was sent a picture of a Japan visa. It was false <sup>[N75](#n75), [0:22](https://www.youtube.com/watch?v=q5UUE7GDM-Q&t=22s), [0:52](https://www.youtube.com/watch?v=q5UUE7GDM-Q&t=52s)</sup>. He had no COE and had never been to the embassy <sup>[N75](#n75), [1:40](https://www.youtube.com/watch?v=q5UUE7GDM-Q&t=100s)</sup>. A Japan visa has nothing on it that you can scan to see at once if it is real <sup>[N75](#n75), [2:45](https://www.youtube.com/watch?v=q5UUE7GDM-Q&t=165s)</sup>. BMET checks a visa free (see [Through BMET and licensed agencies](#through-bmet-and-licensed-agencies)) <sup>[11](#o11)</sup>.
 
 > **Need to know**
-> - How long is a COE valid for an SSW visa application, and what happens if it expires before the visa is issued?
+> - What happens if a COE expires before the visa is issued?
 
 <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance"></a>
 
@@ -914,7 +923,7 @@ The Certificate of Eligibility (COE) is ISA's certificate that you meet the cond
 
 1. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-1"></a>**Apply for the visa at VFS Global.** Since 3 November 2024 the Embassy of Japan takes visa applications only through VFS Global, Delta Life Tower, 4th Floor, Road 90, Plot 37, Gulshan-2, Dhaka-1212 (09606 777 910, info.japanbd@vfshelpline.com) <sup>[12 (2024)](#o12)</sup>. Book online; slots for the month after next open on the 15th of each month <sup>[12 (2024)](#o12)</sup>.
 
-   You'll need <sup>[N69](#n69)</sup>:
+   You'll need <sup>[N76](#n76)</sup>:
    - the visa application form;
    - your valid passport and a copy of its ID page;
    - one photograph;
@@ -925,24 +934,24 @@ The Certificate of Eligibility (COE) is ISA's certificate that you meet the cond
 
 2. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-2"></a>**Do the pre-departure orientation (PDO).** The 3-day PDO is compulsory, at one of 70 institutes; apply on OEP and pay the institute's fee against a money receipt <sup>[11](#o11), [14](#o14)</sup>. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
-3. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-3"></a>**Get BMET clearance (the smart card).** With it you are insured and need no separate Welfare Board membership; your family gets a Tk 3 lakh grant from the Board if you die abroad <sup>[90](#o90), [91](#o91), [14](#o14)</sup>.
+3. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-3"></a>**Get BMET clearance (the smart card).** With it you are insured and need no separate Welfare Board membership; your family gets a Tk 3 lakh grant from the Board if you die abroad <sup>[96](#o96), [97](#o97), [14](#o14)</sup>.
    1. **Through an agency:** the agency applies after the visa with its application, the visa copy, the attested contract, your attested registration card, its undertaking on Tk 300 stamp paper and pay orders for the fees; BMET clears within 3 working days <sup>[11](#o11)</sup>.
    2. **If you found the job yourself:** apply at BMET's emigration branch in Dhaka or the Chattogram district employment office with your application, the visa copy, the contract, the attested registration card, a Tk 300 stamp declaration and pay orders; 3 working days <sup>[11](#o11)</sup>. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
    3. **Fees:** welfare fee Tk 5,500 from 1 October 2026, insurance Tk 1,000 once, smart card fee Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc), and source income tax of Tk 250 (attested visa) or Tk 400 (unattested) for a single visa, or Tk 1,200 (skilled) or Tk 800 (unskilled) for a group visa <sup>[13](#o13), [14](#o14), [11](#o11)</sup>.
 
-   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check; airport welfare desks check smart cards before you leave <sup>[90](#o90), [11](#o11)</sup>. **If it goes wrong:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[11](#o11)</sup>.
+   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check; airport welfare desks check smart cards before you leave <sup>[96](#o96), [11](#o11)</sup>. **If it goes wrong:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[11](#o11)</sup>.
 
-4. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-4"></a>**Know your insurance.** Jiban Bima Corporation (JBC) insures workers who leave with BMET clearance for Tk 10 lakh, for workers aged 18 to 55, for 5 years, for the one-time Tk 1,000 <sup>[92 (2024)](#o92), [14](#o14)</sup>. It pays on death or permanent disability, and Tk 50,000 if you lose the job and return within 6 months, unless you went entirely at the employer's cost <sup>[14](#o14), [92 (2024)](#o92)</sup>. The Welfare Board checks claims and JBC pays; you can download the certificate from JBC's e-service <sup>[92 (2024)](#o92)</sup>.
+4. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-4"></a>**Know your insurance.** Jiban Bima Corporation (JBC) insures workers who leave with BMET clearance for Tk 10 lakh, for workers aged 18 to 55, for 5 years, for the one-time Tk 1,000 <sup>[98 (2024)](#o98), [14](#o14)</sup>. It pays on death or permanent disability, and Tk 50,000 if you lose the job and return within 6 months, unless you went entirely at the employer's cost <sup>[14](#o14), [98 (2024)](#o98)</sup>. The Welfare Board checks claims and JBC pays; you can download the certificate from JBC's e-service <sup>[98 (2024)](#o98)</sup>.
 
-5. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-5"></a>**If you need a loan.** PKB (Probashi Kallyan Bank, the government bank for migrants) lends up to Tk 3 lakh at 9% simple interest over up to 3 years, deciding within 7 working days <sup>[93](#o93)</sup>. You must be 18 to 60 and not in default, with two guarantors (one solvent person and one family member) <sup>[93](#o93)</sup>. Bring the application form, 3 photos, copies of NID, passport, visa and BMET card, and 3 signed MICR cheques from your own account; apply at the branch for your permanent address or on mygov.bd <sup>[93](#o93), [94 (2019)](#o94)</sup>. Fees are 0.5% processing and 0.5% documentation plus VAT, and Tk 900 per lakh for risk cover <sup>[93](#o93)</sup>. Women have a separate loan on the same terms <sup>[95](#o95)</sup>. **If it goes wrong:** PKB loans department, 01716-175560, migration@pkb.gov.bd; grievance officer, +88-02-48321195, gm2@pkb.gov.bd <sup>[96](#o96)</sup>.
+5. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-5"></a>**If you need a loan.** PKB (Probashi Kallyan Bank, the government bank for migrants) lends up to Tk 3 lakh at 9% simple interest over up to 3 years, deciding within 7 working days <sup>[99](#o99)</sup>. You must be 18 to 60 and not in default, with two guarantors (one solvent person and one family member) <sup>[99](#o99)</sup>. Bring the application form, 3 photos, copies of NID, passport, visa and BMET card, and 3 signed MICR cheques from your own account; apply at the branch for your permanent address or on mygov.bd <sup>[99](#o99), [100 (2019)](#o100)</sup>. Fees are 0.5% processing and 0.5% documentation plus VAT, and Tk 900 per lakh for risk cover <sup>[99](#o99)</sup>. Women have a separate loan on the same terms <sup>[101](#o101)</sup>. **If it goes wrong:** PKB loans department, 01716-175560, migration@pkb.gov.bd; grievance officer, +88-02-48321195, gm2@pkb.gov.bd <sup>[102](#o102)</sup>.
 
-6. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-6"></a>**Before you fly,** check you have your passport, visa, COE, contract, the agency's details and the BMET card, keep copies at home, and never carry a packet for anyone <sup>[14](#o14), [78](#o78)</sup>.
+6. <a id="step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-6"></a>**Before you fly,** check you have your passport, visa, COE, contract, the agency's details and the BMET card, keep copies at home, and never carry a packet for anyone <sup>[14](#o14), [79](#o79)</sup>.
 
 <a id="step-9-arrival-residence-card-and-your-support-organisation"></a>
 
 ### 4.10 Step 9: Arrival, residence card and your support organisation
 
-1. <a id="step-9-arrival-residence-card-and-your-support-organisation-item-1"></a>**Pick-up.** Someone from the company or the registered support organisation meets you at the airport and takes you to the workplace or home <sup>[10](#o10), [78](#o78)</sup>.
+1. <a id="step-9-arrival-residence-card-and-your-support-organisation-item-1"></a>**Pick-up.** Someone from the company or the registered support organisation meets you at the airport and takes you to the workplace or home <sup>[10](#o10), [79](#o79)</sup>.
 2. <a id="step-9-arrival-residence-card-and-your-support-organisation-item-2"></a>**Residence card.** You get a residence card on entry, though it may be issued later <sup>[10](#o10)</sup>.
 3. <a id="step-9-arrival-residence-card-and-your-support-organisation-item-3"></a>**First weeks.** You attend a life orientation, register as a resident at the city office, open a salary bank account and secure housing <sup>[10](#o10)</sup>. The employer or support organisation helps with the housing contract (as guarantor or with company housing), the bank account, phone, electricity and gas, and goes with you to the city office for residence, social security and tax procedures <sup>[10](#o10)</sup>.
 4. <a id="step-9-arrival-residence-card-and-your-support-organisation-item-4"></a>**Your support for the whole of SSW (i).** The employer must give you 10 forms of support, itself or by paying a registered support organisation (RSO, a body registered with ISA to give this support) (see [What your SSW support organisation must do](#what-your-ssw-support-organisation-must-do)) <sup>[10](#o10), [72](#o72)</sup>.
@@ -964,7 +973,7 @@ SSW (ii) needs an SSW (ii) skills test, which may require work experience <sup>[
 
 **"Japan has agreed to take 100,000 Bangladeshis"**
 
-In May 2025 the chairman of NBCC, a Japanese business federation, told a Tokyo seminar his federation was ready to welcome 100,000 Bangladeshi workers over five years (see [The size of the flow](#the-size-of-the-flow)) <sup>[N25](#n25)</sup>. In October 2026 several Bangladeshi TV channels reported, and social-media posts spread, that Japan would take 100,000 Bangladeshi workers a year; one such post on X had 1.8 million views <sup>[N9](#n9), [N70](#n70)</sup>. On 29 October 2026 Japan's Ministry of Foreign Affairs said no such agreement existed, and its press secretary, Kitamura Toshihiro, said the 27 October summit made no decision or agreement on it <sup>[N9](#n9), [N70](#n70)</sup>. The summit's joint statement instead expects up to 1 trillion yen of Japanese private investment over five years to create 200,000 jobs inside Bangladesh, and Prothom Alo found that the ESD MOC signed on 17 October 2026 sets no target or guarantee of 100,000 workers a year <sup>[N70](#n70)</sup>. The same fact-check traced the claim to a May 2025 report in which Japanese authorities and businesspeople spoke of at least 100,000 workers over five years, not each year <sup>[N70](#n70)</sup>. **Spot it:** there is no quota per country; a job needs your own test passes and an employer <sup>[N9](#n9)</sup>.
+In May 2025 the chairman of NBCC, a Japanese business federation, told a Tokyo seminar his federation was ready to welcome 100,000 Bangladeshi workers over five years (see [The size of the flow](#the-size-of-the-flow)) <sup>[N25](#n25)</sup>. In October 2026 several Bangladeshi TV channels reported, and social-media posts spread, that Japan would take 100,000 Bangladeshi workers a year; one such post on X had 1.8 million views <sup>[N9](#n9), [N77](#n77)</sup>. On 29 October 2026 Japan's Ministry of Foreign Affairs said no such agreement existed, and its press secretary, Kitamura Toshihiro, said the 27 October summit made no decision or agreement on it <sup>[N9](#n9), [N77](#n77)</sup>. The summit's joint statement instead expects up to 1 trillion yen of Japanese private investment over five years to create 200,000 jobs inside Bangladesh, and Prothom Alo found that the ESD MOC signed on 17 October 2026 sets no target or guarantee of 100,000 workers a year <sup>[N77](#n77)</sup>. The same fact-check traced the claim to a May 2025 report in which Japanese authorities and businesspeople spoke of at least 100,000 workers over five years, not each year <sup>[N77](#n77)</sup>. **Spot it:** there is no quota per country; a job needs your own test passes and an employer <sup>[N9](#n9)</sup>.
 
 **A restaurant job on SSW**
 
@@ -972,11 +981,11 @@ Some still sell it, but since 13 April 2026 Japan refuses new SSW (i) food-servi
 
 **Training firms that charge for a Japan job**
 
-In 2019 a mobile court fined TMSS ICT Tk 10.5 lakh for advertising Japan training and recruitment without authorisation; it was about to take Tk 4 lakh from each candidate <sup>[N11 (2019)](#n11)</sup>. By October 2025 one agency approved for Japan had had its licence cancelled for overcharging <sup>[N13](#n13)</sup>. In August 2025 the Chief Adviser's special envoy on international affairs said manpower syndicates charge extra money to send workers to Japan <sup>[N71](#n71)</sup>. **Spot it:** publishing a job-abroad advertisement without the government's or BMET's prior approval is itself an offence, punishable by up to 1 year in jail and a fine of at least Tk 50,000 <sup>[97](#o97)</sup>; BMET checks a demand letter free (see [Through BMET and licensed agencies](#through-bmet-and-licensed-agencies)) <sup>[11](#o11)</sup>.
+In 2019 a mobile court fined TMSS ICT Tk 10.5 lakh for advertising Japan training and recruitment without authorisation; it was about to take Tk 4 lakh from each candidate <sup>[N11 (2019)](#n11)</sup>. By October 2025 one agency approved for Japan had had its licence cancelled for overcharging <sup>[N13](#n13)</sup>. In August 2025 the Chief Adviser's special envoy on international affairs said manpower syndicates charge extra money to send workers to Japan <sup>[N78](#n78)</sup>. **Spot it:** publishing a job-abroad advertisement without the government's or BMET's prior approval is itself an offence, punishable by up to 1 year in jail and a fine of at least Tk 50,000 <sup>[103](#o103)</sup>; BMET checks a demand letter free (see [Through BMET and licensed agencies](#through-bmet-and-licensed-agencies)) <sup>[11](#o11)</sup>.
 
 **"Pass our course and the job is guaranteed"**
 
-Passing JFT-Basic or a skills test does not guarantee a COE or a visa <sup>[62](#o62)</sup>. **Spot it:** the 2025 BMET course at Bangladesh-Korea TTC charged a Tk 1,000 assessment fee, and the tests themselves are booked online with Prometric in your own name (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[N62](#n62), [77](#o77)</sup>.
+Passing JFT-Basic or a skills test does not guarantee a COE or a visa <sup>[62](#o62)</sup>. **Spot it:** the 2025 BMET course at Bangladesh-Korea TTC charged a Tk 1,000 assessment fee, and the tests themselves are booked online with Prometric in your own name (see [JFT-Basic in Dhaka](#jft-basic-in-dhaka)) <sup>[N62](#n62), [78](#o78)</sup>.
 
 **A contract with a deposit or penalty**
 
@@ -989,17 +998,17 @@ Taking a deposit or setting a penalty is grounds to refuse the status, and the t
 
 #### 4.12.2 Tried by workers
 
-- **Fake certificates and bank statements.** The Chief Adviser's special envoy said in 2025 that fake certificates and forged bank statements are a major reason Bangladeshis struggle to get Japan visa appointments <sup>[N47](#n47)</sup>. Falsified JLPT results are sold; the Japan Foundation confirms whether a JLPT certificate taken outside Japan is genuine <sup>[98](#o98)</sup>. JFT-Basic results are checked against the Prometric record in the candidate's own passport details <sup>[62](#o62)</sup>.
+- **Fake certificates and bank statements.** The Chief Adviser's special envoy said in 2025 that fake certificates and forged bank statements are a major reason Bangladeshis struggle to get Japan visa appointments <sup>[N47](#n47)</sup>. Falsified JLPT results are sold; the Japan Foundation confirms whether a JLPT certificate taken outside Japan is genuine <sup>[104](#o104)</sup>. JFT-Basic results are checked against the Prometric record in the candidate's own passport details <sup>[62](#o62)</sup>.
 - **Cheating in the test.** Taking or sharing test content is cheating and can invalidate the score <sup>[62](#o62)</sup>. Holding more than one Prometric ID is prohibited <sup>[62](#o62)</sup>.
-- **Buying a visa.** Buying or selling a visa or work permit inside Bangladesh, or getting one by illegal means, is a crime under the Overseas Employment and Migrants Act 2013: 2 to 7 years' rigorous imprisonment and a fine of at least Tk 3 lakh <sup>[97](#o97)</sup>.
+- **Buying a visa.** Buying or selling a visa or work permit inside Bangladesh, or getting one by illegal means, is a crime under the Overseas Employment and Migrants Act 2013: 2 to 7 years' rigorous imprisonment and a fine of at least Tk 3 lakh <sup>[103](#o103)</sup>.
 
 <a id="where-to-get-help-by-stage"></a>
 
 #### 4.12.3 Where to get help, by stage
 
-- **Tests:** Prometric's customer service through its Bangladesh inquiry page for JFT-Basic and skills-test bookings <sup>[79](#o79)</sup>; JUAAB for the JLPT, 01749762539, 01734054572, juaabjlpt@gmail.com <sup>[43](#o43)</sup>.
-- **Before you pay or fly:** complain about an agency to BMET's Director General with an application and proof, free, decided within 30 working days <sup>[11](#o11)</sup>; or to the Ministry's enforcement branch with documentary proof, your address and the agency's RL number <sup>[99](#o99)</sup>. Taking money on a false promise of a job abroad, or keeping a worker's passport, carries up to 5 years in jail and a fine of at least Tk 1 lakh, and the offence is cognisable and non-bailable <sup>[97](#o97)</sup>.
-- **COE and status questions in Japan:** ISA's SSW call centre, 0570-013904 (03-5796-7112 from abroad), Monday to Friday 8:30 am to 5:15 pm; it has no Bengali line <sup>[100](#o100)</sup>. ISA's Immigration Information Center at each regional office answers in several languages by phone, in person or email <sup>[89](#o89)</sup>.
+- **Tests:** Prometric's customer service through its Bangladesh inquiry page for JFT-Basic and skills-test bookings <sup>[80](#o80)</sup>; JUAAB for the JLPT, 01749762539, 01734054572, juaabjlpt@gmail.com <sup>[43](#o43)</sup>.
+- **Before you pay or fly:** complain about an agency to BMET's Director General with an application and proof, free, decided within 30 working days <sup>[11](#o11)</sup>; or to the Ministry's enforcement branch with documentary proof, your address and the agency's RL number <sup>[105](#o105)</sup>. Taking money on a false promise of a job abroad, or keeping a worker's passport, carries up to 5 years in jail and a fine of at least Tk 1 lakh, and the offence is cognisable and non-bailable <sup>[103](#o103)</sup>.
+- **COE and status questions in Japan:** ISA's SSW call centre, 0570-013904 (03-5796-7112 from abroad), Monday to Friday 8:30 am to 5:15 pm; it has no Bengali line <sup>[106](#o106)</sup>. ISA's Immigration Information Center at each regional office answers in several languages by phone, in person or email <sup>[94](#o94)</sup>.
 - **No support or a broken promise from the employer:** the nearest immigration office <sup>[72](#o72)</sup>.
 - **Unpaid wages or abuse:** the Labour Welfare Wing of the Bangladesh Embassy in Tokyo works on unpaid wages through labour courts with legal aid, and visits workplaces, hospitals and detention centres; its contact is the Counsellor (Labour), 3-29 Kioicho, Chiyoda-ku, Tokyo 102-0094, +81 3 3234 5801, fstokyo@probashi.gov.bd <sup>[21](#o21), [54](#o54)</sup>.
 
@@ -1011,14 +1020,14 @@ Taking a deposit or setting a penalty is grounds to refuse the status, and the t
 
 ## 5 Work visa: Technical Intern Training (TITP) and the new Employment for Skill Development system
 
-The Technical Intern Training Program (TITP, "ginou jisshu") brings people to Japan as "technical intern trainees" for up to 5 years: 1 year in TITP (i), 2 in TITP (ii) and 2 in TITP (iii) <sup>[10](#o10)</sup>. From 1 April 2027 it is replaced by Employment for Skill Development (ESD, "ikusei shuro"), a 3-year route designed to bring workers to SSW (i) level <sup>[26](#o26)</sup>. A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 <sup>[25](#o25)</sup>. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. Japan and Bangladesh signed the TITP MOC on 29 January 2018, and Japan takes Bangladeshi trainees only from sending organisations the Ministry of Expatriates' Welfare has accredited <sup>[71](#o71), [101](#o101)</sup>. About 2,500 Bangladeshi technical interns are in Japan, according to the Bangladesh Embassy in Tokyo <sup>[71](#o71)</sup>. People who complete TITP (ii) can move to SSW (i) in the same field without the tests <sup>[10](#o10)</sup>.
+The Technical Intern Training Program (TITP, "ginou jisshu") brings people to Japan as "technical intern trainees" for up to 5 years: 1 year in TITP (i), 2 in TITP (ii) and 2 in TITP (iii) <sup>[10](#o10)</sup>. From 1 April 2027 it is replaced by Employment for Skill Development (ESD, "ikusei shuro"), a 3-year route designed to bring workers to SSW (i) level <sup>[26](#o26)</sup>. A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 <sup>[25](#o25)</sup>. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. Japan and Bangladesh signed the TITP MOC on 29 January 2018, and Japan takes Bangladeshi trainees only from sending organisations the Ministry of Expatriates' Welfare has accredited <sup>[71](#o71), [107](#o107)</sup>. About 2,500 Bangladeshi technical interns are in Japan, according to the Bangladesh Embassy in Tokyo <sup>[71](#o71)</sup>. People who complete TITP (ii) can move to SSW (i) in the same field without the tests <sup>[10](#o10)</sup>.
 
 <a id="how-a-titp-job-reaches-you"></a>
 
 ### 5.1 How a TITP job reaches you
 
 Three bodies stand between you and the job:
-- **The sending organisation (Bangladesh):** an agency, BMET or BOESL accredited by the Ministry and listed by Japan's Organization for Technical Intern Training (OTIT) <sup>[54](#o54), [101](#o101)</sup>. BMET (BGD000001) and BOESL (BGD000002, the government-owned Bangladesh Overseas Employment and Services Limited) were approved on 19 March 2018 <sup>[54](#o54)</sup>.
+- **The sending organisation (Bangladesh):** an agency, BMET or BOESL accredited by the Ministry and listed by Japan's Organization for Technical Intern Training (OTIT) <sup>[54](#o54), [107](#o107)</sup>. BMET (BGD000001) and BOESL (BGD000002, the government-owned Bangladesh Overseas Employment and Services Limited) were approved on 19 March 2018 <sup>[54](#o54)</sup>.
 - **The supervising organisation (Japan):** a non-profit body, usually a business cooperative, licensed by the Japanese ministries, that matches trainees with companies and audits them <sup>[10](#o10), [20](#o20)</sup>.
 - **The implementing organisation:** the Japanese company where you train and work, under an employment contract <sup>[20](#o20)</sup>.
 
@@ -1033,7 +1042,7 @@ Under the Ministry's agreement with IM Japan (the International Manpower Develop
 **Onodera User Run.** On 10 April 2025 the Ministry signed an MoU with Onodera User Run Inc., a private Japanese company, under which Bangladeshi workers get free Japanese and technical training and those trained go to jobs in Japan without migration cost <sup>[N18](#n18)</sup>. The training covers caregiving, industrial packaging, plastic moulding, rod binding, scaffolding, car painting, welding and car mechanics <sup>[N18](#n18)</sup>.
 
 > **Need to know**
-> - Is the IM Japan programme still recruiting in 2026, and how does a TTC graduate apply?
+> - How does a TTC graduate apply to IM Japan? Its delegate said in July 2026 that it wants over 200 people a year (Skills and training guide, The tests that count).
 > - Has anyone gone to Japan under the Onodera User Run MoU, where is its training held, and how does a worker apply?
 
 <a id="who-pays-what-on-titp"></a>
@@ -1054,11 +1063,13 @@ Under the Ministry's agreement with IM Japan (the International Manpower Develop
 ### 5.3 Step 1: Learn Japanese and choose a sending organisation
 
 1. <a id="step-1-learn-japanese-and-choose-a-sending-organisation-item-1"></a>**Japanese:** the Bangladesh Embassy in Tokyo says trainees need at least 160 hours of Japanese or JLPT N5 (N4 for caregivers), are 18 or older (18 to 35 preferred), and usually need no formal education <sup>[21](#o21)</sup>.
-2. <a id="step-1-learn-japanese-and-choose-a-sending-organisation-item-2"></a>**Check the sending organisation** on OTIT's list of approved sending organisations for Bangladesh, which gives each one's OTIT number, RL number, address and contact person <sup>[54](#o54), [102](#o102)</sup>. OTIT also lists organisations whose approval ended <sup>[102](#o102)</sup>.
-3. <a id="step-1-learn-japanese-and-choose-a-sending-organisation-item-3"></a>**Watch for the state recruiter's calls.** BOESL, the state recruiting company, advertises its own intern recruitment, such as its September 2026 call for skilled women technical interns as nursing caregivers in Japan; its office and hotline are under Contacts (see [In Bangladesh](#in-bangladesh)) <sup>[103](#o103), [104 (2023)](#o104)</sup>.
+2. <a id="step-1-learn-japanese-and-choose-a-sending-organisation-item-2"></a>**Check the sending organisation** on OTIT's list of approved sending organisations for Bangladesh, which gives each one's OTIT number, RL number, address and contact person <sup>[54](#o54), [108](#o108)</sup>. OTIT also lists organisations whose approval ended <sup>[108](#o108)</sup>.
+3. <a id="step-1-learn-japanese-and-choose-a-sending-organisation-item-3"></a>**Watch for the state recruiter's calls.** BOESL, the state recruiting company, advertises its own intern recruitment, such as its September 2026 call for skilled women technical interns as nursing caregivers in Japan; its office and hotline are under Contacts (see [In Bangladesh](#in-bangladesh)) <sup>[109](#o109), [110 (2023)](#o110)</sup>.
+
+   That call was for one woman aged 18 to 35 with SSC, JLPT N4 or JFT-Basic and experience in the work, on a three-year contract at 8 hours a day and JPY 1,76,244 a month in all (about Tk 1,36,000). The company gives a room and both air fares; food, gas and electricity are yours <sup>[111](#o111)</sup>. Applications closed on 10 September 2026 <sup>[111](#o111)</sup>. You apply at brms.boesl.gov.bd, pay BOESL Tk 56,350 by pay order and file your own visa application at VFS <sup>[111](#o111)</sup>.
 
 > **Need to know**
-> - What did BOESL's September 2026 caregiver intern call require, what does BOESL charge, and how does a candidate apply?
+> - Is BOESL calling for more women caregivers for Japan after September 2026, and how many?
 
 <a id="step-2-selection-contract-and-training-plan"></a>
 
@@ -1072,7 +1083,7 @@ Under the Ministry's agreement with IM Japan (the International Manpower Develop
 
 ### 5.5 Step 3: COE, visa and leaving Bangladesh
 
-The COE, visa and Bangladesh-side steps are the same as for SSW: the company's staff apply for the COE (see [Step 7: The employer applies for your COE](#step-7-the-employer-applies-for-your-coe)), you apply for the visa at VFS ([Step 8, item 1: Apply for the visa at VFS Global](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-1)), and you do the PDO and BMET clearance ([Step 8: The visa at the Japanese Embassy, then BMET clearance](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance), items 2 and 3) <sup>[73](#o73), [N69](#n69), [11](#o11)</sup>.
+The COE, visa and Bangladesh-side steps are the same as for SSW: the company's staff apply for the COE (see [Step 7: The employer applies for your COE](#step-7-the-employer-applies-for-your-coe)), you apply for the visa at VFS ([Step 8, item 1: Apply for the visa at VFS Global](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance-item-1)), and you do the PDO and BMET clearance ([Step 8: The visa at the Japanese Embassy, then BMET clearance](#step-8-the-visa-at-the-japanese-embassy-then-bmet-clearance), items 2 and 3) <sup>[73](#o73), [N76](#n76), [11](#o11)</sup>.
 
 <a id="step-4-in-japan"></a>
 
@@ -1086,13 +1097,13 @@ The COE, visa and Bangladesh-side steps are the same as for SSW: the company's s
 
 ### 5.7 What changes from April 2027: Employment for Skill Development
 
-- **Start date:** ESD starts on 1 April 2027 and lasts up to 3 years, with an individual plan certified by the Organization for Employment for Skill Development of Foreign Nationals, which OTIT becomes in April 2027 <sup>[26](#o26), [105](#o105)</sup>.
+- **Start date:** ESD starts on 1 April 2027 and lasts up to 3 years, with an individual plan certified by the Organization for Employment for Skill Development of Foreign Nationals, which OTIT becomes in April 2027 <sup>[26](#o26), [112](#o112)</sup>.
 - **Last date for new interns:** the training plan must be applied for by 31 March 2027 and the training must start by 30 June 2027; after that nobody new can come as an intern <sup>[25](#o25)</sup>.
-- **Only through the MOC:** Japan in principle accepts ESD workers only from countries that have signed an ESD MOC, through their listed sending organisations <sup>[106](#o106)</sup>. Bangladesh's ESD MOC is dated 17 October 2026, and OTIT published a tentative list of Bangladeshi sending organisations (BMET and BOESL first) on 6 October 2026 <sup>[106](#o106), [107](#o107)</sup>. An organisation on the tentative list but not on the final list cannot be used <sup>[106](#o106)</sup>.
-- **The Bangladesh MOC:** the Memorandum of Cooperation on Employment Skills Development (ESDP-MOC) was signed on 17 October 2026, for Bangladesh by the expatriates' ministry secretary and for Japan by representatives of its Ministry of Justice, Ministry of Foreign Affairs, MHLW and National Police Agency; it runs five years and renews automatically for five more, and the ministry said Japan will start recruiting Bangladeshi workers under it from 1 April 2027 <sup>[N34](#n34)</sup>. The expatriates' minister said it gives Bangladeshi workers the same legal protection as Japanese workers, that women cannot be dismissed or treated unfairly because of pregnancy or childbirth, and that it therefore has no mandatory forced-return provision <sup>[N34](#n34)</sup>. Prothom Alo found that it sets no target or guarantee of 100,000 workers a year <sup>[N70](#n70)</sup>.
+- **Only through the MOC:** Japan in principle accepts ESD workers only from countries that have signed an ESD MOC, through their listed sending organisations <sup>[113](#o113)</sup>. Bangladesh's ESD MOC is dated 17 October 2026, and OTIT published a tentative list of Bangladeshi sending organisations (BMET and BOESL first) on 6 October 2026 <sup>[113](#o113), [114](#o114)</sup>. An organisation on the tentative list but not on the final list cannot be used <sup>[113](#o113)</sup>.
+- **The Bangladesh MOC:** the Memorandum of Cooperation on Employment Skills Development (ESDP-MOC) was signed on 17 October 2026, for Bangladesh by the expatriates' ministry secretary and for Japan by representatives of its Ministry of Justice, Ministry of Foreign Affairs, MHLW and National Police Agency; it runs five years and renews automatically for five more, and the ministry said Japan will start recruiting Bangladeshi workers under it from 1 April 2027 <sup>[N34](#n34)</sup>. The expatriates' minister said it gives Bangladeshi workers the same legal protection as Japanese workers, that women cannot be dismissed or treated unfairly because of pregnancy or childbirth, and that it therefore has no mandatory forced-return provision <sup>[N34](#n34)</sup>. Prothom Alo found that it sets no target or guarantee of 100,000 workers a year <sup>[N77](#n77)</sup>.
 - **Fee cap:** everything you pay a sending organisation must not exceed 2 months' salary, meaning the scheduled monthly wage of the first year without overtime; Japan's aim is as close to zero as possible <sup>[53](#o53)</sup>. The sending organisation must publish how it calculates its fees online, and Japan checks the amount you declare against your salary and reports bad sending organisations to Bangladesh <sup>[53](#o53)</sup>.
 - **Who may send:** the sending organisation must be recommended by the Bangladesh government, confirm your good conduct, and give no kickbacks or lavish entertainment to Japanese companies or supervising organisations <sup>[53](#o53)</sup>. The worker must be recommended by a public body in Bangladesh <sup>[53](#o53)</sup>.
-- **Japanese:** pass a test at A1 (JFT-Basic at A1 or JLPT N5) or take an A1 course before starting work, then pass A1 after one year and A2.2 by the end <sup>[53](#o53), [79](#o79), [62](#o62)</sup>.
+- **Japanese:** pass a test at A1 (JFT-Basic at A1 or JLPT N5) or take an A1 course before starting work, then pass A1 after one year and A2.2 by the end <sup>[53](#o53), [80](#o80), [62](#o62)</sup>.
 - **Skills:** pass the basic-grade trade skills test after one year, and trade skills grade 3 or the SSW (i) test by the end; anyone who fails at the end can stay up to 1 more year to retake it <sup>[53](#o53), [26](#o26)</sup>.
 - **Changing employer by choice:** allowed after a period set for each field of 1 to 2 years, if you meet the skill and Japanese levels (see [The new rules from April 2027](#the-new-rules-from-april-2027)) <sup>[53](#o53)</sup>.
 - **Your terms:** pay at least equal to a Japanese worker's, paid leave to visit home, proper housing, and no supervising fee passed on to you <sup>[53](#o53)</sup>.
@@ -1107,7 +1118,7 @@ The COE, visa and Bangladesh-side steps are the same as for SSW: the company's s
 ### 5.8 TITP and ESD scams
 
 - **A sending organisation charging above the cap or taking a deposit.** Deposits and penalty contracts are banned under TITP, and from April 2027 fees above 2 months' salary disqualify the sending organisation <sup>[20](#o20), [53](#o53)</sup>. **Spot it:** compare what you are asked to pay with Form 1-21 and the fee scale it publishes, and pay only against a receipt <sup>[20](#o20), [53](#o53)</sup>.
-- **A "sending organisation" not on OTIT's list.** Japan takes trainees only from accredited organisations <sup>[101](#o101)</sup>. **Spot it:** look up its OTIT number on OTIT's Bangladesh list <sup>[54](#o54)</sup>.
+- **A "sending organisation" not on OTIT's list.** Japan takes trainees only from accredited organisations <sup>[107](#o107)</sup>. **Spot it:** look up its OTIT number on OTIT's Bangladesh list <sup>[54](#o54)</sup>.
 - **Kickbacks.** A supervising organisation that takes a kickback from a sending organisation loses its licence; report it to OTIT, and you will not be treated badly for doing so <sup>[20](#o20)</sup>.
 - **A job-change broker in Japan.** Under ESD a private recruiter may not arrange your move <sup>[53](#o53)</sup>.
 
@@ -1115,8 +1126,8 @@ The COE, visa and Bangladesh-side steps are the same as for SSW: the company's s
 
 #### 5.8.1 Where to get help with a TITP or ESD job
 
-- **Before you go:** complain about a sending organisation to BMET's Director General with an application and proof, free, within 30 working days, or to the Ministry's enforcement branch with proof and the agency's RL number <sup>[11](#o11), [99](#o99)</sup>.
-- **In Japan:** OTIT's native-language line in English, 0120-250-147 (toll free), Tuesdays and Thursdays 11:00 am to 7:00 pm and Saturdays 9:00 am to 5:00 pm; press 1 for the emergency desk; there is no Bengali line <sup>[20](#o20), [18](#o18)</sup>. Report to OTIT if the work differs from the contract, someone takes your passport, you are forced to go home or you cannot leave your accommodation <sup>[18](#o18)</sup>. OTIT's general call centre: 03-3453-8000, weekdays <sup>[102](#o102)</sup>. Interns who came through IM Japan can use its Bangladesh mental-health programme, Vai-bon, which gives consultation in the interns' own language through a toll-free number <sup>[N72](#n72)</sup>. From April 2027, ESD questions go to OTIT's ESD call centre, 0570-011-300, weekdays 9:00 to 17:00 <sup>[106](#o106)</sup>.
+- **Before you go:** complain about a sending organisation to BMET's Director General with an application and proof, free, within 30 working days, or to the Ministry's enforcement branch with proof and the agency's RL number <sup>[11](#o11), [105](#o105)</sup>.
+- **In Japan:** OTIT's native-language line in English, 0120-250-147 (toll free), Tuesdays and Thursdays 11:00 am to 7:00 pm and Saturdays 9:00 am to 5:00 pm; press 1 for the emergency desk; there is no Bengali line <sup>[20](#o20), [18](#o18)</sup>. Report to OTIT if the work differs from the contract, someone takes your passport, you are forced to go home or you cannot leave your accommodation <sup>[18](#o18)</sup>. OTIT's general call centre: 03-3453-8000, weekdays <sup>[108](#o108)</sup>. Interns who came through IM Japan can use its Bangladesh mental-health programme, Vai-bon, which gives consultation in the interns' own language through a toll-free number <sup>[N79](#n79)</sup>. From April 2027, ESD questions go to OTIT's ESD call centre, 0570-011-300, weekdays 9:00 to 17:00 <sup>[113](#o113)</sup>.
 - **The Bangladesh Embassy in Tokyo:** the Counsellor (Labour), +81 3 3234 5801, fstokyo@probashi.gov.bd <sup>[54](#o54)</sup>.
 
 <a id="living-and-working-in-japan-ssw-workers-and-technical-interns"></a>
@@ -1131,9 +1142,9 @@ The COE, visa and Bangladesh-side steps are the same as for SSW: the company's s
 
 #### 6.1.1 Which laws protect you
 
-The Labour Standards Act, Japan's main labour law, covers you as it covers a Japanese worker, whether you are a technical intern trainee or a Specified Skilled Worker (SSW, the work visa called "tokutei ginou") <sup>[20](#o20), [108](#o108)</sup>. A technical intern trainee ("ginou jisshusei", under the Technical Intern Training Programme, TITP) is also protected by the Technical Intern Training Act, which bans the employer and the supervising organisation (the "kanri dantai", the cooperative that brings trainees in and is meant to audit the employer) from specific abuses (see [Extra protections for technical intern trainees](#extra-protections-for-technical-intern-trainees)) <sup>[20](#o20)</sup>. An SSW worker is also protected by the Ministry of Justice order that sets what an SSW employment contract and support plan must contain, on top of the Labour Standards Act (see [What your SSW support organisation must do](#what-your-ssw-support-organisation-must-do)) <sup>[108](#o108)</sup>.
+The Labour Standards Act, Japan's main labour law, covers you as it covers a Japanese worker, whether you are a technical intern trainee or a Specified Skilled Worker (SSW, the work visa called "tokutei ginou") <sup>[20](#o20), [115](#o115)</sup>. A technical intern trainee ("ginou jisshusei", under the Technical Intern Training Programme, TITP) is also protected by the Technical Intern Training Act, which bans the employer and the supervising organisation (the "kanri dantai", the cooperative that brings trainees in and is meant to audit the employer) from specific abuses (see [Extra protections for technical intern trainees](#extra-protections-for-technical-intern-trainees)) <sup>[20](#o20)</sup>. An SSW worker is also protected by the Ministry of Justice order that sets what an SSW employment contract and support plan must contain, on top of the Labour Standards Act (see [What your SSW support organisation must do](#what-your-ssw-support-organisation-must-do)) <sup>[115](#o115)</sup>.
 
-Your pay must be at least what a Japanese worker would get for the same work, under both systems <sup>[20](#o20), [10](#o10)</sup>. An SSW employer may not treat you worse than Japanese staff in pay, training or use of company facilities because you are a foreigner, and your scheduled hours must be the same as its regular workers' <sup>[108](#o108)</sup>.
+Your pay must be at least what a Japanese worker would get for the same work, under both systems <sup>[20](#o20), [10](#o10)</sup>. An SSW employer may not treat you worse than Japanese staff in pay, training or use of company facilities because you are a foreigner, and your scheduled hours must be the same as its regular workers' <sup>[115](#o115)</sup>.
 
 <a id="your-contract"></a>
 
@@ -1184,7 +1195,7 @@ Overtime is lawful only if the employer has an overtime agreement with the worke
 #### 6.1.5 Paid leave, maternity and dismissal
 
 - **Annual paid leave:** 10 days after 6 months if you worked at least 80% of your work days, then 11, 12, 14, 16, 18 and 20 days in each following year <sup>[20](#o20)</sup>. The employer may not buy your leave from you instead of letting you take it <sup>[20](#o20)</sup>.
-- **Going home on leave (SSW):** the employer must let an SSW worker take the paid leave needed for a temporary trip home <sup>[108](#o108)</sup>.
+- **Going home on leave (SSW):** the employer must let an SSW worker take the paid leave needed for a temporary trip home <sup>[115](#o115)</sup>.
 - **Pregnancy:** dismissal or other bad treatment because of marriage, pregnancy or childbirth is banned, maternity leave can start 6 weeks before the due date, and you may not work for 8 weeks after the birth, except that after 6 weeks you may go back if you want to and a doctor agrees <sup>[20](#o20)</sup>.
 - **Dismissal:** the employer must give at least 30 days' notice or pay 30 days' average wages instead, and must give the reason in writing if you ask <sup>[20](#o20)</sup>. It may not dismiss you while you are off work injured or ill, or for 30 days after, or because you reported it to the Labour Standards Inspection Office <sup>[20](#o20)</sup>. A technical intern trainee may be dismissed mid-contract only for an unavoidable reason <sup>[20](#o20)</sup>.
 - **Days off caused by the employer:** if the employer stops your work for its own reasons, it must pay a leave allowance of at least 60% of your average wage <sup>[20](#o20)</sup>.
@@ -1193,7 +1204,7 @@ Overtime is lawful only if the employer has an overtime agreement with the worke
 
 #### 6.1.6 How you are paid, and what may be deducted
 
-Wages must be paid in full, at least once a month, on a fixed day, directly to you; payment into your bank account needs your written agreement and a wage statement (payslip) every time <sup>[20](#o20)</sup>. An SSW employer must pay into a bank account you choose, or in a way that proves how much you actually received <sup>[108](#o108)</sup>.
+Wages must be paid in full, at least once a month, on a fixed day, directly to you; payment into your bank account needs your written agreement and a wage statement (payslip) every time <sup>[20](#o20)</sup>. An SSW employer must pay into a bank account you choose, or in a way that proves how much you actually received <sup>[115](#o115)</sup>.
 
 Deducted by law from your gross pay <sup>[20](#o20)</sup>:
 - health insurance and employees' pension premiums (half each; the employer pays the other half) <sup>[20](#o20)</sup>;
@@ -1216,7 +1227,7 @@ Banned outright: setting a loan from the employer against your wages, compulsory
 
 #### 6.1.7 Housing
 
-An SSW employer, or its support organisation, must help you find housing, for example by acting as guarantor on your lease or giving you company housing <sup>[10](#o10), [108](#o108)</sup>. Whatever you pay for housing and utilities must be agreed in advance, with full understanding of what you are getting, and must be actual cost or another appropriate amount <sup>[20](#o20)</sup>. A trainee's accommodation rules may not stop you going out or ban your mobile phone: both are unlawful restrictions on your private life <sup>[20](#o20), [109 (2020)](#o109)</sup>.
+An SSW employer, or its support organisation, must help you find housing, for example by acting as guarantor on your lease or giving you company housing <sup>[10](#o10), [115](#o115)</sup>. Whatever you pay for housing and utilities must be agreed in advance, with full understanding of what you are getting, and must be actual cost or another appropriate amount <sup>[20](#o20)</sup>. A trainee's accommodation rules may not stop you going out or ban your mobile phone: both are unlawful restrictions on your private life <sup>[20](#o20), [116 (2020)](#o116)</sup>.
 
 <a id="social-insurance-pension-and-tax"></a>
 
@@ -1230,18 +1241,18 @@ Inhabitant tax is charged by the city where you lived on 1 January, on last year
 
 #### 6.1.9 Your passport and residence card
 
-No one may keep your passport or residence card. For trainees, the Technical Intern Training Act bans the employer and supervising organisation from holding either, and keeping them against your wishes is punishable by up to 6 months in prison or a fine of up to 300,000 yen <sup>[109 (2020)](#o109)</sup>. For SSW workers, an employer that has taken a foreign worker's passport or residence card in the last 5 years is barred from hiring SSW workers <sup>[108](#o108)</sup>. You must carry your residence card yourself and never leave it with the employer or supervising organisation <sup>[20](#o20)</sup>. If you are told to hand over your passport, call OTIT (the Organization for Technical Intern Training, which inspects employers and helps trainees; see [Help organisations](#help-organisations)) <sup>[18](#o18), [20](#o20)</sup>.
+No one may keep your passport or residence card. For trainees, the Technical Intern Training Act bans the employer and supervising organisation from holding either, and keeping them against your wishes is punishable by up to 6 months in prison or a fine of up to 300,000 yen <sup>[116 (2020)](#o116)</sup>. For SSW workers, an employer that has taken a foreign worker's passport or residence card in the last 5 years is barred from hiring SSW workers <sup>[115](#o115)</sup>. You must carry your residence card yourself and never leave it with the employer or supervising organisation <sup>[20](#o20)</sup>. If you are told to hand over your passport, call OTIT (the Organization for Technical Intern Training, which inspects employers and helps trainees; see [Help organisations](#help-organisations)) <sup>[18](#o18), [20](#o20)</sup>.
 
 <a id="extra-protections-for-technical-intern-trainees"></a>
 
 #### 6.1.10 Extra protections for technical intern trainees
 
-Under the Technical Intern Training Act, the employer and the supervising organisation may not <sup>[109 (2020)](#o109)</sup>:
-- force you to work by violence, threats or confinement, punishable by 1 to 10 years in prison or a fine of 200,000 to 3,000,000 yen <sup>[109 (2020)](#o109)</sup>;
-- make you or your family sign a penalty contract, for example a fine if you leave early <sup>[109 (2020)](#o109)</sup>;
-- make you sign a savings contract or take control of your savings <sup>[109 (2020)](#o109)</sup>;
-- keep your passport or residence card <sup>[109 (2020)](#o109)</sup>;
-- stop you going out or otherwise restrict your private life <sup>[109 (2020)](#o109)</sup>.
+Under the Technical Intern Training Act, the employer and the supervising organisation may not <sup>[116 (2020)](#o116)</sup>:
+- force you to work by violence, threats or confinement, punishable by 1 to 10 years in prison or a fine of 200,000 to 3,000,000 yen <sup>[116 (2020)](#o116)</sup>;
+- make you or your family sign a penalty contract, for example a fine if you leave early <sup>[116 (2020)](#o116)</sup>;
+- make you sign a savings contract or take control of your savings <sup>[116 (2020)](#o116)</sup>;
+- keep your passport or residence card <sup>[116 (2020)](#o116)</sup>;
+- stop you going out or otherwise restrict your private life <sup>[116 (2020)](#o116)</sup>.
 
 The Bangladeshi sending agency also may not take "guarantee money" from you or your relatives to stop you running away, and you should keep receipts for everything you paid before you left: you sign a Statement of Expenses (Reference Form No. 1-21) listing them, and the receipts prove any overcharge later <sup>[20](#o20)</sup>. A supervising organisation that takes a kickback from a sending agency loses its licence <sup>[20](#o20)</sup>. The supervising organisation must in principle pay your full fare home when the training ends <sup>[20](#o20)</sup>. You may report any violation of the Act to the Commissioner of the Immigration Services Agency (ISA) and the Minister of Health, Labour and Welfare, including through OTIT, and it is illegal to punish you for reporting <sup>[20](#o20)</sup>.
 
@@ -1251,17 +1262,17 @@ The Bangladeshi sending agency also may not take "guarantee money" from you or y
 
 An employer of an SSW (i) worker (the first SSW level) must have a support plan for you, and may carry it out itself or contract all or part of it to another party, such as a registered support organisation (a "touroku shien kikan", registered with ISA and listed on ISA's website) <sup>[10](#o10)</sup>. There is no support duty for SSW (ii) <sup>[10](#o10)</sup>. The plan must cover 10 things <sup>[10](#o10)</sup>:
 1. Guidance before you come, in person or by video call, on your conditions, work and immigration steps, and on whether any deposit was taken from you <sup>[10](#o10)</sup>.
-2. Pick-up at the airport when you arrive and drop-off when you leave <sup>[10](#o10), [108](#o108)</sup>.
-3. Help with housing (acting as guarantor or providing company housing) and with opening a bank account and getting a phone and utilities <sup>[10](#o10), [108](#o108)</sup>.
+2. Pick-up at the airport when you arrive and drop-off when you leave <sup>[10](#o10), [115](#o115)</sup>.
+3. Help with housing (acting as guarantor or providing company housing) and with opening a bank account and getting a phone and utilities <sup>[10](#o10), [115](#o115)</sup>.
 4. A life orientation on Japanese rules, public services and disasters <sup>[10](#o10)</sup>.
 5. Going with you to the city office for residence, social security and tax registration, if needed <sup>[10](#o10)</sup>.
 6. Information on Japanese classes <sup>[10](#o10)</sup>.
-7. Handling your questions and complaints about work and life, without delay, in a language you fully understand <sup>[10](#o10), [108](#o108)</sup>.
+7. Handling your questions and complaints about work and life, without delay, in a language you fully understand <sup>[10](#o10), [115](#o115)</sup>.
 8. Help to take part in local events and meet Japanese people <sup>[10](#o10)</sup>.
-9. If the employer ends your contract for its own reasons, help to find a new job: an introduction to Hello Work (the public job centre), a recommendation letter and paid leave for job hunting <sup>[10](#o10), [108](#o108)</sup>.
-10. Interviews with you and your supervisor at least once every three months, and reporting any labour law violation to the Labour Standards Inspection Office <sup>[10](#o10), [108](#o108)</sup>.
+9. If the employer ends your contract for its own reasons, help to find a new job: an introduction to Hello Work (the public job centre), a recommendation letter and paid leave for job hunting <sup>[10](#o10), [115](#o115)</sup>.
+10. Interviews with you and your supervisor at least once every three months, and reporting any labour law violation to the Labour Standards Inspection Office <sup>[10](#o10), [115](#o115)</sup>.
 
-A registered support organisation may not hand the work on to anyone else <sup>[10](#o10)</sup>. Registered support organisations are listed in a public registry on ISA's website; there were 11,456 at the end of June 2026 <sup>[10](#o10)</sup>. If you are not getting the support, contact the nearest immigration office <sup>[72](#o72)</sup>. An employer may not hire SSW workers if it took a deposit from you or made you sign a contract with a penalty for leaving <sup>[10](#o10), [108](#o108)</sup>. An employer that fails to give support can be refused permission to take foreign workers and be given guidance and improvement orders by ISA, and missing or false reports are punishable; a registered support organisation that fails to give support can lose its registration <sup>[10](#o10)</sup>.
+A registered support organisation may not hand the work on to anyone else <sup>[10](#o10)</sup>. Registered support organisations are listed in a public registry on ISA's website; there were 11,456 at the end of June 2026 <sup>[10](#o10)</sup>. If you are not getting the support, contact the nearest immigration office <sup>[72](#o72)</sup>. An employer may not hire SSW workers if it took a deposit from you or made you sign a contract with a penalty for leaving <sup>[10](#o10), [115](#o115)</sup>. An employer that fails to give support can be refused permission to take foreign workers and be given guidance and improvement orders by ISA, and missing or false reports are punishable; a registered support organisation that fails to give support can lose its registration <sup>[10](#o10)</sup>.
 
 > **Need to know**
 > - What monthly support fee do employers pay registered support organisations for a Bangladeshi SSW worker, and is any of it passed on to the worker?
@@ -1276,7 +1287,7 @@ A registered support organisation may not hand the work on to anyone else <sup>[
 #### 6.2.1 How long you can stay
 
 - **SSW (i):** each grant is for up to 3 years, set individually, and your total time in SSW (i) is limited to 5 years (6 if there are reasonable grounds), not counting time off for pregnancy, childbirth or childcare <sup>[10](#o10), [40](#o40)</sup>. SSW (ii) has no total limit <sup>[26](#o26)</sup>.
-- **Technical intern trainee:** 3 years for TITP (i) and (ii), and up to 5 years away from home if you go on to TITP (iii) in the 4th and 5th years <sup>[110](#o110), [20](#o20)</sup>; the new Employment for Skill Development (ESD) programme that replaces it from April 2027 (new interns only if the plan is applied for by 31 March 2027 and training starts by 30 June 2027 <sup>[25](#o25)</sup>) is also 3 years <sup>[26](#o26), [105](#o105)</sup>.
+- **Technical intern trainee:** 3 years for TITP (i) and (ii), and up to 5 years away from home if you go on to TITP (iii) in the 4th and 5th years <sup>[117](#o117), [20](#o20)</sup>; the new Employment for Skill Development (ESD) programme that replaces it from April 2027 (new interns only if the plan is applied for by 31 March 2027 and training starts by 30 June 2027 <sup>[25](#o25)</sup>) is also 3 years <sup>[26](#o26), [112](#o112)</sup>.
 
 You can move from TITP to SSW without going home <sup>[3](#o3)</sup>.
 
@@ -1284,7 +1295,7 @@ You can move from TITP to SSW without going home <sup>[3](#o3)</sup>.
 
 #### 6.2.2 Renewing
 
-Apply for an extension at your regional immigration bureau, or online, from 3 months before your current period ends if you were given 6 months or more <sup>[111](#o111)</sup>. ISA usually decides in 2 weeks to 1 month <sup>[111](#o111)</sup>. At the counter, the fee depends on the period granted: 25,000 yen for over 6 months and under 1 year, 33,000 yen for 1 year, 48,000 yen for over 1 year and under 3 years, and 64,000 yen for 3 years or more and under 5 years; some people qualify for a reduced 10,000 yen <sup>[111](#o111)</sup>. Applications received by 30 September 2026 pay the old 6,000 yen, even if granted later <sup>[111](#o111)</sup>. Unpaid taxes or social insurance can lead to refusal <sup>[20](#o20)</sup>.
+Apply for an extension at your regional immigration bureau, or online, from 3 months before your current period ends if you were given 6 months or more <sup>[118](#o118)</sup>. ISA usually decides in 2 weeks to 1 month <sup>[118](#o118)</sup>. At the counter, the fee depends on the period granted: 25,000 yen for over 6 months and under 1 year, 33,000 yen for 1 year, 48,000 yen for over 1 year and under 3 years, and 64,000 yen for 3 years or more and under 5 years; some people qualify for a reduced 10,000 yen <sup>[118](#o118)</sup>. Applications received by 30 September 2026 pay the old 6,000 yen, even if granted later <sup>[118](#o118)</sup>. Unpaid taxes or social insurance can lead to refusal <sup>[20](#o20)</sup>.
 
 > **Need to know**
 > - Who pays the new 33,000 to 64,000 yen renewal fee for SSW workers in practice: the employer or the worker?
@@ -1293,9 +1304,9 @@ Apply for an extension at your regional immigration bureau, or online, from 3 mo
 
 #### 6.2.3 Going home on leave: re-entry
 
-If you hold a residence card and will be back within 1 year, you do not need a re-entry permit: you leave on the "special re-entry permit" (minashi sainyūkoku kyoka) <sup>[112](#o112)</sup>. For a longer absence, get a re-entry permit at the regional immigration bureau for where you live before you leave: 4,000 yen for one trip or 7,000 yen for multiple trips, issued the same day, and valid no longer than your period of stay <sup>[112](#o112)</sup>. Ask your SSW employer for paid leave for the trip (see ["Paid leave, maternity and dismissal"](#paid-leave-maternity-and-dismissal)) <sup>[108](#o108)</sup>.
+If you hold a residence card and will be back within 1 year, you do not need a re-entry permit: you leave on the "special re-entry permit" (minashi sainyūkoku kyoka) <sup>[119](#o119)</sup>. For a longer absence, get a re-entry permit at the regional immigration bureau for where you live before you leave: 4,000 yen for one trip or 7,000 yen for multiple trips, issued the same day, and valid no longer than your period of stay <sup>[119](#o119)</sup>. Ask your SSW employer for paid leave for the trip (see ["Paid leave, maternity and dismissal"](#paid-leave-maternity-and-dismissal)) <sup>[115](#o115)</sup>.
 
-**Flights.** Biman Bangladesh Airlines restarted direct Dhaka-Tokyo flights in September 2023 after 17 years, at three a week and later two; a Japan-based Bangladeshi journalist wrote in July 2025 that the route was being suspended indefinitely in the first week of July 2025, the third time Biman had stopped it <sup>[N73](#n73)</sup>. He wrote that the direct flight took six to seven hours with no transit and that Biman allowed more baggage than other airlines <sup>[N73](#n73)</sup>. Prothom Alo reported in May 2026 that Biman was moving to restart direct Dhaka-Tokyo flights in June 2026, and in October 2026 the Prime Minister flew to Japan on a regular Biman flight that landed at Narita International Airport <sup>[N74](#n74), [N35](#n35)</sup>.
+**Flights.** Biman Bangladesh Airlines restarted direct Dhaka-Tokyo flights in September 2023 after 17 years, at three a week and later two; a Japan-based Bangladeshi journalist wrote in July 2025 that the route was being suspended indefinitely in the first week of July 2025, the third time Biman had stopped it <sup>[N80](#n80)</sup>. He wrote that the direct flight took six to seven hours with no transit and that Biman allowed more baggage than other airlines <sup>[N80](#n80)</sup>. Prothom Alo reported in May 2026 that Biman was moving to restart direct Dhaka-Tokyo flights in June 2026, and in October 2026 the Prime Minister flew to Japan on a regular Biman flight that landed at Narita International Airport <sup>[N81](#n81), [N35](#n35)</sup>.
 
 > **Need to know**
 > - How many direct Biman Dhaka-Narita flights a week run in late 2026, and which connecting routes do Bangladeshi workers in Japan mostly use?
@@ -1304,21 +1315,21 @@ If you hold a residence card and will be back within 1 year, you do not need a r
 
 #### 6.2.4 Moving house
 
-Report your new address within 14 days of moving <sup>[113](#o113)</sup>. Taking your residence card to your new city or town office and filing the move-in notice there counts as the immigration report, and it is free <sup>[113](#o113)</sup>. If you leave your registered address and don't report a new one within 90 days, your status can be revoked <sup>[114](#o114)</sup>.
+Report your new address within 14 days of moving <sup>[120](#o120)</sup>. Taking your residence card to your new city or town office and filing the move-in notice there counts as the immigration report, and it is free <sup>[120](#o120)</sup>. If you leave your registered address and don't report a new one within 90 days, your status can be revoked <sup>[121](#o121)</sup>.
 
 <a id="if-your-job-ends-the-14-day-report-and-the-3-month-rule"></a>
 
 #### 6.2.5 If your job ends: the 14-day report and the 3-month rule
 
-An SSW worker must report to ISA within 14 days when the contract with the employer ends and again within 14 days of signing a new one <sup>[115](#o115), [3](#o3)</sup>. File it online through ISA's e-notification system at any hour (no documents needed), in person at a regional immigration office showing your residence card, or by tracked post with a copy of the card, marked "NOTIFICATION ENCLOSED", to the Tokyo Regional Immigration Services Bureau, Yotsuya Tower 14F, 1-6-1 Yotsuya, Shinjuku-ku, Tokyo 160-0004 <sup>[115](#o115)</sup>. ISA does not confirm postal reports, so keep the tracking record <sup>[115](#o115)</sup>.
+An SSW worker must report to ISA within 14 days when the contract with the employer ends and again within 14 days of signing a new one <sup>[122](#o122), [3](#o3)</sup>. File it online through ISA's e-notification system at any hour (no documents needed), in person at a regional immigration office showing your residence card, or by tracked post with a copy of the card, marked "NOTIFICATION ENCLOSED", to the Tokyo Regional Immigration Services Bureau, Yotsuya Tower 14F, 1-6-1 Yotsuya, Shinjuku-ku, Tokyo 160-0004 <sup>[122](#o122)</sup>. ISA does not confirm postal reports, so keep the tracking record <sup>[122](#o122)</sup>.
 
-ISA can revoke your status if you have not done the work your visa is for for 3 months or more without good reason <sup>[114](#o114)</sup>. Before revoking, an immigration officer hears you, and you can give your side and evidence; you may then be given up to 30 days to leave <sup>[114](#o114)</sup>. Of 1,184 revocations in 2024, 710 were technical intern trainees, and 761 were for the 3-month rule <sup>[116](#o116)</sup>.
+ISA can revoke your status if you have not done the work your visa is for for 3 months or more without good reason <sup>[121](#o121)</sup>. Before revoking, an immigration officer hears you, and you can give your side and evidence; you may then be given up to 30 days to leave <sup>[121](#o121)</sup>. Of 1,184 revocations in 2024, 710 were technical intern trainees, and 761 were for the 3-month rule <sup>[123](#o123)</sup>.
 
 <a id="bank-account-and-phone"></a>
 
 #### 6.2.6 Bank account and phone
 
-Your wages go into a bank account, and your employer or support organisation helps you open it and get a phone contract ([Step 9, item 3: First weeks](#step-9-arrival-residence-card-and-your-support-organisation-item-3)) <sup>[10](#o10)</sup>. When you open the account the bank checks your name, address, period of stay, status of residence and employment, without exception, and it may refuse or later block the account if it cannot verify them <sup>[117 (2024)](#o117)</sup>. Tell the bank if your address, period or status of residence changes or you quit your job <sup>[117 (2024)](#o117)</sup>. Never sell or lend the account or the phone (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)), and close both before you go home <sup>[20](#o20), [117 (2024)](#o117)</sup>.
+Your wages go into a bank account, and your employer or support organisation helps you open it and get a phone contract ([Step 9, item 3: First weeks](#step-9-arrival-residence-card-and-your-support-organisation-item-3)) <sup>[10](#o10)</sup>. When you open the account the bank checks your name, address, period of stay, status of residence and employment, without exception, and it may refuse or later block the account if it cannot verify them <sup>[124 (2024)](#o124)</sup>. Tell the bank if your address, period or status of residence changes or you quit your job <sup>[124 (2024)](#o124)</sup>. Never sell or lend the account or the phone (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)), and close both before you go home <sup>[20](#o20), [124 (2024)](#o124)</sup>.
 
 > **Need to know**
 > - Which banks open accounts for workers in their first months in Japan, and does any refuse workers with less than 6 months of stay?
@@ -1329,6 +1340,8 @@ Your wages go into a bank account, and your employer or support organisation hel
 #### 6.2.7 The residence card itself
 
 A new card design started in June 2026, and you can now get a single card combining it with your My Number card (Japan's ID number card) <sup>[20](#o20)</sup>. If you lose it, go to the nearest regional immigration bureau quickly <sup>[20](#o20)</sup>.
+
+**Is a card real?** Forged cards now carry real numbers <sup>[125](#o125)</sup>. ISA has a free app that reads the chip, so you can compare the chip with what is printed <sup>[125](#o125)</sup>. It needs Android 12 or iOS 16 or newer <sup>[125](#o125)</sup>. Since 14 November 2025 the app also checks if the number has lapsed <sup>[125](#o125)</sup>. The same check is at [lapse-immi.moj.go.jp](https://lapse-immi.moj.go.jp/html/top.html) <sup>[125](#o125)</sup>, but that page refused to open from Bangladesh on 17 December 2026. A real card is given to you when you land <sup>[126 (2019)](#o126)</sup> or by the immigration office, never by a broker.
 
 <a id="what-can-get-you-jailed-or-deported"></a>
 
@@ -1356,7 +1369,7 @@ Crime groups recruit foreign workers through social-media job ads and friends, o
 - withdrawing cash from someone else's account with their card;
 - receiving parcels addressed to someone else.
 
-Some technical intern trainees have sold accounts or withdrawn money for crime groups <sup>[118](#o118)</sup>. An amendment to the Act on Prevention of Transfer of Criminal Proceeds, promulgated on 10 June 2026, raised the penalties from 10 July 2026: buying, selling, giving away or recruiting for bank accounts is now punishable by up to 3 years in prison, a fine of up to 5 million yen, or both, up from 1 year and 1 million yen <sup>[119](#o119), [120](#o120), [121](#o121)</sup>. From the same date, moving money through your own account for someone else for a reward (a "remittance crime", such as "I'll pay you 10,000 yen to send this through your account") is a separate offence: up to 2 years, 3 million yen or both, and asking or recruiting someone to do it is also a crime <sup>[120](#o120), [122](#o122), [117 (2024)](#o117)</sup>. Anyone who sells an account may be unable to open or use an account at any bank <sup>[121](#o121)</sup>. You can be punished and deported even if you were only used by the gang, and handing over your account can stop you staying in or re-entering Japan <sup>[20](#o20), [117 (2024)](#o117)</sup>. Close your bank account and phone contract before you go home <sup>[20](#o20), [117 (2024)](#o117)</sup>. Send money only through banks or transfer services licensed by the FSA (Financial Services Agency); unlicensed ones are illegal <sup>[117 (2024)](#o117)</sup>.
+Some technical intern trainees have sold accounts or withdrawn money for crime groups <sup>[127](#o127)</sup>. An amendment to the Act on Prevention of Transfer of Criminal Proceeds, promulgated on 10 June 2026, raised the penalties from 10 July 2026: buying, selling, giving away or recruiting for bank accounts is now punishable by up to 3 years in prison, a fine of up to 5 million yen, or both, up from 1 year and 1 million yen <sup>[128](#o128), [129](#o129), [130](#o130)</sup>. From the same date, moving money through your own account for someone else for a reward (a "remittance crime", such as "I'll pay you 10,000 yen to send this through your account") is a separate offence: up to 2 years, 3 million yen or both, and asking or recruiting someone to do it is also a crime <sup>[129](#o129), [131](#o131), [124 (2024)](#o124)</sup>. Anyone who sells an account may be unable to open or use an account at any bank <sup>[130](#o130)</sup>. You can be punished and deported even if you were only used by the gang, and handing over your account can stop you staying in or re-entering Japan <sup>[20](#o20), [124 (2024)](#o124)</sup>. Close your bank account and phone contract before you go home <sup>[20](#o20), [124 (2024)](#o124)</sup>. Send money only through banks or transfer services licensed by the FSA (Financial Services Agency); unlicensed ones are illegal <sup>[124 (2024)](#o124)</sup>.
 
 <a id="drugs-gambling-and-other-crimes"></a>
 
@@ -1376,7 +1389,7 @@ Leaving your training site and working somewhere else is work outside your statu
 
 #### 6.3.5 Bans on coming back
 
-A first deportation bars you from Japan for 5 years and a second for 10; leaving under a departure order bars you for 1 year in most cases; a drug conviction or a prison sentence of 1 year or more bars you for life <sup>[65](#o65), [123](#o123)</sup>. For the full rules, including how a ban can be shortened, see [Going home without valid papers](#going-home-without-valid-papers).
+A first deportation bars you from Japan for 5 years and a second for 10; leaving under a departure order bars you for 1 year in most cases; a drug conviction or a prison sentence of 1 year or more bars you for life <sup>[65](#o65), [132](#o132)</sup>. For the full rules, including how a ban can be shortened, see [Going home without valid papers](#going-home-without-valid-papers).
 
 > **Need to know**
 > - How many Bangladeshi technical intern trainees and SSW workers were reported missing ("shissō") in 2024 and 2025?
@@ -1397,7 +1410,7 @@ You'll need:
 1. <a id="if-you-arent-paid-item-1"></a>**Report to the Labour Standards Inspection Office (LSIO, "rōdō kijun kantokusho").** It takes reports of unpaid wages, unpaid overtime, falsified time cards, missing breaks and refused leave, and the employer may not dismiss or punish you for reporting <sup>[20](#o20)</sup>. Some LSIOs and prefectural labour bureaus have a foreign-worker desk; at others, bring someone who can interpret <sup>[20](#o20)</sup>.
 2. <a id="if-you-arent-paid-item-2"></a>**If you need an interpreter, call first.** The MHLW (Ministry of Health, Labour and Welfare) Telephone Consultation Service for Foreign Workers has an English line, 0570-001701, open weekdays 10am to 3pm (closed noon to 1pm), costing 8.5 yen per 3 minutes from a landline and 10 yen per 20 seconds from a mobile <sup>[20](#o20)</sup>. The Multilingual Contact Center, 0570-00-8609, weekdays 8.30am to 5.15pm, connects you through an interpreter to one of the 379 General Labour Consultation Corners <sup>[20](#o20)</sup>. Neither offers Bengali; the languages include English <sup>[20](#o20)</sup>.
 3. <a id="if-you-arent-paid-item-3"></a>**If you are a trainee, also report to OTIT.** Unpaid overtime is one of OTIT's listed problems, and non-payment of wages is grounds to transfer to a new employer (see [Technical intern trainees: changing training site](#technical-intern-trainees-changing-training-site)) <sup>[20](#o20), [18](#o18)</sup>.
-4. <a id="if-you-arent-paid-item-4"></a>**If the company has gone bankrupt,** the government pays part of the unpaid wages through JOHAS (the Japan Organization of Occupational Health and Safety) under the Act on Ensuring Wage Payment <sup>[20](#o20), [124](#o124)</sup>. Bankruptcy proceedings must be filed with a court, or an application for the LSIO's certification of insolvency made, within 6 months of your leaving, or you cannot be paid, so go to the LSIO at once <sup>[124](#o124)</sup>. JOHAS's advance-payment desk is on 044-431-8663, weekdays 9.15am to 5pm, by phone or in person only <sup>[124](#o124)</sup>. In FY2024 it paid about 11 billion yen to 30,591 people <sup>[124](#o124)</sup>.
+4. <a id="if-you-arent-paid-item-4"></a>**If the company has gone bankrupt,** the government pays part of the unpaid wages through JOHAS (the Japan Organization of Occupational Health and Safety) under the Act on Ensuring Wage Payment <sup>[20](#o20), [133](#o133)</sup>. Bankruptcy proceedings must be filed with a court, or an application for the LSIO's certification of insolvency made, within 6 months of your leaving, or you cannot be paid, so go to the LSIO at once <sup>[133](#o133)</sup>. JOHAS's advance-payment desk is on 044-431-8663, weekdays 9.15am to 5pm, by phone or in person only <sup>[133](#o133)</sup>. In FY2024 it paid about 11 billion yen to 30,591 people <sup>[133](#o133)</sup>.
 
 > **Need to know**
 > - What does an LSIO actually do for a foreign worker's unpaid-wage report in practice (inspection, order to pay), and how long does it take?
@@ -1415,7 +1428,7 @@ Workers' accident compensation insurance ("rōsai hoken") covers injury, illness
 4. <a id="if-you-are-injured-at-work-item-4"></a>**Wait for the decision,** which usually takes about a month <sup>[20](#o20)</sup>.
 5. <a id="if-you-are-injured-at-work-item-5"></a>**If the injury is not cured 1 year and 6 months after treatment began,** rōsai pays a pension; if it leaves a disability, a pension or lump sum by grade; if you die, your family receives a pension or lump sum and funeral costs <sup>[20](#o20)</sup>.
 
-The employer may not dismiss you while you are off with the injury or for 30 days after <sup>[20](#o20)</sup>. POSSE, a labour NGO, helps foreign workers file rōsai claims (see [Help organisations](#help-organisations)) <sup>[N75](#n75)</sup>.
+The employer may not dismiss you while you are off with the injury or for 30 days after <sup>[20](#o20)</sup>. POSSE, a labour NGO, helps foreign workers file rōsai claims (see [Help organisations](#help-organisations)) <sup>[N82](#n82)</sup>.
 
 > **Need to know**
 > - Do employers in practice pressure Bangladeshi trainees not to file rōsai claims, and does OTIT or the LSIO intervene?
@@ -1425,7 +1438,7 @@ The employer may not dismiss you while you are off with the injury or for 30 day
 #### 6.4.3 If you are harassed, hit or your passport is taken
 
 - **Violence, threats, sexual harassment, being told you'll be sent home, passport taken, not allowed out (trainees):** call OTIT's English line, 0120-250-147, press 1 after the announcement for the emergency (SOS) operator; it is free <sup>[20](#o20), [18](#o18), [19](#o19)</sup>. Violence and harassment are grounds to change training site <sup>[20](#o20)</sup>.
-- **Power harassment (bullying by a boss) and sexual harassment:** employers have had to take measures against power harassment since 1 June 2020, under an MHLW guideline; if the company does not deal with it, go to the prefectural labour bureau's Employment Environment and Equal Employment Department or a General Labour Consultation Corner, free and anonymously if you wish <sup>[125](#o125)</sup>. Being forced to buy the company's products can count as power harassment <sup>[125](#o125)</sup>. Since 1 October 2026 every employer must also protect staff from harassment by customers <sup>[125](#o125)</sup>.
+- **Power harassment (bullying by a boss) and sexual harassment:** employers have had to take measures against power harassment since 1 June 2020, under an MHLW guideline; if the company does not deal with it, go to the prefectural labour bureau's Employment Environment and Equal Employment Department or a General Labour Consultation Corner, free and anonymously if you wish <sup>[134](#o134)</sup>. Being forced to buy the company's products can count as power harassment <sup>[134](#o134)</sup>. Since 1 October 2026 every employer must also protect staff from harassment by customers <sup>[134](#o134)</sup>.
 - **Discrimination, bullying or harassment as a human-rights issue:** the Ministry of Justice's Foreign-language Human Rights Hotline, 0570-090911, weekdays 9am to 5pm <sup>[20](#o20)</sup>.
 - **Pregnancy-related bad treatment:** the prefectural labour bureau, or OTIT for trainees <sup>[20](#o20)</sup>.
 
@@ -1439,16 +1452,16 @@ Neither a supervising organisation nor an employer may send a trainee home again
 
 #### 6.4.5 Help organisations
 
-- **OTIT (Organization for Technical Intern Training):** the public body under the Ministry of Justice and MHLW, set up under the Technical Intern Training Act, that inspects employers and supervising organisations and helps trainees <sup>[20](#o20)</sup>. It has no Bengali line; Bangladeshi trainees use the English line, 0120-250-147, Tuesday and Thursday 11am to 7pm and Saturday 9am to 5pm, free, with an answering machine outside hours, closed on public holidays and 29 December to 3 January <sup>[18](#o18), [20](#o20), [19](#o19)</sup>. Its web form (support.otit.go.jp/soudan/en) takes messages at any hour, answered on the next line day; letters go to the Assistance Division, OTIT, 3F LOOP-X Building, 3-9-15 Kaigan, Minato-ku, Tokyo 108-0022 <sup>[18](#o18)</sup>. Regional offices see people on weekdays 9am to 5pm and can arrange an interpreter <sup>[20](#o20)</sup>. From April 2027 OTIT becomes the Employment for Skill Development Organization (ESDO) <sup>[105](#o105)</sup>.
+- **OTIT (Organization for Technical Intern Training):** the public body under the Ministry of Justice and MHLW, set up under the Technical Intern Training Act, that inspects employers and supervising organisations and helps trainees <sup>[20](#o20)</sup>. It has no Bengali line; Bangladeshi trainees use the English line, 0120-250-147, Tuesday and Thursday 11am to 7pm and Saturday 9am to 5pm, free, with an answering machine outside hours, closed on public holidays and 29 December to 3 January <sup>[18](#o18), [20](#o20), [19](#o19)</sup>. Its web form (support.otit.go.jp/soudan/en) takes messages at any hour, answered on the next line day; letters go to the Assistance Division, OTIT, 3F LOOP-X Building, 3-9-15 Kaigan, Minato-ku, Tokyo 108-0022 <sup>[18](#o18)</sup>. Regional offices see people on weekdays 9am to 5pm and can arrange an interpreter <sup>[20](#o20)</sup>. From April 2027 OTIT becomes the Employment for Skill Development Organization (ESDO) <sup>[112](#o112)</sup>.
 - **FRESC (Foreign Residents Support Center):** eight government bodies in one building, including the Tokyo immigration bureau, the Tokyo Labour Bureau's foreign-worker desk and Hou Terrasu (legal aid) <sup>[20](#o20)</sup>, at Yotsuya Tower 13F, 1-6-1 Yotsuya, Shinjuku-ku, Tokyo; 0570-011000, weekdays 9am to 5pm <sup>[20](#o20)</sup>.
-- **Immigration Services Agency (ISA):** Foreign Residents Information Center, 0570-013904 (03-5796-7112 from IP phones or abroad), weekdays 8.30am to 5.15pm, in Japanese, English and other languages <sup>[20](#o20)</sup>. SSW workers can also call ISA's call centre for SSW, on the same number, for help with SSW procedures and paperwork <sup>[3](#o3), [100](#o100)</sup>.
+- **Immigration Services Agency (ISA):** Foreign Residents Information Center, 0570-013904 (03-5796-7112 from IP phones or abroad), weekdays 8.30am to 5.15pm, in Japanese, English and other languages <sup>[20](#o20)</sup>. SSW workers can also call ISA's call centre for SSW, on the same number, for help with SSW procedures and paperwork <sup>[3](#o3), [106](#o106)</sup>.
 - **Hou Terrasu (Japan Legal Support Center):** multilingual legal information, 0570-078377 <sup>[20](#o20)</sup>.
-- **Prefectural multilingual centres,** such as the Ibaraki Foreigner Consultation Center, Gunma's one-stop centre for foreigners and Tokyo Multilingual Consultation Navi <sup>[N76](#n76)</sup>.
-- **POSSE (a non-profit for young and foreign workers):** free advice by email in any language (web form, or soudan@npoposse.jp), and by phone (042-227-5495; 022-302-3349 for the Tohoku region) on Fridays 6pm to 9pm and Sundays and holidays 1pm to 5pm, with an interpreter not always available; it helps with visa, rōsai and unemployment claims <sup>[N75](#n75)</sup>. Don't contact it from a work phone or computer <sup>[N75](#n75)</sup>.
-- **Bangladesh Embassy, Tokyo, Labour Welfare Wing:** 3-29 Kioicho, Chiyoda-ku, Tokyo 102-0094; main line 03-3234-5801; consular hours Monday to Friday except holidays <sup>[126](#o126), [67 (2024)](#o67)</sup>. The labour wing's First Secretary (Labour) is at fslabor@mofa.gov.bd <sup>[127](#o127)</sup>. The embassy's 24-hour emergency numbers are under Contacts (see [In Japan](#in-japan)) <sup>[128](#o128), [126](#o126)</sup>. The wing says it gives aid to stranded workers to go home, visits workplaces, hospitals and detention centres, and gives legal aid for unpaid wages <sup>[21](#o21)</sup>. The embassy serves about 40,045 Bangladeshis in Japan (June 2025) <sup>[21](#o21)</sup>.
+- **Prefectural multilingual centres,** such as the Ibaraki Foreigner Consultation Center, Gunma's one-stop centre for foreigners and Tokyo Multilingual Consultation Navi <sup>[N83](#n83)</sup>.
+- **POSSE (a non-profit for young and foreign workers):** free advice by email in any language (web form, or soudan@npoposse.jp), and by phone (042-227-5495; 022-302-3349 for the Tohoku region) on Fridays 6pm to 9pm and Sundays and holidays 1pm to 5pm, with an interpreter not always available; it helps with visa, rōsai and unemployment claims <sup>[N82](#n82)</sup>. Don't contact it from a work phone or computer <sup>[N82](#n82)</sup>.
+- **Bangladesh Embassy, Tokyo, Labour Welfare Wing:** 3-29 Kioicho, Chiyoda-ku, Tokyo 102-0094; main line 03-3234-5801; consular hours Monday to Friday except holidays <sup>[135](#o135), [67 (2024)](#o67)</sup>. The labour wing's First Secretary (Labour) is at fslabor@mofa.gov.bd <sup>[136](#o136)</sup>. The embassy's 24-hour emergency numbers are under Contacts (see [In Japan](#in-japan)) <sup>[137](#o137), [135](#o135)</sup>. The wing says it gives aid to stranded workers to go home, visits workplaces, hospitals and detention centres, and gives legal aid for unpaid wages <sup>[21](#o21)</sup>. The embassy serves about 40,045 Bangladeshis in Japan (June 2025) <sup>[21](#o21)</sup>.
 
 > **Need to know**
-> - Is the labour wing still on extension 201 of 03-3234-5801 <sup>[126](#o126)</sup>?
+> - Is the labour wing still on extension 201 of 03-3234-5801 <sup>[135](#o135)</sup>?
 > - What has the labour wing actually done in recent cases of unpaid or abused Bangladeshi workers in Japan?
 > - Is there a Bengali-speaking union or NGO in Japan that takes migrant workers' cases?
 
@@ -1462,11 +1475,11 @@ Neither a supervising organisation nor an employer may send a trainee home again
 
 An SSW worker may quit and join another company in the same field without going home, in the same job category or one ISA has confirmed shares the same skills; to move to a different field you must first pass that field's skills test <sup>[3](#o3), [10](#o10)</sup>. Your SSW status covers work under a contract with an employer designated by the Minister of Justice <sup>[40](#o40)</sup>.
 
-1. <a id="ssw-changing-employer-item-1"></a>**Find the new job** through SSW job fairs or Hello Work (Japan's public job centre) <sup>[3](#o3)</sup>. If your employer is letting you go for its own reasons, its support organisation must help, including a recommendation letter and paid time off to job-hunt <sup>[10](#o10), [108](#o108)</sup>.
+1. <a id="ssw-changing-employer-item-1"></a>**Find the new job** through SSW job fairs or Hello Work (Japan's public job centre) <sup>[3](#o3)</sup>. If your employer is letting you go for its own reasons, its support organisation must help, including a recommendation letter and paid time off to job-hunt <sup>[10](#o10), [115](#o115)</sup>.
 2. <a id="ssw-changing-employer-item-2"></a>**Report the end of your old contract to ISA within 14 days** (see [If your job ends: the 14-day report and the 3-month rule](#if-your-job-ends-the-14-day-report-and-the-3-month-rule)) <sup>[3](#o3)</sup>.
-3. <a id="ssw-changing-employer-item-3"></a>**Apply for a change of status of residence for the new employer, and wait for it before you start:** working for a different SSW employer needs this permission, not just a report, and starting at the new company without it is illegal work <sup>[40](#o40), [129](#o129), [78](#o78)</sup>. Ask the regional immigration bureau or the Foreign Residents Information Center on 0570-013904 what to file <sup>[20](#o20)</sup>.
-4. <a id="ssw-changing-employer-item-4"></a>**Report the new contract to ISA within 14 days** <sup>[115](#o115)</sup>.
-5. <a id="ssw-changing-employer-item-5"></a>**Don't stay jobless for 3 months**, or your status can be revoked <sup>[114](#o114)</sup>.
+3. <a id="ssw-changing-employer-item-3"></a>**Apply for a change of status of residence for the new employer, and wait for it before you start:** working for a different SSW employer needs this permission, not just a report, and starting at the new company without it is illegal work <sup>[40](#o40), [138](#o138), [79](#o79)</sup>. Ask the regional immigration bureau or the Foreign Residents Information Center on 0570-013904 what to file <sup>[20](#o20)</sup>.
+4. <a id="ssw-changing-employer-item-4"></a>**Report the new contract to ISA within 14 days** <sup>[122](#o122)</sup>.
+5. <a id="ssw-changing-employer-item-5"></a>**Don't stay jobless for 3 months**, or your status can be revoked <sup>[121](#o121)</sup>.
 
 You may not work part-time while you look <sup>[3](#o3)</sup>.
 
@@ -1494,7 +1507,7 @@ A trainee who went home because of illness, injury, family reasons or pregnancy 
 
 #### 6.5.3 The new rules from April 2027
 
-On 1 April 2027 the Technical Intern Training Programme ends, except for interns already there and those whose plan was applied for by 31 March 2027 and who start by 30 June 2027 <sup>[25](#o25)</sup>, and the Employment for Skill Development (ESD, "ikusei shūrō") programme replaces it <sup>[105](#o105)</sup>. Under ESD you may change employer by your own choice once you have worked a set period of 1 to 2 years (set for each field) and reached a set level of skill and Japanese; A2.1 on JFT-Basic is the Japanese level mainly used for this <sup>[53](#o53), [26](#o26), [79](#o79)</sup>. Where the period is over a year, the employer must raise your pay or improve your treatment <sup>[53](#o53)</sup>. A worker whose ESD period has been extended beyond 3 years cannot move by choice <sup>[53](#o53)</sup>. The move must be arranged by the supervising and support organisation, ESDO or Hello Work, not a private broker <sup>[53](#o53)</sup>. The new employer must be rated "excellent" at developing skills and Japanese, may not have more than a third of its ESD workers from such transfers (and in big-city areas no more than a sixth from rural areas), and pays your old employer part of a recruiting and training cost set by the ministers: 5/6 if you move within 18 months, 2/3 at 18 months to 2 years, 1/2 at 2 to 2.5 years and 1/4 after <sup>[53](#o53)</sup>. ESD runs 3 years and leads to SSW (i); if you fail the SSW (i) test you may stay up to 1 more year to retake it <sup>[26](#o26)</sup>.
+On 1 April 2027 the Technical Intern Training Programme ends, except for interns already there and those whose plan was applied for by 31 March 2027 and who start by 30 June 2027 <sup>[25](#o25)</sup>, and the Employment for Skill Development (ESD, "ikusei shūrō") programme replaces it <sup>[112](#o112)</sup>. Under ESD you may change employer by your own choice once you have worked a set period of 1 to 2 years (set for each field) and reached a set level of skill and Japanese; A2.1 on JFT-Basic is the Japanese level mainly used for this <sup>[53](#o53), [26](#o26), [80](#o80)</sup>. Where the period is over a year, the employer must raise your pay or improve your treatment <sup>[53](#o53)</sup>. A worker whose ESD period has been extended beyond 3 years cannot move by choice <sup>[53](#o53)</sup>. The move must be arranged by the supervising and support organisation, ESDO or Hello Work, not a private broker <sup>[53](#o53)</sup>. The new employer must be rated "excellent" at developing skills and Japanese, may not have more than a third of its ESD workers from such transfers (and in big-city areas no more than a sixth from rural areas), and pays your old employer part of a recruiting and training cost set by the ministers: 5/6 if you move within 18 months, 2/3 at 18 months to 2 years, 1/2 at 2 to 2.5 years and 1/4 after <sup>[53](#o53)</sup>. ESD runs 3 years and leads to SSW (i); if you fail the SSW (i) test you may stay up to 1 more year to retake it <sup>[26](#o26)</sup>.
 
 > **Need to know**
 > - Under ESD, must a worker's own-choice transfer stay within the same job category ("gyōmu kubun") of the same field?
@@ -1504,33 +1517,33 @@ On 1 April 2027 the Technical Intern Training Programme ends, except for interns
 #### 6.5.4 Leaving at the end of the job
 
 1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Get your final pay and any unpaid inhabitant tax settled.** Remaining inhabitant tax is either taken from your last pay or paid by you to the city; otherwise appoint a tax agent (someone living in Japan) and tell the city before you go <sup>[20](#o20)</sup>.
-2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**File the move-out notice at your city office** before you leave; this also proves for the pension refund that you no longer live in Japan <sup>[20](#o20), [110](#o110)</sup>.
-3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Close your bank account and phone** <sup>[20](#o20), [117 (2024)](#o117)</sup>.
-4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Get your fare paid.** For trainees, the supervising organisation pays the full fare home; tell OTIT if you are asked to pay <sup>[20](#o20)</sup>. An SSW employer must pay your fare if you cannot, and its support organisation must take you to the airport <sup>[108](#o108)</sup>.
-5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**Claim your pension refund** within 2 years (see [The lump-sum pension refund](#the-lump-sum-pension-refund)) <sup>[130](#o130)</sup>.
+2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**File the move-out notice at your city office** before you leave; this also proves for the pension refund that you no longer live in Japan <sup>[20](#o20), [117](#o117)</sup>.
+3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Close your bank account and phone** <sup>[20](#o20), [124 (2024)](#o124)</sup>.
+4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Get your fare paid.** For trainees, the supervising organisation pays the full fare home; tell OTIT if you are asked to pay <sup>[20](#o20)</sup>. An SSW employer must pay your fare if you cannot, and its support organisation must take you to the airport <sup>[115](#o115)</sup>.
+5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**Claim your pension refund** within 2 years (see [The lump-sum pension refund](#the-lump-sum-pension-refund)) <sup>[139](#o139)</sup>.
 
 <a id="the-lump-sum-pension-refund"></a>
 
 #### 6.5.5 The lump-sum pension refund
 
-A foreign worker who paid into Japan's pension for at least 6 months, and less than 10 years, can claim back part of it after leaving: the "dattai ichijikin" (lump-sum withdrawal payment) <sup>[20](#o20), [110](#o110)</sup>. The rules:
-- **Deadline:** claim within 2 years of leaving Japan (of ceasing to have a Japanese address) <sup>[130](#o130)</sup>.
-- **Cap:** the refund counts at most 60 months (5 years) <sup>[20](#o20)</sup>. If you were enrolled for longer, you get 60 months' worth and lose all the months, so someone who did 3 years of TITP then 5 years of SSW without a break loses 3 years <sup>[110](#o110)</sup>. To be paid for both, you must leave Japan and claim after each stay <sup>[110](#o110)</sup>. Taking the refund forfeits all your Japanese pension coverage up to the claim <sup>[131](#o131)</sup>.
-- **Employees' pension amount:** your average standard monthly pay times a rate: 3.3 for 36 to 41 months and 5.5 for 60 months or more <sup>[130](#o130)</sup>.
-- **National pension amount:** if your last premium was paid between April 2026 and March 2027, 322,560 yen for 36 to 41 months and 537,600 yen for 60 months or more; unpaid months don't count <sup>[130](#o130)</sup>.
-- **Currency and bank:** payments to Bangladesh are made in US dollars, and Japan Post Bank cannot receive the payment <sup>[131](#o131)</sup>.
-- **If the worker dies:** close relatives can receive it only if the claim was sent before the death <sup>[131](#o131)</sup>.
-- **Tax:** 20.42% income tax is withheld from the employees' pension refund, but not the national pension refund <sup>[110](#o110)</sup>. You can get it back by filing a "Tax Return for Refund Due to Taxation on Retirement Income at the Taxpayer's Option" through a tax agent, anyone with a Japanese address, whom you name to the tax office before leaving, or with the return if you did not <sup>[110](#o110)</sup>.
+A foreign worker who paid into Japan's pension for at least 6 months, and less than 10 years, can claim back part of it after leaving: the "dattai ichijikin" (lump-sum withdrawal payment) <sup>[20](#o20), [117](#o117)</sup>. The rules:
+- **Deadline:** claim within 2 years of leaving Japan (of ceasing to have a Japanese address) <sup>[139](#o139)</sup>.
+- **Cap:** the refund counts at most 60 months (5 years) <sup>[20](#o20)</sup>. If you were enrolled for longer, you get 60 months' worth and lose all the months, so someone who did 3 years of TITP then 5 years of SSW without a break loses 3 years <sup>[117](#o117)</sup>. To be paid for both, you must leave Japan and claim after each stay <sup>[117](#o117)</sup>. Taking the refund forfeits all your Japanese pension coverage up to the claim <sup>[140](#o140)</sup>.
+- **Employees' pension amount:** your average standard monthly pay times a rate: 3.3 for 36 to 41 months and 5.5 for 60 months or more <sup>[139](#o139)</sup>.
+- **National pension amount:** if your last premium was paid between April 2026 and March 2027, 322,560 yen for 36 to 41 months and 537,600 yen for 60 months or more; unpaid months don't count <sup>[139](#o139)</sup>.
+- **Currency and bank:** payments to Bangladesh are made in US dollars, and Japan Post Bank cannot receive the payment <sup>[140](#o140)</sup>.
+- **If the worker dies:** close relatives can receive it only if the claim was sent before the death <sup>[140](#o140)</sup>.
+- **Tax:** 20.42% income tax is withheld from the employees' pension refund, but not the national pension refund <sup>[117](#o117)</sup>. You can get it back by filing a "Tax Return for Refund Due to Taxation on Retirement Income at the Taxpayer's Option" through a tax agent, anyone with a Japanese address, whom you name to the tax office before leaving, or with the return if you did not <sup>[117](#o117)</sup>.
 
-You'll need <sup>[110](#o110)</sup>:
-- the Claim for Lump-sum Withdrawal Payment form <sup>[110](#o110)</sup>;
+You'll need <sup>[117](#o117)</sup>:
+- the Claim for Lump-sum Withdrawal Payment form <sup>[117](#o117)</sup>;
 - a copy of your passport's photo page and status page;
 - a bank certificate showing an account in your own name;
 - your Basic Pension Number Notice or Pension Handbook;
 - proof you no longer live in Japan, unless you filed the move-out notice.
 
-1. <a id="the-lump-sum-pension-refund-item-1"></a>**Claim before you leave, or from Bangladesh.** You can hand it in before departure, after filing the move-out notice, as long as it reaches the Japan Pension Service after your residence record ends <sup>[110](#o110)</sup>. Otherwise post it to the Japan Pension Service, 3-5-24 Takaido-nishi, Suginami-ku, Tokyo 168-8505, Japan <sup>[20](#o20)</sup>.
-2. <a id="the-lump-sum-pension-refund-item-2"></a>**Send the original payment notice to your tax agent,** who files the tax refund for you <sup>[110](#o110)</sup>.
+1. <a id="the-lump-sum-pension-refund-item-1"></a>**Claim before you leave, or from Bangladesh.** You can hand it in before departure, after filing the move-out notice, as long as it reaches the Japan Pension Service after your residence record ends <sup>[117](#o117)</sup>. Otherwise post it to the Japan Pension Service, 3-5-24 Takaido-nishi, Suginami-ku, Tokyo 168-8505, Japan <sup>[20](#o20)</sup>.
+2. <a id="the-lump-sum-pension-refund-item-2"></a>**Send the original payment notice to your tax agent,** who files the tax refund for you <sup>[117](#o117)</sup>.
 
 > **Need to know**
 > - How much do agents or administrative scriveners in Japan or Dhaka charge Bangladeshi workers to claim the pension refund and tax refund, and how long does payment to a Bangladeshi bank take?
@@ -1540,42 +1553,42 @@ You'll need <sup>[110](#o110)</sup>:
 #### 6.5.6 Tricks at the end of the job, and during it
 
 - **Being sent home early:** an employer or supervising organisation that wants rid of a trainee may try to put him on a plane; it is banned, and you can tell the immigration inspector at the airport <sup>[20](#o20)</sup>.
-- **Passport "for safe keeping":** banned for trainees and grounds to bar an SSW employer (see [Your passport and residence card](#your-passport-and-residence-card)) <sup>[109 (2020)](#o109), [108](#o108)</sup>.
-- **Penalty contracts and deposits:** fines for leaving early, or "guarantee money" taken from you or your family, are illegal for trainees and bar an SSW employer <sup>[109 (2020)](#o109), [20](#o20), [108](#o108)</sup>.
+- **Passport "for safe keeping":** banned for trainees and grounds to bar an SSW employer (see [Your passport and residence card](#your-passport-and-residence-card)) <sup>[116 (2020)](#o116), [115](#o115)</sup>.
+- **Penalty contracts and deposits:** fines for leaving early, or "guarantee money" taken from you or your family, are illegal for trainees and bar an SSW employer <sup>[116 (2020)](#o116), [20](#o20), [115](#o115)</sup>.
 - **Deductions you never agreed:** housing above cost, the supervision fee, or rōsai premiums taken from your pay <sup>[20](#o20)</sup>.
 - **Unpaid overtime hidden by a falsified time card:** report it to the LSIO <sup>[20](#o20)</sup>.
-- **"Easy part-time jobs" on social media:** selling your account or moving money for a reward is now punished more heavily (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)) <sup>[121](#o121), [122](#o122)</sup>.
-- **Leaving without a move-out notice or tax agent:** you then have to prove separately that you left Japan for the pension refund, and unpaid inhabitant tax can attract late charges <sup>[110](#o110), [20](#o20)</sup>.
+- **"Easy part-time jobs" on social media:** selling your account or moving money for a reward is now punished more heavily (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)) <sup>[130](#o130), [131](#o131)</sup>.
+- **Leaving without a move-out notice or tax agent:** you then have to prove separately that you left Japan for the pension refund, and unpaid inhabitant tax can attract late charges <sup>[117](#o117), [20](#o20)</sup>.
 
 <a id="skilled-and-professional-visas"></a>
 
 ## 7 Skilled and professional visas
 
-A Bangladeshi graduate goes to Japan as a professional on the status of residence (the legal category printed on the residence card) called Engineer/Specialist in Humanities/International Services, known in Japan as "gijinkoku"; a points-based upgrade, Highly Skilled Professional, gives longer stays and faster permanent residence <sup>[132](#o132), [133](#o133), [134](#o134), [135](#o135)</sup>.
+A Bangladeshi graduate goes to Japan as a professional on the status of residence (the legal category printed on the residence card) called Engineer/Specialist in Humanities/International Services, known in Japan as "gijinkoku"; a points-based upgrade, Highly Skilled Professional, gives longer stays and faster permanent residence <sup>[141](#o141), [142](#o142), [143](#o143), [144](#o144)</sup>.
 
 <a id="engineerspecialist-in-humanitiesinternational-services"></a>
 
 ### 7.1 Engineer/Specialist in Humanities/International Services
 
-This status covers work under a contract with a Japanese organisation that needs technical or specialist knowledge in the natural sciences (engineering, IT) or the humanities (law, economics, business), or thinking rooted in a foreign culture <sup>[132](#o132)</sup>. Typical jobs are engineers, interpreters, designers, language teachers at private companies and marketing staff <sup>[132](#o132)</sup>. It is granted for 5 years, 3 years, 1 year or 3 months at a time, and can be renewed <sup>[132](#o132)</sup>.
+This status covers work under a contract with a Japanese organisation that needs technical or specialist knowledge in the natural sciences (engineering, IT) or the humanities (law, economics, business), or thinking rooted in a foreign culture <sup>[141](#o141)</sup>. Typical jobs are engineers, interpreters, designers, language teachers at private companies and marketing staff <sup>[141](#o141)</sup>. It is granted for 5 years, 3 years, 1 year or 3 months at a time, and can be renewed <sup>[141](#o141)</sup>.
 
 <a id="who-qualifies-for-engineerspecialist"></a>
 
 #### 7.1.1 Who qualifies for Engineer/Specialist
 
-You must meet one of these, for the job you will do <sup>[136](#o136)</sup>:
-- **A degree:** a university degree (or equivalent education) in a subject related to the job <sup>[136](#o136)</sup>.
-- **A Japanese diploma:** a related course completed at a Japanese senmon gakko (specialised training college) <sup>[136](#o136)</sup>.
-- **Experience:** 10 years or more of practical experience in the field, counting years spent studying it <sup>[136](#o136)</sup>.
-- **An IT exam (IT jobs only):** a pass in an IT exam or qualification listed in the Minister of Justice's notice, which replaces the degree or experience requirement <sup>[136](#o136)</sup>. Bangladesh's ITEE (Information Technology Engineers Examination), run by the Bangladesh Computer Council (BCC) under a 2014 agreement with Japan's IPA (Information-technology Promotion Agency), is on the list, but only two levels count: the Fundamental Information Technology Engineer exam (FE) and the Applied Information Technology Engineer exam (AP); the third level the 2014 agreement covers, IP, is not on the list (see [Bangladeshi IT engineers: ITEE and B-JET](#bangladeshi-it-engineers-itee-and-b-jet)) <sup>[137](#o137), [138](#o138)</sup>.
+You must meet one of these, for the job you will do <sup>[145](#o145)</sup>:
+- **A degree:** a university degree (or equivalent education) in a subject related to the job <sup>[145](#o145)</sup>.
+- **A Japanese diploma:** a related course completed at a Japanese senmon gakko (specialised training college) <sup>[145](#o145)</sup>.
+- **Experience:** 10 years or more of practical experience in the field, counting years spent studying it <sup>[145](#o145)</sup>.
+- **An IT exam (IT jobs only):** a pass in an IT exam or qualification listed in the Minister of Justice's notice, which replaces the degree or experience requirement <sup>[145](#o145)</sup>. Bangladesh's ITEE (Information Technology Engineers Examination), run by the Bangladesh Computer Council (BCC) under a 2014 agreement with Japan's IPA (Information-technology Promotion Agency), is on the list, but only two levels count: the Fundamental Information Technology Engineer exam (FE) and the Applied Information Technology Engineer exam (AP); the third level the 2014 agreement covers, IP, is not on the list (see [Bangladeshi IT engineers: ITEE and B-JET](#bangladeshi-it-engineers-itee-and-b-jet)) <sup>[146](#o146), [147](#o147)</sup>.
 
-For work based on foreign culture (translation, interpreting, language teaching, public relations, advertising, overseas trade, fashion or interior design, product development), you need 3 years of related experience, except that a university graduate can translate, interpret or teach languages without it <sup>[136](#o136), [132](#o132)</sup>.
+For work based on foreign culture (translation, interpreting, language teaching, public relations, advertising, overseas trade, fashion or interior design, product development), you need 3 years of related experience, except that a university graduate can translate, interpret or teach languages without it <sup>[145](#o145), [141](#o141)</sup>.
 
 Two more conditions apply to everyone:
-- **Pay:** at least what a Japanese person would earn for the same work <sup>[136](#o136)</sup>.
-- **Language (some jobs):** from 15 April 2026, for a category 3 or 4 employer (see [Step 1, item 2: Ask which ISA "category" the employer is in](#step-1-find-a-real-employer-and-check-what-it-must-file-item-2)), a person whose job mainly uses language face to face, such as translation, interpreting or a hotel front desk, must prove CEFR B2 level in that language; JLPT N2 or higher counts as B2 in Japanese <sup>[132](#o132)</sup>.
+- **Pay:** at least what a Japanese person would earn for the same work <sup>[145](#o145)</sup>.
+- **Language (some jobs):** from 15 April 2026, for a category 3 or 4 employer (see [Step 1, item 2: Ask which ISA "category" the employer is in](#step-1-find-a-real-employer-and-check-what-it-must-file-item-2)), a person whose job mainly uses language face to face, such as translation, interpreting or a hotel front desk, must prove CEFR B2 level in that language; JLPT N2 or higher counts as B2 in Japanese <sup>[141](#o141)</sup>.
 
-The status does not cover simple manual work, and a holder who stops doing the job of their status can have it revoked (see [Scams on professional visas, item 6: Wrong job on arrival](#scams-on-professional-visas-item-6)) <sup>[132](#o132), [64](#o64)</sup>.
+The status does not cover simple manual work, and a holder who stops doing the job of their status can have it revoked (see [Scams on professional visas, item 6: Wrong job on arrival](#scams-on-professional-visas-item-6)) <sup>[141](#o141), [64](#o64)</sup>.
 
 <a id="engineerspecialist-cost-and-time"></a>
 
@@ -1583,7 +1596,7 @@ The status does not cover simple manual work, and a holder who stops doing the j
 
 - Certificate of Eligibility (COE, the pre-approval issued by Japan's Immigration Services Agency, ISA): free; standard processing 1 to 3 months <sup>[73](#o73)</sup>.
 - Visa at VFS Global in Dhaka: no visa fee for Bangladeshis, but VFS charges a service charge of BDT 1,900 for work and other COE-based visas, in cash in taka; at least 7 working days <sup>[12 (2024)](#o12), [N2](#n2)</sup>.
-- Renewal or change of status in Japan, at the counter, from 1 October 2026: 10,000 yen for 3 months or less, 33,000 yen for 1 year, 48,000 yen for over 1 to under 3 years, 64,000 yen for 3 to under 5 years, 75,000 yen for 5 years <sup>[139](#o139)</sup>. Online applications cost less, for example 27,000 yen plus a 330 yen payment charge for 1 year <sup>[140](#o140)</sup>. Applications received by 30 September 2026 paid the old 6,000 yen fee <sup>[139](#o139)</sup>.
+- Renewal or change of status in Japan, at the counter, from 1 October 2026: 10,000 yen for 3 months or less, 33,000 yen for 1 year, 48,000 yen for over 1 to under 3 years, 64,000 yen for 3 to under 5 years, 75,000 yen for 5 years <sup>[148](#o148)</sup>. Online applications cost less, for example 27,000 yen plus a 330 yen payment charge for 1 year <sup>[149](#o149)</sup>. Applications received by 30 September 2026 paid the old 6,000 yen fee <sup>[148](#o148)</sup>.
 
 > **Need to know**
 > - How long is a COE valid for visa application and entry after it is issued? <sup>[73](#o73)</sup>
@@ -1592,100 +1605,100 @@ The status does not cover simple manual work, and a holder who stops doing the j
 
 #### 7.1.3 Step 1: Find a real employer and check what it must file
 
-1. <a id="step-1-find-a-real-employer-and-check-what-it-must-file-item-1"></a>**Get a written offer that states the job duties and the salary.** The employer must later give ISA the written working conditions required by Article 15 of Japan's Labour Standards Act, so the same paper is what you should receive <sup>[132](#o132)</sup>. Check the salary is at least what a Japanese employee in that job earns (see [Who qualifies for Engineer/Specialist](#who-qualifies-for-engineerspecialist)) <sup>[136](#o136)</sup>.
-2. <a id="step-1-find-a-real-employer-and-check-what-it-must-file-item-2"></a>**Ask which ISA "category" the employer is in.** ISA sorts employers into four categories, and the paperwork depends on it <sup>[132](#o132)</sup>:
-   - **Category 1:** companies listed on a Japanese stock exchange, and national or local government bodies <sup>[132](#o132)</sup>.
-   - **Category 2:** organisations that withheld 10 million yen or more in income tax on salaries in the previous year <sup>[132](#o132)</sup>.
-   - **Category 3 and 4:** smaller employers, and any employer that cannot prove a category falls into category 4 <sup>[132](#o132)</sup>.
+1. <a id="step-1-find-a-real-employer-and-check-what-it-must-file-item-1"></a>**Get a written offer that states the job duties and the salary.** The employer must later give ISA the written working conditions required by Article 15 of Japan's Labour Standards Act, so the same paper is what you should receive <sup>[141](#o141)</sup>. Check the salary is at least what a Japanese employee in that job earns (see [Who qualifies for Engineer/Specialist](#who-qualifies-for-engineerspecialist)) <sup>[145](#o145)</sup>.
+2. <a id="step-1-find-a-real-employer-and-check-what-it-must-file-item-2"></a>**Ask which ISA "category" the employer is in.** ISA sorts employers into four categories, and the paperwork depends on it <sup>[141](#o141)</sup>:
+   - **Category 1:** companies listed on a Japanese stock exchange, and national or local government bodies <sup>[141](#o141)</sup>.
+   - **Category 2:** organisations that withheld 10 million yen or more in income tax on salaries in the previous year <sup>[141](#o141)</sup>.
+   - **Category 3 and 4:** smaller employers, and any employer that cannot prove a category falls into category 4 <sup>[141](#o141)</sup>.
 
-   Categories 1 and 2 in principle send no other documents, while categories 3 and 4 must send the company register certificate, a company profile, the latest financial statements (or a business plan if new) and, from 15 April 2026, a declaration about the company's representative <sup>[132](#o132)</sup>. A small or new employer is not a scam in itself, but it means more checking by ISA <sup>[132](#o132)</sup>.
-3. <a id="step-1-find-a-real-employer-and-check-what-it-must-file-item-3"></a>**If you will be dispatched (haken) to another company,** ISA's rules updated on 13 July 2026 require a pledge on the decided dispatch destination and the dispatch contract <sup>[132](#o132)</sup>.
+   Categories 1 and 2 in principle send no other documents, while categories 3 and 4 must send the company register certificate, a company profile, the latest financial statements (or a business plan if new) and, from 15 April 2026, a declaration about the company's representative <sup>[141](#o141)</sup>. A small or new employer is not a scam in itself, but it means more checking by ISA <sup>[141](#o141)</sup>.
+3. <a id="step-1-find-a-real-employer-and-check-what-it-must-file-item-3"></a>**If you will be dispatched (haken) to another company,** ISA's rules updated on 13 July 2026 require a pledge on the decided dispatch destination and the dispatch contract <sup>[141](#o141)</sup>.
 
 <a id="step-2-the-employer-applies-for-your-coe"></a>
 
 #### 7.1.4 Step 2: The employer applies for your COE
 
-1. <a id="step-2-the-employer-applies-for-your-coe-item-1"></a>**Send the employer your papers** <sup>[132](#o132)</sup>:
-   - a CV showing where, what and how long you worked in the field <sup>[132](#o132)</sup>;
-   - your degree certificate (or proof of equivalent education), or proof of related work experience, or for IT engineers the ITEE pass certificate <sup>[132](#o132)</sup>;
-   - a passport copy, so the name on the COE matches the passport <sup>[132](#o132)</sup>;
-   - Japanese translations of anything not in Japanese <sup>[132](#o132)</sup>.
-2. <a id="step-2-the-employer-applies-for-your-coe-item-2"></a>**The employer files the COE at the regional immigration bureau or online.** Staff of the hiring company can file it, or a registered lawyer or gyoseishoshi (administrative scrivener, a licensed paperwork professional) can file it on their behalf <sup>[73](#o73)</sup>. The employer adds the application form, a photo, a return envelope with stamps for simple registered post, and its category documents <sup>[132](#o132)</sup>. There is no ISA fee <sup>[73](#o73)</sup>.
-3. <a id="step-2-the-employer-applies-for-your-coe-item-3"></a>**Wait 1 to 3 months.** There is no appeal if the COE is refused <sup>[73](#o73)</sup>. Incomplete files are delayed or refused <sup>[132](#o132)</sup>.
-4. <a id="step-2-the-employer-applies-for-your-coe-item-4"></a>**Receive the COE.** Since 17 March 2023 a COE can be issued by email; the employer can forward the email to you, and you can show it on a phone at VFS and at the airport <sup>[73](#o73), [141](#o141)</sup>. Genuine emails from ISA's online system come from the domain @rasens-immi.moj.go.jp <sup>[141](#o141)</sup>.
+1. <a id="step-2-the-employer-applies-for-your-coe-item-1"></a>**Send the employer your papers** <sup>[141](#o141)</sup>:
+   - a CV showing where, what and how long you worked in the field <sup>[141](#o141)</sup>;
+   - your degree certificate (or proof of equivalent education), or proof of related work experience, or for IT engineers the ITEE pass certificate <sup>[141](#o141)</sup>;
+   - a passport copy, so the name on the COE matches the passport <sup>[141](#o141)</sup>;
+   - Japanese translations of anything not in Japanese <sup>[141](#o141)</sup>.
+2. <a id="step-2-the-employer-applies-for-your-coe-item-2"></a>**The employer files the COE at the regional immigration bureau or online.** Staff of the hiring company can file it, or a registered lawyer or gyoseishoshi (administrative scrivener, a licensed paperwork professional) can file it on their behalf <sup>[73](#o73)</sup>. The employer adds the application form, a photo, a return envelope with stamps for simple registered post, and its category documents <sup>[141](#o141)</sup>. There is no ISA fee <sup>[73](#o73)</sup>.
+3. <a id="step-2-the-employer-applies-for-your-coe-item-3"></a>**Wait 1 to 3 months.** There is no appeal if the COE is refused <sup>[73](#o73)</sup>. Incomplete files are delayed or refused <sup>[141](#o141)</sup>.
+4. <a id="step-2-the-employer-applies-for-your-coe-item-4"></a>**Receive the COE.** Since 17 March 2023 a COE can be issued by email; the employer can forward the email to you, and you can show it on a phone at VFS and at the airport <sup>[73](#o73), [150](#o150)</sup>. Genuine emails from ISA's online system come from the domain @rasens-immi.moj.go.jp <sup>[150](#o150)</sup>.
 
 <a id="step-3-get-the-visa-at-vfs-global-in-dhaka"></a>
 
 #### 7.1.5 Step 3: Get the visa at VFS Global in Dhaka
 
 1. <a id="step-3-get-the-visa-at-vfs-global-in-dhaka-item-1"></a>**Book an appointment online** with VFS Global, which has handled all Japan visa applications in Bangladesh since 3 November 2024; the embassy does not accept applications directly or give special treatment <sup>[12 (2024)](#o12)</sup>. VFS Global Japan Visa Application Centre: Delta Life Tower, 4th floor, Road 90, Plot 37, Gulshan-2, Dhaka-1212; 09606 777 910; info.japanbd@vfshelpline.com <sup>[12 (2024)](#o12)</sup>. From mid-March to early June and mid-September to late October the wait for an appointment can be over a month <sup>[12 (2024)](#o12)</sup>.
-2. <a id="step-3-get-the-visa-at-vfs-global-in-dhaka-item-2"></a>**Bring these documents** <sup>[N69](#n69)</sup>:
+2. <a id="step-3-get-the-visa-at-vfs-global-in-dhaka-item-2"></a>**Bring these documents** <sup>[N76](#n76)</sup>:
    - the visa application form;
    - your passport and a copy of its ID page;
-   - one photo, 2 inch x 1.4 inch, white background <sup>[N69](#n69)</sup>;
+   - one photo, 2 inch x 1.4 inch, white background <sup>[N76](#n76)</sup>;
    - a photocopy of the COE;
    - an airline booking slip.
 3. <a id="step-3-get-the-visa-at-vfs-global-in-dhaka-item-3"></a>**Pay the BDT 1,900 service charge** in cash in taka at the centre; there is no visa fee <sup>[N2](#n2)</sup>.
-4. <a id="step-3-get-the-visa-at-vfs-global-in-dhaka-item-4"></a>**Wait for the visa.** VFS's checklist says about one week, and the embassy says at least 7 working days <sup>[N69](#n69), [12 (2024)](#o12)</sup>.
+4. <a id="step-3-get-the-visa-at-vfs-global-in-dhaka-item-4"></a>**Wait for the visa.** VFS's checklist says about one week, and the embassy says at least 7 working days <sup>[N76](#n76), [12 (2024)](#o12)</sup>.
 5. <a id="step-3-get-the-visa-at-vfs-global-in-dhaka-item-5"></a>**If it is refused,** the embassy gives no specific reason and does not accept a new application for the same purpose within six months <sup>[66 (2023)](#o66)</sup>.
 
 > **Need to know**
-> - Does a Bangladeshi going to Japan on a gijinkoku visa have to get BMET emigration clearance and a smart card, and if so, through which channel when no recruiting agency is involved? <sup>[N69](#n69)</sup>
+> - Does a Bangladeshi going to Japan on a gijinkoku visa have to get BMET emigration clearance and a smart card, and if so, through which channel when no recruiting agency is involved? <sup>[N76](#n76)</sup>
 
 <a id="step-4-keep-your-status-valid-in-japan"></a>
 
 #### 7.1.6 Step 4: Keep your status valid in Japan
 
-1. <a id="step-4-keep-your-status-valid-in-japan-item-1"></a>**Notify ISA when you change employer,** using the notification on the affiliated organisation <sup>[132](#o132)</sup>.
+1. <a id="step-4-keep-your-status-valid-in-japan-item-1"></a>**Notify ISA when you change employer,** using the notification on the affiliated organisation <sup>[141](#o141)</sup>.
 2. <a id="step-4-keep-your-status-valid-in-japan-item-2"></a>**Keep doing the job of your status.** If you stop doing it for 3 months without a good reason, your status can be revoked <sup>[64](#o64)</sup>.
-3. <a id="step-4-keep-your-status-valid-in-japan-item-3"></a>**Pay resident tax, pension and health insurance on time.** Unpaid tax or large or long unpaid health insurance premiums count against renewals and changes <sup>[142](#o142)</sup>.
-4. <a id="step-4-keep-your-status-valid-in-japan-item-4"></a>**Renew before your period of stay ends,** at the counter or online (fees: see [Engineer/Specialist cost and time](#engineerspecialist-cost-and-time)) <sup>[139](#o139), [140](#o140)</sup>.
-5. <a id="step-4-keep-your-status-valid-in-japan-item-5"></a>**Ask questions** at ISA's Immigration Services Information Center: 0570-013904 (from IP phones or abroad 03-5796-7112), weekdays 8:30 to 17:15 <sup>[132](#o132), [143](#o143)</sup>. It speaks Japanese, English, Chinese, Korean, Spanish, Portuguese, Vietnamese, Nepali, Thai, Myanmar and Sinhala, not Bengali, and cannot tell you how your own case is going <sup>[143](#o143)</sup>.
+3. <a id="step-4-keep-your-status-valid-in-japan-item-3"></a>**Pay resident tax, pension and health insurance on time.** Unpaid tax or large or long unpaid health insurance premiums count against renewals and changes <sup>[151](#o151)</sup>.
+4. <a id="step-4-keep-your-status-valid-in-japan-item-4"></a>**Renew before your period of stay ends,** at the counter or online (fees: see [Engineer/Specialist cost and time](#engineerspecialist-cost-and-time)) <sup>[148](#o148), [149](#o149)</sup>.
+5. <a id="step-4-keep-your-status-valid-in-japan-item-5"></a>**Ask questions** at ISA's Immigration Services Information Center: 0570-013904 (from IP phones or abroad 03-5796-7112), weekdays 8:30 to 17:15 <sup>[141](#o141), [152](#o152)</sup>. It speaks Japanese, English, Chinese, Korean, Spanish, Portuguese, Vietnamese, Nepali, Thai, Myanmar and Sinhala, not Bengali, and cannot tell you how your own case is going <sup>[152](#o152)</sup>.
 
 > **Need to know**
-> - What is the deadline for the employer-change notification, and can it be filed online? <sup>[132](#o132)</sup>
+> - What is the deadline for the employer-change notification, and can it be filed online? <sup>[141](#o141)</sup>
 
 <a id="highly-skilled-professional-points-system"></a>
 
 ### 7.2 Highly Skilled Professional (points system)
 
-Highly Skilled Professional (i) is granted when your points for education, career, income and other items add up to 70 or more <sup>[133](#o133), [144](#o144)</sup>. It has three types: advanced academic research, advanced specialised or technical work (most engineers), and business management <sup>[145](#o145)</sup>.
+Highly Skilled Professional (i) is granted when your points for education, career, income and other items add up to 70 or more <sup>[142](#o142), [153](#o153)</sup>. It has three types: advanced academic research, advanced specialised or technical work (most engineers), and business management <sup>[154](#o154)</sup>.
 
 <a id="how-the-points-work"></a>
 
 #### 7.2.1 How the points work
 
-Some of the points for the specialised or technical type <sup>[144](#o144), [137](#o137)</sup>:
-- **Education:** bachelor's degree 10 points <sup>[144](#o144)</sup>.
-- **Age:** up to 29 years 15 points; 30 to 34 years 10; 35 to 39 years 5 <sup>[144](#o144)</sup>.
-- **Japanese:** JLPT N1 15 bonus points <sup>[144](#o144)</sup>.
-- **Qualification:** a foreign qualification related to the work 5 points; an IT exam on the Minister of Justice's list, such as Bangladesh's ITEE at FE or AP level, 5 points (10 for two or more) <sup>[144](#o144), [137](#o137), [138](#o138)</sup>.
-- **Experience:** only experience in the job you will do counts <sup>[144](#o144)</sup>.
-- **Salary:** at least 3 million yen a year is required for this type, and bonuses count as income <sup>[144](#o144)</sup>.
+Some of the points for the specialised or technical type <sup>[153](#o153), [146](#o146)</sup>:
+- **Education:** bachelor's degree 10 points <sup>[153](#o153)</sup>.
+- **Age:** up to 29 years 15 points; 30 to 34 years 10; 35 to 39 years 5 <sup>[153](#o153)</sup>.
+- **Japanese:** JLPT N1 15 bonus points <sup>[153](#o153)</sup>.
+- **Qualification:** a foreign qualification related to the work 5 points; an IT exam on the Minister of Justice's list, such as Bangladesh's ITEE at FE or AP level, 5 points (10 for two or more) <sup>[153](#o153), [146](#o146), [147](#o147)</sup>.
+- **Experience:** only experience in the job you will do counts <sup>[153](#o153)</sup>.
+- **Salary:** at least 3 million yen a year is required for this type, and bonuses count as income <sup>[153](#o153)</sup>.
 
-Use ISA's English Points Calculation Table to add up your own score before the employer applies <sup>[144](#o144)</sup>.
+Use ISA's English Points Calculation Table to add up your own score before the employer applies <sup>[153](#o153)</sup>.
 
 <a id="what-you-get"></a>
 
 #### 7.2.2 What you get
 
-- **5-year stay:** HSP (i) holders always get 5 years <sup>[134](#o134)</sup>.
-- **Fast processing:** ISA aims to decide COE applications in about 10 days and in-country applications in about 5 days <sup>[134](#o134)</sup>.
-- **Working spouse:** your spouse can work in Engineer/Specialist-type jobs without meeting the degree or experience rules <sup>[134](#o134)</sup>.
-- **Parents:** a parent of you or your spouse can join you to care for a child under 7 or a pregnant spouse, if household income is 8 million yen or more and the parent lives with you <sup>[134](#o134)</sup>.
-- **Domestic worker:** you can bring one if household income is 10 million yen or more and you pay at least 200,000 yen a month, and either the worker was employed by you for at least a year before coming to Japan, or you have a child under 13 or a spouse too ill to do housework <sup>[134](#o134)</sup>.
-- **Faster permanent residence:** after 3 years at 70 points or 1 year at 80 points (see [Permanent residence](#permanent-residence)) <sup>[135](#o135)</sup>.
-- **HSP (ii):** after a period on HSP (i), an indefinite stay with wider permitted work <sup>[133](#o133)</sup>.
+- **5-year stay:** HSP (i) holders always get 5 years <sup>[143](#o143)</sup>.
+- **Fast processing:** ISA aims to decide COE applications in about 10 days and in-country applications in about 5 days <sup>[143](#o143)</sup>.
+- **Working spouse:** your spouse can work in Engineer/Specialist-type jobs without meeting the degree or experience rules <sup>[143](#o143)</sup>.
+- **Parents:** a parent of you or your spouse can join you to care for a child under 7 or a pregnant spouse, if household income is 8 million yen or more and the parent lives with you <sup>[143](#o143)</sup>.
+- **Domestic worker:** you can bring one if household income is 10 million yen or more and you pay at least 200,000 yen a month, and either the worker was employed by you for at least a year before coming to Japan, or you have a child under 13 or a spouse too ill to do housework <sup>[143](#o143)</sup>.
+- **Faster permanent residence:** after 3 years at 70 points or 1 year at 80 points (see [Permanent residence](#permanent-residence)) <sup>[144](#o144)</sup>.
+- **HSP (ii):** after a period on HSP (i), an indefinite stay with wider permitted work <sup>[142](#o142)</sup>.
 
-You must still apply for a change of status when you change employer, and a renewal is refused if your points are under 70 at that time <sup>[133](#o133)</sup>.
+You must still apply for a change of status when you change employer, and a renewal is refused if your points are under 70 at that time <sup>[142](#o142)</sup>.
 
-The J-Skip route (Special Highly Skilled Professional, since April 2023) skips the points: a master's degree or 10 years' experience plus an annual income of 20 million yen or more, with permanent residence possible after 1 year <sup>[145](#o145)</sup>.
+The J-Skip route (Special Highly Skilled Professional, since April 2023) skips the points: a master's degree or 10 years' experience plus an annual income of 20 million yen or more, with permanent residence possible after 1 year <sup>[154](#o154)</sup>.
 
 <a id="how-to-apply"></a>
 
 #### 7.2.3 How to apply
 
-The steps are the same as Engineer/Specialist ([Step 1: Find a real employer and check what it must file](#step-1-find-a-real-employer-and-check-what-it-must-file) to [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)), with the points calculation sheet and its evidence added to the COE file <sup>[133](#o133), [73](#o73)</sup>. HSP enquiries go to 0570-013904 (03-5796-7112 from abroad), in Japanese or English <sup>[146](#o146)</sup>.
+The steps are the same as Engineer/Specialist ([Step 1: Find a real employer and check what it must file](#step-1-find-a-real-employer-and-check-what-it-must-file) to [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)), with the points calculation sheet and its evidence added to the COE file <sup>[142](#o142), [73](#o73)</sup>. HSP enquiries go to 0570-013904 (03-5796-7112 from abroad), in Japanese or English <sup>[155](#o155)</sup>.
 
 <a id="bangladeshi-it-engineers-itee-and-b-jet"></a>
 
@@ -1695,42 +1708,42 @@ The steps are the same as Engineer/Specialist ([Step 1: Find a real employer and
 
 #### 7.3.1 ITEE
 
-Japan's IPA signed a mutual recognition agreement with Bangladesh on 1 September 2014, and the Bangladesh Computer Council has run the common Asian IT exam in Bangladesh since October 2014, as a member of ITPEC (Information Technology Professionals Examination Council) <sup>[137](#o137), [147 (2023)](#o147)</sup>. Volunteers of JICA (Japan International Cooperation Agency) brought the exam to Bangladesh so that employers would feel more confident hiring young Bangladeshi engineers <sup>[147 (2023)](#o147)</sup>. A pass at FE or AP level counts in place of a related degree or 10 years' experience for an IT job on the Engineer/Specialist status, and earns HSP points; an IP pass does not <sup>[137](#o137), [138](#o138)</sup>.
+Japan's IPA signed a mutual recognition agreement with Bangladesh on 1 September 2014, and the Bangladesh Computer Council has run the common Asian IT exam in Bangladesh since October 2014, as a member of ITPEC (Information Technology Professionals Examination Council) <sup>[146](#o146), [156 (2023)](#o156)</sup>. Volunteers of JICA (Japan International Cooperation Agency) brought the exam to Bangladesh so that employers would feel more confident hiring young Bangladeshi engineers <sup>[156 (2023)](#o156)</sup>. A pass at FE or AP level counts in place of a related degree or 10 years' experience for an IT job on the Engineer/Specialist status, and earns HSP points; an IP pass does not <sup>[146](#o146), [147](#o147)</sup>.
 
 > **Need to know**
-> - When is the next ITEE (FE/IP) exam at BCC in Dhaka, and what is the fee? <sup>[137](#o137)</sup>
+> - When is the next ITEE (FE/IP) exam at BCC in Dhaka, and what is the fee? <sup>[146](#o146)</sup>
 
 <a id="b-jet"></a>
 
 #### 7.3.2 B-JET
 
-B-JET (Bangladesh-Japan ICT Engineers' Training Program) began in 2017 as a JICA technical cooperation project to train Bangladeshi IT engineers in Japanese language and business etiquette for jobs in Japan <sup>[147 (2023)](#o147), [N77](#n77)</sup>. When JICA's support ended in 2020, 280 people had finished and 186 were working as engineers for companies in Miyazaki and elsewhere in Japan; in Miyazaki 24 companies hired more than 50 Bangladeshi engineers between 2017 and 2022 <sup>[147 (2023)](#o147)</sup>. It continued without JICA under the University of Miyazaki, North South University (NSU) and companies, and is now run by the publisher Shinko Shuppansha Keirinkan with NSU at the B-JET Centre on the NSU campus in Dhaka <sup>[147 (2023)](#o147), [N78](#n78)</sup>. The programme says it has over 400 graduates, about 250 of them hired by more than 80 Japanese companies <sup>[N78](#n78)</sup>.
+B-JET (Bangladesh-Japan ICT Engineers' Training Program) began in 2017 as a JICA technical cooperation project to train Bangladeshi IT engineers in Japanese language and business etiquette for jobs in Japan <sup>[156 (2023)](#o156), [N84](#n84)</sup>. When JICA's support ended in 2020, 280 people had finished and 186 were working as engineers for companies in Miyazaki and elsewhere in Japan; in Miyazaki 24 companies hired more than 50 Bangladeshi engineers between 2017 and 2022 <sup>[156 (2023)](#o156)</sup>. It continued without JICA under the University of Miyazaki, North South University (NSU) and companies, and is now run by the publisher Shinko Shuppansha Keirinkan with NSU at the B-JET Centre on the NSU campus in Dhaka <sup>[156 (2023)](#o156), [N85](#n85)</sup>. The programme says it has over 400 graduates, about 250 of them hired by more than 80 Japanese companies <sup>[N85](#n85)</sup>.
 
-How the 16th batch worked (October 2026 to March 2027, 30 places) <sup>[N78](#n78)</sup>:
-1. <a id="b-jet-item-1"></a>**Check you qualify:** a bachelor's degree in CSE, IT or an ICT subject <sup>[N78](#n78)</sup>.
-2. <a id="b-jet-item-2"></a>**Apply online** by the deadline (30 June 2026 for the 16th batch; selection in July) <sup>[N78](#n78)</sup>.
-3. <a id="b-jet-item-3"></a>**Pass the selection:** application review, an online coding test, an AI skills interview, a Japanese test and general interview, and an "ideathon" project with a demo video <sup>[N78](#n78)</sup>.
-4. <a id="b-jet-item-4"></a>**Train about 6 months (100 days),** Monday to Friday 9:00 to 12:30, in person at NSU; Japanese classes aim at JLPT N3 <sup>[N78](#n78)</sup>.
-5. <a id="b-jet-item-5"></a>**Pay your own transport and accommodation** <sup>[N78](#n78)</sup>.
-6. <a id="b-jet-item-6"></a>**Meet Japanese companies at the programme's career seminars;** a job depends on your performance and the companies' evaluation, and is not guaranteed <sup>[N78](#n78)</sup>.
+How the 16th batch worked (October 2026 to March 2027, 30 places) <sup>[N85](#n85)</sup>:
+1. <a id="b-jet-item-1"></a>**Check you qualify:** a bachelor's degree in CSE, IT or an ICT subject <sup>[N85](#n85)</sup>.
+2. <a id="b-jet-item-2"></a>**Apply online** by the deadline (30 June 2026 for the 16th batch; selection in July) <sup>[N85](#n85)</sup>.
+3. <a id="b-jet-item-3"></a>**Pass the selection:** application review, an online coding test, an AI skills interview, a Japanese test and general interview, and an "ideathon" project with a demo video <sup>[N85](#n85)</sup>.
+4. <a id="b-jet-item-4"></a>**Train about 6 months (100 days),** Monday to Friday 9:00 to 12:30, in person at NSU; Japanese classes aim at JLPT N3 <sup>[N85](#n85)</sup>.
+5. <a id="b-jet-item-5"></a>**Pay your own transport and accommodation** <sup>[N85](#n85)</sup>.
+6. <a id="b-jet-item-6"></a>**Meet Japanese companies at the programme's career seminars;** a job depends on your performance and the companies' evaluation, and is not guaranteed <sup>[N85](#n85)</sup>.
 
-The 16th batch opened in October 2026 <sup>[N77](#n77)</sup>.
+The 16th batch opened in October 2026 <sup>[N84](#n84)</sup>.
 
 > **Need to know**
-> - What is the B-JET course fee, if any, for the 17th batch, and when do applications open? <sup>[N78](#n78)</sup>
-> - Do B-JET graduates go on the Engineer/Specialist status, and who pays their COE and flight? <sup>[N78](#n78)</sup>
+> - What is the B-JET course fee, if any, for the 17th batch, and when do applications open? <sup>[N85](#n85)</sup>
+> - Do B-JET graduates go on the Engineer/Specialist status, and who pays their COE and flight? <sup>[N85](#n85)</sup>
 
 <a id="scams-on-professional-visas"></a>
 
 ### 7.4 Scams on professional visas
 
 **Done to the migrant:**
-1. <a id="scams-on-professional-visas-item-1"></a>**Fake jobs and loans in JICA's name.** In May 2025 JICA's Bangladesh office warned that scammers use its name on Facebook and elsewhere for fake jobs, savings schemes and loans; JICA charges no fee at any stage of recruitment <sup>[N79](#n79)</sup>. *How to spot it:* any request for money in JICA's or B-JET's name.
-2. <a id="scams-on-professional-visas-item-2"></a>**Fake COEs.** A real e-COE comes from ISA's system at @rasens-immi.moj.go.jp and is sent to the employer, who forwards it <sup>[141](#o141)</sup>. *How to spot it:* a COE sent by a broker, from another address, or offered before any employer has interviewed you.
+1. <a id="scams-on-professional-visas-item-1"></a>**Fake jobs and loans in JICA's name.** In May 2025 JICA's Bangladesh office warned that scammers use its name on Facebook and elsewhere for fake jobs, savings schemes and loans; JICA charges no fee at any stage of recruitment <sup>[N86](#n86)</sup>. *How to spot it:* any request for money in JICA's or B-JET's name.
+2. <a id="scams-on-professional-visas-item-2"></a>**Fake COEs.** A real e-COE comes from ISA's system at @rasens-immi.moj.go.jp and is sent to the employer, who forwards it <sup>[150](#o150)</sup>. *How to spot it:* a COE sent by a broker, from another address, or offered before any employer has interviewed you.
 3. <a id="scams-on-professional-visas-item-3"></a>**Paying for a visa.** Japan charges Bangladeshis no visa fee, and the COE is free; only VFS's service charge is paid <sup>[12 (2024)](#o12), [N2](#n2), [73](#o73)</sup>. *How to spot it:* anyone selling a "Japan work visa" or a COE.
 4. <a id="scams-on-professional-visas-item-4"></a>**Unlicensed agencies.** In October 2019 RAB (Rapid Action Battalion, Bangladesh's elite police unit) said an agency in Mirpur that was not appointed for Japan had taken Tk 8 lakh each from people through newspaper ads promising Japan jobs (see [Where brokers get in](#where-brokers-get-in)) <sup>[N8 (2019)](#n8)</sup>. *How to spot it:* an ad or agent charging lakhs for a Japan job.
-5. <a id="scams-on-professional-visas-item-5"></a>**Fake fee emails.** Online fee notices from 1 October 2026 come from the payment agent ISA designates, so a fee request from any other address is suspect <sup>[140](#o140)</sup>.
-6. <a id="scams-on-professional-visas-item-6"></a>**Wrong job on arrival.** The status does not cover simple manual work, and a holder who does not do the job of the status for 3 months risks losing it, whatever the employer promised; since 13 July 2026 ISA has required a dispatch (haken) employer to pledge the decided dispatch destination <sup>[132](#o132), [64](#o64)</sup>. *How to spot it:* a contract that names a dispatch agency but no destination company.
+5. <a id="scams-on-professional-visas-item-5"></a>**Fake fee emails.** Online fee notices from 1 October 2026 come from the payment agent ISA designates, so a fee request from any other address is suspect <sup>[149](#o149)</sup>.
+6. <a id="scams-on-professional-visas-item-6"></a>**Wrong job on arrival.** The status does not cover simple manual work, and a holder who does not do the job of the status for 3 months risks losing it, whatever the employer promised; since 13 July 2026 ISA has required a dispatch (haken) employer to pledge the decided dispatch destination <sup>[141](#o141), [64](#o64)</sup>. *How to spot it:* a contract that names a dispatch agency but no destination company.
 
 **Tried by the migrant:**
 - **Fake degrees, experience letters or ITEE certificates.** A status obtained by deceit or false documents can be revoked, and getting landing or permission by deceit carries up to 3 years in prison or a 3 million yen fine <sup>[64](#o64)</sup>.
@@ -1743,8 +1756,8 @@ The 16th batch opened in October 2026 <sup>[N77](#n77)</sup>.
 
 ### 7.5 Where professionals can get help
 
-- **ISA Immigration Services Information Center:** 0570-013904, from abroad 03-5796-7112, weekdays 8:30 to 17:15; general guidance only, no Bengali <sup>[132](#o132), [143](#o143)</sup>.
-- **Bangladesh Embassy labour wing, Tokyo:** First Secretary (Labour), fslabor@mofa.gov.bd; it helps with employment conditions, gives legal aid and aids stranded workers <sup>[127](#o127), [21](#o21)</sup>. Embassy: 3-29 Kioicho, Chiyoda-ku, Tokyo 102-0094, 03-3234-5801 <sup>[67 (2024)](#o67)</sup>.
+- **ISA Immigration Services Information Center:** 0570-013904, from abroad 03-5796-7112, weekdays 8:30 to 17:15; general guidance only, no Bengali <sup>[141](#o141), [152](#o152)</sup>.
+- **Bangladesh Embassy labour wing, Tokyo:** First Secretary (Labour), fslabor@mofa.gov.bd; it helps with employment conditions, gives legal aid and aids stranded workers <sup>[136](#o136), [21](#o21)</sup>. Embassy: 3-29 Kioicho, Chiyoda-ku, Tokyo 102-0094, 03-3234-5801 <sup>[67 (2024)](#o67)</sup>.
 
 > **Need to know**
 > - How many professional (gijinkoku) workers has the labour wing helped in a dispute, and what did it do? <sup>[21](#o21)</sup>
@@ -1753,13 +1766,13 @@ The 16th batch opened in October 2026 <sup>[N77](#n77)</sup>.
 
 ## 8 Visit visa (temporary visitor)
 
-The temporary visitor visa ("short-term stay", *tanki taizai*) covers sightseeing, rest, sports, visiting relatives, inspection tours, courses, meetings and business contact, for up to 90 days, with no paid work <sup>[148](#o148), [70](#o70)</sup>. Since 3 November 2024 the Embassy of Japan in Dhaka no longer takes applications itself: every application goes through VFS Global, the private company the embassy uses to receive papers <sup>[12 (2024)](#o12)</sup>. VFS plays no part in the decision, which is the embassy's alone <sup>[N2](#n2)</sup>. Apply in Bangladesh only if you live there; a Bangladeshi living abroad applies to the Japanese mission in the country of residence <sup>[149](#o149), [66 (2023)](#o66)</sup>.
+The temporary visitor visa ("short-term stay", *tanki taizai*) covers sightseeing, rest, sports, visiting relatives, inspection tours, courses, meetings and business contact, for up to 90 days, with no paid work <sup>[157](#o157), [70](#o70)</sup>. Since 3 November 2024 the Embassy of Japan in Dhaka no longer takes applications itself: every application goes through VFS Global, the private company the embassy uses to receive papers <sup>[12 (2024)](#o12)</sup>. VFS plays no part in the decision, which is the embassy's alone <sup>[N2](#n2)</sup>. Apply in Bangladesh only if you live there; a Bangladeshi living abroad applies to the Japanese mission in the country of residence <sup>[158](#o158), [66 (2023)](#o66)</sup>.
 
 <a id="visit-visa-cost-and-time"></a>
 
 ### 8.1 Visit visa cost and time
 
-- **Visa fee:** free for Bangladeshi nationals <sup>[12 (2024)](#o12), [N2](#n2)</sup>. From 1 July 2026 Japan raised its visa fees to about 15,000 yen for a single-entry visa and 30,000 yen for a multiple-entry visa, but the fee can be waived depending on nationality <sup>[150](#o150)</sup>.
+- **Visa fee:** free for Bangladeshi nationals <sup>[12 (2024)](#o12), [N2](#n2)</sup>. From 1 July 2026 Japan raised its visa fees to about 15,000 yen for a single-entry visa and 30,000 yen for a multiple-entry visa, but the fee can be waived depending on nationality <sup>[159](#o159)</sup>.
 - **VFS service charge:** BDT 2,090 per application for tourism, family visits and multiple-entry visas, charged even though the visa itself is free, and paid in cash in taka only <sup>[N2](#n2)</sup>. VFS also sells optional extras, such as filling in the form for you for BDT 880 <sup>[N2](#n2)</sup>.
 - **Time:** the embassy's standard is at least 7 working days from submission at VFS to getting the passport back, not counting days when Japan's Ministry of Foreign Affairs (MOFA) or the Embassy of Japan in Bangladesh is closed for a public holiday <sup>[12 (2024)](#o12)</sup>. VFS says it usually takes 5 working days <sup>[N2](#n2)</sup>. It takes longer, from a couple of weeks to several months, when the embassy asks for more papers, checks documents, interviews you or consults MOFA in Tokyo <sup>[12 (2024)](#o12), [66 (2023)](#o66), [N1](#n1)</sup>.
 - **Busy seasons:** mid-March to early June and mid-September to late October, when students apply; the wait for a VFS appointment can then pass one month <sup>[12 (2024)](#o12)</sup>.
@@ -1768,36 +1781,36 @@ The temporary visitor visa ("short-term stay", *tanki taizai*) covers sightseein
 
 ### 8.2 Step 1: Your guarantor in Japan prepares their papers
 
-A guarantor (*mimoto hoshonin*) is a person living in Japan who promises the Japanese ambassador that you will stay legally; it is a moral promise, not a legal debt <sup>[66 (2023)](#o66)</sup>. You need one when someone in Japan invites you or pays for your trip; a tourist paying their own way needs no guarantor <sup>[151](#o151)</sup>.
+A guarantor (*mimoto hoshonin*) is a person living in Japan who promises the Japanese ambassador that you will stay legally; it is a moral promise, not a legal debt <sup>[66 (2023)](#o66)</sup>. You need one when someone in Japan invites you or pays for your trip; a tourist paying their own way needs no guarantor <sup>[160](#o160)</sup>.
 
 The person inviting you prepares these papers and posts them to you, not to the embassy <sup>[70](#o70)</sup>. Papers issued in Japan must be less than three months old <sup>[N1](#n1)</sup>. They don't need a company or personal seal <sup>[70](#o70)</sup>.
 
 - **Invitation letter ("Letter of Reason for Invitation", a form in the VFS checklist):** addressed to the Japanese ambassador, giving the inviter's name, address and phone number and the specific things you will do; "tourism" or "visiting friends" alone is rejected <sup>[66 (2023)](#o66), [N1](#n1)</sup>.
 - **Itinerary in Japan ("Schedule of Stay", a form in the VFS checklist):** arrival and departure dates, where you will stay, and what you plan to do each day <sup>[66 (2023)](#o66), [N1](#n1)</sup>.
-- **Letter of guarantee (a form in the VFS checklist)**, if the guarantor pays <sup>[151](#o151)</sup>.
+- **Letter of guarantee (a form in the VFS checklist)**, if the guarantor pays <sup>[160](#o160)</sup>.
 - **Proof of the guarantor's money:** the latest income or tax certificate from the city office, a tax return (Form 2) from the tax office, or a bank balance certificate; a withholding tax slip (*gensen choshu-hyo*) is not accepted <sup>[N1](#n1)</sup>.
-- **Certificate of residence (*juminhyo*)** of the guarantor, showing all family members <sup>[151](#o151)</sup>.
-- **If the guarantor is a foreigner (for example a Bangladeshi living in Japan):** a copy of both sides of their residence card (*zairyu* card) and of their passport, including all visa pages <sup>[151](#o151)</sup>.
-- **If the guarantor is Japanese and a relative:** their family register (*koseki tohon*) <sup>[151](#o151)</sup>.
+- **Certificate of residence (*juminhyo*)** of the guarantor, showing all family members <sup>[160](#o160)</sup>.
+- **If the guarantor is a foreigner (for example a Bangladeshi living in Japan):** a copy of both sides of their residence card (*zairyu* card) and of their passport, including all visa pages <sup>[160](#o160)</sup>.
+- **If the guarantor is Japanese and a relative:** their family register (*koseki tohon*) <sup>[160](#o160)</sup>.
 
 <a id="step-2-prepare-your-own-papers"></a>
 
 ### 8.3 Step 2: Prepare your own papers
 
-Bring one original and one photocopy of every document except the passport and photos, in the order of the VFS checklist, with a copy of the checklist attached <sup>[151](#o151), [N2](#n2)</sup>. Papers other than the passport are not returned <sup>[N1](#n1)</sup>. You'll need:
+Bring one original and one photocopy of every document except the passport and photos, in the order of the VFS checklist, with a copy of the checklist attached <sup>[160](#o160), [N2](#n2)</sup>. Papers other than the passport are not returned <sup>[N1](#n1)</sup>. You'll need:
 
-- **The visa application form** (MOFA's form), with your current passport and any old passports <sup>[151](#o151)</sup>.
+- **The visa application form** (MOFA's form), with your current passport and any old passports <sup>[160](#o160)</sup>.
 - **Photos:** VFS asks for photos 2 inch x 1.4 inch, taken within 6 months <sup>[N2](#n2)</sup>.
-- **Return air booking and hotel booking** <sup>[151](#o151)</sup>. VFS's checklist says you need not buy the ticket or pay for the hotel before the visa <sup>[N1](#n1)</sup>.
-- **Proof you can pay, if you pay yourself:** your bank statement, and your tax-income certificate if you have one <sup>[151](#o151)</sup>.
+- **Return air booking and hotel booking** <sup>[160](#o160)</sup>. VFS's checklist says you need not buy the ticket or pay for the hotel before the visa <sup>[N1](#n1)</sup>.
+- **Proof you can pay, if you pay yourself:** your bank statement, and your tax-income certificate if you have one <sup>[160](#o160)</sup>.
 - **Proof of the relationship, if visiting family or friends:** a birth or marriage certificate for relatives; photos, emails, call history or letters for friends <sup>[N1](#n1)</sup>.
-- **The guarantor's papers from [Step 1: Your guarantor in Japan prepares their papers](#step-1-your-guarantor-in-japan-prepares-their-papers)** <sup>[151](#o151)</sup>.
+- **The guarantor's papers from [Step 1: Your guarantor in Japan prepares their papers](#step-1-your-guarantor-in-japan-prepares-their-papers)** <sup>[160](#o160)</sup>.
 - **Travel medical insurance:** not on the list, but MOFA strongly recommends it <sup>[70](#o70)</sup>.
 
-An application with any required paper missing is not accepted <sup>[151](#o151)</sup>. Errors in the papers, too little passport validity or no blank visa page also get it turned away <sup>[66 (2023)](#o66)</sup>.
+An application with any required paper missing is not accepted <sup>[160](#o160)</sup>. Errors in the papers, too little passport validity or no blank visa page also get it turned away <sup>[66 (2023)](#o66)</sup>.
 
 > **Need to know**
-> - Does the embassy still want a paid hotel booking and air ticket, as its own list says, or only the itinerary, as the VFS checklist says? <sup>[151](#o151), [N1](#n1)</sup>
+> - Does the embassy still want a paid hotel booking and air ticket, as its own list says, or only the itinerary, as the VFS checklist says? <sup>[160](#o160), [N1](#n1)</sup>
 > - What bank balance does the embassy expect from a self-funded Bangladeshi tourist?
 
 <a id="step-3-book-a-vfs-appointment-and-submit"></a>
@@ -1825,7 +1838,7 @@ A single-entry visa must be used within three months of being issued <sup>[66 (2
 
 ### 8.6 How long a visitor can stay
 
-The immigration officer gives 15, 30 or 90 days on arrival <sup>[148](#o148)</sup>. An extension is allowed only for truly unavoidable humanitarian reasons, such as needing medical treatment <sup>[148](#o148)</sup>. A visitor cannot switch to a student or work status inside Japan except in unavoidable special circumstances; the route to those is a Certificate of Eligibility (COE) applied for from Japan and a new visa from Dhaka (see ["Student visa (Japanese-language schools and universities)"](#student-visa-japanese-language-schools-and-universities)) <sup>[64](#o64), [70](#o70)</sup>.
+The immigration officer gives 15, 30 or 90 days on arrival <sup>[157](#o157)</sup>. An extension is allowed only for truly unavoidable humanitarian reasons, such as needing medical treatment <sup>[157](#o157)</sup>. A visitor cannot switch to a student or work status inside Japan except in unavoidable special circumstances; the route to those is a Certificate of Eligibility (COE) applied for from Japan and a new visa from Dhaka (see ["Student visa (Japanese-language schools and universities)"](#student-visa-japanese-language-schools-and-universities)) <sup>[64](#o64), [70](#o70)</sup>.
 
 Overstaying is a crime punished by up to 3 years' imprisonment, a fine of up to 3 million yen, or both <sup>[64](#o64)</sup>. A person deported cannot come back for 5 years, or 10 years if deported or sent out under a departure order before; one who leaves under a departure order is barred for 1 year <sup>[64](#o64)</sup>.
 
@@ -1842,25 +1855,25 @@ No. Any business that earns money or any paid activity is forbidden on this visa
 
 ### 8.8 If the visit visa is refused
 
-The embassy does not say why <sup>[66 (2023)](#o66), [N1](#n1)</sup>. You cannot apply again for the same purpose within six months of the refusal, because nothing will have changed; the embassy sometimes accepts one sooner when your circumstances have changed significantly and the trip is needed for humanitarian reasons <sup>[66 (2023)](#o66), [149](#o149)</sup>.
+The embassy does not say why <sup>[66 (2023)](#o66), [N1](#n1)</sup>. You cannot apply again for the same purpose within six months of the refusal, because nothing will have changed; the embassy sometimes accepts one sooner when your circumstances have changed significantly and the trip is needed for humanitarian reasons <sup>[66 (2023)](#o66), [158](#o158)</sup>.
 
 <a id="visit-visa-scams"></a>
 
 ### 8.9 Visit visa scams
 
-**A visit visa sold as a job.** No job can be done on this visa (see [Can you work on a visit visa?](#can-you-work-on-a-visit-visa)) <sup>[N1](#n1)</sup>. In December 2014 the Embassy of Japan warned that offers of full-time jobs in Japan advertised this way are a total fraud <sup>[152 (2014)](#o152)</sup>. On 21 September 2026 people in Haluaghat, Mymensingh, said at a human chain that a ring took about Tk 5 lakh each from at least 20 people for "agricultural visas" to Japan, handed them copies of fake manpower and BMET (Bureau of Manpower, Employment and Training) papers, and kept their passports <sup>[N10](#n10)</sup>. One man was handed a visa and papers, and found they were all fake only when he checked <sup>[N10](#n10)</sup>.
+**A visit visa sold as a job.** No job can be done on this visa (see [Can you work on a visit visa?](#can-you-work-on-a-visit-visa)) <sup>[N1](#n1)</sup>. In December 2014 the Embassy of Japan warned that offers of full-time jobs in Japan advertised this way are a total fraud <sup>[161 (2014)](#o161)</sup>. On 21 September 2026 people in Haluaghat, Mymensingh, said at a human chain that a ring took about Tk 5 lakh each from at least 20 people for "agricultural visas" to Japan, handed them copies of fake manpower and BMET (Bureau of Manpower, Employment and Training) papers, and kept their passports <sup>[N10](#n10)</sup>. One man was handed a visa and papers, and found they were all fake only when he checked <sup>[N10](#n10)</sup>.
 
-**Fake or bought guarantors.** A real guarantor's papers come from Japanese offices: the *juminhyo* and income certificate from the city office or tax office, less than three months old, and for a foreign guarantor a residence card copy <sup>[N1](#n1), [151](#o151)</sup>. Japan checks visit applications closely because of trafficking through fake marriages and illegal work <sup>[66 (2023)](#o66)</sup>. A status obtained with documents containing false entries can be cancelled <sup>[64](#o64)</sup>.
+**Fake or bought guarantors.** A real guarantor's papers come from Japanese offices: the *juminhyo* and income certificate from the city office or tax office, less than three months old, and for a foreign guarantor a residence card copy <sup>[N1](#n1), [160](#o160)</sup>. Japan checks visit applications closely because of trafficking through fake marriages and illegal work <sup>[66 (2023)](#o66)</sup>. A status obtained with documents containing false entries can be cancelled <sup>[64](#o64)</sup>.
 
 **Paid "visa agents" and fake websites.** MOFA warns of fake websites, social media and emails claiming to be the Japanese government or embassy and asking visa applicants for money <sup>[70](#o70)</sup>. Only agencies the embassy has approved may handle visa applications <sup>[66 (2023)](#o66)</sup>. VFS is the only channel in Bangladesh, and it charges only its service fee and listed extras <sup>[12 (2024)](#o12), [N2](#n2)</sup>.
 
-**Fake sports teams.** In Pakistan, the Federal Investigation Agency (FIA) arrested a man on 15 September 2025 who, an FIA official said, set up a fake club called "Golden Football Trial", took 40 to 45 lakh Pakistani rupees from each person, and used a football club's invitation to get 15-day Japanese visas for 17 people, who went to Japan on 1 January 2024 and did not return <sup>[N80](#n80)</sup>. Investigators found that on 15 June 2025 he had tried to send a 22-member "team" in football kit carrying fake no-objection letters; Japanese immigration caught the fraud while questioning them at the airport and sent them all back <sup>[N80](#n80)</sup>.
+**Fake sports teams.** In Pakistan, the Federal Investigation Agency (FIA) arrested a man on 15 September 2025 who, an FIA official said, set up a fake club called "Golden Football Trial", took 40 to 45 lakh Pakistani rupees from each person, and used a football club's invitation to get 15-day Japanese visas for 17 people, who went to Japan on 1 January 2024 and did not return <sup>[N87](#n87)</sup>. Investigators found that on 15 June 2025 he had tried to send a 22-member "team" in football kit carrying fake no-objection letters; Japanese immigration caught the fraud while questioning them at the airport and sent them all back <sup>[N87](#n87)</sup>.
 
 **Tried by migrants: overstaying to work.** Overstaying is a crime and leads to a ban on coming back (see [How long a visitor can stay](#how-long-a-visitor-can-stay)) <sup>[64](#o64)</sup>.
 
 > **Need to know**
 > - What do Dhaka brokers charge in 2026 for a Japanese "invitation" or guarantor letter, and how does the embassy catch them?
-> - Is the 2014 warning on the embassy site still the embassy's current scam notice? <sup>[152 (2014)](#o152)</sup>
+> - Is the 2014 warning on the embassy site still the embassy's current scam notice? <sup>[161 (2014)](#o161)</sup>
 
 <a id="where-to-get-help-with-a-visit-visa"></a>
 
@@ -1868,7 +1881,7 @@ The embassy does not say why <sup>[66 (2023)](#o66), [N1](#n1)</sup>. You cannot
 
 - **VFS Global Japan Visa Application Centre (appointments, application status):** 09606 777 910, info.japanbd@vfshelpline.com <sup>[12 (2024)](#o12)</sup>.
 - **Embassy of Japan, consular section (only for cases VFS can't handle):** +880-2-2222-60010, consular@dc.mofa.go.jp <sup>[12 (2024)](#o12)</sup>.
-- **To report a fraudulent applicant, broker or leak:** a letter to the "Special unit for visa service", Embassy of Japan, Plot 5 and 7, Dutabash Road, Baridhara, Dhaka-1212 <sup>[149](#o149)</sup>.
+- **To report a fraudulent applicant, broker or leak:** a letter to the "Special unit for visa service", Embassy of Japan, Plot 5 and 7, Dutabash Road, Baridhara, Dhaka-1212 <sup>[158](#o158)</sup>.
 - **MOFA visa information (in Tokyo):** +81-3-5369-6577 from overseas, Monday to Friday 9:00 to 17:00 Japan time <sup>[70](#o70)</sup>.
 - **In Japan, in distress:** the Embassy of Bangladesh in Tokyo's 24-hour hotline, 080-7004-1971, 070-1260-1984 or 080-4065-6601 (not for routine consular questions) <sup>[67 (2024)](#o67)</sup>.
 
@@ -1876,7 +1889,7 @@ The embassy does not say why <sup>[66 (2023)](#o66), [N1](#n1)</sup>. You cannot
 
 ## 9 Business visit
 
-A business visit is a temporary visitor visa for business contact, meetings and similar short visits of up to 90 days, with no pay from Japan <sup>[N2](#n2), [148](#o148), [N1](#n1)</sup>. The time, VFS steps, length of stay, refusal rule and help contacts are those of the visit visa (see ["Visit visa (temporary visitor)"](#visit-visa-temporary-visitor)) <sup>[12 (2024)](#o12)</sup>. The visa is free; VFS charges BDT 2,090 for business affairs, meetings, conferences and training visits, and BDT 1,900 for business communication, business negotiation, after-sales service and marketing visits <sup>[N2](#n2)</sup>.
+A business visit is a temporary visitor visa for business contact, meetings and similar short visits of up to 90 days, with no pay from Japan <sup>[N2](#n2), [157](#o157), [N1](#n1)</sup>. The time, VFS steps, length of stay, refusal rule and help contacts are those of the visit visa (see ["Visit visa (temporary visitor)"](#visit-visa-temporary-visitor)) <sup>[12 (2024)](#o12)</sup>. The visa is free; VFS charges BDT 2,090 for business affairs, meetings, conferences and training visits, and BDT 1,900 for business communication, business negotiation, after-sales service and marketing visits <sup>[N2](#n2)</sup>.
 
 <a id="step-1-the-japanese-company-prepares-its-papers"></a>
 
@@ -1884,9 +1897,9 @@ A business visit is a temporary visitor visa for business contact, meetings and 
 
 The inviting side must be a company, an organisation or a government body; a university professor or associate professor may invite for an exchange <sup>[N1](#n1)</sup>. It sends you:
 
-- **Invitation letter** stating the specific business, plus any contract or L/C for this visit <sup>[N1](#n1), [151](#o151)</sup>.
-- **Letter of guarantee,** if the Japanese side pays <sup>[151](#o151)</sup>.
-- **Its company registration certificate (*tokibo tohon*),** issued within three months; a company listed on a Japanese stock exchange can send its quarterly report instead <sup>[151](#o151), [N1](#n1)</sup>.
+- **Invitation letter** stating the specific business, plus any contract or L/C for this visit <sup>[N1](#n1), [160](#o160)</sup>.
+- **Letter of guarantee,** if the Japanese side pays <sup>[160](#o160)</sup>.
+- **Its company registration certificate (*tokibo tohon*),** issued within three months; a company listed on a Japanese stock exchange can send its quarterly report instead <sup>[160](#o160), [N1](#n1)</sup>.
 
 <a id="step-2-prepare-your-papers"></a>
 
@@ -1894,21 +1907,21 @@ The inviting side must be a company, an organisation or a government body; a uni
 
 You'll need, besides the form, passports and photos ([Step 2: Prepare your own papers](#step-2-prepare-your-own-papers)):
 
-- **Employment certificate** from your employer <sup>[151](#o151)</sup>.
-- **Your tax-income certificate and bank statement** <sup>[151](#o151)</sup>.
-- **Business documents for this trip,** if any: contract or L/C (letter of credit), list of trade goods, brochures, leaflets, newspaper clippings, and papers about your company <sup>[151](#o151)</sup>.
+- **Employment certificate** from your employer <sup>[160](#o160)</sup>.
+- **Your tax-income certificate and bank statement** <sup>[160](#o160)</sup>.
+- **Business documents for this trip,** if any: contract or L/C (letter of credit), list of trade goods, brochures, leaflets, newspaper clippings, and papers about your company <sup>[160](#o160)</sup>.
 
 <a id="multiple-entry-visa-for-frequent-visitors"></a>
 
 ### 9.3 Multiple-entry visa for frequent visitors
 
-A multiple-entry visa allows stays of up to 90 days each time and is valid for 1, 3 or 5 years, depending on the applicant <sup>[N81](#n81), [149](#o149)</sup>. For business it is open to directors, or full-time employees of more than one year, of a government enterprise, a listed company, a Japanese-affiliated company that belongs to the Japan Chamber of Commerce, a branch or subsidiary of a Japan-listed company, or a company that trades regularly with a Japan-listed company <sup>[N81](#n81)</sup>. Add proof that you qualify and a letter explaining why you need a multiple-entry visa; the embassy may give a single-entry visa instead <sup>[N81](#n81)</sup>.
+A multiple-entry visa allows stays of up to 90 days each time and is valid for 1, 3 or 5 years, depending on the applicant <sup>[N88](#n88), [158](#o158)</sup>. For business it is open to directors, or full-time employees of more than one year, of a government enterprise, a listed company, a Japanese-affiliated company that belongs to the Japan Chamber of Commerce, a branch or subsidiary of a Japan-listed company, or a company that trades regularly with a Japan-listed company <sup>[N88](#n88)</sup>. Add proof that you qualify and a letter explaining why you need a multiple-entry visa; the embassy may give a single-entry visa instead <sup>[N88](#n88)</sup>.
 
 <a id="how-long-a-business-visitor-can-stay"></a>
 
 ### 9.4 How long a business visitor can stay
 
-The same as for a visitor: 15, 30 or 90 days, set on arrival, with no extension except for unavoidable humanitarian reasons <sup>[148](#o148)</sup>.
+The same as for a visitor: 15, 30 or 90 days, set on arrival, with no extension except for unavoidable humanitarian reasons <sup>[157](#o157)</sup>.
 
 <a id="can-you-work-on-a-business-visit"></a>
 
@@ -1941,12 +1954,12 @@ The same offices as for visitors (see [Where to get help with a visit visa](#whe
 
 ## 10 Student visa (Japanese-language schools and universities)
 
-Many Bangladeshis come to Japan on student visas to study Japanese and then build careers there <sup>[71](#o71)</sup>. The Bangladesh ambassador in Tokyo said in April 2026 that Bangladeshi students in Japan rose from 5,000 to 25,000 in four years <sup>[N82](#n82)</sup>. In 2026, 51 Bangladeshi students went to Saga University, for the first time its largest group of foreign students <sup>[N83](#n83)</sup>. The Bangladesh Embassy in Tokyo says most students who come through Japanese-language schools mean to work in Japan, working part-time while they study and moving into jobs after gaining language skills <sup>[21](#o21)</sup>.
+Many Bangladeshis come to Japan on student visas to study Japanese and then build careers there <sup>[71](#o71)</sup>. The Bangladesh ambassador in Tokyo said in April 2026 that Bangladeshi students in Japan rose from 5,000 to 25,000 in four years <sup>[N89](#n89)</sup>. In 2026, 51 Bangladeshi students went to Saga University, for the first time its largest group of foreign students <sup>[N90](#n90)</sup>. The Bangladesh Embassy in Tokyo says most students who come through Japanese-language schools mean to work in Japan, working part-time while they study and moving into jobs after gaining language skills <sup>[21](#o21)</sup>.
 
 > **Need to know**
-> - Japan counted 14,983 Bangladeshis on student status at the end of 2025: what does the ambassador's figure of 25,000 students include <sup>[23](#o23), [N82](#n82)</sup>?
+> - Japan counted 14,983 Bangladeshis on student status at the end of 2025: what does the ambassador's figure of 25,000 students include <sup>[23](#o23), [N89](#n89)</sup>?
 
-You choose a school in Japan; the school applies to the Immigration Services Agency (ISA, Japan's immigration authority) for a Certificate of Eligibility (COE), a document confirming you meet the conditions for "Student" status <sup>[73](#o73), [70](#o70)</sup>. With the COE, you get the visa through VFS Global (the company that takes Japan visa applications for the embassy) in Dhaka, and at the Japanese airport you receive a residence card <sup>[12 (2024)](#o12), [N69](#n69), [153 (2019)](#o153)</sup>. A student may work part-time only with a separate permission and only up to 28 hours a week <sup>[153 (2019)](#o153), [15](#o15)</sup>. Since April 2026 ISA requires Japanese-language schools to check every student's part-time work every three months and report suspected illegal work to immigration <sup>[16](#o16)</sup>.
+You choose a school in Japan; the school applies to the Immigration Services Agency (ISA, Japan's immigration authority) for a Certificate of Eligibility (COE), a document confirming you meet the conditions for "Student" status <sup>[73](#o73), [70](#o70)</sup>. With the COE, you get the visa through VFS Global (the company that takes Japan visa applications for the embassy) in Dhaka, and at the Japanese airport you receive a residence card <sup>[12 (2024)](#o12), [N76](#n76), [126 (2019)](#o126)</sup>. A student may work part-time only with a separate permission and only up to 28 hours a week <sup>[126 (2019)](#o126), [15](#o15)</sup>. Since April 2026 ISA requires Japanese-language schools to check every student's part-time work every three months and report suspected illegal work to immigration <sup>[16](#o16)</sup>.
 
 <a id="cost"></a>
 
@@ -1955,20 +1968,20 @@ You choose a school in Japan; the school applies to the Immigration Services Age
 - **Japanese-language school, first year:** about 610,000 to 1,900,000 yen for admission and tuition <sup>[63](#o63)</sup>.
 - **Vocational school (*senmon gakko*), first year:** about 1,300,000 yen; private university (not medicine, dentistry or pharmacy) about 1,300,000 yen; national university about 820,000 yen <sup>[63](#o63)</sup>.
 - **COE:** free <sup>[73](#o73)</sup>.
-- **Visa:** the embassy's visa page says visas are free for Bangladeshis; the VFS service charge for study visas is listed as BDT 1,900 <sup>[12 (2024)](#o12), [N2](#n2)</sup>. From 1 July 2026 Japan's visa fee is about 15,000 yen for a single entry, but it can be waived depending on nationality <sup>[150](#o150)</sup>.
-- **Part-time work permission in Japan:** free <sup>[154 (2024)](#o154)</sup>.
+- **Visa:** the embassy's visa page says visas are free for Bangladeshis; the VFS service charge for study visas is listed as BDT 1,900 <sup>[12 (2024)](#o12), [N2](#n2)</sup>. From 1 July 2026 Japan's visa fee is about 15,000 yen for a single entry, but it can be waived depending on nationality <sup>[159](#o159)</sup>.
+- **Part-time work permission in Japan:** free <sup>[162 (2024)](#o162)</sup>.
 
 > **Need to know**
 > - What do Dhaka agencies charge in 2026 on top of school fees for a Japanese-language school "processing" package, and what is usually included?
 > - Probashi Kallyan Bank's 11% loan is for a language course abroad and its 9% loan is only for people going to work (see [The channels](#the-channels)) <sup>[N20](#n20), [N22](#n22)</sup>: which one can a language-school student get now?
-> - Is the Japan visa still free for Bangladeshi students after the 1 July 2026 fee change? <sup>[12 (2024)](#o12), [150](#o150)</sup>
+> - Is the Japan visa still free for Bangladeshi students after the 1 July 2026 fee change? <sup>[12 (2024)](#o12), [159](#o159)</sup>
 
 <a id="scholarships-and-research-internships"></a>
 
 ### 10.2 Scholarships and research internships
 
-- **MEXT scholarship (Japanese government, from its Ministry of Education, Culture, Sports, Science and Technology):** Bangladesh's Ministry of Education nominates candidates and publishes the list on its website; for 2024-25 it nominated 84: 16 for research PhD, 20 for research master's, 30 undergraduate, 8 specialised training college and 10 college of technology <sup>[N84 (2024)](#n84)</sup>. Nomination does not guarantee the scholarship: the Japanese Embassy holds written and oral exams, and the Japanese authorities decide on the results <sup>[N84 (2024)](#n84)</sup>. A MEXT scholar's visa is marked "Govt. Scholar" <sup>[N84 (2024)](#n84)</sup>.
-- **OIST research internship:** the Okinawa Institute of Science and Technology offers free research internships of two to six months, twice a year, open to Bangladeshi undergraduate and postgraduate students; in 2024 it paid 2,400 yen per working day plus visa support, air tickets, housing and insurance <sup>[N85 (2024)](#n85)</sup>. Applicants need a 400-word statement of purpose, mark sheets in English, passport and NID copies and a recommendation letter <sup>[N85 (2024)](#n85)</sup>.
+- **MEXT scholarship (Japanese government, from its Ministry of Education, Culture, Sports, Science and Technology):** Bangladesh's Ministry of Education nominates candidates and publishes the list on its website; for 2024-25 it nominated 84: 16 for research PhD, 20 for research master's, 30 undergraduate, 8 specialised training college and 10 college of technology <sup>[N91 (2024)](#n91)</sup>. Nomination does not guarantee the scholarship: the Japanese Embassy holds written and oral exams, and the Japanese authorities decide on the results <sup>[N91 (2024)](#n91)</sup>. A MEXT scholar's visa is marked "Govt. Scholar" <sup>[N91 (2024)](#n91)</sup>.
+- **OIST research internship:** the Okinawa Institute of Science and Technology offers free research internships of two to six months, twice a year, open to Bangladeshi undergraduate and postgraduate students; in 2024 it paid 2,400 yen per working day plus visa support, air tickets, housing and insurance <sup>[N92 (2024)](#n92)</sup>. Applicants need a 400-word statement of purpose, mark sheets in English, passport and NID copies and a recommendation letter <sup>[N92 (2024)](#n92)</sup>.
 
 > **Need to know**
 > - When does the Ministry of Education open MEXT nominations for 2027, and through which portal?
@@ -1977,35 +1990,35 @@ You choose a school in Japan; the school applies to the Immigration Services Age
 
 ### 10.3 Step 1: Choose a school and check it
 
-1. <a id="step-1-choose-a-school-and-check-it-item-1"></a>**Check the school is allowed to take students.** Schools on the Ministry of Justice's notified list must also be certified by the Ministry of Education, Culture, Sports, Science and Technology (MEXT) by 31 March 2029 <sup>[155](#o155)</sup>. ISA rates schools, and a school that ISA has not rated as "appropriate" (*tekiseiko*, Class I or II) must send more papers with each COE application <sup>[156](#o156), [157](#o157)</sup>.
+1. <a id="step-1-choose-a-school-and-check-it-item-1"></a>**Check the school is allowed to take students.** Look for its name in ISA's list: [Japanese-Language Institutes](https://www.moj.go.jp/isa/content/001472824.pdf), a free PDF with each school's English name and prefecture. The list of 20 October 2026 has 822 schools <sup>[163](#o163)</sup>. If the school isn't there, ask it why before you pay. Schools on the Ministry of Justice's notified list must also be certified by the Ministry of Education, Culture, Sports, Science and Technology (MEXT) by 31 March 2029 <sup>[164](#o164)</sup>. ISA rates schools, and a school that ISA has not rated as "appropriate" (*tekiseiko*, Class I or II) must send more papers with each COE application <sup>[165](#o165), [166](#o166)</sup>.
 2. <a id="step-1-choose-a-school-and-check-it-item-2"></a>**Know what a bad school looks like.** In 2023 ISA barred a Sendai language school from taking new students for five years after it made students sign pledges to pay about 1 to 3 million yen if they switched to a work visa without its permission, and reportedly told students changing status it could not issue their papers <sup>[N43 (2023)](#n43)</sup>.
 
-To sit a university or school entrance exam in Japan before enrolling, apply for a temporary visitor visa with the exam admission ticket <sup>[153 (2019)](#o153)</sup>. The Embassy of Japan has offered free education counselling at the embassy and at the office of JUAAB (Japan Universities Alumni Association in Bangladesh), 26 Indira Road, Farmgate <sup>[152 (2014)](#o152)</sup>.
+To sit a university or school entrance exam in Japan before enrolling, apply for a temporary visitor visa with the exam admission ticket <sup>[126 (2019)](#o126)</sup>. The Embassy of Japan has offered free education counselling at the embassy and at the office of JUAAB (Japan Universities Alumni Association in Bangladesh), 26 Indira Road, Farmgate <sup>[161 (2014)](#o161)</sup>.
 
 > **Need to know**
-> - Where can a Bangladeshi check online whether a school is on ISA's notified list, its rating, and MEXT certification?
-> - Does the embassy or JUAAB still give free education counselling in 2026? <sup>[152 (2014)](#o152)</sup>
+> - Where can a Bangladeshi see a school's rating, and look up its MEXT certification in English?
+> - Does the embassy or JUAAB still give free education counselling in 2026? <sup>[161 (2014)](#o161)</sup>
 
 <a id="step-2-learn-japanese-and-prove-it"></a>
 
 ### 10.4 Step 2: Learn Japanese and prove it
 
-Language-school entrants need Japanese at CEFR (Common European Framework of Reference) A1 level or above <sup>[16](#o16)</sup>. From July 2026, 150 hours of study is no longer enough proof: ISA checks your level mainly by a Japanese test certificate, such as the JLPT (Japanese-Language Proficiency Test), or by the school's own interview, which can be online <sup>[16](#o16), [157](#o157)</sup>. Keep the certificate from your Bangladeshi language centre too; the embassy asks for it with the visa <sup>[151](#o151)</sup>.
+Language-school entrants need Japanese at CEFR (Common European Framework of Reference) A1 level or above <sup>[16](#o16)</sup>. From July 2026, 150 hours of study is no longer enough proof: ISA checks your level mainly by a Japanese test certificate, such as the JLPT (Japanese-Language Proficiency Test), or by the school's own interview, which can be online <sup>[16](#o16), [166](#o166)</sup>. Keep the certificate from your Bangladeshi language centre too; the embassy asks for it with the visa <sup>[160](#o160)</sup>.
 
 <a id="step-3-gather-the-sponsors-papers"></a>
 
 ### 10.5 Step 3: Gather the sponsor's papers
 
-The sponsor (*keihi shibensha*) is the person who pays, usually a parent <sup>[151](#o151)</sup>. For a school ISA has not rated "appropriate", the COE needs <sup>[157](#o157)</sup>:
+The sponsor (*keihi shibensha*) is the person who pays, usually a parent <sup>[160](#o160)</sup>. For a school ISA has not rated "appropriate", the COE needs <sup>[166](#o166)</sup>:
 
-- **Statement of financial support (*keihi shiben-sho*)**, ISA's form <sup>[157](#o157)</sup>.
-- **Proof of the sponsor's relationship to you** <sup>[157](#o157)</sup>. If the sponsor is not a parent, the embassy also wants a family tree with passport, NID (national identity card) or *nikahnama* (marriage certificate) copies <sup>[151](#o151)</sup>.
-- **Original bank balance certificate** <sup>[157](#o157)</sup>.
-- **Records of how the money built up over the past year** <sup>[157](#o157)</sup>.
-- **Proof of the sponsor's job and of their income over the past year** <sup>[157](#o157)</sup>.
-- **Your final school's graduation certificate** <sup>[157](#o157)</sup>.
+- **Statement of financial support (*keihi shiben-sho*)**, ISA's form <sup>[166](#o166)</sup>.
+- **Proof of the sponsor's relationship to you** <sup>[166](#o166)</sup>. If the sponsor is not a parent, the embassy also wants a family tree with passport, NID (national identity card) or *nikahnama* (marriage certificate) copies <sup>[160](#o160)</sup>.
+- **Original bank balance certificate** <sup>[166](#o166)</sup>.
+- **Records of how the money built up over the past year** <sup>[166](#o166)</sup>.
+- **Proof of the sponsor's job and of their income over the past year** <sup>[166](#o166)</sup>.
+- **Your final school's graduation certificate** <sup>[166](#o166)</sup>.
 
-Documents in Bengali or English need a Japanese translation attached <sup>[156](#o156)</sup>. The school fills in the "confirmation forms"; you don't <sup>[156](#o156)</sup>. For entry to a Japanese-language school from April 2027, ISA adds a new confirmation of ability to pay <sup>[156](#o156)</sup>. The embassy's own list asks for 6 months of the sponsor's bank statements and 3 years of the sponsor's tax certificates and tax payment receipts <sup>[151](#o151)</sup>.
+Documents in Bengali or English need a Japanese translation attached <sup>[165](#o165)</sup>. The school fills in the "confirmation forms"; you don't <sup>[165](#o165)</sup>. For entry to a Japanese-language school from April 2027, ISA adds a new confirmation of ability to pay <sup>[165](#o165)</sup>. The embassy's own list asks for 6 months of the sponsor's bank statements and 3 years of the sponsor's tax certificates and tax payment receipts <sup>[160](#o160)</sup>.
 
 > **Need to know**
 > - What sponsor bank balance do schools and ISA expect from Bangladeshi applicants in 2026?
@@ -2019,55 +2032,61 @@ Documents in Bengali or English need a Japanese translation attached <sup>[156](
 2. <a id="step-4-the-school-applies-for-your-coe-item-2"></a>**Wait 1 to 3 months** (ISA's standard) <sup>[73](#o73)</sup>.
 3. <a id="step-4-the-school-applies-for-your-coe-item-3"></a>**Receive the COE by email** or on paper from the school; a printed copy or the email is accepted for the visa <sup>[66 (2023)](#o66)</sup>.
 
-A COE does not guarantee the visa <sup>[66 (2023)](#o66)</sup>. If ISA has refused you a COE or residence permission before, the new application must explain and remove the reason <sup>[157](#o157)</sup>.
+A COE does not guarantee the visa <sup>[66 (2023)](#o66)</sup>. Hamid Azad, a Bangladeshi in Sendai (Japan Bangladesh Vlog, February 2025), tells what comes next:
+
+- Most schools give 7 to 10 days to pay the tuition after the COE, so talk to the bank before it comes <sup>[N93](#n93), [3:19](https://www.youtube.com/watch?v=pmZtFPei0OI&t=199s)</sup>. The COE is good for three months from the date printed on it, for landing in Japan <sup>[95 (2022)](#o95), [N93](#n93), [3:50](https://www.youtube.com/watch?v=pmZtFPei0OI&t=230s)</sup>. The visa took some people 7 to 25 days, and many a month to a month and a half <sup>[N93](#n93), [4:05](https://www.youtube.com/watch?v=pmZtFPei0OI&t=245s)</sup>. So pay and book VFS at once.
+- The embassy phones the bank to ask if the money is really in the account <sup>[N93](#n93), [7:08](https://www.youtube.com/watch?v=pmZtFPei0OI&t=428s)</sup>. A false statement ends there.
+- One student with a good bank statement but no language certificate was refused without a question <sup>[N93](#n93), [9:26](https://www.youtube.com/watch?v=pmZtFPei0OI&t=566s)</sup>.
+
+If ISA has refused you a COE or residence permission before, the new application must explain and remove the reason <sup>[166](#o166)</sup>.
 
 > **Need to know**
 > - What share of Bangladeshi COE applications to language schools did ISA refuse in 2025 and 2026, and for what main reasons?
-> - How long is a student COE valid for entering Japan?
 
 <a id="step-5-pay-the-school-through-a-bangladeshi-bank"></a>
 
 ### 10.7 Step 5: Pay the school through a Bangladeshi bank
 
-Bangladesh Bank's FEPD-1 Circular No. 40 of 30 September 2026 lets banks send money for a language course abroad, even one that is not a step to a bachelor's degree <sup>[158](#o158)</sup>. Bring the bank the Appendix-6 application form, the school's admission letter, its estimate of tuition, housing, insurance and other costs, attested copies of your certificates and your passport <sup>[158](#o158)</sup>. The bank pays tuition directly to the school; housing and living money that need not be paid to the school can go to you on an international card <sup>[158](#o158)</sup>. The bank sends one academic year at a time, and all payments must go through one bank branch, which keeps your student file <sup>[158](#o158)</sup>. If the school's papers say a deposit is needed to process the application or hold a place, the bank may send it in advance <sup>[158](#o158)</sup>.
+Bangladesh Bank's FEPD-1 Circular No. 40 of 30 September 2026 lets banks send money for a language course abroad, even one that is not a step to a bachelor's degree <sup>[167](#o167)</sup>. Bring the bank the Appendix-6 application form, the school's admission letter, its estimate of tuition, housing, insurance and other costs, attested copies of your certificates and your passport <sup>[167](#o167)</sup>. The bank pays tuition directly to the school; housing and living money that need not be paid to the school can go to you on an international card <sup>[167](#o167)</sup>. The bank sends one academic year at a time, and all payments must go through one bank branch, which keeps your student file <sup>[167](#o167)</sup>. If the school's papers say a deposit is needed to process the application or hold a place, the bank may send it in advance <sup>[167](#o167)</sup>.
 
 <a id="step-6-apply-for-the-visa-at-vfs"></a>
 
 ### 10.8 Step 6: Apply for the visa at VFS
 
-Book and submit as in [Step 3: Book a VFS appointment and submit](#step-3-book-a-vfs-appointment-and-submit) <sup>[12 (2024)](#o12)</sup>. VFS asks COE holders only for the application form, passport and a copy of its photo page, one photo, the COE copy and an air booking <sup>[N69](#n69)</sup>. The embassy's own list for language-school students is longer: the original COE, the admission certificate, the fee receipt, any JLPT certificate, your Bangladeshi language-centre certificate, SSC and HSC (Secondary and Higher Secondary School Certificate) certificates, mark sheets and registration cards, the sponsor's 6-month bank statement and 3 years of tax papers, information on your Bangladeshi language centre, and your original Japanese textbook <sup>[151](#o151)</sup>. Student applications crowd VFS from mid-March to early June and mid-September to late October <sup>[12 (2024)](#o12)</sup>. Japan's pre-entry tuberculosis screening applies only to nationals of the Philippines, Viet Nam, Indonesia, Nepal, Myanmar and China, so Bangladeshis do not need it <sup>[70](#o70)</sup>.
+Book and submit as in [Step 3: Book a VFS appointment and submit](#step-3-book-a-vfs-appointment-and-submit) <sup>[12 (2024)](#o12)</sup>. VFS asks COE holders only for the application form, passport and a copy of its photo page, one photo, the COE copy and an air booking <sup>[N76](#n76)</sup>. The embassy's own list for language-school students is longer: the original COE, the admission certificate, the fee receipt, any JLPT certificate, your Bangladeshi language-centre certificate, SSC and HSC (Secondary and Higher Secondary School Certificate) certificates, mark sheets and registration cards, the sponsor's 6-month bank statement and 3 years of tax papers, information on your Bangladeshi language centre, and your original Japanese textbook <sup>[160](#o160)</sup>. Student applications crowd VFS from mid-March to early June and mid-September to late October <sup>[12 (2024)](#o12)</sup>. Japan's pre-entry tuberculosis screening applies only to nationals of the Philippines, Viet Nam, Indonesia, Nepal, Myanmar and China, so Bangladeshis do not need it <sup>[70](#o70)</sup>.
 
 > **Need to know**
-> - Does the embassy still ask language-school students for the long list (sponsor bank statements, tax papers, textbook) at VFS, or only the COE checklist? <sup>[N69](#n69), [151](#o151)</sup>
+> - Does the embassy still ask language-school students for the long list (sponsor bank statements, tax papers, textbook) at VFS, or only the COE checklist? <sup>[N76](#n76), [160](#o160)</sup>
 
 <a id="step-7-arrive-and-register"></a>
 
 ### 10.9 Step 7: Arrive and register
 
-1. <a id="step-7-arrive-and-register-item-1"></a>**At Narita, Haneda, Kansai, Chubu, New Chitose, Hiroshima or Fukuoka airport,** you get the residence card on landing <sup>[153 (2019)](#o153)</sup>.
-2. <a id="step-7-arrive-and-register-item-2"></a>**Apply for part-time work permission at the airport** on the same day, if you were given a student stay of more than 3 months; otherwise apply later at the immigration office for your address <sup>[153 (2019)](#o153), [154 (2024)](#o154)</sup>.
-3. <a id="step-7-arrive-and-register-item-3"></a>**Register your address** at the city office within 14 days of finding your home, with the residence card <sup>[153 (2019)](#o153)</sup>.
-4. <a id="step-7-arrive-and-register-item-4"></a>**Before any trip home,** check you have re-entry permission <sup>[153 (2019)](#o153)</sup>.
+1. <a id="step-7-arrive-and-register-item-1"></a>**At Narita, Haneda, Kansai, Chubu, New Chitose, Hiroshima or Fukuoka airport,** you get the residence card on landing <sup>[126 (2019)](#o126)</sup>.
+2. <a id="step-7-arrive-and-register-item-2"></a>**Apply for part-time work permission at the airport** on the same day, if you were given a student stay of more than 3 months; otherwise apply later at the immigration office for your address <sup>[126 (2019)](#o126), [162 (2024)](#o162)</sup>.
+3. <a id="step-7-arrive-and-register-item-3"></a>**Register your address** at the city office within 14 days of finding your home, with the residence card <sup>[126 (2019)](#o126)</sup>.
+4. <a id="step-7-arrive-and-register-item-4"></a>**Before any trip home,** check you have re-entry permission <sup>[126 (2019)](#o126)</sup>.
 
 <a id="how-long-a-student-can-stay"></a>
 
 ### 10.10 How long a student can stay
 
-ISA sets the period of stay for each student, up to 4 years and 3 months <sup>[156](#o156)</sup>. A student who stops studying for three months without good reason, or who studies only in name while doing something else, can have the status cancelled <sup>[64](#o64)</sup>.
+ISA sets the period of stay for each student, up to 4 years and 3 months <sup>[165](#o165)</sup>. A student who stops studying for three months without good reason, or who studies only in name while doing something else, can have the status cancelled <sup>[64](#o64)</sup>.
 
 <a id="part-time-work"></a>
 
 ### 10.11 Part-time work
 
-You may not work on student status unless you hold "permission to engage in activity other than that permitted" (*shikakugai katsudo kyoka*) <sup>[153 (2019)](#o153), [154 (2024)](#o154)</sup>.
+You may not work on student status unless you hold "permission to engage in activity other than that permitted" (*shikakugai katsudo kyoka*) <sup>[126 (2019)](#o126), [162 (2024)](#o162)</sup>.
 
-- **Hours:** up to 28 hours a week, and up to 8 hours a day during the school's long holidays <sup>[15](#o15)</sup>.
-- **How to get it:** the application form only, at the airport on arrival or at the immigration office for your address, weekdays 9:00 to 12:00 and 13:00 to 16:00; no fee; 2 weeks to 2 months; no appeal if refused <sup>[15](#o15), [153 (2019)](#o153), [154 (2024)](#o154)</sup>.
-- **Never in the adult entertainment trade:** work in bars, clubs and other businesses under the adult entertainment law (*fuzoku*) cannot be permitted <sup>[154 (2024)](#o154)</sup>.
+- **Hours:** up to 28 hours a week, and up to 8 hours a day during the school's long holidays <sup>[15](#o15)</sup>. All your jobs count together: with 15 hours in one shop, only 13 are left for another <sup>[N94 (2020)](#n94), [9:18](https://www.youtube.com/watch?v=U-KJxKXZV7c&t=558s)</sup>. Any seven days in a row must stay within 28, whichever day you start counting (チサータチャンネル, a Japanese channel for employers, November 2020) <sup>[N94 (2020)](#n94), [8:53](https://www.youtube.com/watch?v=U-KJxKXZV7c&t=533s)</sup>.
+- **How to get it:** the application form only, at the airport on arrival or at the immigration office for your address, weekdays 9:00 to 12:00 and 13:00 to 16:00; no fee; 2 weeks to 2 months; no appeal if refused <sup>[15](#o15), [126 (2019)](#o126), [162 (2024)](#o162)</sup>.
+- **Never in the adult entertainment trade:** work in bars, clubs and other businesses under the adult entertainment law (*fuzoku*) cannot be permitted <sup>[162 (2024)](#o162)</sup>.
 - **Delivery and freelance work:** if your hours can't be checked objectively, you need an individual permission <sup>[15](#o15)</sup>.
-- **Work must not get in the way of study** <sup>[154 (2024)](#o154)</sup>.
+- **Work must not get in the way of study** <sup>[162 (2024)](#o162)</sup>.
+- **Cash in hand is no way round it.** Sharif, a Bangladeshi student in Tokyo (vanish man sharif, April 2025), thinks 80 to 90% of students take cash jobs, and says himself that it isn't legal <sup>[N95](#n95), [6:03](https://www.youtube.com/watch?v=QRn4__IaljA&t=363s), [3:20](https://www.youtube.com/watch?v=QRn4__IaljA&t=200s)</sup>. Hours above 28 break the rule however they are paid, with the punishment below.
 
-**How you get caught.** Every three months your school checks whether you have permission, where you work, what you do and how many hours; ISA uses employers' reports of foreign staff to find students working in several places and tells the school <sup>[16](#o16)</sup>. The school must report a student who keeps breaking the rules, and any student who says an employer forces them to work more than 28 hours a week; ISA investigates and reflects the findings in its residence screening <sup>[16](#o16)</sup>. The school also reports any student whose monthly attendance falls below 50%, together with the name of their part-time employer, and any student who drops out <sup>[155](#o155)</sup>.
+**How you get caught.** Every three months your school checks whether you have permission, where you work, what you do and how many hours; ISA uses employers' reports of foreign staff to find students working in several places and tells the school <sup>[16](#o16)</sup>. The school must report a student who keeps breaking the rules, and any student who says an employer forces them to work more than 28 hours a week; ISA investigates and reflects the findings in its residence screening <sup>[16](#o16)</sup>. The school also reports any student whose monthly attendance falls below 50%, together with the name of their part-time employer, and any student who drops out <sup>[164](#o164)</sup>.
 
 Working beyond the permission is punished by up to 1 year's imprisonment or 2 million yen; working as your main activity by up to 3 years or 3 million yen <sup>[64](#o64)</sup>. You can be deported if work is clearly your main activity, or if you are sentenced to prison for this <sup>[64](#o64)</sup>.
 
@@ -2084,17 +2103,17 @@ ISA's April 2026 rules name the case of an employer forcing a student to work mo
 
 ### 10.13 Agents in Dhaka who promise "study and earn"
 
-The law caps work at 28 hours a week, and the school reports breaches to immigration (see [Part-time work](#part-time-work)) <sup>[15](#o15), [16](#o16)</sup>. ISA asks for the sponsor's bank balance, how it was built up over a year, and their income, not the student's expected earnings ([Step 3: Gather the sponsor's papers](#step-3-gather-the-sponsors-papers)) <sup>[157](#o157)</sup>.
+The law caps work at 28 hours a week, and the school reports breaches to immigration (see [Part-time work](#part-time-work)) <sup>[15](#o15), [16](#o16)</sup>. ISA asks for the sponsor's bank balance, how it was built up over a year, and their income, not the student's expected earnings ([Step 3: Gather the sponsor's papers](#step-3-gather-the-sponsors-papers)) <sup>[166](#o166)</sup>.
 
 > **Need to know**
-> - What do Bangladeshi language students in Japan earn from 28 hours a week, shown by payslips? Two men in videos say ¥115,000 to 150,000 a month for full hours by day (see [What people who went say](#what-people-who-went-say)) <sup>[N49](#n49), [3:52](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=232s), [4:19](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=259s), [N52](#n52), [4:58](https://www.youtube.com/watch?v=mGJFesV_CJY&t=298s)</sup>.
+> - What do Bangladeshi language students in Japan earn from 28 hours a week, shown by payslips? An agency owner in Japan (Japan Bangladesh Vlog, October 2026) and a student there since 2023 (Mahabub IN Japan, June 2025) say ¥115,000 to 150,000 a month for full hours by day (see [What people who went say](#what-people-who-went-say)) <sup>[N49](#n49), [3:52](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=232s), [4:19](https://www.youtube.com/watch?v=h2GFZQ4Yv_0&t=259s), [N52](#n52), [4:58](https://www.youtube.com/watch?v=mGJFesV_CJY&t=298s)</sup>.
 > - Which Dhaka agencies have been prosecuted for Japan student-visa fraud?
 
 <a id="after-graduation-job-hunting-visa"></a>
 
 ### 10.14 After graduation: job-hunting visa
 
-A student who has started job hunting before graduating can switch to "Designated Activities" (*tokutei katsudo*) for continued job hunting if they graduated from a Japanese university, junior college or graduate school, or from a vocational school with the *senmonshi* title <sup>[48](#o48)</sup>. A Japanese-language school graduate qualifies only if they already hold a bachelor's degree from a university abroad, and the school meets ISA's conditions <sup>[48](#o48)</sup>. You'll need the graduation certificate, the school's recommendation letter for continued job hunting, proof that you are job hunting, and proof you can pay your costs <sup>[48](#o48)</sup>. Language-school graduates also need an attendance certificate, the foreign degree, and a signed confirmation that they will meet the school regularly for job-hunting advice <sup>[48](#o48)</sup>. Part-time work of up to 28 hours a week is possible with permission <sup>[159](#o159)</sup>. A person not doing the activity of their status can have it cancelled <sup>[48](#o48)</sup>.
+A student who has started job hunting before graduating can switch to "Designated Activities" (*tokutei katsudo*) for continued job hunting if they graduated from a Japanese university, junior college or graduate school, or from a vocational school with the *senmonshi* title <sup>[48](#o48)</sup>. A Japanese-language school graduate qualifies only if they already hold a bachelor's degree from a university abroad, and the school meets ISA's conditions <sup>[48](#o48)</sup>. You'll need the graduation certificate, the school's recommendation letter for continued job hunting, proof that you are job hunting, and proof you can pay your costs <sup>[48](#o48)</sup>. Language-school graduates also need an attendance certificate, the foreign degree, and a signed confirmation that they will meet the school regularly for job-hunting advice <sup>[48](#o48)</sup>. Part-time work of up to 28 hours a week is possible with permission <sup>[168](#o168)</sup>. A person not doing the activity of their status can have it cancelled <sup>[48](#o48)</sup>.
 
 > **Need to know**
 > - How long is the job-hunting Designated Activities stay, and how many times can it be renewed in 2026?
@@ -2104,7 +2123,7 @@ A student who has started job hunting before graduating can switch to "Designate
 
 ### 10.15 If the COE or visa is refused
 
-Neither ISA nor the embassy gives the specific reason <sup>[66 (2023)](#o66)</sup>. The embassy does not accept a new visa application for the same purpose within six months <sup>[66 (2023)](#o66)</sup>. A new COE application must explain and remove the reason for the earlier refusal <sup>[157](#o157)</sup>.
+Neither ISA nor the embassy gives the specific reason <sup>[66 (2023)](#o66)</sup>. The embassy does not accept a new visa application for the same purpose within six months <sup>[66 (2023)](#o66)</sup>. A new COE application must explain and remove the reason for the earlier refusal <sup>[166](#o166)</sup>.
 
 <a id="student-visa-scams"></a>
 
@@ -2125,7 +2144,7 @@ Neither ISA nor the embassy gives the specific reason <sup>[66 (2023)](#o66)</su
 - **In Bangladesh, about the visa:** VFS Global, 09606 777 910, info.japanbd@vfshelpline.com; the Embassy of Japan's consular section, +880-2-2222-60010, consular@dc.mofa.go.jp <sup>[12 (2024)](#o12)</sup>.
 - **In Japan, immigration questions:** ISA's Immigration Information Center, 0570-013904 (03-5796-7112 from IP phones or abroad) <sup>[48](#o48)</sup>.
 - **In Japan, from your embassy:** the Labour Welfare Wing of the Embassy of Bangladesh, Tokyo, fslabor@mofa.gov.bd, +81-3-3234-5801 extension 201 or +81-80-4352-4795; consular section consular.bdembjp@mofa.gov.bd; 24-hour emergency hotline 080-7004-1971 <sup>[21](#o21), [67 (2024)](#o67)</sup>.
-- **Bangladeshi student community:** the Bangladesh Students Support Association in Japan (BSSAJ) works with the embassy on student matters <sup>[N82](#n82)</sup>.
+- **Bangladeshi student community:** the Bangladesh Students Support Association in Japan (BSSAJ) works with the embassy on student matters <sup>[N89](#n89)</sup>.
 
 > **Need to know**
 > - Does the Tokyo embassy's Labour Welfare Wing take complaints from students about employers or schools, and what does it do with them?
@@ -2134,7 +2153,7 @@ Neither ISA nor the embassy gives the specific reason <sup>[66 (2023)](#o66)</su
 
 ## 11 Transit
 
-If you change planes in Japan without passing immigration, you need no visa <sup>[160](#o160)</sup>. You do need a visa if you must pass immigration: for an overnight connection (Narita closes its airside area from midnight to 6:00), a change between Narita and Haneda, a change of airline with your bags checked in again, or any other reason <sup>[161](#o161), [N60](#n60)</sup>. Japan stopped issuing transit visas on 1 July 2026; a person who must enter Japan applies for a temporary visitor visa instead (see ["Visit visa (temporary visitor)"](#visit-visa-temporary-visitor)) <sup>[N60](#n60)</sup>.
+If you change planes in Japan without passing immigration, you need no visa <sup>[169](#o169)</sup>. You do need a visa if you must pass immigration: for an overnight connection (Narita closes its airside area from midnight to 6:00), a change between Narita and Haneda, a change of airline with your bags checked in again, or any other reason <sup>[170](#o170), [N60](#n60)</sup>. Japan stopped issuing transit visas on 1 July 2026; a person who must enter Japan applies for a temporary visitor visa instead (see ["Visit visa (temporary visitor)"](#visit-visa-temporary-visitor)) <sup>[N60](#n60)</sup>.
 
 The airline can ask immigration for a "shore pass" (port-of-call landing permission) for a passenger to land near the airport for up to 72 hours, or for transit landing for a passenger leaving within 3 days from another nearby airport <sup>[64](#o64)</sup>. It is at the officer's discretion and cannot be booked <sup>[N60](#n60)</sup>.
 
@@ -2145,43 +2164,43 @@ The airline can ask immigration for a "shore pass" (port-of-call landing permiss
 **Scams and help:** a "transit visa" sold in 2026 is not a real product, since Japan no longer issues them <sup>[N60](#n60)</sup>. For help, contact VFS Global, 09606 777 910, info.japanbd@vfshelpline.com <sup>[12 (2024)](#o12)</sup>.
 
 > **Need to know**
-> - Has the Dhaka embassy removed the transit visa from its lists, as other Japanese missions did on 1 July 2026? Its old list asked for the next country's visa and refused "impractical" routes such as Dhaka to Seoul via Tokyo <sup>[151](#o151)</sup>.
+> - Has the Dhaka embassy removed the transit visa from its lists, as other Japanese missions did on 1 July 2026? Its old list asked for the next country's visa and refused "impractical" routes such as Dhaka to Seoul via Tokyo <sup>[160](#o160)</sup>.
 
 <a id="medical-stay-visa"></a>
 
 ## 12 Medical stay visa
 
-The medical stay visa is for patients going to Japan for treatment, check-ups, dental care or rest cures, and for family or other people who go with them to look after them <sup>[162 (2019)](#o162)</sup>. Companions may not work <sup>[162 (2019)](#o162)</sup>.
+The medical stay visa is for patients going to Japan for treatment, check-ups, dental care or rest cures, and for family or other people who go with them to look after them <sup>[171 (2019)](#o171)</sup>. Companions may not work <sup>[171 (2019)](#o171)</sup>.
 
 <a id="step-1-find-a-registered-guarantor"></a>
 
 ### 12.1 Step 1: Find a registered guarantor
 
-Contact a guarantor on the list of registered guarantors kept by Japan's Ministry of Foreign Affairs (MOFA), either a medical coordinator or a travel agency, and ask it to arrange your treatment <sup>[162 (2019)](#o162)</sup>. The hospital is chosen with the guarantor <sup>[162 (2019)](#o162)</sup>. One registered guarantor is Emergency Assistance Japan in Tokyo, +81-3-3811-8600, mj-info@emergency.co.jp <sup>[163](#o163)</sup>.
+Contact a guarantor on the list of registered guarantors kept by Japan's Ministry of Foreign Affairs (MOFA), either a medical coordinator or a travel agency, and ask it to arrange your treatment <sup>[171 (2019)](#o171)</sup>. The hospital is chosen with the guarantor <sup>[171 (2019)](#o171)</sup>. One registered guarantor is Emergency Assistance Japan in Tokyo, +81-3-3811-8600, mj-info@emergency.co.jp <sup>[172](#o172)</sup>.
 
 <a id="step-2-get-the-hospitals-certificate"></a>
 
 ### 12.2 Step 2: Get the hospital's certificate
 
-Through the guarantor, get the "Certificate from the medical institution about the planned medical services and references from the guarantor"; for repeated visits, also a Medical Treatment Plan from a doctor in Japan <sup>[162 (2019)](#o162)</sup>.
+Through the guarantor, get the "Certificate from the medical institution about the planned medical services and references from the guarantor"; for repeated visits, also a Medical Treatment Plan from a doctor in Japan <sup>[171 (2019)](#o171)</sup>.
 
 <a id="step-3-apply"></a>
 
 ### 12.3 Step 3: Apply
 
-You'll need your passport, the application form, a photo, the certificate from [Step 2: Get the hospital's certificate](#step-2-get-the-hospitals-certificate), proof of your finances such as a bank statement, and an identity document <sup>[162 (2019)](#o162)</sup>. A companion needs only the passport, form, photo and identity document <sup>[162 (2019)](#o162)</sup>. For stays over 90 days you must be admitted to hospital, and hospital staff or a family member in Japan must get a COE for you first <sup>[162 (2019)](#o162)</sup>. Apply through VFS as in [Step 3: Book a VFS appointment and submit](#step-3-book-a-vfs-appointment-and-submit) <sup>[12 (2024)](#o12)</sup>.
+You'll need your passport, the application form, a photo, the certificate from [Step 2: Get the hospital's certificate](#step-2-get-the-hospitals-certificate), proof of your finances such as a bank statement, and an identity document <sup>[171 (2019)](#o171)</sup>. A companion needs only the passport, form, photo and identity document <sup>[171 (2019)](#o171)</sup>. For stays over 90 days you must be admitted to hospital, and hospital staff or a family member in Japan must get a COE for you first <sup>[171 (2019)](#o171)</sup>. Apply through VFS as in [Step 3: Book a VFS appointment and submit](#step-3-book-a-vfs-appointment-and-submit) <sup>[12 (2024)](#o12)</sup>.
 
 <a id="how-long-a-patient-can-stay"></a>
 
 ### 12.4 How long a patient can stay
 
-The period of stay is 90 days, 6 months or 1 year, depending on your condition <sup>[162 (2019)](#o162)</sup>. A multiple-entry visa, valid up to 3 years, is possible if each visit is 90 days or less <sup>[162 (2019)](#o162)</sup>.
+The period of stay is 90 days, 6 months or 1 year, depending on your condition <sup>[171 (2019)](#o171)</sup>. A multiple-entry visa, valid up to 3 years, is possible if each visit is 90 days or less <sup>[171 (2019)](#o171)</sup>.
 
 <a id="can-you-work-on-a-medical-stay-visa"></a>
 
 ### 12.5 Can you work on a medical stay visa?
 
-No; companions also may not do paid work <sup>[162 (2019)](#o162)</sup>.
+No; companions also may not do paid work <sup>[171 (2019)](#o171)</sup>.
 
 <a id="if-the-medical-visa-is-refused"></a>
 
@@ -2200,7 +2219,7 @@ The embassy does not accept a new application for the same purpose within six mo
 
 ### 12.8 Where to get help with a medical visa
 
-The registered guarantor handles the hospital side <sup>[162 (2019)](#o162)</sup>. For the visa, contact VFS Global, 09606 777 910, info.japanbd@vfshelpline.com <sup>[12 (2024)](#o12)</sup>.
+The registered guarantor handles the hospital side <sup>[171 (2019)](#o171)</sup>. For the visa, contact VFS Global, 09606 777 910, info.japanbd@vfshelpline.com <sup>[12 (2024)](#o12)</sup>.
 
 > **Need to know**
 > - Which registered medical guarantors serve Bangladeshi patients or speak Bengali?
@@ -2209,75 +2228,75 @@ The registered guarantor handles the hospital side <sup>[162 (2019)](#o162)</sup
 
 ## 13 Family visas
 
-Family of a professional or a student come on the Dependent status; family of technical interns and Specified Skilled Worker (i) holders cannot come <sup>[164](#o164), [165](#o165)</sup>.
+Family of a professional or a student come on the Dependent status; family of technical interns and Specified Skilled Worker (i) holders cannot come <sup>[173](#o173), [174](#o174)</sup>.
 
 <a id="who-can-bring-family"></a>
 
 ### 13.1 Who can bring family
 
-The Dependent status covers the spouse or child supported by a holder of a work status such as Engineer/Specialist, Highly Skilled Professional (HSP), Skilled Labor or Specified Skilled Worker (ii), or by a Student <sup>[164](#o164)</sup>. Technical Intern Training (TITP) and Specified Skilled Worker (i) are not on that list, and ISA's SSW portal states that SSW (i) holders cannot bring family while SSW (ii) holders can <sup>[164](#o164), [165](#o165)</sup>. Only a spouse and children are covered, not parents or siblings (for an HSP's parents, see [Family of a Highly Skilled Professional](#family-of-a-highly-skilled-professional)) <sup>[164](#o164)</sup>.
+The Dependent status covers the spouse or child supported by a holder of a work status such as Engineer/Specialist, Highly Skilled Professional (HSP), Skilled Labor or Specified Skilled Worker (ii), or by a Student <sup>[173](#o173)</sup>. Technical Intern Training (TITP) and Specified Skilled Worker (i) are not on that list, and ISA's SSW portal states that SSW (i) holders cannot bring family while SSW (ii) holders can <sup>[173](#o173), [174](#o174)</sup>. Only a spouse and children are covered, not parents or siblings (for an HSP's parents, see [Family of a Highly Skilled Professional](#family-of-a-highly-skilled-professional)) <sup>[173](#o173)</sup>.
 
 <a id="dependent-spouse-and-children-of-a-worker-or-student"></a>
 
 ### 13.2 Dependent: spouse and children of a worker or student
 
-The Dependent status is granted for a period ISA sets, up to 5 years <sup>[164](#o164)</sup>.
+The Dependent status is granted for a period ISA sets, up to 5 years <sup>[173](#o173)</sup>.
 
 <a id="what-a-dependant-needs"></a>
 
 #### 13.2.1 What a dependant needs
 
-- **Relationship proof:** the nikah nama (marriage certificate) or the child's birth certificate, with Japanese translations <sup>[164](#o164), [132](#o132)</sup>.
-- **The supporter's residence card or passport copy** <sup>[164](#o164)</sup>.
-- **The supporter's income proof:** an employment certificate, plus the resident tax certificate and tax payment certificate showing a year's income and tax, issued by the city or ward office where the supporter lived on 1 January <sup>[164](#o164)</sup>.
-- **If the supporter is a student:** a bank balance certificate in the supporter's name, or a scholarship certificate <sup>[164](#o164)</sup>.
+- **Relationship proof:** the nikah nama (marriage certificate) or the child's birth certificate, with Japanese translations <sup>[173](#o173), [141](#o141)</sup>.
+- **The supporter's residence card or passport copy** <sup>[173](#o173)</sup>.
+- **The supporter's income proof:** an employment certificate, plus the resident tax certificate and tax payment certificate showing a year's income and tax, issued by the city or ward office where the supporter lived on 1 January <sup>[173](#o173)</sup>.
+- **If the supporter is a student:** a bank balance certificate in the supporter's name, or a scholarship certificate <sup>[173](#o173)</sup>.
 
 <a id="how-a-dependant-applies"></a>
 
 #### 13.2.2 How a dependant applies
 
 1. <a id="how-a-dependant-applies-item-1"></a>**The supporter in Japan applies for each family member's COE** at the regional immigration bureau with the papers above; it is free and takes 1 to 3 months <sup>[73](#o73)</sup>.
-2. <a id="how-a-dependant-applies-item-2"></a>**The family member applies for the visa at VFS in Dhaka** with the form, passport, photo, COE copy and flight booking (as in [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)) <sup>[N69](#n69)</sup>.
-3. <a id="how-a-dependant-applies-item-3"></a>**In Japan, keep the status in order.** A dependant must notify ISA on divorce or the spouse's death <sup>[164](#o164)</sup>. A dependant can work only up to 28 hours a week with permission to engage in activities outside the status, which is free <sup>[166 (2024)](#o166), [167](#o167), [154 (2024)](#o154)</sup>.
+2. <a id="how-a-dependant-applies-item-2"></a>**The family member applies for the visa at VFS in Dhaka** with the form, passport, photo, COE copy and flight booking (as in [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)) <sup>[N76](#n76)</sup>.
+3. <a id="how-a-dependant-applies-item-3"></a>**In Japan, keep the status in order.** A dependant must notify ISA on divorce or the spouse's death <sup>[173](#o173)</sup>. A dependant can work only up to 28 hours a week with permission to engage in activities outside the status, which is free <sup>[175 (2024)](#o175), [176](#o176), [162 (2024)](#o162)</sup>.
 
 > **Need to know**
-> - Is there a minimum salary a Bangladeshi gijinkoku holder must earn before ISA grants a dependent COE? <sup>[164](#o164)</sup>
+> - Is there a minimum salary a Bangladeshi gijinkoku holder must earn before ISA grants a dependent COE? <sup>[173](#o173)</sup>
 > - Do brokers in Dhaka sell forged nikah namas, birth certificates or sponsor tax papers for Dependent COEs, and how have such cases been caught?
 
 <a id="spouse-of-a-japanese-national"></a>
 
 ### 13.3 Spouse of a Japanese national
 
-The Spouse or Child of Japanese National status covers a Japanese national's spouse and is granted for 5 years, 3 years, 1 year or 6 months <sup>[168](#o168)</sup>.
+The Spouse or Child of Japanese National status covers a Japanese national's spouse and is granted for 5 years, 3 years, 1 year or 6 months <sup>[177](#o177)</sup>.
 
 <a id="what-a-japanese-nationals-spouse-needs"></a>
 
 #### 13.3.1 What a Japanese national's spouse needs
 
-- the Japanese spouse's koseki tohon (family register) showing the marriage <sup>[169](#o169)</sup>;
-- a marriage certificate from Bangladesh <sup>[169](#o169)</sup>;
-- proof of who pays living costs: the supporter's resident tax and tax payment certificates <sup>[169](#o169)</sup>;
-- a letter of guarantee from the Japanese spouse living in Japan <sup>[169](#o169)</sup>;
-- the Japanese spouse's certificate of residence listing the household <sup>[169](#o169)</sup>;
-- ISA's questionnaire (shitsumonsho), available in English <sup>[169](#o169)</sup>;
-- 2 to 3 snapshots of the couple together, clearly showing both faces and not edited with apps, plus social media or call records <sup>[169](#o169)</sup>.
+- the Japanese spouse's koseki tohon (family register) showing the marriage <sup>[178](#o178)</sup>;
+- a marriage certificate from Bangladesh <sup>[178](#o178)</sup>;
+- proof of who pays living costs: the supporter's resident tax and tax payment certificates <sup>[178](#o178)</sup>;
+- a letter of guarantee from the Japanese spouse living in Japan <sup>[178](#o178)</sup>;
+- the Japanese spouse's certificate of residence listing the household <sup>[178](#o178)</sup>;
+- ISA's questionnaire (shitsumonsho), available in English <sup>[178](#o178)</sup>;
+- 2 to 3 snapshots of the couple together, clearly showing both faces and not edited with apps, plus social media or call records <sup>[178](#o178)</sup>.
 
 <a id="how-a-japanese-nationals-spouse-applies"></a>
 
 #### 13.3.2 How a Japanese national's spouse applies
 
-1. <a id="how-a-japanese-nationals-spouse-applies-item-1"></a>**Make sure the marriage is on record in both countries:** ISA needs the Japanese spouse's koseki showing the marriage and a marriage certificate from Bangladesh <sup>[169](#o169)</sup>.
+1. <a id="how-a-japanese-nationals-spouse-applies-item-1"></a>**Make sure the marriage is on record in both countries:** ISA needs the Japanese spouse's koseki showing the marriage and a marriage certificate from Bangladesh <sup>[178](#o178)</sup>.
 2. <a id="how-a-japanese-nationals-spouse-applies-item-2"></a>**The Japanese spouse applies for the COE** with the papers above; it is free and takes 1 to 3 months <sup>[73](#o73)</sup>.
-3. <a id="how-a-japanese-nationals-spouse-applies-item-3"></a>**Apply for the visa at VFS in Dhaka** (see [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)) <sup>[N69](#n69)</sup>.
+3. <a id="how-a-japanese-nationals-spouse-applies-item-3"></a>**Apply for the visa at VFS in Dhaka** (see [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)) <sup>[N76](#n76)</sup>.
 
 > **Need to know**
-> - Which Bangladeshi marriage documents does the Japanese city office accept to register a marriage with a Bangladeshi, and does it need MOFA attestation? <sup>[169](#o169)</sup>
+> - Which Bangladeshi marriage documents does the Japanese city office accept to register a marriage with a Bangladeshi, and does it need MOFA attestation? <sup>[178](#o178)</sup>
 
 <a id="marriage-scams"></a>
 
 #### 13.3.3 Marriage scams
 
-- **Paper marriages (gisō kekkon).** A spouse who does not live as a spouse for 6 months without good reason can lose the status, and a status obtained by deceit is revoked; getting permission by deceit carries up to 3 years in prison or a 3 million yen fine <sup>[64](#o64)</sup>. ISA asks for photos, call records and a long questionnaire precisely to test the relationship <sup>[169](#o169)</sup>.
+- **Paper marriages (gisō kekkon).** A spouse who does not live as a spouse for 6 months without good reason can lose the status, and a status obtained by deceit is revoked; getting permission by deceit carries up to 3 years in prison or a 3 million yen fine <sup>[64](#o64)</sup>. ISA asks for photos, call records and a long questionnaire precisely to test the relationship <sup>[178](#o178)</sup>.
 - **If a real marriage breaks down,** ISA must consider giving the person a chance to change status or apply for permanent residence before revoking the spouse status <sup>[64](#o64)</sup>.
 
 > **Need to know**
@@ -2287,7 +2306,7 @@ The Spouse or Child of Japanese National status covers a Japanese national's spo
 
 ### 13.4 Family of a Highly Skilled Professional
 
-An HSP can also bring a parent (in limited cases) and a domestic worker, and the spouse can work without meeting the degree rules (see [What you get](#what-you-get)) <sup>[134](#o134)</sup>.
+An HSP can also bring a parent (in limited cases) and a domestic worker, and the spouse can work without meeting the degree rules (see [What you get](#what-you-get)) <sup>[143](#o143)</sup>.
 
 <a id="where-to-get-help-with-a-family-visa"></a>
 
@@ -2299,7 +2318,7 @@ ISA's Immigration Information Center answers status questions on 0570-013904 (03
 
 ## 14 Permanent residence and citizenship
 
-Permanent residence (PR) normally needs 10 years' continuous stay in Japan, including 5 years on a work or residence status, and TITP and SSW (i) years do not count as work years <sup>[135](#o135)</sup>.
+Permanent residence (PR) normally needs 10 years' continuous stay in Japan, including 5 years on a work or residence status, and TITP and SSW (i) years do not count as work years <sup>[144](#o144)</sup>.
 
 <a id="permanent-residence"></a>
 
@@ -2309,41 +2328,41 @@ Permanent residence (PR) normally needs 10 years' continuous stay in Japan, incl
 
 #### 14.1.1 Requirements
 
-ISA's guidelines (revised 24 February 2026) require <sup>[135](#o135)</sup>:
-1. <a id="requirements-item-1"></a>**Good conduct:** a law-abiding life <sup>[135](#o135)</sup>.
-2. <a id="requirements-item-2"></a>**Independent living:** assets or skills so you are not a burden on the public <sup>[135](#o135)</sup>.
-3. <a id="requirements-item-3"></a>**Ten years:** in principle 10 years' continuous stay, including 5 years on a work or residence status other than TITP and SSW (i) <sup>[135](#o135)</sup>.
-4. <a id="requirements-item-4"></a>**No fines or prison sentences, and public duties paid on time:** tax, pension and health insurance, and immigration notifications; paying late counts against you even if paid by the time you apply <sup>[135](#o135)</sup>.
-5. <a id="requirements-item-5"></a>**The longest period of stay** for your current status; until 31 March 2027 a 3-year stay counts as the longest <sup>[135](#o135)</sup>.
+ISA's guidelines (revised 24 February 2026) require <sup>[144](#o144)</sup>:
+1. <a id="requirements-item-1"></a>**Good conduct:** a law-abiding life <sup>[144](#o144)</sup>.
+2. <a id="requirements-item-2"></a>**Independent living:** assets or skills so you are not a burden on the public <sup>[144](#o144)</sup>.
+3. <a id="requirements-item-3"></a>**Ten years:** in principle 10 years' continuous stay, including 5 years on a work or residence status other than TITP and SSW (i) <sup>[144](#o144)</sup>.
+4. <a id="requirements-item-4"></a>**No fines or prison sentences, and public duties paid on time:** tax, pension and health insurance, and immigration notifications; paying late counts against you even if paid by the time you apply <sup>[144](#o144)</sup>.
+5. <a id="requirements-item-5"></a>**The longest period of stay** for your current status; until 31 March 2027 a 3-year stay counts as the longest <sup>[144](#o144)</sup>.
 
-The spouse or child of a Japanese national or permanent resident does not need items 1 and 2 <sup>[135](#o135)</sup>.
+The spouse or child of a Japanese national or permanent resident does not need items 1 and 2 <sup>[144](#o144)</sup>.
 
 <a id="shorter-routes"></a>
 
 #### 14.1.2 Shorter routes
 
-- **Spouse of a Japanese or PR:** 3 years of real married life and 1 year living in Japan <sup>[135](#o135)</sup>.
-- **Long-Term Resident:** 5 years <sup>[135](#o135)</sup>.
-- **Recognised refugee:** 5 years after recognition <sup>[135](#o135)</sup>.
-- **HSP with 70+ points:** 3 years <sup>[135](#o135)</sup>.
-- **HSP with 80+ points or J-Skip (Special Highly Skilled Professional, since April 2023):** 1 year <sup>[135](#o135), [145](#o145)</sup>.
+- **Spouse of a Japanese or PR:** 3 years of real married life and 1 year living in Japan <sup>[144](#o144)</sup>.
+- **Long-Term Resident:** 5 years <sup>[144](#o144)</sup>.
+- **Recognised refugee:** 5 years after recognition <sup>[144](#o144)</sup>.
+- **HSP with 70+ points:** 3 years <sup>[144](#o144)</sup>.
+- **HSP with 80+ points or J-Skip (Special Highly Skilled Professional, since April 2023):** 1 year <sup>[144](#o144), [154](#o154)</sup>.
 
 <a id="cost-time-and-documents"></a>
 
 #### 14.1.3 Cost, time and documents
 
-- **Fee:** 200,000 yen, paid in revenue stamps only when granted; applications received by 30 September 2026 pay the old 10,000 yen <sup>[170](#o170), [139](#o139)</sup>. A reduced 20,000 yen can apply only to spouses and children of Japanese nationals or PRs (and similar) who live in hardship close to welfare level <sup>[170](#o170), [171](#o171)</sup>.
-- **Time:** 4 to 6 months; there is no appeal <sup>[170](#o170)</sup>.
-- **Tax and insurance proof:** 5 years of resident tax certificates and proof of paying on time, and 2 years of pension and health insurance records <sup>[172](#o172)</sup>.
-- **Guarantor:** normally a Japanese national or permanent resident living in Japan <sup>[170](#o170)</sup>.
-- **Your stay:** if it will expire while PR is pending, renew it separately <sup>[170](#o170)</sup>.
+- **Fee:** 200,000 yen, paid in revenue stamps only when granted; applications received by 30 September 2026 pay the old 10,000 yen <sup>[179](#o179), [148](#o148)</sup>. A reduced 20,000 yen can apply only to spouses and children of Japanese nationals or PRs (and similar) who live in hardship close to welfare level <sup>[179](#o179), [180](#o180)</sup>.
+- **Time:** 4 to 6 months; there is no appeal <sup>[179](#o179)</sup>.
+- **Tax and insurance proof:** 5 years of resident tax certificates and proof of paying on time, and 2 years of pension and health insurance records <sup>[181](#o181)</sup>.
+- **Guarantor:** normally a Japanese national or permanent resident living in Japan <sup>[179](#o179)</sup>.
+- **Your stay:** if it will expire while PR is pending, renew it separately <sup>[179](#o179)</sup>.
 
-Check ISA's PR checklist first: one "No" makes a refusal likely <sup>[170](#o170)</sup>.
+Check ISA's PR checklist first: one "No" makes a refusal likely <sup>[179](#o179)</sup>.
 
-A draft revision of the PR guidelines, open for public comment until 3 September 2026, adds a higher income standard and a concrete "national interest" test, and would not count time spent job-hunting or in refugee procedures toward the 10 years <sup>[N86](#n86)</sup>.
+A draft revision of the PR guidelines, open for public comment until 3 September 2026, adds a higher income standard and a concrete "national interest" test, and would not count time spent job-hunting or in refugee procedures toward the 10 years <sup>[N96](#n96)</sup>.
 
 > **Need to know**
-> - Has the September 2026 draft of the PR guidelines been adopted, and what income level does it set? <sup>[N86](#n86)</sup>
+> - Has the September 2026 draft of the PR guidelines been adopted, and what income level does it set? <sup>[N96](#n96)</sup>
 > - Do agents or administrative scriveners charge Bangladeshis for PR applications, how much, and do any sell a guarantor?
 
 For help with an application, ISA's Immigration Information Center is on 0570-013904 (03-5796-7112 from IP phones or abroad) <sup>[48](#o48)</sup>.
@@ -2352,48 +2371,48 @@ For help with an application, ISA's Immigration Information Center is on 0570-01
 
 #### 14.1.4 Realistic timelines
 
-- **Engineer/Specialist from day one:** 10 years, and you must hold the longest period of stay for your status (until 31 March 2027, a 3-year stay counts) <sup>[135](#o135)</sup>.
-- **Student, then Engineer/Specialist:** student years count toward the 10 years but you also need 5 years on the work status <sup>[135](#o135)</sup>.
-- **TITP or SSW (i), then another status:** those years do not count as work years, so the 5 work years start only on SSW (ii), Engineer/Specialist or another work status <sup>[135](#o135)</sup>.
-- **HSP:** 3 years at 70 points, 1 year at 80 points <sup>[135](#o135)</sup>.
-- **Spouse of a Japanese national:** 3 years married and 1 year in Japan <sup>[135](#o135)</sup>.
+- **Engineer/Specialist from day one:** 10 years, and you must hold the longest period of stay for your status (until 31 March 2027, a 3-year stay counts) <sup>[144](#o144)</sup>.
+- **Student, then Engineer/Specialist:** student years count toward the 10 years but you also need 5 years on the work status <sup>[144](#o144)</sup>.
+- **TITP or SSW (i), then another status:** those years do not count as work years, so the 5 work years start only on SSW (ii), Engineer/Specialist or another work status <sup>[144](#o144)</sup>.
+- **HSP:** 3 years at 70 points, 1 year at 80 points <sup>[144](#o144)</sup>.
+- **Spouse of a Japanese national:** 3 years married and 1 year in Japan <sup>[144](#o144)</sup>.
 
 <a id="naturalisation-japanese-citizenship"></a>
 
 ### 14.2 Naturalisation (Japanese citizenship)
 
-Naturalisation needs <sup>[173](#o173)</sup>:
-- 5 years' continuous residence, on a valid status of residence <sup>[173](#o173)</sup>;
-- age 18 or over and adult under Bangladeshi law <sup>[173](#o173)</sup>;
-- good conduct, judged on criminal record, tax payment and nuisance to others <sup>[173](#o173)</sup>;
-- enough household income to live without hardship; a spouse's income counts <sup>[173](#o173)</sup>;
-- giving up Bangladeshi nationality in principle <sup>[173](#o173)</sup>;
-- Japanese good enough for daily life, in speaking, reading and writing <sup>[173](#o173)</sup>.
+Naturalisation needs <sup>[182](#o182)</sup>:
+- 5 years' continuous residence, on a valid status of residence <sup>[182](#o182)</sup>;
+- age 18 or over and adult under Bangladeshi law <sup>[182](#o182)</sup>;
+- good conduct, judged on criminal record, tax payment and nuisance to others <sup>[182](#o182)</sup>;
+- enough household income to live without hardship; a spouse's income counts <sup>[182](#o182)</sup>;
+- giving up Bangladeshi nationality in principle <sup>[182](#o182)</sup>;
+- Japanese good enough for daily life, in speaking, reading and writing <sup>[182](#o182)</sup>.
 
-From 1 April 2026 the Ministry of Justice requires, in principle, 10 years' stay to show integration and checks tax and social insurance payments over a longer period <sup>[174](#o174)</sup>.
+From 1 April 2026 the Ministry of Justice requires, in principle, 10 years' stay to show integration and checks tax and social insurance payments over a longer period <sup>[183](#o183)</sup>.
 
-1. <a id="naturalisation-japanese-citizenship-item-1"></a>**Go in person to the Legal Affairs Bureau (homukyoku) for your address** and ask which documents your case needs <sup>[173](#o173)</sup>.
-2. <a id="naturalisation-japanese-citizenship-item-2"></a>**Prepare the documents:** the application with a photo, a statement of motivation, a CV, and proof of income and tax payment <sup>[173](#o173)</sup>. Nationality and family documents must in principle come from Bangladeshi authorities <sup>[173](#o173)</sup>.
+1. <a id="naturalisation-japanese-citizenship-item-1"></a>**Go in person to the Legal Affairs Bureau (homukyoku) for your address** and ask which documents your case needs <sup>[182](#o182)</sup>.
+2. <a id="naturalisation-japanese-citizenship-item-2"></a>**Prepare the documents:** the application with a photo, a statement of motivation, a CV, and proof of income and tax payment <sup>[182](#o182)</sup>. Nationality and family documents must in principle come from Bangladeshi authorities <sup>[182](#o182)</sup>.
 
-A child born in Japan to two Bangladeshi parents does not become Japanese (see [Having a child in Japan](#having-a-child-in-japan)) <sup>[173](#o173), [175](#o175)</sup>.
+A child born in Japan to two Bangladeshi parents does not become Japanese (see [Having a child in Japan](#having-a-child-in-japan)) <sup>[182](#o182), [184](#o184)</sup>.
 
 > **Need to know**
-> - How long does naturalisation take at the Tokyo Legal Affairs Bureau, and does Bangladesh's Home Ministry issue a certificate of loss of nationality? <sup>[173](#o173)</sup>
+> - How long does naturalisation take at the Tokyo Legal Affairs Bureau, and does Bangladesh's Home Ministry issue a certificate of loss of nationality? <sup>[182](#o182)</sup>
 
 <a id="changing-visa-type"></a>
 
 ## 15 Changing visa type
 
-A person already in Japan can apply to ISA to switch to another status without leaving Japan, from the time the reason arises until the current stay expires <sup>[176](#o176), [139](#o139)</sup>.
+A person already in Japan can apply to ISA to switch to another status without leaving Japan, from the time the reason arises until the current stay expires <sup>[185](#o185), [148](#o148)</sup>.
 
 <a id="how-a-change-works"></a>
 
 ### 15.1 How a change works
 
-1. <a id="how-a-change-works-item-1"></a>**Apply at the regional immigration bureau for your address, or online.** You must be in Japan, even if your employer or a gyoseishoshi (administrative scrivener, a licensed paperwork professional) files for you; being busy at work is not a reason for a relative to file instead <sup>[139](#o139)</sup>.
-2. <a id="how-a-change-works-item-2"></a>**Show the new activity is real and fits a status,** with the documents for the new status <sup>[139](#o139)</sup>.
-3. <a id="how-a-change-works-item-3"></a>**Wait 1 to 2 months.** There is no appeal <sup>[139](#o139)</sup>.
-4. <a id="how-a-change-works-item-4"></a>**Pay the fee only when approved,** in revenue stamps: 10,000 to 75,000 yen at the counter depending on the period granted; online it is less, for example 27,330 yen including the payment fee for a 1-year stay <sup>[139](#o139), [140](#o140)</sup>.
+1. <a id="how-a-change-works-item-1"></a>**Apply at the regional immigration bureau for your address, or online.** You must be in Japan, even if your employer or a gyoseishoshi (administrative scrivener, a licensed paperwork professional) files for you; being busy at work is not a reason for a relative to file instead <sup>[148](#o148)</sup>.
+2. <a id="how-a-change-works-item-2"></a>**Show the new activity is real and fits a status,** with the documents for the new status <sup>[148](#o148)</sup>.
+3. <a id="how-a-change-works-item-3"></a>**Wait 1 to 2 months.** There is no appeal <sup>[148](#o148)</sup>.
+4. <a id="how-a-change-works-item-4"></a>**Pay the fee only when approved,** in revenue stamps: 10,000 to 75,000 yen at the counter depending on the period granted; online it is less, for example 27,330 yen including the payment fee for a 1-year stay <sup>[148](#o148), [149](#o149)</sup>.
 
 For questions about a change of status or permanent residence, call ISA's Immigration Information Center on 0570-013904 (03-5796-7112 from IP phones or abroad) <sup>[48](#o48)</sup>.
 
@@ -2401,7 +2420,7 @@ For questions about a change of status or permanent residence, call ISA's Immigr
 
 ### 15.2 Student to work
 
-1. <a id="student-to-work-item-1"></a>**Get a job offer that fits Engineer/Specialist** (see [Engineer/Specialist in Humanities/International Services](#engineerspecialist-in-humanitiesinternational-services)) and apply for a change of status <sup>[132](#o132), [139](#o139)</sup>.
+1. <a id="student-to-work-item-1"></a>**Get a job offer that fits Engineer/Specialist** (see [Engineer/Specialist in Humanities/International Services](#engineerspecialist-in-humanitiesinternational-services)) and apply for a change of status <sup>[141](#o141), [148](#o148)</sup>.
 2. <a id="student-to-work-item-2"></a>**If you graduate without a job,** graduates of Japanese universities, and some graduates of senmon gakko and of Japanese language schools who already hold a foreign degree, can switch to Designated Activities to keep job hunting; you can apply before graduation with the school's recommendation and an expected-graduation certificate <sup>[48](#o48)</sup>.
 3. <a id="student-to-work-item-3"></a>**For SSW instead,** a student must pass the SSW tests <sup>[46](#o46)</sup>. Food service is closed to this change since 13 April 2026 <sup>[5](#o5)</sup>.
 
@@ -2415,34 +2434,34 @@ While studying, part-time work is limited to 28 hours a week (8 hours a day in l
 2. <a id="titp-to-ssw-i-item-2"></a>**If you have no evaluation record,** submit a statement of reasons or an explanatory paper <sup>[3](#o3)</sup>.
 3. <a id="titp-to-ssw-i-item-3"></a>**Sign a contract with the new employer and apply** for the change of status <sup>[46](#o46)</sup>.
 
-TITP years do not count as work years toward PR <sup>[135](#o135)</sup>.
+TITP years do not count as work years toward PR <sup>[144](#o144)</sup>.
 
 <a id="ssw-i-to-ssw-ii"></a>
 
 ### 15.4 SSW (i) to SSW (ii)
 
 1. <a id="ssw-i-to-ssw-ii-item-1"></a>**Pass the SSW (ii) skills test for your field;** some fields require work experience before you can sit it <sup>[27](#o27)</sup>.
-2. <a id="ssw-i-to-ssw-ii-item-2"></a>**Apply for the change.** SSW (i) is limited to 5 years in total; SSW (ii) has no upper limit and allows family <sup>[40](#o40), [165](#o165)</sup>.
+2. <a id="ssw-i-to-ssw-ii-item-2"></a>**Apply for the change.** SSW (i) is limited to 5 years in total; SSW (ii) has no upper limit and allows family <sup>[40](#o40), [174](#o174)</sup>.
 
 <a id="dependant-to-work"></a>
 
 ### 15.5 Dependant to work
 
-- **Up to 28 hours a week:** apply for permission to engage in activities outside the status; it is free <sup>[166 (2024)](#o166), [154 (2024)](#o154)</sup>.
-- **Full-time on a work status:** the dependant must meet that status's rules, such as a degree for Engineer/Specialist <sup>[136](#o136)</sup>.
-- **Children raised in Japan:** a dependant who entered before 18, finished compulsory education and high school in Japan and has a job can change to Long-Term Resident <sup>[166 (2024)](#o166)</sup>.
+- **Up to 28 hours a week:** apply for permission to engage in activities outside the status; it is free <sup>[175 (2024)](#o175), [162 (2024)](#o162)</sup>.
+- **Full-time on a work status:** the dependant must meet that status's rules, such as a degree for Engineer/Specialist <sup>[145](#o145)</sup>.
+- **Children raised in Japan:** a dependant who entered before 18, finished compulsory education and high school in Japan and has a job can change to Long-Term Resident <sup>[175 (2024)](#o175)</sup>.
 
 <a id="visit-to-work-not-allowed"></a>
 
 ### 15.6 Visit to work: not allowed
 
-The Immigration Act says a change from Temporary Visitor (the short-stay visa) is not granted unless there are unavoidable special circumstances <sup>[64](#o64)</sup>. To work, leave Japan and come back with a COE-based visa (see [Step 2: The employer applies for your COE](#step-2-the-employer-applies-for-your-coe) and [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)) <sup>[73](#o73)</sup>. Asylum is not a way to stay and work (see [Asylum](#asylum)) <sup>[177 (2019)](#o177)</sup>.
+The Immigration Act says a change from Temporary Visitor (the short-stay visa) is not granted unless there are unavoidable special circumstances <sup>[64](#o64)</sup>. To work, leave Japan and come back with a COE-based visa (see [Step 2: The employer applies for your COE](#step-2-the-employer-applies-for-your-coe) and [Step 3: Get the visa at VFS Global in Dhaka](#step-3-get-the-visa-at-vfs-global-in-dhaka)) <sup>[73](#o73)</sup>. Asylum is not a way to stay and work (see [Asylum](#asylum)) <sup>[186 (2019)](#o186)</sup>.
 
 <a id="asylum"></a>
 
 ## 16 Asylum
 
-Japan recognises very few refugees: 187 people in 2025, while 11,298 applied that year, and Bangladesh is one of the five most common nationalities applying <sup>[30](#o30)</sup>. Asylum is not a way to work in Japan <sup>[177 (2019)](#o177)</sup>.
+Japan recognises very few refugees: 187 people in 2025, while 11,298 applied that year, and Bangladesh is one of the five most common nationalities applying <sup>[30](#o30)</sup>. Asylum is not a way to work in Japan <sup>[186 (2019)](#o186)</sup>.
 
 <a id="how-few-are-recognised"></a>
 
@@ -2450,7 +2469,7 @@ Japan recognises very few refugees: 187 people in 2025, while 11,298 applied tha
 
 - **2025:** 11,298 applications; of 14,832 cases processed, 183 were recognised at first instance and 9,214 refused (79 of those refused got complementary protection) <sup>[30](#o30)</sup>.
 - **On review (appeal) in 2025:** 7,702 requests; 8 succeeded and 3,422 were refused <sup>[30](#o30)</sup>.
-- **2024:** 12,373 applications and 190 recognised <sup>[178](#o178)</sup>.
+- **2024:** 12,373 applications and 190 recognised <sup>[187](#o187)</sup>.
 
 Most of those allowed to stay in 2025 got complementary protection (474) or a humanitarian stay (525), not refugee status <sup>[30](#o30)</sup>. Complementary protection, in place since 1 December 2023, is for people such as conflict evacuees who are not Convention refugees but need similar protection <sup>[31](#o31)</sup>.
 
@@ -2458,7 +2477,7 @@ Most of those allowed to stay in 2025 got complementary protection (474) or a hu
 
 ### 16.2 Bangladeshi applicants
 
-Bangladesh was among the five main nationalities of applicants in 2025 (with Thailand, Myanmar, India and Sri Lanka), and among the five main nationalities appealing refusals in 2024 <sup>[30](#o30), [178](#o178)</sup>.
+Bangladesh was among the five main nationalities of applicants in 2025 (with Thailand, Myanmar, India and Sri Lanka), and among the five main nationalities appealing refusals in 2024 <sup>[30](#o30), [187](#o187)</sup>.
 
 > **Need to know**
 > - How many Bangladeshis applied for refugee status in Japan in 2024 and 2025, and how many were recognised? ISA's nationality tables (PDF) could not be read as text. <sup>[30](#o30)</sup>
@@ -2467,24 +2486,24 @@ Bangladesh was among the five main nationalities of applicants in 2025 (with Tha
 
 ### 16.3 The 2024 rule: deportation after the third application
 
-The amended Immigration Act (Law No. 56 of 2023) took effect on 10 June 2024 <sup>[31](#o31)</sup>. Before it, any pending refugee claim stopped deportation, and ISA says some people applied again and again to avoid removal <sup>[179 (2023)](#o179)</sup>. Now these people can be deported while a claim is pending <sup>[31](#o31), [64](#o64)</sup>:
+The amended Immigration Act (Law No. 56 of 2023) took effect on 10 June 2024 <sup>[31](#o31)</sup>. Before it, any pending refugee claim stopped deportation, and ISA says some people applied again and again to avoid removal <sup>[188 (2023)](#o188)</sup>. Now these people can be deported while a claim is pending <sup>[31](#o31), [64](#o64)</sup>:
 - someone on a third or later application;
 - someone sentenced to 3 years' prison or more;
 - a terrorist.
 
-A third-time applicant is protected only by submitting material showing substantial reason to recognise them <sup>[31](#o31), [49](#o49)</sup>. In 2025, 1,305 applicants, about 11.6%, had applied before <sup>[30](#o30)</sup>. A deported person is normally barred from Japan for 5 or 10 years, while an overstayer who leaves voluntarily under a departure order faces 1 year <sup>[167](#o167), [31](#o31)</sup>.
+A third-time applicant is protected only by submitting material showing substantial reason to recognise them <sup>[31](#o31), [49](#o49)</sup>. In 2025, 1,305 applicants, about 11.6%, had applied before <sup>[30](#o30)</sup>. A deported person is normally barred from Japan for 5 or 10 years, while an overstayer who leaves voluntarily under a departure order faces 1 year <sup>[176](#o176), [31](#o31)</sup>.
 
 <a id="work-while-a-claim-is-pending-and-how-it-was-tightened"></a>
 
 ### 16.4 Work while a claim is pending, and how it was tightened
 
-Until 14 January 2018, applicants could generally work 6 months after applying <sup>[177 (2019)](#o177)</sup>. From 15 January 2018 ISA sorts each claim <sup>[180 (2018)](#o180), [181 (2018)](#o181)</sup>:
-- **A:** likely refugees or civil-war cases, who quickly get a status allowing work <sup>[180 (2018)](#o180), [181 (2018)](#o181)</sup>;
-- **B:** claims clearly not on Convention grounds, who are not allowed to stay <sup>[181 (2018)](#o181), [180 (2018)](#o180)</sup>;
-- **C:** repeat claims with the same story <sup>[181 (2018)](#o181)</sup>;
-- **D:** all others <sup>[181 (2018)](#o181)</sup>.
+Until 14 January 2018, applicants could generally work 6 months after applying <sup>[186 (2019)](#o186)</sup>. From 15 January 2018 ISA sorts each claim <sup>[189 (2018)](#o189), [190 (2018)](#o190)</sup>:
+- **A:** likely refugees or civil-war cases, who quickly get a status allowing work <sup>[189 (2018)](#o189), [190 (2018)](#o190)</sup>;
+- **B:** claims clearly not on Convention grounds, who are not allowed to stay <sup>[190 (2018)](#o190), [189 (2018)](#o189)</sup>;
+- **C:** repeat claims with the same story <sup>[190 (2018)](#o190)</sup>;
+- **D:** all others <sup>[190 (2018)](#o190)</sup>.
 
-Applicants who stopped their original activity before applying (absconded technical interns, students who were expelled, dropped out or graduated) get no work permission and only 3-month stays <sup>[180 (2018)](#o180), [181 (2018)](#o181), [182 (2018)](#o182)</sup>. ISA found that in the first half of 2017 about 80% of TITP-status applicants and 68% of student-status applicants applied after leaving their training or school <sup>[181 (2018)](#o181)</sup>. Applicants who clearly are not refugees face departure and deportation when their stay expires <sup>[177 (2019)](#o177)</sup>.
+Applicants who stopped their original activity before applying (absconded technical interns, students who were expelled, dropped out or graduated) get no work permission and only 3-month stays <sup>[189 (2018)](#o189), [190 (2018)](#o190), [191 (2018)](#o191)</sup>. ISA found that in the first half of 2017 about 80% of TITP-status applicants and 68% of student-status applicants applied after leaving their training or school <sup>[190 (2018)](#o190)</sup>. Applicants who clearly are not refugees face departure and deportation when their stay expires <sup>[186 (2019)](#o186)</sup>.
 
 An applicant can apply to change to "Designated Activities (refugee applicant)" to stay while waiting <sup>[49](#o49)</sup>. A technical intern now gets this change only if the training could not continue even after the supervising body tried to help them return or move <sup>[49](#o49)</sup>.
 
@@ -2493,7 +2512,7 @@ An applicant can apply to change to "Designated Activities (refugee applicant)" 
 ### 16.5 Brokers selling asylum as a work route
 
 - **The pitch:** a broker says an asylum claim gives a work permit, or that certain work earns a visa. In 2017 two Bangladeshi asylum seekers did Fukushima radiation clean-up after brokers and construction firms told them it would extend their visas; the Justice Ministry said no residence permit was on offer for that work <sup>[N45 (2017)](#n45)</sup>.
-- **The facts:** ISA states, in a notice it publishes in Bengali, that applying for refugee recognition does not mean you can work in Japan <sup>[183](#o183), [177 (2019)](#o177)</sup>. Among claims ISA refused, the most common was trouble with acquaintances or neighbours at home (about 44%), two-thirds of it over debts; others gave a wish to work in Japan <sup>[180 (2018)](#o180)</sup>.
+- **The facts:** ISA states, in a notice it publishes in Bengali, that applying for refugee recognition does not mean you can work in Japan <sup>[192](#o192), [186 (2019)](#o186)</sup>. Among claims ISA refused, the most common was trouble with acquaintances or neighbours at home (about 44%), two-thirds of it over debts; others gave a wish to work in Japan <sup>[189 (2018)](#o189)</sup>.
 - **The cost to you:** working without permission carries up to 1 year in prison or a 2 million yen fine, and the broker or employer up to 3 years or 3 million yen <sup>[64](#o64)</sup>.
 
 <a id="if-your-fear-of-persecution-is-real"></a>
@@ -2502,51 +2521,51 @@ An applicant can apply to change to "Designated Activities (refugee applicant)" 
 
 1. <a id="if-your-fear-of-persecution-is-real-item-1"></a>**Apply at the regional immigration bureau for where you live,** in person, with the application form, a 4 x 3 cm photo, evidence or a written statement of why you fear persecution, and your passport or residence card <sup>[49](#o49)</sup>. There is no fee and no time limit <sup>[49](#o49)</sup>.
 2. <a id="if-your-fear-of-persecution-is-real-item-2"></a>**Go during counter hours:** weekdays 9:00 to 12:00 and 13:00 to 16:00 (Tokyo until 15:00) <sup>[49](#o49)</sup>.
-3. <a id="if-your-fear-of-persecution-is-real-item-3"></a>**Wait.** ISA's standard time is 6 months, but the Japan Association for Refugees (JAR) reports an average of about 2 years 11 months <sup>[49](#o49), [N87](#n87)</sup>.
+3. <a id="if-your-fear-of-persecution-is-real-item-3"></a>**Wait.** ISA's standard time is 6 months, but the Japan Association for Refugees (JAR) reports an average of about 2 years 11 months <sup>[49](#o49), [N97](#n97)</sup>.
 4. <a id="if-your-fear-of-persecution-is-real-item-4"></a>**If refused,** you can request review; how is explained in the refusal notice <sup>[49](#o49)</sup>.
 
-JAR's office is at TAS Building 4F, 2-5-2 Nishi-Kanda, Chiyoda-ku, Tokyo, phone 03-5379-6001 <sup>[N87](#n87)</sup>.
+JAR's office is at TAS Building 4F, 2-5-2 Nishi-Kanda, Chiyoda-ku, Tokyo, phone 03-5379-6001 <sup>[N97](#n97)</sup>.
 
 > **Need to know**
-> - Does JAR advise Bangladeshi applicants in Bengali, and on which days does it take walk-ins? <sup>[N87](#n87)</sup>
+> - Does JAR advise Bangladeshi applicants in Bengali, and on which days does it take walk-ins? <sup>[N97](#n97)</sup>
 
 <a id="having-a-child-in-japan"></a>
 
 ## 17 Having a child in Japan
 
-A baby born in Japan to two Bangladeshi parents does not get Japanese nationality, so the parents must register the birth in Japan, get the baby a status of residence and register the baby as a Bangladeshi <sup>[175](#o175)</sup>.
+A baby born in Japan to two Bangladeshi parents does not get Japanese nationality, so the parents must register the birth in Japan, get the baby a status of residence and register the baby as a Bangladeshi <sup>[184](#o184)</sup>.
 
 <a id="step-1-notify-the-birth-at-the-city-office-within-14-days"></a>
 
 ### 17.1 Step 1: Notify the birth at the city office within 14 days
 
-1. <a id="step-1-notify-the-birth-at-the-city-office-within-14-days-item-1"></a>**Within 14 days,** the mother or father files the birth notification at the city or ward office of the place of birth or of their address <sup>[184](#o184)</sup>.
-2. <a id="step-1-notify-the-birth-at-the-city-office-within-14-days-item-2"></a>**Get the certificate of entry items in the birth notification** (shussei todoke kisai jikō shōmeisho) from the city office; ISA needs it <sup>[167](#o167)</sup>.
+1. <a id="step-1-notify-the-birth-at-the-city-office-within-14-days-item-1"></a>**Within 14 days,** the mother or father files the birth notification at the city or ward office of the place of birth or of their address <sup>[193](#o193)</sup>.
+2. <a id="step-1-notify-the-birth-at-the-city-office-within-14-days-item-2"></a>**Get the certificate of entry items in the birth notification** (shussei todoke kisai jikō shōmeisho) from the city office; ISA needs it <sup>[176](#o176)</sup>.
 
 <a id="step-2-the-babys-status-of-residence-within-30-days"></a>
 
 ### 17.2 Step 2: The baby's status of residence within 30 days
 
-A baby who will stay longer than 60 days must apply to the regional immigration bureau within 30 days of birth <sup>[167](#o167), [175](#o175)</sup>. There is no fee <sup>[175](#o175)</sup>.
+A baby who will stay longer than 60 days must apply to the regional immigration bureau within 30 days of birth <sup>[176](#o176), [184](#o184)</sup>. There is no fee <sup>[184](#o184)</sup>.
 
-You'll need <sup>[167](#o167), [164](#o164)</sup>:
+You'll need <sup>[176](#o176), [173](#o173)</sup>:
 - the application form for permission to acquire status of residence;
 - the certificate of entry items in the birth notification;
 - the baby's passport, if issued;
 - proof of the parent's relationship and income (for a Dependent child: the supporter's residence card copy, employment certificate and tax certificates);
 - a certificate of residence (jūminhyō) from the city office.
 
-No photo is needed for a baby under 1 <sup>[164](#o164)</sup>. A child of a permanent resident can instead apply for permanent residence status within 30 days, free <sup>[170](#o170)</sup>.
+No photo is needed for a baby under 1 <sup>[173](#o173)</sup>. A child of a permanent resident can instead apply for permanent residence status within 30 days, free <sup>[179](#o179)</sup>.
 
 <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo"></a>
 
 ### 17.3 Step 3: Register the birth with the Bangladesh Embassy in Tokyo
 
-The embassy issues birth certificates only to Bangladeshi citizens born in Japan <sup>[185](#o185)</sup>.
+The embassy issues birth certificates only to Bangladeshi citizens born in Japan <sup>[194](#o194)</sup>.
 
-1. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-1"></a>**Apply online at bdris.gov.bd;** the embassy acts only on online applications <sup>[185](#o185)</sup>. Keep the email and phone number you used, because a later correction needs the same ones <sup>[185](#o185)</sup>.
-2. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-2"></a>**Pay 250 yen** into the embassy's account: Mitsubishi UFJ Bank, Kojimachi branch (616), ordinary account 0393471, "Embassy of Bangladesh Tokyo Consular" <sup>[185](#o185)</sup>.
-3. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-3"></a>**Send or bring these** <sup>[185](#o185)</sup>:
+1. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-1"></a>**Apply online at bdris.gov.bd;** the embassy acts only on online applications <sup>[194](#o194)</sup>. Keep the email and phone number you used, because a later correction needs the same ones <sup>[194](#o194)</sup>.
+2. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-2"></a>**Pay 250 yen** into the embassy's account: Mitsubishi UFJ Bank, Kojimachi branch (616), ordinary account 0393471, "Embassy of Bangladesh Tokyo Consular" <sup>[194](#o194)</sup>.
+3. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-3"></a>**Send or bring these** <sup>[194](#o194)</sup>:
    - the printout of the online application;
    - both parents' online birth certificates;
    - both parents' passport copies;
@@ -2554,67 +2573,67 @@ The embassy issues birth certificates only to Bangladeshi citizens born in Japan
    - a family certificate;
    - the original payment receipt;
    - a return Letter Pack with your address.
-4. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-4"></a>**Receive the certificate** in about 7 to 10 working days <sup>[185](#o185), [186](#o186)</sup>.
+4. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-tokyo-item-4"></a>**Receive the certificate** in about 7 to 10 working days <sup>[194](#o194), [195](#o195)</sup>.
 
-If you register the birth in Bangladesh instead, the place of birth must say "Japan", or the passport cannot show Japan <sup>[185](#o185)</sup>. Corrections cost 500 yen <sup>[185](#o185)</sup>.
+If you register the birth in Bangladesh instead, the place of birth must say "Japan", or the passport cannot show Japan <sup>[194](#o194)</sup>. Corrections cost 500 yen <sup>[194](#o194)</sup>.
 
 <a id="step-4-the-babys-passport"></a>
 
 ### 17.4 Step 4: The baby's passport
 
-1. <a id="step-4-the-babys-passport-item-1"></a>**Fill in the e-passport form online** at epassport.gov.bd and choose "Skip Payment"; the embassy collects the fee separately <sup>[186](#o186)</sup>.
-2. <a id="step-4-the-babys-passport-item-2"></a>**Pay the fee** into the same embassy account <sup>[185](#o185)</sup>. The embassy's e-passport page lists 17,000 yen for a 48-page, 5-year passport and 21,000 yen for 10 years <sup>[187](#o187)</sup>.
-3. <a id="step-4-the-babys-passport-item-3"></a>**Send or bring** the birth registration certificate, copies of both sides of the residence cards of the baby and both parents, both parents' passport copies, the original payment receipt, a photo (a 2L-size colour print for children under 6) and a sheet with your contact details <sup>[186](#o186), [187](#o187)</sup>.
-4. <a id="step-4-the-babys-passport-item-4"></a>**Post it if you cannot come:** enclose a red-border Letter Pack (Japan Post's prepaid envelope, 520 yen) for the return; the e-passport page asks for two return Letter Packs for a child under 6 <sup>[186](#o186), [187](#o187)</sup>. A child under 5 need not attend for a first passport <sup>[186](#o186)</sup>; the e-passport page says a child under 6 needs no biometric enrolment <sup>[187](#o187)</sup>.
-5. <a id="step-4-the-babys-passport-item-5"></a>**Wait 20 days to 1.5 months;** there are no emergency passports abroad <sup>[186](#o186)</sup>.
+1. <a id="step-4-the-babys-passport-item-1"></a>**Fill in the e-passport form online** at epassport.gov.bd and choose "Skip Payment"; the embassy collects the fee separately <sup>[195](#o195)</sup>.
+2. <a id="step-4-the-babys-passport-item-2"></a>**Pay the fee** into the same embassy account <sup>[194](#o194)</sup>. The embassy's e-passport page lists 17,000 yen for a 48-page, 5-year passport and 21,000 yen for 10 years <sup>[196](#o196)</sup>.
+3. <a id="step-4-the-babys-passport-item-3"></a>**Send or bring** the birth registration certificate, copies of both sides of the residence cards of the baby and both parents, both parents' passport copies, the original payment receipt, a photo (a 2L-size colour print for children under 6) and a sheet with your contact details <sup>[195](#o195), [196](#o196)</sup>.
+4. <a id="step-4-the-babys-passport-item-4"></a>**Post it if you cannot come:** enclose a red-border Letter Pack (Japan Post's prepaid envelope, 520 yen) for the return; the e-passport page asks for two return Letter Packs for a child under 6 <sup>[195](#o195), [196](#o196)</sup>. A child under 5 need not attend for a first passport <sup>[195](#o195)</sup>; the e-passport page says a child under 6 needs no biometric enrolment <sup>[196](#o196)</sup>.
+5. <a id="step-4-the-babys-passport-item-5"></a>**Wait 20 days to 1.5 months;** there are no emergency passports abroad <sup>[195](#o195)</sup>.
 
-The embassy's consular section is open 10:00 to 14:00 on the first Sunday of each month; consular email consular.bdembjp@mofa.gov.bd, passport line 03-3230-1773 <sup>[186](#o186), [185](#o185), [128](#o128)</sup>.
+The embassy's consular section is open 10:00 to 14:00 on the first Sunday of each month; consular email consular.bdembjp@mofa.gov.bd, passport line 03-3230-1773 <sup>[195](#o195), [194](#o194), [137](#o137)</sup>.
 
 > **Need to know**
-> - Is the baby's 5-year passport fee 17,000 yen (e-passport page, November 2026) or 18,000 yen (newborn FAQ, July 2026)? The FAQ says a preschool or kindergarten certificate does not qualify a child for the student rate <sup>[187](#o187), [186](#o186)</sup>.
+> - Is the baby's 5-year passport fee 17,000 yen (e-passport page, November 2026) or 18,000 yen (newborn FAQ, July 2026)? The FAQ says a preschool or kindergarten certificate does not qualify a child for the student rate <sup>[196](#o196), [195](#o195)</sup>.
 
 <a id="sending-money-home"></a>
 
 ## 18 Sending money home
 
-Money sent home from Japan reached Bangladesh at USD 105.9 million in fiscal year 2024-25 and USD 94.7 million in 2025-26 (Bangladesh's fiscal year runs July to June) <sup>[188](#o188)</sup>. Earlier years were USD 22.9 million (2016-17), 31.4 million (2017-18), 49.5 million (2018-19), 49.3 million (2019-20), 79.5 million (2020-21), 69.3 million (2021-22), 113.0 million (2022-23) and 76.6 million (2023-24) <sup>[188](#o188)</sup>. In July-August 2026 Japan was the 22nd-largest source, at USD 19.74 million (7.10 million in July, 12.64 million in August) <sup>[188](#o188)</sup>.
+Money sent home from Japan reached Bangladesh at USD 105.9 million in fiscal year 2024-25 and USD 94.7 million in 2025-26 (Bangladesh's fiscal year runs July to June) <sup>[197](#o197)</sup>. Earlier years were USD 22.9 million (2016-17), 31.4 million (2017-18), 49.5 million (2018-19), 49.3 million (2019-20), 79.5 million (2020-21), 69.3 million (2021-22), 113.0 million (2022-23) and 76.6 million (2023-24) <sup>[197](#o197)</sup>. In July-August 2026 Japan was the 22nd-largest source, at USD 19.74 million (7.10 million in July, 12.64 million in August) <sup>[197](#o197)</sup>.
 
 <a id="use-a-bank-or-registered-transfer-company-never-hundi"></a>
 
 ### 18.1 Use a bank or registered transfer company, never hundi
 
-In Japan only banks and funds transfer service providers (資金移動業者, "shikin idō gyōsha": remittance companies registered with the Financial Services Agency, FSA, Japan's financial regulator) may send money abroad <sup>[117 (2024)](#o117)</sup>. Using one that is not licensed is illegal, and the FSA says that if you are unsure a provider is legitimate, do not use it <sup>[117 (2024)](#o117)</sup>. Bangladesh's government also asks workers to send money only through legal channels, not hundi (informal transfer through brokers who pay out in taka at home) or other unlicensed agents <sup>[14](#o14)</sup>. Money sent legally earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N88](#n88), [189](#o189)</sup>.
+In Japan only banks and funds transfer service providers (資金移動業者, "shikin idō gyōsha": remittance companies registered with the Financial Services Agency, FSA, Japan's financial regulator) may send money abroad <sup>[124 (2024)](#o124)</sup>. Using one that is not licensed is illegal, and the FSA says that if you are unsure a provider is legitimate, do not use it <sup>[124 (2024)](#o124)</sup>. Bangladesh's government also asks workers to send money only through legal channels, not hundi (informal transfer through brokers who pay out in taka at home) or other unlicensed agents <sup>[14](#o14)</sup>. Money sent legally earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N98](#n98), [198](#o198)</sup>.
 
 You'll need:
-- For a bKash wallet (Bangladesh's largest mobile money service): the receiver's bKash number and full name exactly as registered <sup>[N88](#n88)</sup>.
-- For a bank account: your own or a relative's account in Bangladesh <sup>[190](#o190)</sup>.
-- Papers showing the purpose of the transfer, if the bank or company asks <sup>[117 (2024)](#o117)</sup>.
+- For a bKash wallet (Bangladesh's largest mobile money service): the receiver's bKash number and full name exactly as registered <sup>[N98](#n98)</sup>.
+- For a bank account: your own or a relative's account in Bangladesh <sup>[199](#o199)</sup>.
+- Papers showing the purpose of the transfer, if the bank or company asks <sup>[124 (2024)](#o124)</sup>.
 
-1. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-1"></a>**Choose a registered company.** bKash names these partners for sending from Japan to a bKash account: Japan Remit, N and P Co Ltd, Queen Bee, Wise, WorldRemit, Western Union and MoneyGram <sup>[N88](#n88)</sup>. On the FSA's register, as of 31 October 2026, are <sup>[191](#o191)</sup>:
-   - Japan Remit Finance <sup>[191](#o191)</sup>.
-   - N&P Japan, Hyakunincho, Shinjuku, 03-6302-1223 <sup>[191](#o191)</sup>.
-   - Queen Bee Capital, Roppongi, Minato-ku, 03-6809-2785 <sup>[191](#o191)</sup>.
-   - Wise Payments Japan <sup>[191](#o191)</sup>.
-   - WorldRemit Ltd. <sup>[191](#o191)</sup>.
-   - Western Union Japan <sup>[191](#o191)</sup>.
-   - SBI Remit, Otsuka, Bunkyo-ku, 03-6229-0792 <sup>[191](#o191)</sup>. It sends through its partner MoneyGram, including to bank accounts in Bangladesh <sup>[N89](#n89)</sup>.
-   - Brastel, Yokoami, Sumida-ku, 050-6860-1059 <sup>[191](#o191)</sup>.
-   - City Express Money Transfer Japan, Hyakunincho, Shinjuku <sup>[191](#o191)</sup>.
-   - Remitly Japan <sup>[191](#o191)</sup>.
+1. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-1"></a>**Choose a registered company.** bKash names these partners for sending from Japan to a bKash account: Japan Remit, N and P Co Ltd, Queen Bee, Wise, WorldRemit, Western Union and MoneyGram <sup>[N98](#n98)</sup>. On the FSA's register, as of 31 October 2026, are <sup>[200](#o200)</sup>:
+   - Japan Remit Finance <sup>[200](#o200)</sup>.
+   - N&P Japan, Hyakunincho, Shinjuku, 03-6302-1223 <sup>[200](#o200)</sup>.
+   - Queen Bee Capital, Roppongi, Minato-ku, 03-6809-2785 <sup>[200](#o200)</sup>.
+   - Wise Payments Japan <sup>[200](#o200)</sup>.
+   - WorldRemit Ltd. <sup>[200](#o200)</sup>.
+   - Western Union Japan <sup>[200](#o200)</sup>.
+   - SBI Remit, Otsuka, Bunkyo-ku, 03-6229-0792 <sup>[200](#o200)</sup>. It sends through its partner MoneyGram, including to bank accounts in Bangladesh <sup>[N99](#n99)</sup>.
+   - Brastel, Yokoami, Sumida-ku, 050-6860-1059 <sup>[200](#o200)</sup>.
+   - City Express Money Transfer Japan, Hyakunincho, Shinjuku <sup>[200](#o200)</sup>.
+   - Remitly Japan <sup>[200](#o200)</sup>.
 
    > **Need to know**
-   > - MoneyGram, on bKash's Japan list, is not on the FSA register under its own name: does a MoneyGram transfer from Japan to a bKash wallet go through SBI Remit or another registered company <sup>[N88](#n88), [N89](#n89)</sup>?
+   > - MoneyGram, on bKash's Japan list, is not on the FSA register under its own name: does a MoneyGram transfer from Japan to a bKash wallet go through SBI Remit or another registered company <sup>[N98](#n98), [N99](#n99)</sup>?
    > - Which Japan companies pay into Nagad (Bangladesh's second mobile money service)?
    > - What does sending JPY 30,000 or 100,000 to Bangladesh cost, fee plus exchange margin, with each of these companies?
-2. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-2"></a>**Check the company is really registered.** Open the FSA's list, "資金移動業者登録一覧" (www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf), and find the company's name; it lists 86 providers, each with its Local Finance Bureau registration number, address and phone <sup>[191](#o191)</sup>. For details of a registration, ask the Local Finance Bureau that registered it <sup>[191](#o191)</sup>.
-3. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-3"></a>**Send.** To bKash, give the partner the receiver's bKash number and registered name and hand over the money; up to Tk 2.5 lakh (1 lakh is 100,000) at a time, as many times as you like <sup>[N88](#n88)</sup>. To a bank account, use a company or bank with a "drawing arrangement" (a payment link) with a Bangladeshi bank <sup>[190](#o190)</sup>.
-4. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-4"></a>**The family collects.** Banks in Bangladesh credit remittances within 3 days at most <sup>[190](#o190)</sup>. bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATMs for Tk 7 per thousand <sup>[N88](#n88)</sup>.
+2. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-2"></a>**Check the company is really registered.** Open the FSA's list, "資金移動業者登録一覧" (www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf), and find the company's name; it lists 86 providers, each with its Local Finance Bureau registration number, address and phone <sup>[200](#o200)</sup>. For details of a registration, ask the Local Finance Bureau that registered it <sup>[200](#o200)</sup>.
+3. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-3"></a>**Send.** To bKash, give the partner the receiver's bKash number and registered name and hand over the money; up to Tk 2.5 lakh (1 lakh is 100,000) at a time, as many times as you like <sup>[N98](#n98)</sup>. To a bank account, use a company or bank with a "drawing arrangement" (a payment link) with a Bangladeshi bank <sup>[199](#o199)</sup>.
+4. <a id="use-a-bank-or-registered-transfer-company-never-hundi-item-4"></a>**The family collects.** Banks in Bangladesh credit remittances within 3 days at most <sup>[199](#o199)</sup>. bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATMs for Tk 7 per thousand <sup>[N98](#n98)</sup>.
 
 <a id="hundi-and-underground-banking"></a>
 
 #### 18.1.1 Hundi and underground banking
 
-Moving money for others as a business ("exchange transactions") is banking business in Japan, so doing it without a licence is unlicensed banking, punishable by up to 3 years in prison, a fine of up to 3 million yen, or both <sup>[192](#o192), [193](#o193)</sup>. Passing money through your own account for a stranger, for example for a 10,000 yen reward, is also a crime (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)) <sup>[117 (2024)](#o117), [194](#o194)</sup>. Doing something illegal with your bank account can stop you staying in or re-entering Japan <sup>[117 (2024)](#o117)</sup>.
+Moving money for others as a business ("exchange transactions") is banking business in Japan, so doing it without a licence is unlicensed banking, punishable by up to 3 years in prison, a fine of up to 3 million yen, or both <sup>[201](#o201), [202](#o202)</sup>. Passing money through your own account for a stranger, for example for a 10,000 yen reward, is also a crime (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)) <sup>[124 (2024)](#o124), [203](#o203)</sup>. Doing something illegal with your bank account can stop you staying in or re-entering Japan <sup>[124 (2024)](#o124)</sup>.
 
 > **Need to know**
 > - Do hundi operators work among Bangladeshis in Japan (for example around Tokyo's Okachimachi, Ikebukuro or Shin-Okubo), how do they find customers, and have any been arrested?
@@ -2623,11 +2642,11 @@ Moving money for others as a business ("exchange transactions") is banking busin
 
 #### 18.1.2 Never sell your bank account when you leave
 
-Handing over your passbook, cash card or online-banking login when you leave, paid or free, is a crime (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)) <sup>[194](#o194)</sup>. Opening an account in order to hand it over can be charged as fraud, with up to 10 years in prison <sup>[194](#o194)</sup>. Accounts were sold for an average of 35,000 yen in 2024, according to the National Police Agency <sup>[N90](#n90)</sup>. Close your account before you go home, or return unused accounts to the bank <sup>[117 (2024)](#o117), [194](#o194)</sup>.
+Handing over your passbook, cash card or online-banking login when you leave, paid or free, is a crime (see [Selling or lending your bank account or phone](#selling-or-lending-your-bank-account-or-phone)) <sup>[203](#o203)</sup>. Opening an account in order to hand it over can be charged as fraud, with up to 10 years in prison <sup>[203](#o203)</sup>. Accounts were sold for an average of 35,000 yen in 2024, according to the National Police Agency <sup>[N100](#n100)</sup>. Close your account before you go home, or return unused accounts to the bank <sup>[124 (2024)](#o124), [203](#o203)</sup>.
 
 **If something goes wrong:**
-- FSA Counseling Office for Financial Services Users: 0570-016811 (IP phone 03-5251-6811), weekdays 10:00-17:00, in Japanese; for English, email equestion@fsa.go.jp <sup>[117 (2024)](#o117)</sup>.
-- bKash helpline: 16247 <sup>[N88](#n88)</sup>.
+- FSA Counseling Office for Financial Services Users: 0570-016811 (IP phone 03-5251-6811), weekdays 10:00-17:00, in Japanese; for English, email equestion@fsa.go.jp <sup>[124 (2024)](#o124)</sup>.
+- bKash helpline: 16247 <sup>[N98](#n98)</sup>.
 
 <a id="saving-and-pension-in-bangladesh"></a>
 
@@ -2637,16 +2656,16 @@ Handing over your passbook, cash card or online-banking login when you leave, pa
 
 #### 18.2.1 NRCTA (Non-Resident Convertible Taka Account)
 
-The NRCTA is a taka savings, current or fixed-deposit account for Bangladeshis abroad, funded by remittances, at a bank branch licensed for foreign exchange, under Bangladesh Bank's Circular 41 of 8 October 2026 <sup>[195](#o195)</sup>. A worker can open one before departure with no initial deposit <sup>[195](#o195)</sup>. Principal and interest can be sent abroad freely, but money sent into an NRCTA generally gets no 2.5% incentive unless stated otherwise <sup>[195](#o195)</sup>. A relative in Bangladesh can operate it under a power of attorney, money can go to a nominee if the holder dies, and the account can be kept after coming home for good <sup>[195](#o195)</sup>. Banks may lend in taka against it, including to buy a home for your own use <sup>[195](#o195)</sup>.
+The NRCTA is a taka savings, current or fixed-deposit account for Bangladeshis abroad, funded by remittances, at a bank branch licensed for foreign exchange, under Bangladesh Bank's Circular 41 of 8 October 2026 <sup>[204](#o204)</sup>. A worker can open one before departure with no initial deposit <sup>[204](#o204)</sup>. Principal and interest can be sent abroad freely, but money sent into an NRCTA generally gets no 2.5% incentive unless stated otherwise <sup>[204](#o204)</sup>. A relative in Bangladesh can operate it under a power of attorney, money can go to a nominee if the holder dies, and the account can be kept after coming home for good <sup>[204](#o204)</sup>. Banks may lend in taka against it, including to buy a home for your own use <sup>[204](#o204)</sup>.
 
 <a id="wage-earner-development-bond-wedb"></a>
 
 #### 18.2.2 Wage Earner Development Bond (WEDB)
 
-The WEDB is a 5-year government bond, sold in Tk 25,000, 50,000, 1 lakh, 2 lakh, 5 lakh, 10 lakh and 50 lakh units at Bangladesh Bank, banks' foreign-exchange branches and, abroad, at Bangladeshi banks' branches and exchange houses <sup>[196](#o196)</sup>. A legal wage earner buys it in taka with remittance sent through legal channels, in his own name or a named person's, with no ceiling <sup>[196](#o196)</sup>.
-- Profit at maturity: 12% for holdings up to Tk 15 lakh, 11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh and 9% above, paid every six months <sup>[196](#o196)</sup>.
-- Cashing early pays less: 8.70% after 6-12 months, rising to 11.20% after 24-60 months <sup>[196](#o196)</sup>.
-- Profit and investment are income-tax free, you can name a nominee and borrow against the bond, and the principal can be taken in US dollars <sup>[196](#o196)</sup>.
+The WEDB is a 5-year government bond, sold in Tk 25,000, 50,000, 1 lakh, 2 lakh, 5 lakh, 10 lakh and 50 lakh units at Bangladesh Bank, banks' foreign-exchange branches and, abroad, at Bangladeshi banks' branches and exchange houses <sup>[205](#o205)</sup>. A legal wage earner buys it in taka with remittance sent through legal channels, in his own name or a named person's, with no ceiling <sup>[205](#o205)</sup>.
+- Profit at maturity: 12% for holdings up to Tk 15 lakh, 11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh and 9% above, paid every six months <sup>[205](#o205)</sup>.
+- Cashing early pays less: 8.70% after 6-12 months, rising to 11.20% after 24-60 months <sup>[205](#o205)</sup>.
+- Profit and investment are income-tax free, you can name a nominee and borrow against the bond, and the principal can be taken in US dollars <sup>[205](#o205)</sup>.
 
 > **Need to know**
 > - Does any bank or exchange house in Japan sell the WEDB, or must a worker in Japan buy it through a bank in Bangladesh?
@@ -2655,28 +2674,28 @@ The WEDB is a 5-year government bond, sold in Tk 25,000, 50,000, 1 lakh, 2 lakh,
 
 #### 18.2.3 The Probash universal pension
 
-The National Pension Authority's "Probash" scheme is for Bangladeshis working or living abroad: you pay in foreign currency and the pension is paid in taka <sup>[197](#o197)</sup>. You join at 18 to 50 with your NID (national ID) or passport number <sup>[198 (2024)](#o198)</sup>. You pay until 60 and the pension is paid for life; you can borrow up to 50% of your deposit, but there is no lump-sum withdrawal before pension age <sup>[197](#o197), [199](#o199)</sup>. The monthly contribution is Tk 1,000, 2,000, 5,000, 7,500 or 10,000; on the scheme's estimate, Tk 1,000 a month for 10 years gives about Tk 1,530 a month <sup>[200](#o200)</sup>. From Japan you pay in foreign currency by card or a banking channel, not in taka, and contributions sent directly in foreign currency earn a government incentive <sup>[199](#o199), [198 (2024)](#o198)</sup>. Never give anyone cash for contributions; a late payment has 1 month's grace, then a 1% daily late fee <sup>[199](#o199)</sup>.
+The National Pension Authority's "Probash" scheme is for Bangladeshis working or living abroad: you pay in foreign currency and the pension is paid in taka <sup>[206](#o206)</sup>. You join at 18 to 50 with your NID (national ID) or passport number <sup>[207 (2024)](#o207)</sup>. You pay until 60 and the pension is paid for life; you can borrow up to 50% of your deposit, but there is no lump-sum withdrawal before pension age <sup>[206](#o206), [208](#o208)</sup>. The monthly contribution is Tk 1,000, 2,000, 5,000, 7,500 or 10,000; on the scheme's estimate, Tk 1,000 a month for 10 years gives about Tk 1,530 a month <sup>[209](#o209)</sup>. From Japan you pay in foreign currency by card or a banking channel, not in taka, and contributions sent directly in foreign currency earn a government incentive <sup>[208](#o208), [207 (2024)](#o207)</sup>. Never give anyone cash for contributions; a late payment has 1 month's grace, then a 1% daily late fee <sup>[208](#o208)</sup>.
 
-1. <a id="the-probash-universal-pension-item-1"></a>**Register** at www.upension.gov.bd: click Registration, choose Probash, and type your NID or passport number, date of birth, mobile number and the captcha <sup>[198 (2024)](#o198)</sup>.
-2. <a id="the-probash-universal-pension-item-2"></a>**Fill in** your occupation, yearly income, permanent address, Bangladesh bank account name, number and routing number, and your nominee's ID number, relationship and share; then submit <sup>[198 (2024)](#o198)</sup>.
-3. <a id="the-probash-universal-pension-item-3"></a>**Pay** the first contribution and keep the payment slip and pensioner ID <sup>[198 (2024)](#o198)</sup>.
+1. <a id="the-probash-universal-pension-item-1"></a>**Register** at www.upension.gov.bd: click Registration, choose Probash, and type your NID or passport number, date of birth, mobile number and the captcha <sup>[207 (2024)](#o207)</sup>.
+2. <a id="the-probash-universal-pension-item-2"></a>**Fill in** your occupation, yearly income, permanent address, Bangladesh bank account name, number and routing number, and your nominee's ID number, relationship and share; then submit <sup>[207 (2024)](#o207)</sup>.
+3. <a id="the-probash-universal-pension-item-3"></a>**Pay** the first contribution and keep the payment slip and pensioner ID <sup>[207 (2024)](#o207)</sup>.
 
-**Help:** National Pension Authority, 43 Kakrail, Dhaka-1000; hotline 16131 or +88 09610 900800 (9 am-5 pm Bangladesh time); support@upension.gov.bd <sup>[197](#o197)</sup>.
+**Help:** National Pension Authority, 43 Kakrail, Dhaka-1000; hotline 16131 or +88 09610 900800 (9 am-5 pm Bangladesh time); support@upension.gov.bd <sup>[206](#o206)</sup>.
 
 <a id="going-home-without-valid-papers"></a>
 
 ## 19 Going home without valid papers
 
-Staying past your permitted period without renewing or changing status is a crime in Japan, punishable by up to 3 years in prison, a fine of up to 3 million yen, or both <sup>[201](#o201)</sup>. An employer or broker who makes a foreigner work illegally faces the same penalty <sup>[201](#o201)</sup>. There were 71,229 overstayers in Japan on 1 July 2025 <sup>[65](#o65)</sup>.
+Staying past your permitted period without renewing or changing status is a crime in Japan, punishable by up to 3 years in prison, a fine of up to 3 million yen, or both <sup>[210](#o210)</sup>. An employer or broker who makes a foreigner work illegally faces the same penalty <sup>[210](#o210)</sup>. There were 71,229 overstayers in Japan on 1 July 2025 <sup>[65](#o65)</sup>.
 
-There are two ways out. A **departure order** (出国命令, "shukkoku meirei") lets an overstayer who comes forward leave by a simple procedure, without detention <sup>[65](#o65)</sup>. **Deportation** (退去強制, "taikyo kyōsei") follows an investigation and can include detention <sup>[202](#o202)</sup>. Which one you get decides how long you are barred from Japan:
-- **Departure order, after coming forward yourself:** barred for 1 year from leaving <sup>[65](#o65), [123](#o123)</sup>.
-- **Departure order, after being caught but saying you want to leave quickly, before the immigration inspector rules on your case:** barred for 5 years if you come back on a visitor (short-term stay) visa, and 1 year on any other visa <sup>[123](#o123)</sup>.
-- **Deported:** barred for 5 years <sup>[65](#o65)</sup>. If you leave at your own cost with permission and immigration grants a "shortening decision", the ban is cut to 1 year, except for a visitor visa; the decision depends on your conduct and the reason for deportation and is not guaranteed <sup>[203](#o203), [65](#o65)</sup>.
+There are two ways out. A **departure order** (出国命令, "shukkoku meirei") lets an overstayer who comes forward leave by a simple procedure, without detention <sup>[65](#o65)</sup>. **Deportation** (退去強制, "taikyo kyōsei") follows an investigation and can include detention <sup>[211](#o211)</sup>. Which one you get decides how long you are barred from Japan:
+- **Departure order, after coming forward yourself:** barred for 1 year from leaving <sup>[65](#o65), [132](#o132)</sup>.
+- **Departure order, after being caught but saying you want to leave quickly, before the immigration inspector rules on your case:** barred for 5 years if you come back on a visitor (short-term stay) visa, and 1 year on any other visa <sup>[132](#o132)</sup>.
+- **Deported:** barred for 5 years <sup>[65](#o65)</sup>. If you leave at your own cost with permission and immigration grants a "shortening decision", the ban is cut to 1 year, except for a visitor visa; the decision depends on your conduct and the reason for deportation and is not guaranteed <sup>[212](#o212), [65](#o65)</sup>.
 - **Deported a second time, or after an earlier departure order:** barred for 10 years <sup>[65](#o65)</sup>.
 - **Sentenced to 1 year or more in prison (in Japan or elsewhere), or for any drug crime:** barred with no time limit <sup>[65](#o65)</sup>.
 
-You qualify for a departure order only if all of these are true <sup>[123](#o123), [65](#o65)</sup>:
+You qualify for a departure order only if all of these are true <sup>[132](#o132), [65](#o65)</sup>:
 - Overstaying is your only violation (someone who entered on a forged passport does not qualify).
 - You have not been sentenced to prison for theft or certain other crimes.
 - You have never been deported or left on a departure order before.
@@ -2686,78 +2705,78 @@ You qualify for a departure order only if all of these are true <sup>[123](#o123
 
 ### 19.1 Help from Bangladesh
 
-A close relative in Bangladesh can ask the Ministry of Expatriates' Welfare to help bring a worker home; the Ministry acts through the Embassy, WEWB (the Wage Earners' Welfare Board) or BMET, free, within 7 working days; the officer in charge is the Assistant Secretary (Welfare), aswelfare@probashi.gov.bd <sup>[99](#o99)</sup>. The relative gives proof that the person is a migrant worker, his workplace and home address abroad, the recruiting agency's name and address and the employer's mobile number <sup>[99](#o99)</sup>.
+A close relative in Bangladesh can ask the Ministry of Expatriates' Welfare to help bring a worker home; the Ministry acts through the Embassy, WEWB (the Wage Earners' Welfare Board) or BMET, free, within 7 working days; the officer in charge is the Assistant Secretary (Welfare), aswelfare@probashi.gov.bd <sup>[105](#o105)</sup>. The relative gives proof that the person is a migrant worker, his workplace and home address abroad, the recruiting agency's name and address and the employer's mobile number <sup>[105](#o105)</sup>.
 
 <a id="step-1-get-a-passport-or-travel-permit"></a>
 
 ### 19.2 Step 1: Get a passport or Travel Permit
 
-With a valid passport, go to [Step 2: Surrender to immigration](#step-2-surrender-to-immigration). Without one, get a Travel Permit (a one-way document home, valid 3 months) from the Bangladesh Embassy in Tokyo <sup>[204](#o204)</sup>. A new e-passport at the Embassy costs JPY 17,000 (48 pages, 5 years); without the old passport you bring the original police report of its loss <sup>[187](#o187)</sup>.
+With a valid passport, go to [Step 2: Surrender to immigration](#step-2-surrender-to-immigration). Without one, get a Travel Permit (a one-way document home, valid 3 months) from the Bangladesh Embassy in Tokyo <sup>[213](#o213)</sup>. A new e-passport at the Embassy costs JPY 17,000 (48 pages, 5 years); without the old passport you bring the original police report of its loss <sup>[196](#o196)</sup>.
 
 You'll need:
-- An appointment: you come in person for an interview with the Consular Officer, and must sign or give a thumbprint yourself <sup>[204](#o204)</sup>.
-- The completed application form <sup>[204](#o204)</sup>.
-- A copy of your passport, if you have one <sup>[204](#o204)</sup>.
-- Your Bangladeshi birth certificate and nationality certificate, attested by the Ministry of Foreign Affairs in Dhaka <sup>[204](#o204)</sup>.
-- 4 recent passport photos (the Bangla list says 3) <sup>[204](#o204)</sup>.
-- A copy of your air ticket <sup>[204](#o204)</sup>.
-- The original bank receipt for the fee <sup>[204](#o204)</sup>.
-- With a handwritten passport, a police report <sup>[204](#o204)</sup>.
-- Under 18: a parent's written permission with copies of their passports or IDs <sup>[204](#o204)</sup>.
+- An appointment: you come in person for an interview with the Consular Officer, and must sign or give a thumbprint yourself <sup>[213](#o213)</sup>.
+- The completed application form <sup>[213](#o213)</sup>.
+- A copy of your passport, if you have one <sup>[213](#o213)</sup>.
+- Your Bangladeshi birth certificate and nationality certificate, attested by the Ministry of Foreign Affairs in Dhaka <sup>[213](#o213)</sup>.
+- 4 recent passport photos (the Bangla list says 3) <sup>[213](#o213)</sup>.
+- A copy of your air ticket <sup>[213](#o213)</sup>.
+- The original bank receipt for the fee <sup>[213](#o213)</sup>.
+- With a handwritten passport, a police report <sup>[213](#o213)</sup>.
+- Under 18: a parent's written permission with copies of their passports or IDs <sup>[213](#o213)</sup>.
 
-1. <a id="step-1-get-a-passport-or-travel-permit-item-1"></a>**Pay the fee into the Embassy's bank account:** JPY 3,000 regular (3 working days) or JPY 4,500 urgent (same day), to "Embassy of Bangladesh Tokyo Consular", MUFG Bank, Kojimachi branch (616), ordinary account 0393471 <sup>[204](#o204), [205](#o205)</sup>. Keep the original receipt <sup>[204](#o204)</sup>.
-2. <a id="step-1-get-a-passport-or-travel-permit-item-2"></a>**Apply in person** at the Embassy, 3-29 Kioicho, Chiyoda-ku, Tokyo (hours: see [In Japan](#in-japan)) <sup>[126](#o126), [67 (2024)](#o67)</sup>. The Bangla page says the Travel Permit takes 3-5 working days, longer if a police report is needed <sup>[204](#o204)</sup>.
-3. <a id="step-1-get-a-passport-or-travel-permit-item-3"></a>**Travel within 3 months** <sup>[204](#o204)</sup>.
+1. <a id="step-1-get-a-passport-or-travel-permit-item-1"></a>**Pay the fee into the Embassy's bank account:** JPY 3,000 regular (3 working days) or JPY 4,500 urgent (same day), to "Embassy of Bangladesh Tokyo Consular", MUFG Bank, Kojimachi branch (616), ordinary account 0393471 <sup>[213](#o213), [214](#o214)</sup>. Keep the original receipt <sup>[213](#o213)</sup>.
+2. <a id="step-1-get-a-passport-or-travel-permit-item-2"></a>**Apply in person** at the Embassy, 3-29 Kioicho, Chiyoda-ku, Tokyo (hours: see [In Japan](#in-japan)) <sup>[135](#o135), [67 (2024)](#o67)</sup>. The Bangla page says the Travel Permit takes 3-5 working days, longer if a police report is needed <sup>[213](#o213)</sup>.
+3. <a id="step-1-get-a-passport-or-travel-permit-item-3"></a>**Travel within 3 months** <sup>[213](#o213)</sup>.
 
 > **Need to know**
-> - Which document list does the consular counter apply: the English one (birth and nationality certificates attested by the Ministry of Foreign Affairs in Dhaka, 4 photos) or the Bangla one (passport copy, ticket copy, 3 photos) <sup>[204](#o204)</sup>?
+> - Which document list does the consular counter apply: the English one (birth and nationality certificates attested by the Ministry of Foreign Affairs in Dhaka, 4 photos) or the Bangla one (passport copy, ticket copy, 3 photos) <sup>[213](#o213)</sup>?
 > - Can a worker with no passport copy and no attested certificates prove nationality another way, such as with an NID?
 
-**If it fails:** consular section, consular.bdembjp@mofa.gov.bd, 03-3234-5801 ext. 102 or 104, or 03-3230-1773 <sup>[204](#o204), [127](#o127), [67 (2024)](#o67)</sup>.
+**If it fails:** consular section, consular.bdembjp@mofa.gov.bd, 03-3234-5801 ext. 102 or 104, or 03-3230-1773 <sup>[213](#o213), [136](#o136), [67 (2024)](#o67)</sup>.
 
 <a id="step-2-surrender-to-immigration"></a>
 
 ### 19.3 Step 2: Surrender to immigration
 
-Surrendering (出頭申告, "shuttō shinkoku") is like turning yourself in to the police <sup>[206](#o206)</sup>. It does not make your stay legal: unless the Minister of Justice gives special permission to stay, you are still in violation, generally may not work, and can be arrested at your workplace <sup>[65](#o65)</sup>.
+Surrendering (出頭申告, "shuttō shinkoku") is like turning yourself in to the police <sup>[215](#o215)</sup>. It does not make your stay legal: unless the Minister of Justice gives special permission to stay, you are still in violation, generally may not work, and can be arrested at your workplace <sup>[65](#o65)</sup>.
 
 You'll need <sup>[65](#o65)</sup>:
 - Your valid passport (or, if you lost it, any ID, and your Travel Permit).
 - An air ticket home or a travel agency's booking confirmation. Ask before you buy: the investigation can take long enough to make a ticket bought in advance unusable <sup>[65](#o65)</sup>.
 
-1. <a id="step-2-surrender-to-immigration-item-1"></a>**Go on a weekday, in office hours,** to one of the 8 regional immigration bureaus (Sapporo, Sendai, Tokyo, Nagoya, Osaka, Hiroshima, Takamatsu, Fukuoka) or 3 district offices (Yokohama, Kobe, Naha) <sup>[65](#o65)</sup>. Tokyo's is at 5-5-30 Konan, Minato-ku <sup>[143](#o143)</sup>. At any other office you get a slip telling you when and where to report <sup>[65](#o65)</sup>. At an airport office you also get the slip, but generally cannot leave the same day <sup>[65](#o65)</sup>.
-2. <a id="step-2-surrender-to-immigration-item-2"></a>**Say you want to go home quickly.** If you qualify, the case goes to a departure order rather than deportation <sup>[206](#o206), [65](#o65)</sup>.
+1. <a id="step-2-surrender-to-immigration-item-1"></a>**Go on a weekday, in office hours,** to one of the 8 regional immigration bureaus (Sapporo, Sendai, Tokyo, Nagoya, Osaka, Hiroshima, Takamatsu, Fukuoka) or 3 district offices (Yokohama, Kobe, Naha) <sup>[65](#o65)</sup>. Tokyo's is at 5-5-30 Konan, Minato-ku <sup>[152](#o152)</sup>. At any other office you get a slip telling you when and where to report <sup>[65](#o65)</sup>. At an airport office you also get the slip, but generally cannot leave the same day <sup>[65](#o65)</sup>.
+2. <a id="step-2-surrender-to-immigration-item-2"></a>**Say you want to go home quickly.** If you qualify, the case goes to a departure order rather than deportation <sup>[215](#o215), [65](#o65)</sup>.
 3. <a id="step-2-surrender-to-immigration-item-3"></a>**Wait about 2 weeks.** From surrendering to receiving the departure order and leaving takes about 2 weeks, so book the flight with this in mind <sup>[65](#o65)</sup>.
-4. <a id="step-2-surrender-to-immigration-item-4"></a>**Receive the departure order.** It sets a deadline of no more than 15 days to leave, and may limit where you live and travel <sup>[123](#o123)</sup>.
-5. <a id="step-2-surrender-to-immigration-item-5"></a>**Don't work and don't miss the deadline.** Breaking a condition, such as working, can cancel the order; then you face deportation and prosecution, and so does anyone still in Japan after the deadline <sup>[123](#o123)</sup>.
+4. <a id="step-2-surrender-to-immigration-item-4"></a>**Receive the departure order.** It sets a deadline of no more than 15 days to leave, and may limit where you live and travel <sup>[132](#o132)</sup>.
+5. <a id="step-2-surrender-to-immigration-item-5"></a>**Don't work and don't miss the deadline.** Breaking a condition, such as working, can cancel the order; then you face deportation and prosecution, and so does anyone still in Japan after the deadline <sup>[132](#o132)</sup>.
 
-If you want to stay in Japan instead, you can ask for special permission to stay during the deportation procedure, but it is an exceptional, discretionary decision by the Minister of Justice <sup>[206](#o206), [65](#o65)</sup>.
+If you want to stay in Japan instead, you can ask for special permission to stay during the deportation procedure, but it is an exceptional, discretionary decision by the Minister of Justice <sup>[215](#o215), [65](#o65)</sup>.
 
 <a id="step-3-leave-japan"></a>
 
 ### 19.4 Step 3: Leave Japan
 
-1. <a id="step-3-leave-japan-item-1"></a>**Pay your own way if you can.** To be allowed to leave at your own cost you need a valid passport and a ticket, or enough money to buy one <sup>[207](#o207)</sup>. Japan pays the fare only for people who cannot raise it or must be removed quickly on humanitarian grounds <sup>[207](#o207)</sup>.
-2. <a id="step-3-leave-japan-item-2"></a>**Before the airport,** close your bank account and claim the pension refund (see [The lump-sum pension refund](#the-lump-sum-pension-refund)) <sup>[117 (2024)](#o117), [208](#o208)</sup>.
-3. <a id="step-3-leave-japan-item-3"></a>**On arrival in Dhaka,** the airport welfare desk gives food and water to people returning on an outpass or from jail (see [At the airport in Bangladesh](#at-the-airport-in-bangladesh)) <sup>[209](#o209)</sup>.
+1. <a id="step-3-leave-japan-item-1"></a>**Pay your own way if you can.** To be allowed to leave at your own cost you need a valid passport and a ticket, or enough money to buy one <sup>[216](#o216)</sup>. Japan pays the fare only for people who cannot raise it or must be removed quickly on humanitarian grounds <sup>[216](#o216)</sup>.
+2. <a id="step-3-leave-japan-item-2"></a>**Before the airport,** close your bank account and claim the pension refund (see [The lump-sum pension refund](#the-lump-sum-pension-refund)) <sup>[124 (2024)](#o124), [217](#o217)</sup>.
+3. <a id="step-3-leave-japan-item-3"></a>**On arrival in Dhaka,** the airport welfare desk gives food and water to people returning on an outpass or from jail (see [At the airport in Bangladesh](#at-the-airport-in-bangladesh)) <sup>[218](#o218)</sup>.
 
 <a id="if-you-are-detained"></a>
 
 ### 19.5 If you are detained
 
-**Detention or supervision.** If immigration suspects a deportation ground, it detains you under a detention order unless it places you under supervision measures (監理措置, "kanri sochi"): the procedure continues while you live outside under a supervisor's watch <sup>[202](#o202), [203](#o203)</sup>. Once a deportation order is issued and you cannot be removed at once, the chief examiner decides again between supervision and detention <sup>[207](#o207)</sup>.
+**Detention or supervision.** If immigration suspects a deportation ground, it detains you under a detention order unless it places you under supervision measures (監理措置, "kanri sochi"): the procedure continues while you live outside under a supervisor's watch <sup>[211](#o211), [212](#o212)</sup>. Once a deportation order is issued and you cannot be removed at once, the chief examiner decides again between supervision and detention <sup>[216](#o216)</sup>.
 
 **Provisional release.** Provisional release (仮放免, "karihōmen") is allowed only on health, humanitarian or similar grounds; no bond is needed, but you must live where told, report when called and not work <sup>[65](#o65)</sup>.
 
 **Visits and calls.**
-- Visits: weekdays 9:00-12:00 and 13:00-15:00, once a day per detainee, up to 30 minutes; visitors show a residence card or passport and may not bring phones or cameras <sup>[65](#o65), [202](#o202)</sup>.
+- Visits: weekdays 9:00-12:00 and 13:00-15:00, once a day per detainee, up to 30 minutes; visitors show a residence card or passport and may not bring phones or cameras <sup>[65](#o65), [211](#o211)</sup>.
 - Calls: outside calls are not passed to detainees, so visit or write; some centres let detainees phone out at set times <sup>[65](#o65)</sup>.
 - Finding someone: immigration generally won't confirm by phone whether a named person is held <sup>[65](#o65)</sup>.
 - Belongings: pack them into about one suitcase, since airlines usually allow one cabin bag and 20 kg checked <sup>[65](#o65)</sup>.
 
 **A passport from inside.** If you have no valid passport, immigration staff pass your passport application to the Bangladesh Embassy at your request <sup>[65](#o65)</sup>.
 
-**Who to contact.** The Embassy's labour wing visits detention centres when needed and helps stranded workers go home (numbers: see [In Japan](#in-japan)) <sup>[21](#o21)</sup>. From Bangladesh, the family can ask WEWB for legal help, directly or through the district administrator's expatriate welfare branch or the DEMO (District Employment and Manpower Office); WEWB writes to the Embassy <sup>[210](#o210)</sup>.
+**Who to contact.** The Embassy's labour wing visits detention centres when needed and helps stranded workers go home (numbers: see [In Japan](#in-japan)) <sup>[21](#o21)</sup>. From Bangladesh, the family can ask WEWB for legal help, directly or through the district administrator's expatriate welfare branch or the DEMO (District Employment and Manpower Office); WEWB writes to the Embassy <sup>[219](#o219)</sup>.
 
 > **Need to know**
 > - How many Bangladeshis are held at Japan's immigration centres (Ushiku, Omura, the regional bureaus), and how often does the labour wing actually visit them?
@@ -2766,16 +2785,16 @@ If you want to stay in Japan instead, you can ask for special permission to stay
 
 ## 20 If a worker dies, is injured or loses the job
 
-Compensation for work injuries and deaths in Japan comes through Japan's workers' accident insurance (see [If you are injured at work](#if-you-are-injured-at-work)). On the Bangladesh side, WEWB pays grants and helps with the migrant insurance, but only for workers who left with BMET emigration clearance (the "smart card") or joined WEWB <sup>[91](#o91), [90](#o90)</sup>.
+Compensation for work injuries and deaths in Japan comes through Japan's workers' accident insurance (see [If you are injured at work](#if-you-are-injured-at-work)). On the Bangladesh side, WEWB pays grants and helps with the migrant insurance, but only for workers who left with BMET emigration clearance (the "smart card") or joined WEWB <sup>[97](#o97), [96](#o96)</sup>.
 
 <a id="check-you-are-covered"></a>
 
 ### 20.1 Check you are covered
 
-Workers with a BMET clearance card are WEWB members automatically; anyone can check clearance or membership at portal.wewb.gov.bd/bmet-wewbm-check <sup>[90](#o90)</sup>. Workers cleared from 1 January 2023 also have Jiban Bima Corporation (JBC, the state life insurer) migrant insurance: Tk 10 lakh, 5 years, ages 18-55, for a Tk 1,000 one-time premium <sup>[92 (2024)](#o92)</sup>.
+Workers with a BMET clearance card are WEWB members automatically; anyone can check clearance or membership at portal.wewb.gov.bd/bmet-wewbm-check <sup>[96](#o96)</sup>. Workers cleared from 1 January 2023 also have Jiban Bima Corporation (JBC, the state life insurer) migrant insurance: Tk 10 lakh, 5 years, ages 18-55, for a Tk 1,000 one-time premium <sup>[98 (2024)](#o98)</sup>.
 
-Students, people on visitor visas and others who went to Japan without BMET clearance can join WEWB through the Embassy <sup>[90](#o90), [21](#o21)</sup>:
-1. Fill in WEWB's online membership form at portal.wewb.gov.bd; the application goes through the Embassy's labour wing <sup>[21](#o21), [90](#o90)</sup>.
+Students, people on visitor visas and others who went to Japan without BMET clearance can join WEWB through the Embassy <sup>[96](#o96), [21](#o21)</sup>:
+1. Fill in WEWB's online membership form at portal.wewb.gov.bd; the application goes through the Embassy's labour wing <sup>[21](#o21), [96](#o96)</sup>.
 2. Pay the JPY 8,500 membership fee into the Embassy's welfare fund account: "Welfare Fund for Bangladeshi Wage Earners in Japan", MUFG Bank, Meguro Ekimae branch (104), savings account 0746699 <sup>[21](#o21)</sup>.
 3. Send the Embassy a copy of the completed form, a copy of your residence card, work permit or visa, a passport copy, 2 photos and the fee receipt <sup>[21](#o21)</sup>.
 
@@ -2789,111 +2808,111 @@ Students, people on visitor visas and others who went to Japan without BMET clea
 ### 20.2 If you are injured or fall ill
 
 1. <a id="if-you-are-injured-or-fall-ill-item-1"></a>**In Japan,** claim workers' accident insurance (see [If you are injured at work](#if-you-are-injured-at-work)).
-2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission <sup>[211](#o211)</sup>. A free ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request <sup>[212](#o212)</sup>.
-3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports, prescriptions, a bank statement and copies of the passport and arrival stamp <sup>[213](#o213)</sup>.
+2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission <sup>[220](#o220)</sup>. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request <sup>[221](#o221)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[222](#o222)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
+3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports, prescriptions, a bank statement and copies of the passport and arrival stamp <sup>[223](#o223)</sup>.
 
    > **Need to know**
-   > - Is the treatment aid up to Tk 2 lakh, as WEWB says, or Tk 1.5 lakh, as the Embassy's labour wing page says <sup>[213](#o213), [21](#o21)</sup>?
-4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**The insurance.** It pays 100% of Tk 10 lakh for total permanent disability and a share for partial disability: 90% for a whole arm or leg, 75% for an arm at the elbow or leg below the knee, 50% for one eye or one hand, 25% for the lower jaw or four fingers with the thumb, 15% for a thumb or all toes <sup>[92 (2024)](#o92), [14](#o14)</sup>. WEWB checks the claim and JBC pays through WEWB; claim with proof of clearance or membership and a passport copy, free, on 16135 <sup>[92 (2024)](#o92), [214](#o214)</sup>.
+   > - Is the treatment aid up to Tk 2 lakh, as WEWB says, or Tk 1.5 lakh, as the Embassy's labour wing page says <sup>[223](#o223), [21](#o21)</sup>?
+4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**The insurance.** It pays 100% of Tk 10 lakh for total permanent disability and a share for partial disability: 90% for a whole arm or leg, 75% for an arm at the elbow or leg below the knee, 50% for one eye or one hand, 25% for the lower jaw or four fingers with the thumb, 15% for a thumb or all toes <sup>[98 (2024)](#o98), [14](#o14)</sup>. WEWB checks the claim and JBC pays through WEWB; claim with proof of clearance or membership and a passport copy, free, on 16135 <sup>[98 (2024)](#o98), [224](#o224)</sup>.
 
 <a id="if-a-worker-dies"></a>
 
 ### 20.3 If a worker dies
 
 1. <a id="if-a-worker-dies-item-1"></a>**Call the emergency services:** 119 for an ambulance, 110 for the police <sup>[20](#o20)</sup>.
-2. <a id="if-a-worker-dies-item-2"></a>**Tell the Embassy.** The labour wing helps with burial in Japan or sending the body home <sup>[21](#o21)</sup>. Its Dead Body Repatriation page is still "Under Construction", so phone (see [In Japan](#in-japan)) <sup>[215](#o215)</sup>.
+2. <a id="if-a-worker-dies-item-2"></a>**Tell the Embassy.** The labour wing helps with burial in Japan or sending the body home <sup>[21](#o21)</sup>. Its Dead Body Repatriation page is still "Under Construction", so phone (see [In Japan](#in-japan)) <sup>[225](#o225)</sup>.
 
    > **Need to know**
    > - Which papers does the Embassy need to issue its no-objection certificate for a body, and what does it charge?
-3. <a id="if-a-worker-dies-item-3"></a>**Decide: body home, or cremation or burial in Japan.** Sending a body home needs embalming, a flight booking and the embassy's certification, handled by specialised funeral companies; report to the embassy's consular section first <sup>[216](#o216)</sup>. Osaka Prefecture's foreign-patient helpline advised in February 2026 that the family pays the whole transport cost and should get quotes from several companies <sup>[216](#o216)</sup>. One guide puts cremation before repatriation at about 500,000 yen and embalming at about 1.5 million yen, and names Sanyu Life (03 3341 6664), Air Mortuary Service (0120 06 5191) and International Mortuary Services Japan (048 261 3302) <sup>[N91](#n91)</sup>.
+3. <a id="if-a-worker-dies-item-3"></a>**Decide: body home, or cremation or burial in Japan.** Sending a body home needs embalming, a flight booking and the embassy's certification, handled by specialised funeral companies; report to the embassy's consular section first <sup>[226](#o226)</sup>. Osaka Prefecture's foreign-patient helpline advised in February 2026 that the family pays the whole transport cost and should get quotes from several companies <sup>[226](#o226)</sup>. One guide puts cremation before repatriation at about 500,000 yen and embalming at about 1.5 million yen, and names Sanyu Life (03 3341 6664), Air Mortuary Service (0120 06 5191) and International Mortuary Services Japan (048 261 3302) <sup>[N101](#n101)</sup>.
 
    > **Need to know**
    > - What does it cost now to fly an embalmed body from Tokyo to Dhaka, and who pays in practice for a technical intern or SSW worker: the employer, the supervising organisation, the Embassy or WEWB?
    > - Where can a Muslim be buried in Japan, and at what cost?
-4. <a id="if-a-worker-dies-item-4"></a>**The family in Bangladesh asks for help.** WEWB takes the family's choice (body home or burial in Japan) to the Embassy and follows the case, free <sup>[217](#o217), [218](#o218)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[99](#o99)</sup>. Probash-Bondhu call centre: 16135, +8809610102030 from abroad <sup>[17](#o17)</sup>.
-5. <a id="if-a-worker-dies-item-5"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free, collectable within 3 months <sup>[219](#o219), [209](#o209)</sup>. Bring the deceased's passport copy, a heirship certificate from the local chairman or councillor, the NID of the wife, father or mother, the death certificate, the NOC (no-objection certificate), the original airway bill and BMET clearance or membership proof, if any <sup>[209](#o209)</sup>. A free ambulance is available on request <sup>[212](#o212)</sup>.
-6. <a id="if-a-worker-dies-item-6"></a>**The Tk 3 lakh grant.** WEWB pays the family Tk 3 lakh if the worker had clearance or membership and died in the country the clearance was for <sup>[91](#o91)</sup>. If the family took the airport cheque, no separate application is needed; if the worker was cremated or buried in Japan, apply within 1 year to WEWB's Director General or the district welfare centre <sup>[91](#o91)</sup>. It goes to the spouse, children and parents, or, for an unmarried worker with no living parents, to full siblings, paid into the family's bank account by BEFTN (electronic transfer) <sup>[91](#o91)</sup>. The family applies with <sup>[91](#o91)</sup>:
+4. <a id="if-a-worker-dies-item-4"></a>**The family in Bangladesh asks for help.** WEWB takes the family's choice (body home or burial in Japan) to the Embassy and follows the case, free <sup>[227](#o227), [228](#o228)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[105](#o105)</sup>. Probash-Bondhu call centre: 16135, +8809610102030 from abroad <sup>[17](#o17)</sup>.
+5. <a id="if-a-worker-dies-item-5"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free, collectable within 3 months <sup>[229](#o229), [218](#o218)</sup>. Bring the deceased's passport copy, a heirship certificate from the local chairman or councillor, the NID of the wife, father or mother, the death certificate, the NOC (no-objection certificate), the original airway bill and BMET clearance or membership proof, if any <sup>[218](#o218)</sup>. The Board's ambulance is available on request <sup>[221](#o221)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[222](#o222)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
+6. <a id="if-a-worker-dies-item-6"></a>**The Tk 3 lakh grant.** WEWB pays the family Tk 3 lakh if the worker had clearance or membership and died in the country the clearance was for <sup>[97](#o97)</sup>. If the family took the airport cheque, no separate application is needed; if the worker was cremated or buried in Japan, apply within 1 year to WEWB's Director General or the district welfare centre <sup>[97](#o97)</sup>. It goes to the spouse, children and parents, or, for an unmarried worker with no living parents, to full siblings, paid into the family's bank account by BEFTN (electronic transfer) <sup>[97](#o97)</sup>. The family applies with <sup>[97](#o97)</sup>:
    - A family-members certificate from the union council chairman, mayor or city councillor, countersigned by the UNO (sub-district chief officer).
    - An undertaking on Tk 400 non-judicial stamp paper.
    - The Embassy NOC or the death certificate.
    - A bank statement with the routing number.
    - Attested photos of each family member and the deceased's passport copy.
-7. <a id="if-a-worker-dies-item-7"></a>**The insurance: Tk 10 lakh** for death, claimed through WEWB as in If you are injured or fall ill, item 4 <sup>[14](#o14), [92 (2024)](#o92), [214](#o214)</sup>. If the worker had already been paid for a partial disability, that amount is deducted <sup>[92 (2024)](#o92)</sup>.
-8. <a id="if-a-worker-dies-item-8"></a>**Money owed in Japan.** When the Embassy reports a possible claim for compensation or dues, WEWB asks the family for a power of attorney and papers and follows the case; its legal cell helps prepare them <sup>[220](#o220)</sup>. The next of kin can also apply to the Ministry at aswelfare@probashi.gov.bd with proof of status, the employer's details and the amounts owed; the Ministry writes to the Embassy within 7 working days <sup>[99](#o99)</sup>. A pension refund (see [The lump-sum pension refund](#the-lump-sum-pension-refund)) passes to close relatives only if the worker had sent the claim before dying <sup>[131](#o131)</sup>.
+7. <a id="if-a-worker-dies-item-7"></a>**The insurance: Tk 10 lakh** for death, claimed through WEWB as in If you are injured or fall ill, item 4 <sup>[14](#o14), [98 (2024)](#o98), [224](#o224)</sup>. If the worker had already been paid for a partial disability, that amount is deducted <sup>[98 (2024)](#o98)</sup>.
+8. <a id="if-a-worker-dies-item-8"></a>**Money owed in Japan.** When the Embassy reports a possible claim for compensation or dues, WEWB asks the family for a power of attorney and papers and follows the case; its legal cell helps prepare them <sup>[230](#o230)</sup>. The next of kin can also apply to the Ministry at aswelfare@probashi.gov.bd with proof of status, the employer's details and the amounts owed; the Ministry writes to the Embassy within 7 working days <sup>[105](#o105)</sup>. A pension refund (see [The lump-sum pension refund](#the-lump-sum-pension-refund)) passes to close relatives only if the worker had sent the claim before dying <sup>[140](#o140)</sup>.
 
 <a id="if-you-lose-the-job"></a>
 
 ### 20.4 If you lose the job
 
 1. <a id="if-you-lose-the-job-item-1"></a>**Your status in Japan.** An SSW (Specified Skilled Worker) must report the end of the contract within 14 days and can lose the status after 3 months without the work (see [If your job ends: the 14-day report and the 3-month rule](#if-your-job-ends-the-14-day-report-and-the-3-month-rule)). A technical intern trainee changes training site through the supervising organisation and OTIT (see [Technical intern trainees: changing training site](#technical-intern-trainees-changing-training-site)).
-2. <a id="if-you-lose-the-job-item-2"></a>**Unemployment benefit in Japan.** A worker with employment insurance (koyō hoken) can claim the basic allowance at Hello Work (the public employment office) <sup>[221](#o221)</sup>. You need 12 months of insured work in the 2 years before leaving the job, or 6 months in 1 year if you were dismissed or the company went bankrupt <sup>[221](#o221)</sup>. It pays about 50-80% of your average daily wage for 90-360 days, within 1 year of leaving the job, and you must register as a jobseeker and be able to work <sup>[221](#o221)</sup>. Bring Hello Work the notice of separation your employer issues; if you quit by choice, you get nothing for 2 months after a 7-day waiting period <sup>[20](#o20)</sup>.
+2. <a id="if-you-lose-the-job-item-2"></a>**Unemployment benefit in Japan.** A worker with employment insurance (koyō hoken) can claim the basic allowance at Hello Work (the public employment office) <sup>[231](#o231)</sup>. You need 12 months of insured work in the 2 years before leaving the job, or 6 months in 1 year if you were dismissed or the company went bankrupt <sup>[231](#o231)</sup>. It pays about 50-80% of your average daily wage for 90-360 days, within 1 year of leaving the job, and you must register as a jobseeker and be able to work <sup>[231](#o231)</sup>. Bring Hello Work the notice of separation your employer issues; if you quit by choice, you get nothing for 2 months after a 7-day waiting period <sup>[20](#o20)</sup>.
 
    > **Need to know**
    > - Can an SSW worker or technical intern draw the basic allowance while looking for a new employer, and do Hello Work offices offer Bengali interpreting?
 3. <a id="if-you-lose-the-job-item-3"></a>**Unpaid wages:** see [If you aren't paid](#if-you-arent-paid).
-4. <a id="if-you-lose-the-job-item-4"></a>**Job-loss insurance from Bangladesh.** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost; claim through WEWB with proof of clearance or membership and a passport copy, free <sup>[92 (2024)](#o92), [214](#o214)</sup>.
-5. <a id="if-you-lose-the-job-item-5"></a>**Unpaid wages, allowances or insurance, from Bangladesh.** You or your family can apply to the Ministry with what happened, proof of status, the employer's name and address and the amounts owed; it writes to the labour wing within 7 working days, free <sup>[99](#o99)</sup>.
+4. <a id="if-you-lose-the-job-item-4"></a>**Job-loss insurance from Bangladesh.** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost; claim through WEWB with proof of clearance or membership and a passport copy, free <sup>[98 (2024)](#o98), [224](#o224)</sup>.
+5. <a id="if-you-lose-the-job-item-5"></a>**Unpaid wages, allowances or insurance, from Bangladesh.** You or your family can apply to the Ministry with what happened, proof of status, the employer's name and address and the amounts owed; it writes to the labour wing within 7 working days, free <sup>[105](#o105)</sup>.
 
 **If a claim stalls:**
 - Probash-Bondhu: 16135, +8809610102030 from abroad <sup>[17](#o17)</sup>.
-- JBC Group Insurance Division: 02-223381423, gid@jbc.gov.bd <sup>[92 (2024)](#o92)</sup>.
-- WEWB complaints focal person: 02-222220976, ad.pro@wewb.gov.bd <sup>[222 (2024)](#o222)</sup>.
+- JBC Group Insurance Division: 02-223381423, gid@jbc.gov.bd <sup>[98 (2024)](#o98)</sup>.
+- WEWB complaints focal person: 02-222220976, ad.pro@wewb.gov.bd <sup>[232 (2024)](#o232)</sup>.
 
 <a id="coming-home"></a>
 
 ## 21 Coming home
 
-Before you leave Japan, file the moving-out notification at your city or ward office and claim back your pension contributions within 2 years of leaving (see [Leaving at the end of the job](#leaving-at-the-end-of-the-job); see [The lump-sum pension refund](#the-lump-sum-pension-refund)) <sup>[131](#o131)</sup>.
+Before you leave Japan, file the moving-out notification at your city or ward office and claim back your pension contributions within 2 years of leaving (see [Leaving at the end of the job](#leaving-at-the-end-of-the-job); see [The lump-sum pension refund](#the-lump-sum-pension-refund)) <sup>[140](#o140)</sup>.
 
 <a id="at-the-airport-in-bangladesh"></a>
 
 ### 21.1 At the airport in Bangladesh
 
-At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers <sup>[11](#o11)</sup>. They give food and water to people returning on an outpass or from jail, help with customs and lost luggage, send sick returnees to hospital, arrange a stay at the Wage Earners' Centre, and take complaints from returnees who were abused or cheated <sup>[209](#o209)</sup>. Workers back because of war, disaster or lay-off can get financial help <sup>[209](#o209)</sup>.
-- Dhaka desk: +88 02 8901040, mobile +880 1971 430203, welfaredesk@gmail.com <sup>[209](#o209)</sup>.
-- Chattogram desk: +880 2333300957, mobile +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[209](#o209)</sup>.
-- Sylhet desk: 01321158330, mobile 01973-898375, pkdsylhet@gmail.com <sup>[209](#o209)</sup>.
+At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers <sup>[11](#o11)</sup>. They give food and water to people returning on an outpass or from jail, help with customs and lost luggage, send sick returnees to hospital, arrange a stay at the Wage Earners' Centre, and take complaints from returnees who were abused or cheated <sup>[218](#o218)</sup>. Workers back because of war, disaster or lay-off can get financial help <sup>[218](#o218)</sup>.
+- Dhaka desk: +88 02 8901040, mobile +880 1971 430203, welfaredesk@gmail.com <sup>[218](#o218)</sup>.
+- Chattogram desk: +880 2333300957, mobile +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[218](#o218)</sup>.
+- Sylhet desk: 01321158330, mobile 01973-898375, pkdsylhet@gmail.com <sup>[218](#o218)</sup>.
 
-The Wage Earners' Centre near Shahjalal airport (Lonjonipara, Borua, Khilkhet, Dhaka-1229) charges Tk 100 admission and Tk 200 a night; book at wec.wewb.gov.bd or in person with clearance or membership proof, a passport copy and the air ticket; 01310 350555 <sup>[223](#o223)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi, phone and printing on clearance or membership proof <sup>[224](#o224)</sup>.
+The Wage Earners' Centre near Shahjalal airport (Lonjonipara, Borua, Khilkhet, Dhaka-1229) charges Tk 100 admission and Tk 200 a night; book at wec.wewb.gov.bd or in person with clearance or membership proof, a passport copy and the air ticket; 01310 350555 <sup>[233](#o233)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi, phone and printing on clearance or membership proof <sup>[234](#o234)</sup>.
 
 <a id="what-you-can-bring-home"></a>
 
 ### 21.2 What you can bring home
 
-Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worker may bring <sup>[225](#o225)</sup>.
-- **Duty-free baggage:** up to 65 kg, plus 35 kg more of clothes, personal items and books, for anyone aged 12 or over <sup>[225](#o225)</sup>.
-- **Duty-free items, one of each:** including a laptop, printer, camera, microwave, rice cooker, blender, sewing machine, fan, a TV up to 29 inches, a music system and 1 carton of cigarettes <sup>[225](#o225)</sup>.
-- **Phones:** 2 used and 1 new mobile phone, the new one once a year <sup>[226](#o226)</sup>.
-- **Jewellery:** up to 100 g of gold or 200 g of silver jewellery, declared, once a year, no more than 12 of one type <sup>[225](#o225)</sup>.
-- **Gold bar:** one bar of up to 117 g (10 tola), declared, once a year, at Tk 5,000 duty per 11.664 g; extra or hidden gold is confiscated <sup>[225](#o225)</sup>.
-- **Large goods with duty:** a 30-36 inch TV Tk 10,000, a refrigerator Tk 5,000, a window air conditioner Tk 7,000, a split AC up to 18,000 BTU Tk 15,000, a washing machine Tk 3,000 <sup>[225](#o225)</sup>.
-- **Not allowed:** a Bangladeshi passport holder may not bring in any alcohol <sup>[225](#o225)</sup>.
-- **Cash:** up to USD 10,000 in foreign currency without declaring; above that, declare on the FMJ (Foreign Money and Jewellery) form <sup>[227 (2020)](#o227), [226](#o226)</sup>.
+Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worker may bring <sup>[235](#o235)</sup>.
+- **Duty-free baggage:** up to 65 kg, plus 35 kg more of clothes, personal items and books, for anyone aged 12 or over <sup>[235](#o235)</sup>.
+- **Duty-free items, one of each:** including a laptop, printer, camera, microwave, rice cooker, blender, sewing machine, fan, a TV up to 29 inches, a music system and 1 carton of cigarettes <sup>[235](#o235)</sup>.
+- **Phones:** 2 used and 1 new mobile phone, the new one once a year <sup>[236](#o236)</sup>.
+- **Jewellery:** up to 100 g of gold or 200 g of silver jewellery, declared, once a year, no more than 12 of one type <sup>[235](#o235)</sup>.
+- **Gold bar:** one bar of up to 117 g (10 tola), declared, once a year, at Tk 5,000 duty per 11.664 g; extra or hidden gold is confiscated <sup>[235](#o235)</sup>.
+- **Large goods with duty:** a 30-36 inch TV Tk 10,000, a refrigerator Tk 5,000, a window air conditioner Tk 7,000, a split AC up to 18,000 BTU Tk 15,000, a washing machine Tk 3,000 <sup>[235](#o235)</sup>.
+- **Not allowed:** a Bangladeshi passport holder may not bring in any alcohol <sup>[235](#o235)</sup>.
+- **Cash:** up to USD 10,000 in foreign currency without declaring; above that, declare on the FMJ (Foreign Money and Jewellery) form <sup>[237 (2020)](#o237), [236](#o236)</sup>.
 
-Every passenger fills in the baggage declaration form or submits it online; with nothing to declare, use the green channel <sup>[225](#o225)</sup>. If you missed declaring, you can still declare on the same form within 30 days of arrival <sup>[225](#o225)</sup>. Customs emergency line at Shahjalal: +88 01319-056591 <sup>[226](#o226)</sup>.
+Every passenger fills in the baggage declaration form or submits it online; with nothing to declare, use the green channel <sup>[235](#o235)</sup>. If you missed declaring, you can still declare on the same form within 30 days of arrival <sup>[235](#o235)</sup>. Customs emergency line at Shahjalal: +88 01319-056591 <sup>[236](#o236)</sup>.
 
 > **Need to know**
-> - Do customs officers still apply USD 5,000, the figure on Bangladesh Customs' own currency page <sup>[228](#o228)</sup>?
+> - Do customs officers still apply USD 5,000, the figure on Bangladesh Customs' own currency page <sup>[238](#o238)</sup>?
 
 <a id="support-after-return"></a>
 
 ### 21.3 Support after return
 
-1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Probashi Kallyan Bank (PKB, the state bank for migrants) lends returnees up to Tk 50 lakh for a project: up to Tk 3 lakh without collateral, up to 10 years at 9% simple interest, decided within 15 working days <sup>[229](#o229)</sup>. You need an updated trade licence, project details and a guarantor with a clean credit record, among other papers <sup>[229](#o229)</sup>. Fees are 0.50% processing and 0.50% documentation, each at most Tk 15,000 <sup>[229](#o229)</sup>.
-2. <a id="support-after-return-item-2"></a>**WEWB reintegration.** WEWB's World Bank-funded RAISE (Recovery and Advancement of Informal Sector Employment) project ran from July 2021 to June 2026, giving returnees cash incentives, help with self-employment and loans, counselling and training through district welfare centres <sup>[230](#o230), [222 (2024)](#o222)</sup>.
+1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Probashi Kallyan Bank (PKB, the state bank for migrants) lends returnees up to Tk 50 lakh for a project: up to Tk 3 lakh without collateral, up to 10 years at 9% simple interest, decided within 15 working days <sup>[239](#o239)</sup>. You need an updated trade licence, project details and a guarantor with a clean credit record, among other papers <sup>[239](#o239)</sup>. Fees are 0.50% processing and 0.50% documentation, each at most Tk 15,000 <sup>[239](#o239)</sup>.
+2. <a id="support-after-return-item-2"></a>**WEWB reintegration.** WEWB's World Bank-funded RAISE (Recovery and Advancement of Informal Sector Employment) project ran from July 2021 to June 2026, giving returnees cash incentives, help with self-employment and loans, counselling and training through district welfare centres <sup>[240](#o240), [232 (2024)](#o232)</sup>.
 
    > **Need to know**
-   > - Which RAISE services continue after June 2026 <sup>[230](#o230)</sup>?
-3. <a id="support-after-return-item-3"></a>**For returned technical intern trainees.** IM Japan (International Manpower Development Organization, Japan) says the home government is responsible for helping returnees find work or start a business <sup>[N72](#n72)</sup>. Those who finished Technical Intern Training (iii) can join a distance-learning course for team leaders run by IM Japan and KGS (International Skills and Technology Promotion Foundation) <sup>[N72](#n72)</sup>.
-4. <a id="support-after-return-item-4"></a>**Japanese companies in Bangladesh.** About 350 Japanese companies operate in Bangladesh (JETRO, the Japan External Trade Organization, March 2026) <sup>[N92](#n92)</sup>.
+   > - Which RAISE services continue after June 2026 <sup>[240](#o240)</sup>?
+3. <a id="support-after-return-item-3"></a>**For returned technical intern trainees.** IM Japan (International Manpower Development Organization, Japan) says the home government is responsible for helping returnees find work or start a business <sup>[N79](#n79)</sup>. Those who finished Technical Intern Training (iii) can join a distance-learning course for team leaders run by IM Japan and KGS (International Skills and Technology Promotion Foundation) <sup>[N79](#n79)</sup>.
+4. <a id="support-after-return-item-4"></a>**Japanese companies in Bangladesh.** About 350 Japanese companies operate in Bangladesh (JETRO, the Japan External Trade Organization, March 2026) <sup>[N102](#n102)</sup>.
 
    > **Need to know**
    > - Do any Japanese companies in Bangladesh, BMET or BOESL run a scheme to hire Japan returnees, and is there a returnee association or database?
    > - Does Bangladesh pay returned interns any business start-up grant, as the 2017 government-to-government intern agreement is reported to provide?
-5. <a id="support-after-return-item-5"></a>**BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972 and the organisation behind this guide, gives returnees airport help, counselling, help to start earning, and legal assistance <sup>[231](#o231), [232](#o232)</sup>.
-6. <a id="support-after-return-item-6"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC, Secondary School Certificate, level and Tk 34,000 at HSC, Higher Secondary Certificate, level) and reserves 0.5% of HSC admission seats for them <sup>[222 (2024)](#o222)</sup>.
-7. <a id="support-after-return-item-7"></a>**If your family is threatened** or its property seized, WEWB acts through the Deputy Commissioner or Superintendent of Police <sup>[222 (2024)](#o222)</sup>.
-8. <a id="support-after-return-item-8"></a>**Savings.** An NRCTA can be kept after you come home for good (see [Saving and pension in Bangladesh](#saving-and-pension-in-bangladesh)) <sup>[195](#o195)</sup>.
+5. <a id="support-after-return-item-5"></a>**BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972 and the organisation behind this guide, gives returnees airport help, counselling, help to start earning, and legal assistance <sup>[241](#o241), [242](#o242)</sup>.
+6. <a id="support-after-return-item-6"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC, Secondary School Certificate, level and Tk 34,000 at HSC, Higher Secondary Certificate, level) and reserves 0.5% of HSC admission seats for them <sup>[232 (2024)](#o232)</sup>.
+7. <a id="support-after-return-item-7"></a>**If your family is threatened** or its property seized, WEWB acts through the Deputy Commissioner or Superintendent of Police <sup>[232 (2024)](#o232)</sup>.
+8. <a id="support-after-return-item-8"></a>**Savings.** An NRCTA can be kept after you come home for good (see [Saving and pension in Bangladesh](#saving-and-pension-in-bangladesh)) <sup>[204](#o204)</sup>.
 
 <a id="contacts"></a>
 
@@ -2903,40 +2922,40 @@ Every passenger fills in the baggage declaration form or submits it online; with
 
 ### 22.1 In Japan
 
-- **Bangladesh Embassy, Tokyo:** 3-29 Kioicho, Chiyoda-ku, Tokyo 102-0094; Nagatacho Station exit 9a/9b (about 9 minutes' walk) or Kojimachi Station exit 1 (about 6 minutes); tel 03-3234-5801, fax 03-3234-5802 <sup>[126](#o126)</sup>. General email bdembassy.tokyo@mofa.gov.bd; consular consular.bdembjp@mofa.gov.bd <sup>[127](#o127)</sup>. Open Monday-Friday except holidays, 9:00-17:00; phones are not answered 13:00-14:00 <sup>[67 (2024)](#o67)</sup>. Passport, birth registration and attestation counters 9:00-17:00, ext. 102 and 104, or 03-3230-1773 direct <sup>[67 (2024)](#o67), [128](#o128)</sup>. Special consular service (not visas) on the first Sunday of each month, 10:30-14:30 <sup>[67 (2024)](#o67)</sup>. Since August 2025 the embassy gives NID (national identity card) services: apply online at services.nidw.gov.bd, then give your biometrics and submit the documents at the embassy <sup>[N93](#n93)</sup>.
-- **Embassy emergency hotline (24/7, for Bangladeshis in distress, not for routine passport, visa or consular queries):** 070-1260-1984, 080-7004-1971 or 080-4065-6601 <sup>[126](#o126), [67 (2024)](#o67)</sup>; the Phone Numbers page also shows 090-3558-1968 <sup>[128](#o128)</sup>.
-- **Embassy labour welfare wing:** Counsellor, 03-3234-5801 ext. 201, zakir2kbd@gmail.com <sup>[126](#o126)</sup>; First Secretary (Labour), fslabor@mofa.gov.bd <sup>[127](#o127)</sup>; mobile 080-4352-4795 <sup>[21](#o21)</sup>. It handles legal aid for unpaid wages, visits to workplaces, hospitals and detention centres, repatriation of stranded workers and help with bodies <sup>[21](#o21)</sup>.
-- **Immigration Services Agency information centre:** 0570-013904; from an IP phone or abroad 03-5796-7112; weekdays 8:30-17:15 <sup>[143](#o143)</sup>. Languages include English, Nepali and Sinhala, but not Bengali <sup>[143](#o143)</sup>. It gives general guidance only and cannot tell you how a case is progressing <sup>[143](#o143)</sup>.
-- **FRESC (Foreign Residents Support Center):** Yotsuya Tower 13F, 1-6-1 Yotsuya, Shinjuku-ku, Tokyo 160-0004; 0570-011000 <sup>[203](#o203)</sup>.
+- **Bangladesh Embassy, Tokyo:** 3-29 Kioicho, Chiyoda-ku, Tokyo 102-0094; Nagatacho Station exit 9a/9b (about 9 minutes' walk) or Kojimachi Station exit 1 (about 6 minutes); tel 03-3234-5801, fax 03-3234-5802 <sup>[135](#o135)</sup>. General email bdembassy.tokyo@mofa.gov.bd; consular consular.bdembjp@mofa.gov.bd <sup>[136](#o136)</sup>. Open Monday-Friday except holidays, 9:00-17:00; phones are not answered 13:00-14:00 <sup>[67 (2024)](#o67)</sup>. Passport, birth registration and attestation counters 9:00-17:00, ext. 102 and 104, or 03-3230-1773 direct <sup>[67 (2024)](#o67), [137](#o137)</sup>. Special consular service (not visas) on the first Sunday of each month, 10:30-14:30 <sup>[67 (2024)](#o67)</sup>. Since August 2025 the embassy gives NID (national identity card) services: apply online at services.nidw.gov.bd, then give your biometrics and submit the documents at the embassy <sup>[N103](#n103)</sup>.
+- **Embassy emergency hotline (24/7, for Bangladeshis in distress, not for routine passport, visa or consular queries):** 070-1260-1984, 080-7004-1971 or 080-4065-6601 <sup>[135](#o135), [67 (2024)](#o67)</sup>; the Phone Numbers page also shows 090-3558-1968 <sup>[137](#o137)</sup>.
+- **Embassy labour welfare wing:** Counsellor, 03-3234-5801 ext. 201, zakir2kbd@gmail.com <sup>[135](#o135)</sup>; First Secretary (Labour), fslabor@mofa.gov.bd <sup>[136](#o136)</sup>; mobile 080-4352-4795 <sup>[21](#o21)</sup>. It handles legal aid for unpaid wages, visits to workplaces, hospitals and detention centres, repatriation of stranded workers and help with bodies <sup>[21](#o21)</sup>.
+- **Immigration Services Agency information centre:** 0570-013904; from an IP phone or abroad 03-5796-7112; weekdays 8:30-17:15 <sup>[152](#o152)</sup>. Languages include English, Nepali and Sinhala, but not Bengali <sup>[152](#o152)</sup>. It gives general guidance only and cannot tell you how a case is progressing <sup>[152](#o152)</sup>.
+- **FRESC (Foreign Residents Support Center):** Yotsuya Tower 13F, 1-6-1 Yotsuya, Shinjuku-ku, Tokyo 160-0004; 0570-011000 <sup>[212](#o212)</sup>.
 - **OTIT (Organization for Technical Intern Training) native-language hotline:** English 0120-250-147 (toll free), Tuesday, Thursday and Saturday; there is no Bengali line <sup>[20](#o20), [18](#o18)</sup>. If you are being hit or threatened, call your OTIT regional office and press 1 for a dedicated operator <sup>[20](#o20)</sup>.
 - **Police:** 110. **Fire and ambulance:** 119. Both free <sup>[20](#o20)</sup>.
-- **Japan Pension Service (Foreign Business Group):** +81-3-6700-1165, in Japanese <sup>[131](#o131)</sup>.
-- **FSA counselling office:** 0570-016811; English by email, equestion@fsa.go.jp <sup>[117 (2024)](#o117)</sup>.
+- **Japan Pension Service (Foreign Business Group):** +81-3-6700-1165, in Japanese <sup>[140](#o140)</sup>.
+- **FSA counselling office:** 0570-016811; English by email, equestion@fsa.go.jp <sup>[124 (2024)](#o124)</sup>.
 
 > **Need to know**
-> - Which emergency number does the Embassy answer now: 090-3558-1968, shown on its Phone Numbers page (June 2026) although that page's call button dials 070-1260-1984, or the three numbers on its Contact and Address pages <sup>[128](#o128), [126](#o126)</sup>?
+> - Which emergency number does the Embassy answer now: 090-3558-1968, shown on its Phone Numbers page (June 2026) although that page's call button dials 070-1260-1984, or the three numbers on its Contact and Address pages <sup>[137](#o137), [135](#o135)</sup>?
 
 <a id="japans-offices-in-bangladesh"></a>
 
 ### 22.2 Japan's offices in Bangladesh
 
-- **Embassy of Japan, Dhaka:** Plot 5 & 7, Dutabash Road, Baridhara, Dhaka-1212; +880-2-2222-60010; eojbd@dc.mofa.go.jp; open Sunday-Thursday 9:00-17:00 (lunch 12:30-13:30) <sup>[233 (2020)](#o233), [234 (2021)](#o234)</sup>.
+- **Embassy of Japan, Dhaka:** Plot 5 & 7, Dutabash Road, Baridhara, Dhaka-1212; +880-2-2222-60010; eojbd@dc.mofa.go.jp; open Sunday-Thursday 9:00-17:00 (lunch 12:30-13:30) <sup>[243 (2020)](#o243), [244 (2021)](#o244)</sup>.
 - **Embassy visa section:** consular@dc.mofa.go.jp, +880-2-2222-60010; since 3 November 2024 it takes no visa applications directly <sup>[12 (2024)](#o12)</sup>.
 - **VFS Global (Japan visa applications):** Delta Life Tower, 4th floor, Road 90, Plot 37, Gulshan-2, Dhaka-1212; 09606 777 910; info.japanbd@vfshelpline.com; visas take at least 7 working days <sup>[12 (2024)](#o12)</sup>.
-- **JICA (Japan International Cooperation Agency) Bangladesh Office:** 3rd floor, Bay's Galleria, 57 Gulshan Avenue, Gulshan-1, Dhaka-1212; (880-2) 226601304-07; bd_oso_rep@jica.go.jp <sup>[235](#o235)</sup>.
+- **JICA (Japan International Cooperation Agency) Bangladesh Office:** 3rd floor, Bay's Galleria, 57 Gulshan Avenue, Gulshan-1, Dhaka-1212; (880-2) 226601304-07; bd_oso_rep@jica.go.jp <sup>[245](#o245)</sup>.
 
 <a id="in-bangladesh"></a>
 
 ### 22.3 In Bangladesh
 
-- **BOESL (Bangladesh Overseas Employment and Services Limited, the state recruiting company, which recruits technical interns for Japan):** Probashi Kallyan Bhaban (4th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000; hotline 01765411653; info@boesl.gov.bd <sup>[103](#o103), [104 (2023)](#o104)</sup>.
+- **BOESL (Bangladesh Overseas Employment and Services Limited, the state recruiting company, which recruits technical interns for Japan):** Probashi Kallyan Bhaban (4th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000; hotline 01765411653; info@boesl.gov.bd <sup>[109](#o109), [110 (2023)](#o110)</sup>.
 - **BMET:** Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[11](#o11)</sup>. Complaints against agencies: application with proof to BMET's Director General, free, 30 working days <sup>[11](#o11)</sup>.
-- **WEWB:** membership check at portal.wewb.gov.bd/bmet-wewbm-check <sup>[90](#o90)</sup>; complaints focal person 02-222220976, 01817-506712, ad.pro@wewb.gov.bd <sup>[222 (2024)](#o222)</sup>.
+- **WEWB:** membership check at portal.wewb.gov.bd/bmet-wewbm-check <sup>[96](#o96)</sup>; complaints focal person 02-222220976, 01817-506712, ad.pro@wewb.gov.bd <sup>[232 (2024)](#o232)</sup>.
 - **Probash-Bondhu call centre (WEWB), 24/7:** 16135 toll free in Bangladesh, +8809610102030 from abroad <sup>[17](#o17)</sup>.
-- **PKB:** helpline 16238, from abroad +880 9677-787878; loans 01716-175560, migration@pkb.gov.bd <sup>[93](#o93), [96](#o96)</sup>.
-- **JBC Group Insurance Division:** 24 Motijheel C/A, Dhaka-1000; 02-223381423, 41052772; gid@jbc.gov.bd <sup>[92 (2024)](#o92)</sup>.
-- **Ministry of Expatriates' Welfare:** complaints from abroad to minister.expat@gmail.com <sup>[236](#o236)</sup>; deaths and compensation aswelfare@probashi.gov.bd <sup>[99](#o99)</sup>; agency complaints sasenforcement@probashi.gov.bd, 02-41030255 <sup>[99](#o99)</sup>; grievance officer 02-41030224, adsadmin@probashi.gov.bd <sup>[99](#o99)</sup>.
-- **Airport welfare desks:** Dhaka, Chattogram and Sylhet (see [At the airport in Bangladesh](#at-the-airport-in-bangladesh)) <sup>[209](#o209)</sup>.
+- **PKB:** helpline 16238, from abroad +880 9677-787878; loans 01716-175560, migration@pkb.gov.bd <sup>[99](#o99), [102](#o102)</sup>.
+- **JBC Group Insurance Division:** 24 Motijheel C/A, Dhaka-1000; 02-223381423, 41052772; gid@jbc.gov.bd <sup>[98 (2024)](#o98)</sup>.
+- **Ministry of Expatriates' Welfare:** complaints from abroad to minister.expat@gmail.com <sup>[246](#o246)</sup>; deaths and compensation aswelfare@probashi.gov.bd <sup>[105](#o105)</sup>; agency complaints sasenforcement@probashi.gov.bd, 02-41030255 <sup>[105](#o105)</sup>; grievance officer 02-41030224, adsadmin@probashi.gov.bd <sup>[105](#o105)</sup>.
+- **Airport welfare desks:** Dhaka, Chattogram and Sylhet (see [At the airport in Bangladesh](#at-the-airport-in-bangladesh)) <sup>[218](#o218)</sup>.
 
 <a id="references"></a>
 
@@ -3021,167 +3040,177 @@ Every passenger fills in the baggage declaration form or submits it online; with
 73. <a id="o73"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Application for Certificate of Eligibility (在留資格認定証明書交付申請)](https://www.moj.go.jp/isa/applications/procedures/16-1.html). Accessed 19 Nov 2026.
 74. <a id="o74"></a>Japanese Universities Alumni Association in Bangladesh (JUAAB), JLPT host, 1 Sep 2026. [JLPT Bangladesh registration portal](https://juaabjlpt-bd.org). Accessed 19 Nov 2026.
 75. <a id="o75"></a>Prometric (SSW test administrator). [Payment methods by country](https://www.prometric-jp.com/en/ssw/exam/payment/). Accessed 19 Nov 2026. Undated: possibly outdated.
-76. <a id="o76"></a>Bangladesh Police. [Online Police Clearance Certificate portal](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 8 Nov 2026. Undated: possibly outdated.
-77. <a id="o77"></a>The Japan Foundation, Aug 2026. [JFT-Basic Test Registration Process](https://www.jpf.go.jp/jft-basic/e/schedule/flow.html). Accessed 19 Nov 2026.
-78. <a id="o78"></a>Immigration Services Agency of Japan (SSW support website). [Steps to Working in Japan](https://www.ssw.go.jp/en/about/step/). Accessed 19 Nov 2026. Undated: possibly outdated.
-79. <a id="o79"></a>The Japan Foundation, Aug 2026. [JFT-Basic FAQ](https://www.jpf.go.jp/jft-basic/e/faq/index.html). Accessed 19 Nov 2026.
-80. <a id="o80"></a>Prometric (SSW test administrator). [Valid identification documents](https://www.prometric-jp.com/en/ssw/exam/identification/). Accessed 19 Nov 2026. Undated: possibly outdated.
-81. <a id="o81"></a>The Japan Foundation / JEES (JLPT), 11 Sep 2026. [List of Overseas Test Site Cities and Local Host Institutions](https://www.jlpt.jp/e/application/overseas_list.html). Accessed 19 Nov 2026.
-82. <a id="o82"></a>Prometric (SSW test administrator). [List of exams](https://www.prometric-jp.com/en/ssw/test_list/). Accessed 19 Nov 2026. Undated: possibly outdated.
-83. <a id="o83"></a>BMET, Overseas Employment Platform. [OEP home: The Journey of an Aspirant Migrant](https://www.oep.gov.bd/). Accessed 8 Nov 2026. Undated: possibly outdated.
-84. <a id="o84"></a>BMET (Overseas Employment Platform). [Country clearance report page](https://www.oep.gov.bd/reports/country-clearance). Accessed 8 Nov 2026. Undated: possibly outdated.
-85. <a id="o85"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal), 3 Aug 2026. [e-Passport form filling instructions (Bangla)](https://www.epassport.gov.bd/instructions/instructions). Accessed 8 Nov 2026.
-86. <a id="o86"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
-87. <a id="o87"></a>Bangladesh Police. [Police clearance certificate guidance](https://www.police.gov.bd/en/police_clearance_certificate). Accessed 8 Nov 2026. Undated: possibly outdated.
-88. <a id="o88"></a>Immigration Services Agency of Japan (SSW support website), 19 Nov 2026. [Events Hosted by Japanese Government Ministries Responsible for Specific Industries and Other Organizations](https://www.ssw.go.jp/en/events/). Accessed 19 Nov 2026.
-89. <a id="o89"></a>Immigration Services Agency of Japan (SSW support website). [Required Documents](https://www.ssw.go.jp/en/about/apply/). Accessed 19 Nov 2026. Undated: possibly outdated.
-90. <a id="o90"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 8 Nov 2026.
-91. <a id="o91"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 8 Nov 2026.
-92. <a id="o92"></a>Jiban Bima Corporation / Wage Earners' Welfare Board, 24 Apr 2024. [Probashi Karmi Bima (migrant worker insurance) leaflet (transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/256fdcbd0bee4e73a6f0cedbd53a207b.pdf#transcription). Accessed 8 Nov 2026. Possibly outdated.
-93. <a id="o93"></a>Probashi Kallyan Bank. [Migration loan (অভিবাসন ঋণ), page printed 28 Oct 2026](https://pkb.gov.bd/pages/static-pages/6922dca4933eb65569e11660). Accessed 8 Nov 2026. Undated: possibly outdated.
-94. <a id="o94"></a>MyGov (Government of Bangladesh) / Probashi Kallyan Bank, 29 Nov 2019. [Migration loan online application](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 8 Nov 2026. Possibly outdated.
-95. <a id="o95"></a>Probashi Kallyan Bank, 3 Aug 2026. [Women migrant loan](https://pkb.gov.bd/pages/static-pages/6922e03d933eb65569e2627c). Accessed 8 Nov 2026.
-96. <a id="o96"></a>Probashi Kallyan Bank, 29 Sep 2026. [Citizen Charter (head office), published 29 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 8 Nov 2026.
-97. <a id="o97"></a>Legislative and Parliamentary Affairs Division, Ministry of Law (bdlaws.minlaw.gov.bd). [Overseas Employment and Migrants Act, 2013 (Act 48 of 2013), consolidated](https://bdlaws.minlaw.gov.bd/act-details-1131.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-98. <a id="o98"></a>The Japan Foundation / JEES (JLPT). [Beware of falsified results documents!](https://jlpt.jp/e/topics/202003091583717212.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-99. <a id="o99"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
-100. <a id="o100"></a>Immigration Services Agency of Japan (SSW support website). [Immigration Information Center (SSW call centre)](https://www.ssw.go.jp/en/supportcenter/). Accessed 19 Nov 2026. Undated: possibly outdated.
-101. <a id="o101"></a>Ministry of Health, Labour and Welfare (Japan). [Memorandum of Cooperation on Technical Intern Training between Japan and Bangladesh (Japanese text)](https://www.mhlw.go.jp/content/11800000/001417418.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
-102. <a id="o102"></a>Organization for Technical Intern Training (OTIT). [Approved sending organisations by country (Technical Intern Training)](https://www.otit.go.jp/system/sender/list_sender/). Accessed 19 Nov 2026. Undated: possibly outdated.
-103. <a id="o103"></a>Bangladesh Overseas Employment and Services Limited (BOESL), 2 Sep 2026. [বোয়েসেলের মাধ্যমে জাপানে নার্সিং কেয়ারগিভার পদে দক্ষ মহিলা টেকনিক্যাল ইন্টার্ন নিয়োগ বিজ্ঞপ্তি (Recruitment of women technical interns as nursing caregivers in Japan through BOESL)](https://boesl.gov.bd/pages/news/6a980ce3421c77058d19e4a8). Accessed 19 Nov 2026.
-104. <a id="o104"></a>Bangladesh Overseas Employment and Services Limited (BOESL), 4 Jan 2023. [অফিসের ঠিকানা (Office address)](https://boesl.gov.bd/pages/static-pages/6922dcac933eb65569e1184f). Accessed 19 Nov 2026. Possibly outdated.
-105. <a id="o105"></a>Organization for Technical Intern Training (OTIT), 19 Nov 2026. [OTIT becomes the Employment for Skill Development Organization from April 2027 (notice)](https://www.otit.go.jp/news/cat2/8932472600e12b77c3d490a74b75f5db550af9c3.html). Accessed 19 Nov 2026.
-106. <a id="o106"></a>Organization for Technical Intern Training (OTIT), Nov 2026. [Sending organisations approved by foreign governments (Employment for Skill Development)](https://www.otit.go.jp/employment_for_skill_development/05/). Accessed 19 Nov 2026.
-107. <a id="o107"></a>Organization for Technical Intern Training (OTIT), 6 Oct 2026. [Tentative List of Sending Organizations of Bangladesh (ESD)](https://www.otit.go.jp/upload/docs/261006_BGD_ESD_ZANTEI.pdf). Accessed 19 Nov 2026.
-108. <a id="o108"></a>Ministry of Justice, Japanese Law Translation database. [Ministerial Order to Provide for Criteria for the Employment Contract for Specified Skilled Workers and Support Plan for Specified Skilled Workers (i) (MOJ Order No. 5 of 2019), English translation](https://www.japaneselawtranslation.go.jp/en/laws/view/3627/en). Accessed 19 Nov 2026. Undated: possibly outdated.
-109. <a id="o109"></a>Ministry of Justice, Japanese Law Translation database, 31 Mar 2020. [Act on Proper Technical Intern Training and Protection of Technical Intern Trainees (Act No. 89 of 2016), English translation (2019 amendment version, translated 2020)](https://www.japaneselawtranslation.go.jp/en/laws/download/3612/08/h28Aa000890104en14.0_r01A37.txt). Accessed 19 Nov 2026. Possibly outdated.
-110. <a id="o110"></a>Japan Pension Service, Mar 2026. [Lump-sum Withdrawal Payment Claim Form and notes (English/Japanese), March 2026 edition](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.files/A.pdf). Accessed 19 Nov 2026.
-111. <a id="o111"></a>Immigration Services Agency of Japan, Oct 2026. [在留期間更新許可申請 (Application for extension of period of stay)](https://www.moj.go.jp/isa/applications/procedures/16-3.html). Accessed 19 Nov 2026.
-112. <a id="o112"></a>Immigration Services Agency of Japan. [再入国許可申請 (Re-entry permit application)](https://www.moj.go.jp/isa/immigration/procedures/16-5.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-113. <a id="o113"></a>Immigration Services Agency of Japan. [住居地の変更届出（中長期在留者）(Notification of change of residence)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00023.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-114. <a id="o114"></a>Immigration Services Agency of Japan. [在留資格の取消し (Revocation of status of residence)](https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-115. <a id="o115"></a>Immigration Services Agency of Japan. [所属（契約）機関に関する届出 (Notification concerning the contracting organisation)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-116. <a id="o116"></a>Immigration Services Agency of Japan, 14 Mar 2025. [令和６年の「在留資格取消件数」について (Revocations of status in 2024), press release 14 March 2025](https://www.moj.go.jp/isa/11_00057.html). Accessed 19 Nov 2026. Possibly outdated.
-117. <a id="o117"></a>Financial Services Agency (Japan), Sep 2024. [How to Open a Bank Account and Send Money (English, revised September 2024)](https://www.fsa.go.jp/user/03.english_2024.pdf). Accessed 19 Nov 2026. Possibly outdated.
-118. <a id="o118"></a>Hiroshima Prefectural Police. [口座売買対策 (Countering bank account sales)](https://www.pref.hiroshima.lg.jp/site/police3/kouzabaibaitaisaku.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-119. <a id="o119"></a>Kanagawa Prefectural Police, 17 Sep 2026. [口座売買は犯罪です (Selling bank accounts is a crime)](https://www.police.pref.kanagawa.jp/kurashi/soshiki_hanzai/mesh0004.html). Accessed 19 Nov 2026.
-120. <a id="o120"></a>National Police Agency (JAFIC), 10 Jun 2026. [犯罪による収益の移転防止に関する法律の一部を改正する法律（令和８年法律第34号）本文・理由 (2026 amendment to the Act on Prevention of Transfer of Criminal Proceeds: text)](https://www.npa.go.jp/sosikihanzai/jafic/hourei/260610/02_anbun_riyuu.pdf). Accessed 19 Nov 2026.
-121. <a id="o121"></a>Kanagawa Prefectural Police (with National Police Agency and FSA), Jul 2026. [口座を買ったり売ったりした場合の罰則引上げ (Higher penalties for buying or selling bank accounts), text version](https://www.police.pref.kanagawa.jp/assets/entry/h0004_03.txt). Accessed 19 Nov 2026.
-122. <a id="o122"></a>Kanagawa Prefectural Police (with National Police Agency and FSA), Jul 2026. [ダメ、送金犯罪 (New offence of remittance crime), text version](https://www.police.pref.kanagawa.jp/assets/entry/h0004_04.txt). Accessed 19 Nov 2026.
-123. <a id="o123"></a>Immigration Services Agency of Japan. [Departure order (出国命令)](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_syutukoku_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-124. <a id="o124"></a>Japan Organization of Occupational Health and Safety (JOHAS), 2025. [未払賃金の立替払事業 (Advance payment of unpaid wages)](https://www.johas.go.jp/chinginengo/miharai/tabid/417/Default.aspx). Accessed 19 Nov 2026. Possibly outdated.
-125. <a id="o125"></a>Ministry of Health, Labour and Welfare (MHLW), Japan, Nov 2026. [職場におけるハラスメントの防止のために (Preventing harassment in the workplace)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/seisaku06/index.html). Accessed 19 Nov 2026.
-126. <a id="o126"></a>Embassy of Bangladesh, Tokyo, 15 Dec 2025. [Contact Us](https://tokyo.mofa.gov.bd/pages/static-pages/695266b235ce18e1c05aad49). Accessed 19 Nov 2026. Possibly outdated.
-127. <a id="o127"></a>Embassy of Bangladesh, Tokyo, 8 Jun 2026. [Email address](https://tokyo.mofa.gov.bd/pages/static-pages/6952669735ce18e1c05aa356). Accessed 19 Nov 2026.
-128. <a id="o128"></a>Embassy of Bangladesh, Tokyo, 8 Jun 2026. [Phone Numbers](https://tokyo.mofa.gov.bd/pages/static-pages/6952669435ce18e1c05aa2d1). Accessed 19 Nov 2026.
-129. <a id="o129"></a>Immigration Services Agency of Japan, Jun 2025. [特定技能所属機関からの随時届出に関連してお問い合わせの多い事項について（Q&A） (SSW employer notifications Q&A)](https://www.moj.go.jp/isa/content/001386304.pdf). Accessed 19 Nov 2026. Possibly outdated.
-130. <a id="o130"></a>Japan Pension Service, 1 Apr 2026. [脱退一時金の制度 (The lump-sum withdrawal payment system)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html). Accessed 19 Nov 2026.
-131. <a id="o131"></a>Japan Pension Service, Sep 2026. [Lump-sum Withdrawal Payment Claim Form and notes (English/Japanese, September 2026)](https://www.nenkin.go.jp/international/english/japanese-system/benefit/payment.files/A.pdf). Accessed 19 Nov 2026.
-132. <a id="o132"></a>Immigration Services Agency of Japan, 13 Jul 2026. [Status of residence: Engineer/Specialist in Humanities/International Services (技術・人文知識・国際業務)](https://www.moj.go.jp/isa/applications/status/gijinkoku.html). Accessed 19 Nov 2026.
-133. <a id="o133"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Status of residence: Highly Skilled Professional (高度専門職)](https://www.moj.go.jp/isa/applications/status/designatedactivities02_00004.html). Accessed 19 Nov 2026.
-134. <a id="o134"></a>Immigration Services Agency of Japan, 27 Oct 2026. [What preferential treatment do highly skilled professionals receive?](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_preferential_index.html). Accessed 19 Nov 2026.
-135. <a id="o135"></a>Immigration Services Agency of Japan, 24 Feb 2026. [Guidelines for permission for permanent residence (revised 24 February 2026)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html). Accessed 19 Nov 2026.
-136. <a id="o136"></a>e-Gov (Government of Japan). [Ministerial Ordinance setting the criteria of Article 7(1)(ii) of the Immigration Control Act (landing criteria)](https://laws.e-gov.go.jp/api/1/lawdata/402M50000010016). Accessed 19 Nov 2026. Undated: possibly outdated.
-137. <a id="o137"></a>Information-technology Promotion Agency, Japan, 16 Nov 2026. [Mutual recognition of IT engineer examinations](https://www.ipa.go.jp/jinzai/asia/mutual-recognition/about.html). Accessed 19 Nov 2026.
-138. <a id="o138"></a>Immigration Services Agency of Japan (Ministry of Justice). [出入国管理及び難民認定法第七条第一項第二号の基準を定める省令の技術・人文知識・国際業務の在留資格に係る基準の特例を定める件 (Ministry of Justice notice on IT exams that replace the Engineer/Specialist education or experience requirement)](https://www.moj.go.jp/isa/policies/bill/nyukan_hourei_h09.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-139. <a id="o139"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Application for change of status of residence (在留資格変更許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-2.html). Accessed 19 Nov 2026.
-140. <a id="o140"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Fees and payment for online applications (from 1 October 2026)](https://www.moj.go.jp/isa/11_00107.html). Accessed 19 Nov 2026.
-141. <a id="o141"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Electronic issuance of the Certificate of Eligibility](https://www.moj.go.jp/isa/applications/procedures/10_00136.html). Accessed 19 Nov 2026.
-142. <a id="o142"></a>Immigration Services Agency of Japan, Jun 2026. [Guidelines for change of status of residence and extension of period of stay (revised June 2026)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00058.html). Accessed 19 Nov 2026.
-143. <a id="o143"></a>Immigration Services Agency of Japan. [Immigration Information Centre (外国人在留総合インフォメーションセンター等)](https://www.moj.go.jp/isa/consultation/center/index.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-144. <a id="o144"></a>Immigration Services Agency of Japan. [Points Calculation Table (English)](https://www.moj.go.jp/isa/content/001398882.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
-145. <a id="o145"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Special Highly Skilled Professional system (J-Skip)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri01_00009.html). Accessed 19 Nov 2026.
-146. <a id="o146"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Preferential immigration treatment under the points-based system for highly skilled foreign professionals](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_index.html). Accessed 19 Nov 2026.
-147. <a id="o147"></a>Japan International Cooperation Agency, 22 Feb 2023. [Bangladeshi IT Engineers in Regional Japan (name of featured engineer redacted in saved copy)](https://www.jica.go.jp/english/information/topics/2022/20230222_11.html). Accessed 19 Nov 2026. Possibly outdated.
-148. <a id="o148"></a>Immigration Services Agency of Japan. [Status of residence: Temporary Visitor (短期滞在)](https://www.moj.go.jp/isa/applications/status/temporaryvisitor.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-149. <a id="o149"></a>Embassy of Japan in Bangladesh. [How to obtain Japanese Visa (archived Apr 2026)](https://www.bd.emb-japan.go.jp/en/visa/visainfohowto1.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 20 Apr 2026: [https://web.archive.org/web/20260420001910/https://www.bd.emb-japan.go.jp/en/visa/visainfohowto1.html](https://web.archive.org/web/20260420001910/https://www.bd.emb-japan.go.jp/en/visa/visainfohowto1.html). Undated: possibly outdated.
-150. <a id="o150"></a>Ministry of Foreign Affairs of Japan, 24 Jun 2026. [Visa Fees](https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 24 Oct 2026: [https://web.archive.org/web/20261024172015/https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html](https://web.archive.org/web/20261024172015/https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html).
-151. <a id="o151"></a>Embassy of Japan in Bangladesh. [Visa: Additional Documents Required (archived 17 Nov 2025)](https://www.bd.emb-japan.go.jp/en/visa/visaadditional.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 17 Nov 2025: [https://web.archive.org/web/20251117014912/https://www.bd.emb-japan.go.jp/en/visa/visaadditional.html](https://web.archive.org/web/20251117014912/https://www.bd.emb-japan.go.jp/en/visa/visaadditional.html). Undated: possibly outdated.
-152. <a id="o152"></a>Embassy of Japan in Bangladesh, 3 Dec 2014. [Attention: Beware of Deceptive Japanese Visa/Job Ads (archived)](https://www.bd.emb-japan.go.jp/en/news/Attention.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 20 Jul 2026: [https://web.archive.org/web/20260720092624/https://www.bd.emb-japan.go.jp/en/news/Attention.html](https://web.archive.org/web/20260720092624/https://www.bd.emb-japan.go.jp/en/news/Attention.html). Possibly outdated.
-153. <a id="o153"></a>Japan Student Services Organization, 2019. [Student Guide to Japan 2019-2020: Immigration procedures](https://www.studyinjapan.go.jp/ja/assets/pdf/life/immigration_procedures.pdf). Accessed 19 Nov 2026. Possibly outdated.
-154. <a id="o154"></a>Immigration Services Agency of Japan, 21 Sep 2024. [Application for permission to engage in activity other than that permitted (資格外活動許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-8.html). Accessed 19 Nov 2026. Possibly outdated.
-155. <a id="o155"></a>Immigration Services Agency of Japan, 1 Sep 2026. [Reports by Japanese-language institutions under the notification standards](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00218.html). Accessed 19 Nov 2026.
-156. <a id="o156"></a>Immigration Services Agency of Japan, 14 Jun 2026. [Status of residence: Student (留学)](https://www.moj.go.jp/isa/applications/status/student.html). Accessed 19 Nov 2026.
-157. <a id="o157"></a>Immigration Services Agency of Japan. [Documents required to enter a Japanese-language institution not rated appropriate (COE)](https://www.moj.go.jp/isa/content/001463592.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
-158. <a id="o158"></a>Bangladesh Bank, Foreign Exchange Policy Department-1, 30 Sep 2026. [FEPD-1 Circular No. 40: Consolidated circular on outward remittances (30 Sep 2026)](https://www.bb.org.bd/mediaroom/circulars/fepd/sep302026fepd-140e.pdf). Accessed 19 Nov 2026.
-159. <a id="o159"></a>Immigration Services Agency of Japan. [Permission for activity outside status for job-hunting Designated Activities](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00002.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-160. <a id="o160"></a>Embassy of Japan in Australia, 23 Jan 2026. [Transit Visa & Transit Information (archived)](https://www.au.emb-japan.go.jp/itpr_en/visa_transit_en.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 11 Mar 2026: [https://web.archive.org/web/20260311231304/https://www.au.emb-japan.go.jp/itpr_en/visa_transit_en.html](https://web.archive.org/web/20260311231304/https://www.au.emb-japan.go.jp/itpr_en/visa_transit_en.html).
-161. <a id="o161"></a>Consulate-General of Japan in Toronto, 12 Dec 2025. [Transit Visa (archived May 2026)](https://www.toronto.ca.emb-japan.go.jp/itpr_en/11_000001_00781.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 16 May 2026: [https://web.archive.org/web/20260516053540/https://www.toronto.ca.emb-japan.go.jp/itpr_en/11_000001_00781.html](https://web.archive.org/web/20260516053540/https://www.toronto.ca.emb-japan.go.jp/itpr_en/11_000001_00781.html). Possibly outdated.
-162. <a id="o162"></a>Ministry of Foreign Affairs of Japan, 20 Sep 2019. [For those who would like to apply for the Visa for Medical Stay](https://www.mofa.go.jp/j_info/visit/visa/medical_Stay1.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 28 Sep 2026: [https://web.archive.org/web/20260928180442/https://www.mofa.go.jp/j_info/visit/visa/medical_stay1.html](https://web.archive.org/web/20260928180442/https://www.mofa.go.jp/j_info/visit/visa/medical_stay1.html). Possibly outdated.
-163. <a id="o163"></a>Ministry of Foreign Affairs of Japan, 4 Nov 2026. [List of Registered Guarantors (Medical Coordinators etc.)](https://www.mofa.go.jp/j_info/visit/visa/medical_stay2.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 9 Nov 2026: [https://web.archive.org/web/20261109150209/https://www.mofa.go.jp/j_info/visit/visa/medical_stay2.html](https://web.archive.org/web/20261109150209/https://www.mofa.go.jp/j_info/visit/visa/medical_stay2.html).
-164. <a id="o164"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Status of residence: Dependent (家族滞在)](https://www.moj.go.jp/isa/applications/status/dependent.html). Accessed 19 Nov 2026.
-165. <a id="o165"></a>Immigration Services Agency of Japan (SSW portal). [What Is the Specified Skilled Worker Status of Residence?](https://www.ssw.go.jp/en/about/visa/). Accessed 19 Nov 2026. Undated: possibly outdated.
-166. <a id="o166"></a>Immigration Services Agency of Japan, 30 Sep 2024. [For Dependent-status residents wishing to work in Japan after high school](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00122.html). Accessed 19 Nov 2026. Possibly outdated.
-167. <a id="o167"></a>Immigration Services Agency of Japan. [Guidebook on Living and Working, Chapter 1: Procedures for Entry/Residence](https://www.moj.go.jp/isa/content/001453431.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
-168. <a id="o168"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Status of residence: Spouse or Child of Japanese National](https://www.moj.go.jp/isa/applications/status/spouseorchildofjapanese.html). Accessed 19 Nov 2026.
-169. <a id="o169"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Spouse or Child of Japanese National: applicant is the spouse of a Japanese national](https://www.moj.go.jp/isa/applications/status/spouseorchildofjapanese01.html). Accessed 19 Nov 2026.
-170. <a id="o170"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Application for permanent residence (永住許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-4.html). Accessed 19 Nov 2026.
-171. <a id="o171"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Fee reduction or exemption for residence permissions from 1 October 2026](https://www.moj.go.jp/isa/10_00273.html). Accessed 19 Nov 2026.
-172. <a id="o172"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Permanent residence application 3 (work statuses and Dependent)](https://www.moj.go.jp/isa/applications/procedures/zairyu_eijyu03.html). Accessed 19 Nov 2026.
-173. <a id="o173"></a>Ministry of Justice, Civil Affairs Bureau. [Nationality Q&A](https://www.moj.go.jp/MINJI/minji78.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-174. <a id="o174"></a>Ministry of Justice, 27 Mar 2026. [Minister of Justice press conference, 27 March 2026](https://www.moj.go.jp/hisho/kouhou/hisho08_00706.html). Accessed 19 Nov 2026.
-175. <a id="o175"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Application for permission to acquire status of residence (在留資格取得許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-10.html). Accessed 19 Nov 2026.
-176. <a id="o176"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Change of status of residence (Article 20)](https://www.moj.go.jp/isa/applications/procedures/henkou_00001.html). Accessed 19 Nov 2026.
-177. <a id="o177"></a>Ministry of Justice, Immigration Bureau, Mar 2019. [Applying for refugee recognition does NOT necessarily mean you can work in Japan (March 2019)](https://www.moj.go.jp/isa/content/930002302.pdf). Accessed 19 Nov 2026. Possibly outdated.
-178. <a id="o178"></a>Immigration Services Agency of Japan, 14 Mar 2025. [Number of persons recognised as refugees in 2024 (press release, 14 March 2025)](https://www.moj.go.jp/isa/publications/press/07_00054.html). Accessed 19 Nov 2026. Possibly outdated.
-179. <a id="o179"></a>Immigration Services Agency of Japan, Mar 2023. [Explaining the Immigration Control Act amendment bill (issues with the previous Act)](https://www.moj.go.jp/isa/policies/bill/05_00007.html). Accessed 19 Nov 2026. Possibly outdated.
-180. <a id="o180"></a>Ministry of Justice, Immigration Bureau, 12 Jan 2018. [Further review of the refugee recognition system operation (12 January 2018)](https://www.moj.go.jp/isa/refugee/resources/nyuukokukanri03_00555.html). Accessed 19 Nov 2026. Possibly outdated.
-181. <a id="o181"></a>Ministry of Justice, 2018. [Applicants for refugee recognition subject to restrictions on employment](https://www.moj.go.jp/isa/content/930002329.pdf). Accessed 19 Nov 2026. Possibly outdated.
-182. <a id="o182"></a>Ministry of Justice, Immigration Bureau, Feb 2018. [If you are an international student considering applying for refugee recognition (February 2018)](https://www.moj.go.jp/isa/content/930002317.pdf). Accessed 19 Nov 2026. Possibly outdated.
-183. <a id="o183"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Applying for refugee recognition does not mean you can work in Japan (multilingual index, incl. Bengali)](https://www.moj.go.jp/isa/refugee/procedures/nanmin_nintei_nihonshurou_00001.html). Accessed 19 Nov 2026.
-184. <a id="o184"></a>Shinjuku City. [Birth Notification](https://www.foreign.city.shinjuku.lg.jp/en/kosodate/syusseitodoke/). Accessed 19 Nov 2026. Undated: possibly outdated.
-185. <a id="o185"></a>Embassy of Bangladesh, Tokyo, 8 Apr 2026. [Birth registration](https://tokyo.mofa.gov.bd/pages/static-pages/6952667a35ce18e1c05a96d7). Accessed 19 Nov 2026.
-186. <a id="o186"></a>Embassy of Bangladesh, Tokyo, 9 Jul 2026. [FAQ New Born in Japan](https://tokyo.mofa.gov.bd/pages/static-pages/6952667835ce18e1c05a95e2). Accessed 19 Nov 2026.
-187. <a id="o187"></a>Embassy of Bangladesh, Tokyo. [New E-Passport/Re-issue/documents/fees](https://tokyo.mofa.gov.bd/pages/static-pages/695266ba35ce18e1c05aaffe). Accessed 19 Nov 2026. Undated: possibly outdated.
-188. <a id="o188"></a>Bangladesh Bank, 1 Sep 2026. [Monthly report on remittance, August 2026 (Annex III, country-wise yearly)](https://www.bb.org.bd/pub/monthly/remittance/publication%20august%202026.pdf). Accessed 10 Nov 2026.
-189. <a id="o189"></a>Finance Division, Ministry of Finance, Bangladesh, 11 Jun 2026. [National Budget Speech 2026-27 (Bangla), 11 June 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/5/c229ec5f-66f8-4a4c-9beb-1e2e2ba71bce.pdf). Accessed 7 Nov 2026.
-190. <a id="o190"></a>Bangladesh Bank. [Inward Remittance Facilities: Search Exchange House (drawing arrangements)](https://www.bb.org.bd/en/index.php/investfacility/drawing). Accessed 7 Nov 2026. Undated: possibly outdated.
-191. <a id="o191"></a>Financial Services Agency (Japan), 31 Oct 2026. [List of registered funds transfer service providers (資金移動業者登録一覧), as of 31 October 2026](https://www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf). Accessed 19 Nov 2026.
-192. <a id="o192"></a>e-Gov (Digital Agency, Japan). [Banking Act (Act No. 59 of 1981), Article 2](https://laws.e-gov.go.jp/api/1/articles;lawId=356AC0000000059;article=2). Accessed 19 Nov 2026. Undated: possibly outdated.
-193. <a id="o193"></a>e-Gov Laws (Digital Agency, Japan). [Banking Act (銀行法), articles 4 and 61](https://laws.e-gov.go.jp/api/1/lawdata/356AC0000000059). Accessed 19 Nov 2026. Undated: possibly outdated.
-194. <a id="o194"></a>Osaka Prefectural Police. [口座の売買・譲渡し（譲受け）は犯罪です (Buying, selling or handing over bank accounts is a crime)](https://www.police.pref.osaka.lg.jp/seikatsu/hanzaisyueki/13559.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-195. <a id="o195"></a>Bangladesh Bank, Foreign Exchange Policy Department-1, 8 Oct 2026. [FEPD-1 Circular No. 41: Opening and Operation of Non-Resident Convertible Taka Accounts (NRCTA)](https://www.bb.org.bd/mediaroom/circulars/fepd/oct082026fepd-141e.pdf). Accessed 7 Nov 2026.
-196. <a id="o196"></a>National Savings Directorate, Bangladesh, 6 Aug 2026. [Wage Earner Development Bond: terms and profit rates (transcription of PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nationalsavings/2026/7/8a5b2fbf-b6aa-492f-a27d-b2e312910d45.pdf#transcription). Accessed 7 Nov 2026.
-197. <a id="o197"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh). [Universal Pension Scheme (English brief)](https://www.upension.gov.bd/Public/PensionBriefEn). Accessed 7 Nov 2026. Undated: possibly outdated.
-198. <a id="o198"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh), 10 Mar 2024. [Probash scheme flyer (image PDF, transcription)](https://www.upension.gov.bd/assets/public/download/flyer/Probash.pdf?v=10#transcription). Accessed 7 Nov 2026. Possibly outdated.
-199. <a id="o199"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh). [Help desk: frequently asked questions (Bangla)](https://www.upension.gov.bd/Public/HelpDesk). Accessed 7 Nov 2026. Undated: possibly outdated.
-200. <a id="o200"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh). [Schemes (Packages): Probash, Progoti, Surakkha, Samata (Bangla)](https://www.upension.gov.bd/Public/Packages). Accessed 7 Nov 2026. Undated: possibly outdated.
-201. <a id="o201"></a>e-Gov Laws (Digital Agency, Japan). [Immigration Control and Refugee Recognition Act, articles 70 and 73-2](https://laws.e-gov.go.jp/api/1/lawdata/326CO0000000319#art70). Accessed 19 Nov 2026. Undated: possibly outdated.
-202. <a id="o202"></a>Immigration Services Agency of Japan. [Detention, visits and deliveries (収容、面会・差入れ)](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_syuuyou_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-203. <a id="o203"></a>Immigration Services Agency of Japan. [Deportation procedures (退去強制手続)](https://www.moj.go.jp/isa/deportation/index.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-204. <a id="o204"></a>Embassy of Bangladesh, Tokyo, 8 Apr 2026. [Travel Permit](https://tokyo.mofa.gov.bd/pages/static-pages/6952667b35ce18e1c05a970c). Accessed 19 Nov 2026.
-205. <a id="o205"></a>Embassy of Bangladesh, Tokyo, 1 Jul 2025. [Consular Fees](https://tokyo.mofa.gov.bd/pages/static-pages/6952668535ce18e1c05a9c5c). Accessed 19 Nov 2026. Possibly outdated.
-206. <a id="o206"></a>Immigration Services Agency of Japan. [Violation investigation and voluntary appearance (違反調査・出頭)](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_ihan_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-207. <a id="o207"></a>Immigration Services Agency of Japan. [Execution of deportation orders, removal and self-paid departure](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_reisyo_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-208. <a id="o208"></a>Japan Pension Service, 10 Jan 2026. [Lump-sum Withdrawal Payments](https://www.nenkin.go.jp/international/japanese-system/withdrawalpayment/payment.html). Accessed 19 Nov 2026.
-209. <a id="o209"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 7 Nov 2026.
-210. <a id="o210"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help through labour welfare wings (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dd0e933eb65569e1356c). Accessed 7 Nov 2026.
-211. <a id="o211"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 7 Nov 2026.
-212. <a id="o212"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 7 Nov 2026.
-213. <a id="o213"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 7 Nov 2026.
-214. <a id="o214"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 7 Nov 2026.
-215. <a id="o215"></a>Embassy of Bangladesh, Tokyo, 1 Jul 2025. [Dead Body Repatriation](https://tokyo.mofa.gov.bd/pages/static-pages/695266a635ce18e1c05aa90c). Accessed 19 Nov 2026. Possibly outdated.
-216. <a id="o216"></a>Osaka Prefecture (one-stop desk for foreign patients, run by Mediphone), Feb 2026. [Monthly report, February 2026: international repatriation of remains](https://www.pref.osaka.lg.jp/documents/4367/monthly_2.pdf). Accessed 19 Nov 2026.
-217. <a id="o217"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 7 Nov 2026.
-218. <a id="o218"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 7 Nov 2026.
-219. <a id="o219"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 7 Nov 2026.
-220. <a id="o220"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help recovering death compensation and dues (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 7 Nov 2026.
-221. <a id="o221"></a>Ministry of Health, Labour and Welfare (Hello Work Internet Service). [基本手当について (Basic allowance of employment insurance)](https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-222. <a id="o222"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 7 Nov 2026. Possibly outdated.
-223. <a id="o223"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 7 Nov 2026.
-224. <a id="o224"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 7 Nov 2026.
-225. <a id="o225"></a>National Board of Revenue (Customs), Bangladesh, 3 Jun 2025. [Non-tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71/Customs), Bangladesh Gazette 3 June 2025 (transcription)](https://nbr.gov.bd/uploads/sros/অপর্যটক_যাত্রী_ব্যাগেজ_বিধিমালা,_২০২৫.pdf#transcription). Accessed 7 Nov 2026. Possibly outdated.
-226. <a id="o226"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Undated: possibly outdated.
-227. <a id="o227"></a>Bangladesh Bank, Foreign Exchange Policy Department, 3 Feb 2020. [FE Circular No. 06 (3 Feb 2020): Import and export of currency notes](https://www.bb.org.bd/mediaroom/circulars/fepd/feb032020fepd06e.pdf). Accessed 7 Nov 2026. Possibly outdated.
-228. <a id="o228"></a>Bangladesh Customs (National Board of Revenue). [Currency Regulations](https://bangladeshcustoms.gov.bd/trade_info/currency_regulations). Accessed 7 Nov 2026. Undated: possibly outdated.
-229. <a id="o229"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
-230. <a id="o230"></a>Wage Earners' Welfare Board, 11 Mar 2026. [Ongoing projects (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 7 Nov 2026.
-231. <a id="o231"></a>BRAC. [About us](https://www.brac.net/about-us). Accessed 7 Nov 2026. Undated: possibly outdated.
-232. <a id="o232"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 7 Nov 2026. Undated: possibly outdated.
-233. <a id="o233"></a>Embassy of Japan in Bangladesh (Wayback Machine copy), 13 Aug 2020. [Contact Us](https://www.bd.emb-japan.go.jp/itpr_en/contact.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 6 Feb 2025: [https://web.archive.org/web/20250206223242/https://www.bd.emb-japan.go.jp/itpr_en/contact.html](https://web.archive.org/web/20250206223242/https://www.bd.emb-japan.go.jp/itpr_en/contact.html). Possibly outdated.
-234. <a id="o234"></a>Embassy of Japan in Bangladesh (Wayback Machine copy), 4 Jan 2021. [Office Hours / Holidays](https://www.bd.emb-japan.go.jp/itpr_en/00_000821.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 28 May 2025: [https://web.archive.org/web/20250528031808/https://www.bd.emb-japan.go.jp/itpr_en/00_000821.html](https://web.archive.org/web/20250528031808/https://www.bd.emb-japan.go.jp/itpr_en/00_000821.html). Possibly outdated.
-235. <a id="o235"></a>Japan International Cooperation Agency (JICA), 30 Jul 2026. [JICA Bangladesh Office](https://www.jica.go.jp/english/overseas/bangladesh/office/index.html). Accessed 19 Nov 2026.
-236. <a id="o236"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 7 Nov 2026.
+76. <a id="o76"></a>Prometric Japan, 17 Sep 2026. [Suspension of exam fee payments via eWallet in Bangladesh (updated)](https://www.prometric-jp.com/en/ssw/news/archives/362). Accessed 17 Dec 2026.
+77. <a id="o77"></a>Bangladesh Police. [Online Police Clearance Certificate portal](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 8 Nov 2026. Undated: possibly outdated.
+78. <a id="o78"></a>The Japan Foundation, Aug 2026. [JFT-Basic Test Registration Process](https://www.jpf.go.jp/jft-basic/e/schedule/flow.html). Accessed 19 Nov 2026.
+79. <a id="o79"></a>Immigration Services Agency of Japan (SSW support website). [Steps to Working in Japan](https://www.ssw.go.jp/en/about/step/). Accessed 19 Nov 2026. Undated: possibly outdated.
+80. <a id="o80"></a>The Japan Foundation, Aug 2026. [JFT-Basic FAQ](https://www.jpf.go.jp/jft-basic/e/faq/index.html). Accessed 19 Nov 2026.
+81. <a id="o81"></a>Prometric Japan, 14 May 2026. [eWallet payment starts in Bangladesh](https://www.prometric-jp.com/en/ssw/news/archives/331). Accessed 17 Dec 2026.
+82. <a id="o82"></a>Prometric (SSW test administrator). [Valid identification documents](https://www.prometric-jp.com/en/ssw/exam/identification/). Accessed 19 Nov 2026. Undated: possibly outdated.
+83. <a id="o83"></a>Prometric Japan. [ID creation and reservation procedure](https://www.prometric-jp.com/en/ssw/exam/id/). Accessed 17 Dec 2026. Undated: possibly outdated.
+84. <a id="o84"></a>Prometric Japan, 15 May 2026. [New test centre in Dhaka (Banani)](https://www.prometric-jp.com/en/ssw/news/archives/332). Accessed 17 Dec 2026.
+85. <a id="o85"></a>The Japan Foundation / JEES (JLPT), 11 Sep 2026. [List of Overseas Test Site Cities and Local Host Institutions](https://www.jlpt.jp/e/application/overseas_list.html). Accessed 19 Nov 2026.
+86. <a id="o86"></a>Prometric (SSW test administrator). [List of exams](https://www.prometric-jp.com/en/ssw/test_list/). Accessed 19 Nov 2026. Undated: possibly outdated.
+87. <a id="o87"></a>Prometric Japan. [Long-term Care Specified Skilled Worker Evaluation Test](https://www.prometric-jp.com/en/ssw/test_list/archives/2). Accessed 18 Dec 2026. Undated: possibly outdated.
+88. <a id="o88"></a>BMET, Overseas Employment Platform. [OEP home: The Journey of an Aspirant Migrant](https://www.oep.gov.bd/). Accessed 8 Nov 2026. Undated: possibly outdated.
+89. <a id="o89"></a>BMET (Overseas Employment Platform). [Country clearance report page](https://www.oep.gov.bd/reports/country-clearance). Accessed 8 Nov 2026. Undated: possibly outdated.
+90. <a id="o90"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal), 3 Aug 2026. [e-Passport form filling instructions (Bangla)](https://www.epassport.gov.bd/instructions/instructions). Accessed 8 Nov 2026.
+91. <a id="o91"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
+92. <a id="o92"></a>Bangladesh Police. [Police clearance certificate guidance](https://www.police.gov.bd/en/police_clearance_certificate). Accessed 8 Nov 2026. Undated: possibly outdated.
+93. <a id="o93"></a>Immigration Services Agency of Japan (SSW support website), 19 Nov 2026. [Events Hosted by Japanese Government Ministries Responsible for Specific Industries and Other Organizations](https://www.ssw.go.jp/en/events/). Accessed 19 Nov 2026.
+94. <a id="o94"></a>Immigration Services Agency of Japan (SSW support website). [Required Documents](https://www.ssw.go.jp/en/about/apply/). Accessed 19 Nov 2026. Undated: possibly outdated.
+95. <a id="o95"></a>Immigration Services Agency of Japan (ISA), 22 Jun 2022. [New handling regarding the period of validity of the certificate of eligibility](https://www.moj.go.jp/isa/content/930005023.pdf). Accessed 18 Dec 2026. Possibly outdated.
+96. <a id="o96"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 8 Nov 2026.
+97. <a id="o97"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 8 Nov 2026.
+98. <a id="o98"></a>Jiban Bima Corporation / Wage Earners' Welfare Board, 24 Apr 2024. [Probashi Karmi Bima (migrant worker insurance) leaflet (transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/256fdcbd0bee4e73a6f0cedbd53a207b.pdf#transcription). Accessed 8 Nov 2026. Possibly outdated.
+99. <a id="o99"></a>Probashi Kallyan Bank. [Migration loan (অভিবাসন ঋণ), page printed 28 Oct 2026](https://pkb.gov.bd/pages/static-pages/6922dca4933eb65569e11660). Accessed 8 Nov 2026. Undated: possibly outdated.
+100. <a id="o100"></a>MyGov (Government of Bangladesh) / Probashi Kallyan Bank, 29 Nov 2019. [Migration loan online application](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 8 Nov 2026. Possibly outdated.
+101. <a id="o101"></a>Probashi Kallyan Bank, 3 Aug 2026. [Women migrant loan](https://pkb.gov.bd/pages/static-pages/6922e03d933eb65569e2627c). Accessed 8 Nov 2026.
+102. <a id="o102"></a>Probashi Kallyan Bank, 29 Sep 2026. [Citizen Charter (head office), published 29 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 8 Nov 2026.
+103. <a id="o103"></a>Legislative and Parliamentary Affairs Division, Ministry of Law (bdlaws.minlaw.gov.bd). [Overseas Employment and Migrants Act, 2013 (Act 48 of 2013), consolidated](https://bdlaws.minlaw.gov.bd/act-details-1131.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+104. <a id="o104"></a>The Japan Foundation / JEES (JLPT). [Beware of falsified results documents!](https://jlpt.jp/e/topics/202003091583717212.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+105. <a id="o105"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
+106. <a id="o106"></a>Immigration Services Agency of Japan (SSW support website). [Immigration Information Center (SSW call centre)](https://www.ssw.go.jp/en/supportcenter/). Accessed 19 Nov 2026. Undated: possibly outdated.
+107. <a id="o107"></a>Ministry of Health, Labour and Welfare (Japan). [Memorandum of Cooperation on Technical Intern Training between Japan and Bangladesh (Japanese text)](https://www.mhlw.go.jp/content/11800000/001417418.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
+108. <a id="o108"></a>Organization for Technical Intern Training (OTIT). [Approved sending organisations by country (Technical Intern Training)](https://www.otit.go.jp/system/sender/list_sender/). Accessed 19 Nov 2026. Undated: possibly outdated.
+109. <a id="o109"></a>Bangladesh Overseas Employment and Services Limited (BOESL), 2 Sep 2026. [বোয়েসেলের মাধ্যমে জাপানে নার্সিং কেয়ারগিভার পদে দক্ষ মহিলা টেকনিক্যাল ইন্টার্ন নিয়োগ বিজ্ঞপ্তি (Recruitment of women technical interns as nursing caregivers in Japan through BOESL)](https://boesl.gov.bd/pages/news/6a980ce3421c77058d19e4a8). Accessed 19 Nov 2026.
+110. <a id="o110"></a>Bangladesh Overseas Employment and Services Limited (BOESL), 4 Jan 2023. [অফিসের ঠিকানা (Office address)](https://boesl.gov.bd/pages/static-pages/6922dcac933eb65569e1184f). Accessed 19 Nov 2026. Possibly outdated.
+111. <a id="o111"></a>BOESL, 2 Sep 2026. [Women technical interns as nursing caregivers in Japan (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/8/7232fc76-3310-4d40-9fa5-b79eeb859f10.pdf). Accessed 17 Dec 2026.
+112. <a id="o112"></a>Organization for Technical Intern Training (OTIT), 19 Nov 2026. [OTIT becomes the Employment for Skill Development Organization from April 2027 (notice)](https://www.otit.go.jp/news/cat2/8932472600e12b77c3d490a74b75f5db550af9c3.html). Accessed 19 Nov 2026.
+113. <a id="o113"></a>Organization for Technical Intern Training (OTIT), Nov 2026. [Sending organisations approved by foreign governments (Employment for Skill Development)](https://www.otit.go.jp/employment_for_skill_development/05/). Accessed 19 Nov 2026.
+114. <a id="o114"></a>Organization for Technical Intern Training (OTIT), 6 Oct 2026. [Tentative List of Sending Organizations of Bangladesh (ESD)](https://www.otit.go.jp/upload/docs/261006_BGD_ESD_ZANTEI.pdf). Accessed 19 Nov 2026.
+115. <a id="o115"></a>Ministry of Justice, Japanese Law Translation database. [Ministerial Order to Provide for Criteria for the Employment Contract for Specified Skilled Workers and Support Plan for Specified Skilled Workers (i) (MOJ Order No. 5 of 2019), English translation](https://www.japaneselawtranslation.go.jp/en/laws/view/3627/en). Accessed 19 Nov 2026. Undated: possibly outdated.
+116. <a id="o116"></a>Ministry of Justice, Japanese Law Translation database, 31 Mar 2020. [Act on Proper Technical Intern Training and Protection of Technical Intern Trainees (Act No. 89 of 2016), English translation (2019 amendment version, translated 2020)](https://www.japaneselawtranslation.go.jp/en/laws/download/3612/08/h28Aa000890104en14.0_r01A37.txt). Accessed 19 Nov 2026. Possibly outdated.
+117. <a id="o117"></a>Japan Pension Service, Mar 2026. [Lump-sum Withdrawal Payment Claim Form and notes (English/Japanese), March 2026 edition](https://www.nenkin.go.jp/shinsei/jukyu/sonota-kyufu/20150406.files/A.pdf). Accessed 19 Nov 2026.
+118. <a id="o118"></a>Immigration Services Agency of Japan, Oct 2026. [在留期間更新許可申請 (Application for extension of period of stay)](https://www.moj.go.jp/isa/applications/procedures/16-3.html). Accessed 19 Nov 2026.
+119. <a id="o119"></a>Immigration Services Agency of Japan. [再入国許可申請 (Re-entry permit application)](https://www.moj.go.jp/isa/immigration/procedures/16-5.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+120. <a id="o120"></a>Immigration Services Agency of Japan. [住居地の変更届出（中長期在留者）(Notification of change of residence)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00023.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+121. <a id="o121"></a>Immigration Services Agency of Japan. [在留資格の取消し (Revocation of status of residence)](https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+122. <a id="o122"></a>Immigration Services Agency of Japan. [所属（契約）機関に関する届出 (Notification concerning the contracting organisation)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+123. <a id="o123"></a>Immigration Services Agency of Japan, 14 Mar 2025. [令和６年の「在留資格取消件数」について (Revocations of status in 2024), press release 14 March 2025](https://www.moj.go.jp/isa/11_00057.html). Accessed 19 Nov 2026. Possibly outdated.
+124. <a id="o124"></a>Financial Services Agency (Japan), Sep 2024. [How to Open a Bank Account and Send Money (English, revised September 2024)](https://www.fsa.go.jp/user/03.english_2024.pdf). Accessed 19 Nov 2026. Possibly outdated.
+125. <a id="o125"></a>Immigration Services Agency of Japan (ISA), 19 Aug 2026. [Residence card reader app and lapsed-card search: support page](https://www.moj.go.jp/isa/applications/procedures/rcc-support.html). Accessed 17 Dec 2026.
+126. <a id="o126"></a>Japan Student Services Organization, 2019. [Student Guide to Japan 2019-2020: Immigration procedures](https://www.studyinjapan.go.jp/ja/assets/pdf/life/immigration_procedures.pdf). Accessed 19 Nov 2026. Possibly outdated.
+127. <a id="o127"></a>Hiroshima Prefectural Police. [口座売買対策 (Countering bank account sales)](https://www.pref.hiroshima.lg.jp/site/police3/kouzabaibaitaisaku.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+128. <a id="o128"></a>Kanagawa Prefectural Police, 17 Sep 2026. [口座売買は犯罪です (Selling bank accounts is a crime)](https://www.police.pref.kanagawa.jp/kurashi/soshiki_hanzai/mesh0004.html). Accessed 19 Nov 2026.
+129. <a id="o129"></a>National Police Agency (JAFIC), 10 Jun 2026. [犯罪による収益の移転防止に関する法律の一部を改正する法律（令和８年法律第34号）本文・理由 (2026 amendment to the Act on Prevention of Transfer of Criminal Proceeds: text)](https://www.npa.go.jp/sosikihanzai/jafic/hourei/260610/02_anbun_riyuu.pdf). Accessed 19 Nov 2026.
+130. <a id="o130"></a>Kanagawa Prefectural Police (with National Police Agency and FSA), Jul 2026. [口座を買ったり売ったりした場合の罰則引上げ (Higher penalties for buying or selling bank accounts), text version](https://www.police.pref.kanagawa.jp/assets/entry/h0004_03.txt). Accessed 19 Nov 2026.
+131. <a id="o131"></a>Kanagawa Prefectural Police (with National Police Agency and FSA), Jul 2026. [ダメ、送金犯罪 (New offence of remittance crime), text version](https://www.police.pref.kanagawa.jp/assets/entry/h0004_04.txt). Accessed 19 Nov 2026.
+132. <a id="o132"></a>Immigration Services Agency of Japan. [Departure order (出国命令)](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_syutukoku_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+133. <a id="o133"></a>Japan Organization of Occupational Health and Safety (JOHAS), 2025. [未払賃金の立替払事業 (Advance payment of unpaid wages)](https://www.johas.go.jp/chinginengo/miharai/tabid/417/Default.aspx). Accessed 19 Nov 2026. Possibly outdated.
+134. <a id="o134"></a>Ministry of Health, Labour and Welfare (MHLW), Japan, Nov 2026. [職場におけるハラスメントの防止のために (Preventing harassment in the workplace)](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyoukintou/seisaku06/index.html). Accessed 19 Nov 2026.
+135. <a id="o135"></a>Embassy of Bangladesh, Tokyo, 15 Dec 2025. [Contact Us](https://tokyo.mofa.gov.bd/pages/static-pages/695266b235ce18e1c05aad49). Accessed 19 Nov 2026. Possibly outdated.
+136. <a id="o136"></a>Embassy of Bangladesh, Tokyo, 8 Jun 2026. [Email address](https://tokyo.mofa.gov.bd/pages/static-pages/6952669735ce18e1c05aa356). Accessed 19 Nov 2026.
+137. <a id="o137"></a>Embassy of Bangladesh, Tokyo, 8 Jun 2026. [Phone Numbers](https://tokyo.mofa.gov.bd/pages/static-pages/6952669435ce18e1c05aa2d1). Accessed 19 Nov 2026.
+138. <a id="o138"></a>Immigration Services Agency of Japan, Jun 2025. [特定技能所属機関からの随時届出に関連してお問い合わせの多い事項について（Q&A） (SSW employer notifications Q&A)](https://www.moj.go.jp/isa/content/001386304.pdf). Accessed 19 Nov 2026. Possibly outdated.
+139. <a id="o139"></a>Japan Pension Service, 1 Apr 2026. [脱退一時金の制度 (The lump-sum withdrawal payment system)](https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/dattai-ichiji/20150406.html). Accessed 19 Nov 2026.
+140. <a id="o140"></a>Japan Pension Service, Sep 2026. [Lump-sum Withdrawal Payment Claim Form and notes (English/Japanese, September 2026)](https://www.nenkin.go.jp/international/english/japanese-system/benefit/payment.files/A.pdf). Accessed 19 Nov 2026.
+141. <a id="o141"></a>Immigration Services Agency of Japan, 13 Jul 2026. [Status of residence: Engineer/Specialist in Humanities/International Services (技術・人文知識・国際業務)](https://www.moj.go.jp/isa/applications/status/gijinkoku.html). Accessed 19 Nov 2026.
+142. <a id="o142"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Status of residence: Highly Skilled Professional (高度専門職)](https://www.moj.go.jp/isa/applications/status/designatedactivities02_00004.html). Accessed 19 Nov 2026.
+143. <a id="o143"></a>Immigration Services Agency of Japan, 27 Oct 2026. [What preferential treatment do highly skilled professionals receive?](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_preferential_index.html). Accessed 19 Nov 2026.
+144. <a id="o144"></a>Immigration Services Agency of Japan, 24 Feb 2026. [Guidelines for permission for permanent residence (revised 24 February 2026)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html). Accessed 19 Nov 2026.
+145. <a id="o145"></a>e-Gov (Government of Japan). [Ministerial Ordinance setting the criteria of Article 7(1)(ii) of the Immigration Control Act (landing criteria)](https://laws.e-gov.go.jp/api/1/lawdata/402M50000010016). Accessed 19 Nov 2026. Undated: possibly outdated.
+146. <a id="o146"></a>Information-technology Promotion Agency, Japan, 16 Nov 2026. [Mutual recognition of IT engineer examinations](https://www.ipa.go.jp/jinzai/asia/mutual-recognition/about.html). Accessed 19 Nov 2026.
+147. <a id="o147"></a>Immigration Services Agency of Japan (Ministry of Justice). [出入国管理及び難民認定法第七条第一項第二号の基準を定める省令の技術・人文知識・国際業務の在留資格に係る基準の特例を定める件 (Ministry of Justice notice on IT exams that replace the Engineer/Specialist education or experience requirement)](https://www.moj.go.jp/isa/policies/bill/nyukan_hourei_h09.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+148. <a id="o148"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Application for change of status of residence (在留資格変更許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-2.html). Accessed 19 Nov 2026.
+149. <a id="o149"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Fees and payment for online applications (from 1 October 2026)](https://www.moj.go.jp/isa/11_00107.html). Accessed 19 Nov 2026.
+150. <a id="o150"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Electronic issuance of the Certificate of Eligibility](https://www.moj.go.jp/isa/applications/procedures/10_00136.html). Accessed 19 Nov 2026.
+151. <a id="o151"></a>Immigration Services Agency of Japan, Jun 2026. [Guidelines for change of status of residence and extension of period of stay (revised June 2026)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00058.html). Accessed 19 Nov 2026.
+152. <a id="o152"></a>Immigration Services Agency of Japan. [Immigration Information Centre (外国人在留総合インフォメーションセンター等)](https://www.moj.go.jp/isa/consultation/center/index.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+153. <a id="o153"></a>Immigration Services Agency of Japan. [Points Calculation Table (English)](https://www.moj.go.jp/isa/content/001398882.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
+154. <a id="o154"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Special Highly Skilled Professional system (J-Skip)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri01_00009.html). Accessed 19 Nov 2026.
+155. <a id="o155"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Preferential immigration treatment under the points-based system for highly skilled foreign professionals](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_index.html). Accessed 19 Nov 2026.
+156. <a id="o156"></a>Japan International Cooperation Agency, 22 Feb 2023. [Bangladeshi IT Engineers in Regional Japan (name of featured engineer redacted in saved copy)](https://www.jica.go.jp/english/information/topics/2022/20230222_11.html). Accessed 19 Nov 2026. Possibly outdated.
+157. <a id="o157"></a>Immigration Services Agency of Japan. [Status of residence: Temporary Visitor (短期滞在)](https://www.moj.go.jp/isa/applications/status/temporaryvisitor.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+158. <a id="o158"></a>Embassy of Japan in Bangladesh. [How to obtain Japanese Visa (archived Apr 2026)](https://www.bd.emb-japan.go.jp/en/visa/visainfohowto1.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 20 Apr 2026: [https://web.archive.org/web/20260420001910/https://www.bd.emb-japan.go.jp/en/visa/visainfohowto1.html](https://web.archive.org/web/20260420001910/https://www.bd.emb-japan.go.jp/en/visa/visainfohowto1.html). Undated: possibly outdated.
+159. <a id="o159"></a>Ministry of Foreign Affairs of Japan, 24 Jun 2026. [Visa Fees](https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 24 Oct 2026: [https://web.archive.org/web/20261024172015/https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html](https://web.archive.org/web/20261024172015/https://www.mofa.go.jp/j_info/visit/visa/procedure/pagewe_000001_00391.html).
+160. <a id="o160"></a>Embassy of Japan in Bangladesh. [Visa: Additional Documents Required (archived 17 Nov 2025)](https://www.bd.emb-japan.go.jp/en/visa/visaadditional.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 17 Nov 2025: [https://web.archive.org/web/20251117014912/https://www.bd.emb-japan.go.jp/en/visa/visaadditional.html](https://web.archive.org/web/20251117014912/https://www.bd.emb-japan.go.jp/en/visa/visaadditional.html). Undated: possibly outdated.
+161. <a id="o161"></a>Embassy of Japan in Bangladesh, 3 Dec 2014. [Attention: Beware of Deceptive Japanese Visa/Job Ads (archived)](https://www.bd.emb-japan.go.jp/en/news/Attention.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 20 Jul 2026: [https://web.archive.org/web/20260720092624/https://www.bd.emb-japan.go.jp/en/news/Attention.html](https://web.archive.org/web/20260720092624/https://www.bd.emb-japan.go.jp/en/news/Attention.html). Possibly outdated.
+162. <a id="o162"></a>Immigration Services Agency of Japan, 21 Sep 2024. [Application for permission to engage in activity other than that permitted (資格外活動許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-8.html). Accessed 19 Nov 2026. Possibly outdated.
+163. <a id="o163"></a>Immigration Services Agency of Japan (ISA), 20 Oct 2026. [Japanese-language institutions on the notified list (Appended Table 1), as of 20 October 2026](https://www.moj.go.jp/isa/content/001472824.pdf). Accessed 18 Dec 2026.
+164. <a id="o164"></a>Immigration Services Agency of Japan, 1 Sep 2026. [Reports by Japanese-language institutions under the notification standards](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00218.html). Accessed 19 Nov 2026.
+165. <a id="o165"></a>Immigration Services Agency of Japan, 14 Jun 2026. [Status of residence: Student (留学)](https://www.moj.go.jp/isa/applications/status/student.html). Accessed 19 Nov 2026.
+166. <a id="o166"></a>Immigration Services Agency of Japan. [Documents required to enter a Japanese-language institution not rated appropriate (COE)](https://www.moj.go.jp/isa/content/001463592.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
+167. <a id="o167"></a>Bangladesh Bank, Foreign Exchange Policy Department-1, 30 Sep 2026. [FEPD-1 Circular No. 40: Consolidated circular on outward remittances (30 Sep 2026)](https://www.bb.org.bd/mediaroom/circulars/fepd/sep302026fepd-140e.pdf). Accessed 19 Nov 2026.
+168. <a id="o168"></a>Immigration Services Agency of Japan. [Permission for activity outside status for job-hunting Designated Activities](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00002.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+169. <a id="o169"></a>Embassy of Japan in Australia, 23 Jan 2026. [Transit Visa & Transit Information (archived)](https://www.au.emb-japan.go.jp/itpr_en/visa_transit_en.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 11 Mar 2026: [https://web.archive.org/web/20260311231304/https://www.au.emb-japan.go.jp/itpr_en/visa_transit_en.html](https://web.archive.org/web/20260311231304/https://www.au.emb-japan.go.jp/itpr_en/visa_transit_en.html).
+170. <a id="o170"></a>Consulate-General of Japan in Toronto, 12 Dec 2025. [Transit Visa (archived May 2026)](https://www.toronto.ca.emb-japan.go.jp/itpr_en/11_000001_00781.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 16 May 2026: [https://web.archive.org/web/20260516053540/https://www.toronto.ca.emb-japan.go.jp/itpr_en/11_000001_00781.html](https://web.archive.org/web/20260516053540/https://www.toronto.ca.emb-japan.go.jp/itpr_en/11_000001_00781.html). Possibly outdated.
+171. <a id="o171"></a>Ministry of Foreign Affairs of Japan, 20 Sep 2019. [For those who would like to apply for the Visa for Medical Stay](https://www.mofa.go.jp/j_info/visit/visa/medical_Stay1.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 28 Sep 2026: [https://web.archive.org/web/20260928180442/https://www.mofa.go.jp/j_info/visit/visa/medical_stay1.html](https://web.archive.org/web/20260928180442/https://www.mofa.go.jp/j_info/visit/visa/medical_stay1.html). Possibly outdated.
+172. <a id="o172"></a>Ministry of Foreign Affairs of Japan, 4 Nov 2026. [List of Registered Guarantors (Medical Coordinators etc.)](https://www.mofa.go.jp/j_info/visit/visa/medical_stay2.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 9 Nov 2026: [https://web.archive.org/web/20261109150209/https://www.mofa.go.jp/j_info/visit/visa/medical_stay2.html](https://web.archive.org/web/20261109150209/https://www.mofa.go.jp/j_info/visit/visa/medical_stay2.html).
+173. <a id="o173"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Status of residence: Dependent (家族滞在)](https://www.moj.go.jp/isa/applications/status/dependent.html). Accessed 19 Nov 2026.
+174. <a id="o174"></a>Immigration Services Agency of Japan (SSW portal). [What Is the Specified Skilled Worker Status of Residence?](https://www.ssw.go.jp/en/about/visa/). Accessed 19 Nov 2026. Undated: possibly outdated.
+175. <a id="o175"></a>Immigration Services Agency of Japan, 30 Sep 2024. [For Dependent-status residents wishing to work in Japan after high school](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00122.html). Accessed 19 Nov 2026. Possibly outdated.
+176. <a id="o176"></a>Immigration Services Agency of Japan. [Guidebook on Living and Working, Chapter 1: Procedures for Entry/Residence](https://www.moj.go.jp/isa/content/001453431.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
+177. <a id="o177"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Status of residence: Spouse or Child of Japanese National](https://www.moj.go.jp/isa/applications/status/spouseorchildofjapanese.html). Accessed 19 Nov 2026.
+178. <a id="o178"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Spouse or Child of Japanese National: applicant is the spouse of a Japanese national](https://www.moj.go.jp/isa/applications/status/spouseorchildofjapanese01.html). Accessed 19 Nov 2026.
+179. <a id="o179"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Application for permanent residence (永住許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-4.html). Accessed 19 Nov 2026.
+180. <a id="o180"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Fee reduction or exemption for residence permissions from 1 October 2026](https://www.moj.go.jp/isa/10_00273.html). Accessed 19 Nov 2026.
+181. <a id="o181"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Permanent residence application 3 (work statuses and Dependent)](https://www.moj.go.jp/isa/applications/procedures/zairyu_eijyu03.html). Accessed 19 Nov 2026.
+182. <a id="o182"></a>Ministry of Justice, Civil Affairs Bureau. [Nationality Q&A](https://www.moj.go.jp/MINJI/minji78.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+183. <a id="o183"></a>Ministry of Justice, 27 Mar 2026. [Minister of Justice press conference, 27 March 2026](https://www.moj.go.jp/hisho/kouhou/hisho08_00706.html). Accessed 19 Nov 2026.
+184. <a id="o184"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Application for permission to acquire status of residence (在留資格取得許可申請)](https://www.moj.go.jp/isa/applications/procedures/16-10.html). Accessed 19 Nov 2026.
+185. <a id="o185"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Change of status of residence (Article 20)](https://www.moj.go.jp/isa/applications/procedures/henkou_00001.html). Accessed 19 Nov 2026.
+186. <a id="o186"></a>Ministry of Justice, Immigration Bureau, Mar 2019. [Applying for refugee recognition does NOT necessarily mean you can work in Japan (March 2019)](https://www.moj.go.jp/isa/content/930002302.pdf). Accessed 19 Nov 2026. Possibly outdated.
+187. <a id="o187"></a>Immigration Services Agency of Japan, 14 Mar 2025. [Number of persons recognised as refugees in 2024 (press release, 14 March 2025)](https://www.moj.go.jp/isa/publications/press/07_00054.html). Accessed 19 Nov 2026. Possibly outdated.
+188. <a id="o188"></a>Immigration Services Agency of Japan, Mar 2023. [Explaining the Immigration Control Act amendment bill (issues with the previous Act)](https://www.moj.go.jp/isa/policies/bill/05_00007.html). Accessed 19 Nov 2026. Possibly outdated.
+189. <a id="o189"></a>Ministry of Justice, Immigration Bureau, 12 Jan 2018. [Further review of the refugee recognition system operation (12 January 2018)](https://www.moj.go.jp/isa/refugee/resources/nyuukokukanri03_00555.html). Accessed 19 Nov 2026. Possibly outdated.
+190. <a id="o190"></a>Ministry of Justice, 2018. [Applicants for refugee recognition subject to restrictions on employment](https://www.moj.go.jp/isa/content/930002329.pdf). Accessed 19 Nov 2026. Possibly outdated.
+191. <a id="o191"></a>Ministry of Justice, Immigration Bureau, Feb 2018. [If you are an international student considering applying for refugee recognition (February 2018)](https://www.moj.go.jp/isa/content/930002317.pdf). Accessed 19 Nov 2026. Possibly outdated.
+192. <a id="o192"></a>Immigration Services Agency of Japan, 27 Oct 2026. [Applying for refugee recognition does not mean you can work in Japan (multilingual index, incl. Bengali)](https://www.moj.go.jp/isa/refugee/procedures/nanmin_nintei_nihonshurou_00001.html). Accessed 19 Nov 2026.
+193. <a id="o193"></a>Shinjuku City. [Birth Notification](https://www.foreign.city.shinjuku.lg.jp/en/kosodate/syusseitodoke/). Accessed 19 Nov 2026. Undated: possibly outdated.
+194. <a id="o194"></a>Embassy of Bangladesh, Tokyo, 8 Apr 2026. [Birth registration](https://tokyo.mofa.gov.bd/pages/static-pages/6952667a35ce18e1c05a96d7). Accessed 19 Nov 2026.
+195. <a id="o195"></a>Embassy of Bangladesh, Tokyo, 9 Jul 2026. [FAQ New Born in Japan](https://tokyo.mofa.gov.bd/pages/static-pages/6952667835ce18e1c05a95e2). Accessed 19 Nov 2026.
+196. <a id="o196"></a>Embassy of Bangladesh, Tokyo. [New E-Passport/Re-issue/documents/fees](https://tokyo.mofa.gov.bd/pages/static-pages/695266ba35ce18e1c05aaffe). Accessed 19 Nov 2026. Undated: possibly outdated.
+197. <a id="o197"></a>Bangladesh Bank, 1 Sep 2026. [Monthly report on remittance, August 2026 (Annex III, country-wise yearly)](https://www.bb.org.bd/pub/monthly/remittance/publication%20august%202026.pdf). Accessed 10 Nov 2026.
+198. <a id="o198"></a>Finance Division, Ministry of Finance, Bangladesh, 11 Jun 2026. [National Budget Speech 2026-27 (Bangla), 11 June 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/5/c229ec5f-66f8-4a4c-9beb-1e2e2ba71bce.pdf). Accessed 7 Nov 2026.
+199. <a id="o199"></a>Bangladesh Bank. [Inward Remittance Facilities: Search Exchange House (drawing arrangements)](https://www.bb.org.bd/en/index.php/investfacility/drawing). Accessed 7 Nov 2026. Undated: possibly outdated.
+200. <a id="o200"></a>Financial Services Agency (Japan), 31 Oct 2026. [List of registered funds transfer service providers (資金移動業者登録一覧), as of 31 October 2026](https://www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf). Accessed 19 Nov 2026.
+201. <a id="o201"></a>e-Gov (Digital Agency, Japan). [Banking Act (Act No. 59 of 1981), Article 2](https://laws.e-gov.go.jp/api/1/articles;lawId=356AC0000000059;article=2). Accessed 19 Nov 2026. Undated: possibly outdated.
+202. <a id="o202"></a>e-Gov Laws (Digital Agency, Japan). [Banking Act (銀行法), articles 4 and 61](https://laws.e-gov.go.jp/api/1/lawdata/356AC0000000059). Accessed 19 Nov 2026. Undated: possibly outdated.
+203. <a id="o203"></a>Osaka Prefectural Police. [口座の売買・譲渡し（譲受け）は犯罪です (Buying, selling or handing over bank accounts is a crime)](https://www.police.pref.osaka.lg.jp/seikatsu/hanzaisyueki/13559.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+204. <a id="o204"></a>Bangladesh Bank, Foreign Exchange Policy Department-1, 8 Oct 2026. [FEPD-1 Circular No. 41: Opening and Operation of Non-Resident Convertible Taka Accounts (NRCTA)](https://www.bb.org.bd/mediaroom/circulars/fepd/oct082026fepd-141e.pdf). Accessed 7 Nov 2026.
+205. <a id="o205"></a>National Savings Directorate, Bangladesh, 6 Aug 2026. [Wage Earner Development Bond: terms and profit rates (transcription of PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nationalsavings/2026/7/8a5b2fbf-b6aa-492f-a27d-b2e312910d45.pdf#transcription). Accessed 7 Nov 2026.
+206. <a id="o206"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh). [Universal Pension Scheme (English brief)](https://www.upension.gov.bd/Public/PensionBriefEn). Accessed 7 Nov 2026. Undated: possibly outdated.
+207. <a id="o207"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh), 10 Mar 2024. [Probash scheme flyer (image PDF, transcription)](https://www.upension.gov.bd/assets/public/download/flyer/Probash.pdf?v=10#transcription). Accessed 7 Nov 2026. Possibly outdated.
+208. <a id="o208"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh). [Help desk: frequently asked questions (Bangla)](https://www.upension.gov.bd/Public/HelpDesk). Accessed 7 Nov 2026. Undated: possibly outdated.
+209. <a id="o209"></a>National Pension Authority (Finance Division, Ministry of Finance, Bangladesh). [Schemes (Packages): Probash, Progoti, Surakkha, Samata (Bangla)](https://www.upension.gov.bd/Public/Packages). Accessed 7 Nov 2026. Undated: possibly outdated.
+210. <a id="o210"></a>e-Gov Laws (Digital Agency, Japan). [Immigration Control and Refugee Recognition Act, articles 70 and 73-2](https://laws.e-gov.go.jp/api/1/lawdata/326CO0000000319#art70). Accessed 19 Nov 2026. Undated: possibly outdated.
+211. <a id="o211"></a>Immigration Services Agency of Japan. [Detention, visits and deliveries (収容、面会・差入れ)](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_syuuyou_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+212. <a id="o212"></a>Immigration Services Agency of Japan. [Deportation procedures (退去強制手続)](https://www.moj.go.jp/isa/deportation/index.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+213. <a id="o213"></a>Embassy of Bangladesh, Tokyo, 8 Apr 2026. [Travel Permit](https://tokyo.mofa.gov.bd/pages/static-pages/6952667b35ce18e1c05a970c). Accessed 19 Nov 2026.
+214. <a id="o214"></a>Embassy of Bangladesh, Tokyo, 1 Jul 2025. [Consular Fees](https://tokyo.mofa.gov.bd/pages/static-pages/6952668535ce18e1c05a9c5c). Accessed 19 Nov 2026. Possibly outdated.
+215. <a id="o215"></a>Immigration Services Agency of Japan. [Violation investigation and voluntary appearance (違反調査・出頭)](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_ihan_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+216. <a id="o216"></a>Immigration Services Agency of Japan. [Execution of deportation orders, removal and self-paid departure](https://www.moj.go.jp/isa/deportation/procedures/tetuduki_taikyo_reisyo_00001.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+217. <a id="o217"></a>Japan Pension Service, 10 Jan 2026. [Lump-sum Withdrawal Payments](https://www.nenkin.go.jp/international/japanese-system/withdrawalpayment/payment.html). Accessed 19 Nov 2026.
+218. <a id="o218"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 7 Nov 2026.
+219. <a id="o219"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help through labour welfare wings (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dd0e933eb65569e1356c). Accessed 7 Nov 2026.
+220. <a id="o220"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 7 Nov 2026.
+221. <a id="o221"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 7 Nov 2026.
+222. <a id="o222"></a>Wage Earners' Welfare Board, 30 Nov 2026. [অ্যাম্বুলেন্স সহায়তা (Ambulance help)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 17 Dec 2026.
+223. <a id="o223"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 7 Nov 2026.
+224. <a id="o224"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 7 Nov 2026.
+225. <a id="o225"></a>Embassy of Bangladesh, Tokyo, 1 Jul 2025. [Dead Body Repatriation](https://tokyo.mofa.gov.bd/pages/static-pages/695266a635ce18e1c05aa90c). Accessed 19 Nov 2026. Possibly outdated.
+226. <a id="o226"></a>Osaka Prefecture (one-stop desk for foreign patients, run by Mediphone), Feb 2026. [Monthly report, February 2026: international repatriation of remains](https://www.pref.osaka.lg.jp/documents/4367/monthly_2.pdf). Accessed 19 Nov 2026.
+227. <a id="o227"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 7 Nov 2026.
+228. <a id="o228"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 7 Nov 2026.
+229. <a id="o229"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 7 Nov 2026.
+230. <a id="o230"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help recovering death compensation and dues (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 7 Nov 2026.
+231. <a id="o231"></a>Ministry of Health, Labour and Welfare (Hello Work Internet Service). [基本手当について (Basic allowance of employment insurance)](https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+232. <a id="o232"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 7 Nov 2026. Possibly outdated.
+233. <a id="o233"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 7 Nov 2026.
+234. <a id="o234"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 7 Nov 2026.
+235. <a id="o235"></a>National Board of Revenue (Customs), Bangladesh, 3 Jun 2025. [Non-tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71/Customs), Bangladesh Gazette 3 June 2025 (transcription)](https://nbr.gov.bd/uploads/sros/অপর্যটক_যাত্রী_ব্যাগেজ_বিধিমালা,_২০২৫.pdf#transcription). Accessed 7 Nov 2026. Possibly outdated.
+236. <a id="o236"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Undated: possibly outdated.
+237. <a id="o237"></a>Bangladesh Bank, Foreign Exchange Policy Department, 3 Feb 2020. [FE Circular No. 06 (3 Feb 2020): Import and export of currency notes](https://www.bb.org.bd/mediaroom/circulars/fepd/feb032020fepd06e.pdf). Accessed 7 Nov 2026. Possibly outdated.
+238. <a id="o238"></a>Bangladesh Customs (National Board of Revenue). [Currency Regulations](https://bangladeshcustoms.gov.bd/trade_info/currency_regulations). Accessed 7 Nov 2026. Undated: possibly outdated.
+239. <a id="o239"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
+240. <a id="o240"></a>Wage Earners' Welfare Board, 11 Mar 2026. [Ongoing projects (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 7 Nov 2026.
+241. <a id="o241"></a>BRAC. [About us](https://www.brac.net/about-us). Accessed 7 Nov 2026. Undated: possibly outdated.
+242. <a id="o242"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 7 Nov 2026. Undated: possibly outdated.
+243. <a id="o243"></a>Embassy of Japan in Bangladesh (Wayback Machine copy), 13 Aug 2020. [Contact Us](https://www.bd.emb-japan.go.jp/itpr_en/contact.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 6 Feb 2025: [https://web.archive.org/web/20250206223242/https://www.bd.emb-japan.go.jp/itpr_en/contact.html](https://web.archive.org/web/20250206223242/https://www.bd.emb-japan.go.jp/itpr_en/contact.html). Possibly outdated.
+244. <a id="o244"></a>Embassy of Japan in Bangladesh (Wayback Machine copy), 4 Jan 2021. [Office Hours / Holidays](https://www.bd.emb-japan.go.jp/itpr_en/00_000821.html). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 28 May 2025: [https://web.archive.org/web/20250528031808/https://www.bd.emb-japan.go.jp/itpr_en/00_000821.html](https://web.archive.org/web/20250528031808/https://www.bd.emb-japan.go.jp/itpr_en/00_000821.html). Possibly outdated.
+245. <a id="o245"></a>Japan International Cooperation Agency (JICA), 30 Jul 2026. [JICA Bangladesh Office](https://www.jica.go.jp/english/overseas/bangladesh/office/index.html). Accessed 19 Nov 2026.
+246. <a id="o246"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 7 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 
@@ -3257,30 +3286,40 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n64"></a>N64. Prothom Alo, 22 Aug 2025. [চট্টগ্রামে জাপানি ভাষা শিক্ষা কোর্সে ভর্তি, ফি মাত্র এক হাজার টাকা](https://www.prothomalo.com/education/admission/23dmqym91j). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n65"></a>N65. Prothom Alo, 16 Apr 2024. [যে ১০ বিদেশি ভাষা শিক্ষা উন্নত ক্যারিয়ার গঠনে এগিয়ে রাখবে আপনাকে](https://www.prothomalo.com/education/scholarship/xh0e9pniyt). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n66"></a>N66. Prothom Alo, 9 Sep 2026. [রাজশাহীর বরেন্দ্র বিশ্ববিদ্যালয়ে আইসিটি ও জাপানি ভাষা প্রশিক্ষণ, সুযোগ পাবেন ১২০০ শিক্ষার্থী](https://www.prothomalo.com/education/campus/w351au1amu). Accessed 23 Nov 2026.
-- <a id="n67"></a>N67. Prometric (SSW test administrator), 6 Nov 2025. [Additional test dates at the Dhaka venue (Bangladesh)](https://www.prometric-jp.com/en/ssw/news/archives/262). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n68"></a>N68. Prometric (SSW test administrator), 25 Dec 2025. [Bangladesh test centre closure notice](https://www.prometric-jp.com/en/ssw/news/archives/280). Accessed 19 Nov 2026.
-- <a id="n69"></a>N69. VFS Global (Japan Visa Application Centre, Bangladesh). [Checklist for Long Term (COE-based) visas](https://www.vfsglobal.com/one-pager/japan/bangladesh/english/pdf/Long-term-Checklist-new.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n70"></a>N70. Prothom Alo, 31 Oct 2026. [বাংলাদেশ থেকে প্রতিবছর ১ লাখ কর্মী নেবে জাপান সরকার, দাবিটি সত্য নয়](https://www.prothomalo.com/bangladesh/c8w4fikdxa). Accessed 23 Nov 2026.
-- <a id="n71"></a>N71. Digi Bangla, 18 Aug 2025. [Japan Jobs and Journeys: Syndicate, Students, and Skilled Migration](https://digibanglatech.news/156602). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n72"></a>N72. IM Japan (International Manpower Development Organization, Japan). [IM Japan's Technical Intern Training Program: FAQ](https://imm.or.jp/en/program/faq.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n73"></a>N73. Prothom Alo, 2 Jul 2025. [বিমানের টোকিও ফ্লাইট বন্ধ হলে লাভ, নাকি ক্ষতি](https://www.prothomalo.com/opinion/column/97jbieul4n). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n74"></a>N74. Prothom Alo, 29 May 2026. [ঢাকা-টোকিও রুটে ইনচন ট্রানজিট চালুর দাবি কোরিয়াপ্রবাসী বাংলাদেশিদের](https://nagorik.prothomalo.com/durporobash/m5f7jsu0y7). Accessed 23 Nov 2026.
-- <a id="n75"></a>N75. NPO POSSE. [外国人労働者向けの相談窓口 (Consultation for foreign workers)](https://npoposse.jp/labor/foreign_workers/). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n76"></a>N76. Council of Local Authorities for International Relations (CLAIR). [多言語生活相談窓口 一覧 (Multilingual living consultation desks by prefecture)](https://www.clair.or.jp/j/multiculture/association/consultation_list.html). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n77"></a>N77. B-JET Program, Nov 2026. [B-JET official site](https://www.bjet.org/). Accessed 19 Nov 2026.
-- <a id="n78"></a>N78. B-JET Program (via Bdjobs), Jun 2026. [B-JET (Bangladesh-Japan ICT Engineers' Training) Program 16th Batch](https://hotjobs1.bdjobs.com/b-jet--bangladesh-japan-ict-engineers--training-program-/bjet27.html). Accessed 19 Nov 2026.
-- <a id="n79"></a>N79. United News of Bangladesh, 22 May 2025. [JICA warns against fraudulent activities circulating on online platforms](https://unb.com.bd/category/Bangladesh/jica-warns-against-fraudulent-activities-circulating-on-online-platforms/160325). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n80"></a>N80. Prothom Alo, 17 Sep 2025. [ভুয়া ফুটবল দল গড়ে জাপানে আদম পাচার, পাকিস্তানে দালাল গ্রেপ্তার](https://www.prothomalo.com/sports/football/0iixihypnw). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n81"></a>N81. VFS Global (Japan Visa Application Centre, Bangladesh). [Application Procedures for Multiple-Entry Temporary Visitor Visas](https://www.vfsglobal.com/one-pager/japan/bangladesh/english/pdf/Documents_multiple.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n82"></a>N82. BSS (Bangladesh Sangbad Sangstha), 15 Apr 2026. [Govt offers easy loans for studying in Japan](https://www.bssnews.net/others/378150). Accessed 19 Nov 2026.
-- <a id="n83"></a>N83. Prothom Alo, 8 Nov 2026. [জেন–জির গন্তব্য কেন বিদেশ](https://www.prothomalo.com/bangladesh/2zialab2qy). Accessed 23 Nov 2026.
-- <a id="n84"></a>N84. Prothom Alo, 25 May 2024. [জাপানের বৃত্তির জন্য মনোনয়ন পেলেন ৮৪ বাংলাদেশি](https://www.prothomalo.com/education/scholarship/dgysf4mhni). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n85"></a>N85. Prothom Alo, 24 Mar 2024. [জাপানে বিনা মূল্যে ইন্টার্নশিপ, বাংলাদেশি  স্নাতক–স্নাতকোত্তর শিক্ষার্থীদের সুযোগ](https://www.prothomalo.com/education/scholarship/1qafhxoat9). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n86"></a>N86. Japan Association for Refugees, 2 Sep 2026. [Public comment on the draft revision of the Permanent Residence Guidelines](https://www.refugee.or.jp/report/refugee/2026/09/post-21817/). Accessed 19 Nov 2026.
-- <a id="n87"></a>N87. Japan Association for Refugees, 14 Mar 2025. [Comment on the 2024 refugee recognition figures](https://www.refugee.or.jp/report/refugee/2025/03/recog2024/). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n88"></a>N88. bKash Limited. [Money Transfer Service (remittance to bKash, list of partner countries)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 11 Nov 2026. Undated: possibly outdated.
-- <a id="n89"></a>N89. SBI Remit Co., Ltd., 14 Oct 2026. [MoneyGram system maintenance notice](https://www.remit.co.jp/kaigaisoukin/information/20261014/). Accessed 19 Nov 2026.
-- <a id="n90"></a>N90. Akita Sakigake Shimpo, 3 Apr 2026. [口座売買を厳罰化へ、閣議決定 (Cabinet approves heavier penalties for account selling)](https://www.sakigake.jp/news/article/20260403CO0031/). Accessed 19 Nov 2026.
-- <a id="n91"></a>N91. Ask Explorer (expat guide). [Returning the deceased to country of origin](https://askexplorer.com/tokyo/residents/living/certificates-licences/death-certificate-registration/returning-the-deceased-to-country-of-origin). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n92"></a>N92. Bangladesh Sangbad Sangstha (BSS), 30 Mar 2026. [JETRO highlights Bangladesh as 'high-stakes frontier' for Japanese investment](https://www.bssnews.net/business/372821). Accessed 19 Nov 2026.
-- <a id="n93"></a>N93. Prothom Alo, 23 Aug 2025. [জাপানে বাংলাদেশ দূতাবাসে এনআইডি–সেবা চালু](https://nagorik.prothomalo.com/durporobash/slqjzt30sj). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n67"></a>N67. Medul From Zero (YouTube), 28 Sep 2026. [JFT EXAM Registration শুরু! 🚨 বিকাশ/নগদে Payment হচ্ছে না? সমাধান দেখুন | JFT-Basic 2026](https://www.youtube.com/watch?v=W5PSSItIwEs). Accessed 17 Dec 2026.
+- <a id="n68"></a>N68. Mizu Sensei Nihongo Hub (YouTube), 2 Aug 2026. [JFT-Basic Registration Tutorial Bangla 2026: মোবাইল ও কম্পিউটার দিয়ে আইডি খোলার পদ্ধতি।](https://www.youtube.com/watch?v=ezAdLwmf7Go). Accessed 17 Dec 2026.
+- <a id="n69"></a>N69. JFT BANGLADESH JAPAN (YouTube), 25 Apr 2026. [🔥 SSW Japan Exam Registration 2026 | Credit Card দিয়ে নিজেই Apply করুন](https://www.youtube.com/watch?v=r6-e9ogTVtQ). Accessed 17 Dec 2026.
+- <a id="n70"></a>N70. Prometric (SSW test administrator), 6 Nov 2025. [Additional test dates at the Dhaka venue (Bangladesh)](https://www.prometric-jp.com/en/ssw/news/archives/262). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n71"></a>N71. Mizu Sensei Nihongo Hub (YouTube), 24 Jul 2026. [How To All SSW Skills Reservation ? #agriculture#caregiver #construction Complete Bangla Guide #ssw](https://www.youtube.com/watch?v=h9E672yHoOw). Accessed 17 Dec 2026.
+- <a id="n72"></a>N72. Prometric (SSW test administrator), 25 Dec 2025. [Bangladesh test centre closure notice](https://www.prometric-jp.com/en/ssw/news/archives/280). Accessed 19 Nov 2026.
+- <a id="n73"></a>N73. Japan SSW Preparation (YouTube), 26 Oct 2026. [Caregiver Skill Test Seat Reservation Guide 2026 | বাংলা ও জাপানিজ পার্ট সিট বুকিং নিয়ম](https://www.youtube.com/watch?v=GnKI4oMMITQ). Accessed 17 Dec 2026.
+- <a id="n74"></a>N74. Learn Nihongo with Mahim Academy (YouTube), 25 May 2026. [নিজে নিজেই SSW Nursing Exam নার্সিং কেয়ার স্কিল টেস্ট পরীক্ষার সিট বুকিং করুন  বিকাশের মাধ্যমে#exam](https://www.youtube.com/watch?v=rKIMhXTZc1M). Accessed 17 Dec 2026.
+- <a id="n75"></a>N75. JAPAN & TECHNOLOGY (YouTube), 21 Jan 2025. [জাপানিজ ফ্যাক ভিসা চেনার উপায়।how to check japan visa original or fake।।](https://www.youtube.com/watch?v=q5UUE7GDM-Q). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n76"></a>N76. VFS Global (Japan Visa Application Centre, Bangladesh). [Checklist for Long Term (COE-based) visas](https://www.vfsglobal.com/one-pager/japan/bangladesh/english/pdf/Long-term-Checklist-new.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n77"></a>N77. Prothom Alo, 31 Oct 2026. [বাংলাদেশ থেকে প্রতিবছর ১ লাখ কর্মী নেবে জাপান সরকার, দাবিটি সত্য নয়](https://www.prothomalo.com/bangladesh/c8w4fikdxa). Accessed 23 Nov 2026.
+- <a id="n78"></a>N78. Digi Bangla, 18 Aug 2025. [Japan Jobs and Journeys: Syndicate, Students, and Skilled Migration](https://digibanglatech.news/156602). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n79"></a>N79. IM Japan (International Manpower Development Organization, Japan). [IM Japan's Technical Intern Training Program: FAQ](https://imm.or.jp/en/program/faq.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n80"></a>N80. Prothom Alo, 2 Jul 2025. [বিমানের টোকিও ফ্লাইট বন্ধ হলে লাভ, নাকি ক্ষতি](https://www.prothomalo.com/opinion/column/97jbieul4n). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n81"></a>N81. Prothom Alo, 29 May 2026. [ঢাকা-টোকিও রুটে ইনচন ট্রানজিট চালুর দাবি কোরিয়াপ্রবাসী বাংলাদেশিদের](https://nagorik.prothomalo.com/durporobash/m5f7jsu0y7). Accessed 23 Nov 2026.
+- <a id="n82"></a>N82. NPO POSSE. [外国人労働者向けの相談窓口 (Consultation for foreign workers)](https://npoposse.jp/labor/foreign_workers/). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n83"></a>N83. Council of Local Authorities for International Relations (CLAIR). [多言語生活相談窓口 一覧 (Multilingual living consultation desks by prefecture)](https://www.clair.or.jp/j/multiculture/association/consultation_list.html). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n84"></a>N84. B-JET Program, Nov 2026. [B-JET official site](https://www.bjet.org/). Accessed 19 Nov 2026.
+- <a id="n85"></a>N85. B-JET Program (via Bdjobs), Jun 2026. [B-JET (Bangladesh-Japan ICT Engineers' Training) Program 16th Batch](https://hotjobs1.bdjobs.com/b-jet--bangladesh-japan-ict-engineers--training-program-/bjet27.html). Accessed 19 Nov 2026.
+- <a id="n86"></a>N86. United News of Bangladesh, 22 May 2025. [JICA warns against fraudulent activities circulating on online platforms](https://unb.com.bd/category/Bangladesh/jica-warns-against-fraudulent-activities-circulating-on-online-platforms/160325). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n87"></a>N87. Prothom Alo, 17 Sep 2025. [ভুয়া ফুটবল দল গড়ে জাপানে আদম পাচার, পাকিস্তানে দালাল গ্রেপ্তার](https://www.prothomalo.com/sports/football/0iixihypnw). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n88"></a>N88. VFS Global (Japan Visa Application Centre, Bangladesh). [Application Procedures for Multiple-Entry Temporary Visitor Visas](https://www.vfsglobal.com/one-pager/japan/bangladesh/english/pdf/Documents_multiple.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n89"></a>N89. BSS (Bangladesh Sangbad Sangstha), 15 Apr 2026. [Govt offers easy loans for studying in Japan](https://www.bssnews.net/others/378150). Accessed 19 Nov 2026.
+- <a id="n90"></a>N90. Prothom Alo, 8 Nov 2026. [জেন–জির গন্তব্য কেন বিদেশ](https://www.prothomalo.com/bangladesh/2zialab2qy). Accessed 23 Nov 2026.
+- <a id="n91"></a>N91. Prothom Alo, 25 May 2024. [জাপানের বৃত্তির জন্য মনোনয়ন পেলেন ৮৪ বাংলাদেশি](https://www.prothomalo.com/education/scholarship/dgysf4mhni). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n92"></a>N92. Prothom Alo, 24 Mar 2024. [জাপানে বিনা মূল্যে ইন্টার্নশিপ, বাংলাদেশি  স্নাতক–স্নাতকোত্তর শিক্ষার্থীদের সুযোগ](https://www.prothomalo.com/education/scholarship/1qafhxoat9). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n93"></a>N93. Japan Bangladesh Vlog (YouTube), 7 Feb 2025. [COE আসার পর করণীয় | জাপান এম্বাসির প্রিপারেশন | VFS কিভাবে কাগজপত্র জমা দিবেন | japan student visa](https://www.youtube.com/watch?v=pmZtFPei0OI). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n94"></a>N94. チサータチャンネル (YouTube), 10 Nov 2020. [【確認必須】外国人を雇用する前に絶対やるべき確認。在留カードによる在留資格の確認と資格外活動許可を全て解説。](https://www.youtube.com/watch?v=U-KJxKXZV7c). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n95"></a>N95. vanish man sharif (YouTube), 25 Apr 2025. [Part-Time "Hand Cash Job" in Japan Safe? Don't Make This Mistake!](https://www.youtube.com/watch?v=QRn4__IaljA). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n96"></a>N96. Japan Association for Refugees, 2 Sep 2026. [Public comment on the draft revision of the Permanent Residence Guidelines](https://www.refugee.or.jp/report/refugee/2026/09/post-21817/). Accessed 19 Nov 2026.
+- <a id="n97"></a>N97. Japan Association for Refugees, 14 Mar 2025. [Comment on the 2024 refugee recognition figures](https://www.refugee.or.jp/report/refugee/2025/03/recog2024/). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n98"></a>N98. bKash Limited. [Money Transfer Service (remittance to bKash, list of partner countries)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 11 Nov 2026. Undated: possibly outdated.
+- <a id="n99"></a>N99. SBI Remit Co., Ltd., 14 Oct 2026. [MoneyGram system maintenance notice](https://www.remit.co.jp/kaigaisoukin/information/20261014/). Accessed 19 Nov 2026.
+- <a id="n100"></a>N100. Akita Sakigake Shimpo, 3 Apr 2026. [口座売買を厳罰化へ、閣議決定 (Cabinet approves heavier penalties for account selling)](https://www.sakigake.jp/news/article/20260403CO0031/). Accessed 19 Nov 2026.
+- <a id="n101"></a>N101. Ask Explorer (expat guide). [Returning the deceased to country of origin](https://askexplorer.com/tokyo/residents/living/certificates-licences/death-certificate-registration/returning-the-deceased-to-country-of-origin). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n102"></a>N102. Bangladesh Sangbad Sangstha (BSS), 30 Mar 2026. [JETRO highlights Bangladesh as 'high-stakes frontier' for Japanese investment](https://www.bssnews.net/business/372821). Accessed 19 Nov 2026.
+- <a id="n103"></a>N103. Prothom Alo, 23 Aug 2025. [জাপানে বাংলাদেশ দূতাবাসে এনআইডি–সেবা চালু](https://nagorik.prothomalo.com/durporobash/slqjzt30sj). Accessed 23 Nov 2026. Possibly outdated.

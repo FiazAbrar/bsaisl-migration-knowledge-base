@@ -1,5 +1,7 @@
 # How to finish one corridor after the check
 
+**Hard rule: no paid API** (OpenRouter or any other) unless the job can't be done without it and Abrar has said yes to that run and its price. Read, sort, check and write yourself.
+
 1. **Fix every point** in `roads/<road>/check.md`, in `roads/<road>/draft.md`, logging new facts first (prefix YT, or the guide's own facts where they exist). If you think a point is wrong, check the source again; if you still do, leave it and say why.
 2. **Put the draft into the guide:** in the guide's `doc.md`, as the last `###` of "## Background", just before the next `##`. Use the guide's own way of pointing to its parts.
 3. **Fix what is wrong or old in the guide,** as the checker worded it, wherever the same thing is said (In one minute, Is it open now, Status, the visa's own part, Size). Log a fact for each new number. Counts from the government's clearance report are in `map/clearances.csv`: register the report as a source if the guide doesn't have it, and say the dates.

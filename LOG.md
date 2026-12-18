@@ -24,8 +24,9 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Done:** a reviewed system prompt and memory (Phases 1 and 2); a 30-conversation blind evaluation (Phase 3); fixes for its five weaknesses (Phase 4): a sentence citing an official and a news source now names the news fact's own claim, so the rest stays official (Saudi Najiz); the figures of the last reply are shown to the next, so sums aren't repeated; warmth for hardship told as a question; no medical counted twice in Tk 19,800, no early police clearance to save Tk 225, huroob's 60 days read right. From a 10-question manual test (Phase 5): memory works again (its schema had too many optional fields, and every provider refused it, so no update had succeeded since Phase 2); a country's "is it open" is said once, known from the sections earlier replies cited; what-ifs answered as asked; sections win over the one-minute summaries; answers at temperature 0.3; a retry that opened no section must open one; one rule on the guides' research voice instead of lists of banned phrases.
 - **Where:** `navigator-bot/src/ai/`, `navigator-bot/src/kb/`, `navigator-bot/src/conversation/`, `navigator-bot/prompts/system.md`, `KB-STRUCTURE.md` (the bot reads `claim` from `facts.csv`), `passes/2026-12-18-answer-quality-review/` (reports `phase-1.md` to `phase-5.md`, diffs, benchmark, raw replies, blind grades).
 - **Checked by:** 670 tests; four blind grading agents on 82 replies: Phase 4 scored 4.47 against 4.34 for Phase 3, 66 of 82 checks passed against 59; one real memory call through the new code. AI spend about $1.82 of a $2.07 budget.
+- **Merged with main (18 December):** Abrar's web search, who_hires, people_like_you and second model kept whole. Where the prompts clashed, his shorter rules and examples were kept, with ours added back: a closed route said once, what-ifs, the "partly" markers (now also for videos, "(partly video, worker; …)"), Lead them and the voice examples. Someone finding their way gets no other people's stories (people_like_them is not added for them, and the "name a person" retry skips them). "Ask before you guess", "Any job" and our longer "Before you send" list were dropped, as main had. 700 tests pass.
 - **Tried and dropped:** banning phrases one by one ("the guide says"): the model found other wordings. Removing only the memory schema's length limits: still refused.
-- **Open:** Phase 5 is not replayed yet. The Oman guide contradicts itself (one-minute summary "Tk 2 to 3.5 lakh", cost sections "Tk 1.8 to 3.5 lakh"; the 2017 cap called the legal maximum in one place, possibly out of date in another): for the guide owners. Not merged with the 44 commits on main since this work began.
+- **Open:** Phase 5 is not replayed yet. The Oman guide contradicts itself (one-minute summary "Tk 2 to 3.5 lakh", cost sections "Tk 1.8 to 3.5 lakh"; the 2017 cap called the legal maximum in one place, possibly out of date in another): for the guide owners.
 
 ## 2026-12-17 · Bot: someone who asks "what do I need to do?" is led, one step at a time · agent for Angkon-Dutta-Joy
 
@@ -36,6 +37,199 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `navigator-bot/src/ai/`, `navigator-bot/prompts/system.md`, `passes/2026-12-17-bot-answers/checks/leading-*`.
 - **Checked by:** the tests, and seven made-up chats of two to six messages played up to four times, with six older questions, read only by the agent that built it. Cost about $1.70, and $0.41 for the fix.
 - **Open:** the first reply can still hold a detail too many, and a step (fingerprints) is sometimes passed over. One reply worded the licence check so it could be read the wrong way round. A woman asking about Malaysia hears in the second reply, not the first, that general work there is shut to women. No one who knows migrants has read these chats.
+
+## 2026-12-18 · Bot: what people who were there said, with the minute of the video · agent for Abrar
+
+- **Why:** the second reading of the videos wrote down what each person paid, earned, did all day and how a complaint went: 1,333 notes from 239 videos; 1,298 used. They are what makes an answer sound like it comes from someone who knows people there.
+- **Done:** `tools/build_people.py` joins the checked notes with each video's channel, date and minute into `global/people.csv`; the kind of work comes from a small table in the script, in the jobs map's names. The bot's `people_like_you` gives up to 12, nearest first (same country and work, the work elsewhere, the country), at most three from one video. When the AI reads a country's guide without asking, the people of that country come with it. It tells one or two, with who and where, and code links the minute of the first it tells. It replaces the "three close videos" of the first piece. A note always comes with the next thing the same person says, and the one before if it is within a minute: the checker found notes that kept a statement and dropped the "but" after it.
+- **Never linked or used as a reason to go or pay:** a note from someone who sells visas or courses (8), and what was done against the law there (123: the checker's flags in `harvest/flags.csv` and every note from a video held back). The 32 flagged private are left out. A note with no time has no link.
+- **Where:** `tools/build_people.py`, `global/people.csv`, `navigator-bot/src/ai/people-like-you.ts`, `src/kb/people.ts`, `src/ai/video-line.ts`.
+- **Checked by:** bot tests and the guide check. The table of kinds of work was read by the agent that wrote it; 392 notes name no kind of work, so only their country finds them. Three questions asked by hand (food delivery, unpaid in Oman, a woman going to Japan as a carer).
+- **Checked by, the notes:** a fresh checker read 120 against the transcripts (`harvest/check.md`): 9 wrong or missing something (7.5%), corrected in the packs before `people.csv` was built.
+- **Then:** in three questions by hand the AI was given people but told none. Now the result ends with a line written for the nearest person, and a reply that names nobody after a very useful note is asked for once more. Asked again about three months unpaid in Oman: it told the Muscat labour-court worker, with the link.
+- **Open:** Run `build_people.py` again when the notes change.
+
+## 2026-12-18 · Bot: searches the web, knows who hires for a job, and has a second model · agent for Abrar
+
+- **Why:** a real tester, a scrap dealer, asked three times what he could do abroad and heard three times that the guides had nothing.
+- **Done:** `who_hires` gives the government's 2026 count for a kind of work picked by meaning, the exact job first, the last three months apart, and the section that says whether each country is open. `web_search` looks up what the guides don't hold: only the search words leave, and phone numbers are taken out of what comes back. The instructions say guides first, then search and thinking, and which is which; a trade is a skill; not possible means what would make it possible; one next step and one easy question. They went from 8,627 to about 7,700 words.
+- **Done, code:** a reply not in Bangla, or with a web address found in nothing it read, is written again. If the first model fails, Sonnet 5.5 answers. Requests may now go to any company that runs the model, and the privacy page says so; that includes photos of papers and voice notes. A video that went well is offered only with advice to take that road.
+- **Done, deeper search:** up to three searches and two opened pages an answer (`src/ai/open-page.ts`: only addresses a search returned, never a local or private one, also after a redirect). For a trade hardly anyone goes under, `who_hires` makes the first two searches itself, because the AI, told to search, didn't. Answers aim at about 120 words. A ratio turned over ("17 of every 100" as "1 in 17") is caught and written again. A second try keeps what was already looked up, so it takes one step.
+- **Where:** `navigator-bot/` (`src/ai/who-hires.ts`, `src/ai/web-search.ts`, `prompts/system.md`), `tools/build_clearances.py`, `global/clearances.csv`.
+- **Checked by:** all bot tests and the guide check; about 20 answers read by the agent that built it. Their facts are not checked yet. The second model was tried only in a test, not on a real rate limit.
+- **Open:** to a scrap dealer with Tk 1 lakh it still says what stands in the way better than what would make it possible. It hasn't chosen to open a page yet. Nothing is live.
+
+## 2026-12-18 · Bot: says who said it, and can end an answer with one video · agent for Abrar
+
+- **Why:** answers ended sentences with "(YouTube video)" and never said who was speaking; a person who could hear it himself had no way to.
+- **Done:** the guide text the AI reads now marks a video sentence with who speaks, "(video IQ0088, news)", with the fact's id only if that video may be sent. The AI says who in the sentence; code strips any mark, fact id or YouTube link it writes. Each time it opens sections, code hands it up to three videos close to the person's case; it may pick one, and code writes the link at the fact's second, above the source line.
+- **Never sent:** a seller's or agency's video, another video of a seller's channel, one that went well for the man, one marked "held back" in our lists, one worth under 4, one with no time, one whose speaker nobody noted. "Went well" was added after a test: under "don't pay" the bot put a man happy with the same kind of visa.
+- **Where:** `navigator-bot/` (`src/ai/video-line.ts`, `src/kb/videos.ts`), `tools/build_videos.py`, which builds `global/videos.csv` (1015 videos, 75 with no speaker named): run it after adding videos. Answers of main and the branch: `passes/2026-12-17-who-said-it/samples.md`.
+- **Checked by:** all bot tests and the guide check. 40 answers read by the agent that built it, not by a fresh checker or a person. Who sells was taken from our lists, not listened to again.
+- **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
+- **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
+
+## 2026-12-18 · Second reading of the videos: what we had left behind · agent for Abrar
+
+- **Why:** the guides kept about three things from each video, from about a third of its minutes.
+- **Done:** eight readers read again the 239 videos by people who went from which we had kept least, and wrote 1,330 notes, each with the speaker's exact words. A script checks that every quote stands in its transcript and finds its second.
+- **Where:** `passes/2026-12-17-jobs-study/harvest/` (notes, `BRIEF.md`, `check.md`, `flags.csv`), `scripts/harvest_pack.py`, `scripts/harvest_check.py`. The bot reads them as `global/people.csv` (its own branch).
+- **Checked by:** a fresh reader against the transcripts, 120 notes: 9 wrong or missing a "but" (7.5%), all corrected. 85 flagged: 42 about irregular things, 32 naming a private person, 4 naming an agency, 7 by sellers.
+- **Open:** the other 845 videos; no paid API was used.
+
+## 2026-12-18 · Hard rule: no paid API without a yes · agent for Abrar
+
+- **Why:** an agent started a paid run for work that agents can do themselves. Abrar stopped it.
+- **Done:** the rule is in `CLAUDE.md` and in the method files of the jobs study. `scripts/transcribe.py` and `watch_screen.py` now have a limit of USD 0, so they stop until someone raises it for one approved run.
+- **Where:** `CLAUDE.md`, `passes/2026-12-17-jobs-study/`.
+
+## 2026-12-18 · The video dashboard now has the ten topic batches and Germany · agent for Abrar
+
+- **Done:** 13 rows in `roads/roads.csv` (what each batch taught, who is missing), video lists for the Asian and Bangladesh portals made from their transcripts, a "Topics" part in the dashboard's menu, the data built again: 1,092 videos transcribed, 840 used in a guide.
+- **Where:** `passes/2026-12-17-jobs-study/dashboard/`, `roads/roads.csv`, `roads/portals-asia/videos.csv`, `roads/portals-bangladesh/videos.csv`.
+- **Checked by:** opened in a browser. Six videos (Greece and Italy) are transcribed but not in their lists, so the page leaves them out.
+
+## 2026-12-18 · The money before, the family during, and coming home after · agent for Abrar
+
+- **Why:** our guides told the rules of loans and the list of help, but not how people pay for the journey, who holds the money at home, or what happens to savings after the return.
+- **Done:** 40 videos transcribed, 34 cited; 11 Prothom Alo stories of returnees that the archive's filter had missed; BIGD's test of BRAC's help (8,370 returnees), a World Bank survey of 5,000 returnees, and news up to December 2026.
+  - New guide `global/coming-home/`: how long to stay, the year before the flight, what people did with their savings and what they lost, running a business from abroad, not going at all, a second time, who got which help, coming home with nothing.
+  - Money: "Paying for the journey" (which money first, the guarantor, land against money, a missed instalment), "Who holds the money at home", "False money apps", "If the family's bKash or Nagad is stopped".
+  - Services: "Living apart", "If he is losing his pay to betting", what a PKB loan should really cost, false guarantor papers, the cheaper loans for returnees.
+  - Out of date before: the pension (30% as one sum at 60 since May 2025; the nominee paid until 80 since September 2026).
+- **Where:** `global/coming-home`, `global/money`, `global/services`; pointers in `global/faq` and `global/departure`; the lists in `README.md`, `KB-STRUCTURE.md`, `CLAUDE.md`; the guide's Bangla name in `navigator-bot/src/ai/source-line.ts`. Facts HM. `passes/2026-12-17-jobs-study/roads/home/`.
+- **Checked by:** build, `kb:check`, every quote against its saved file, minutes against YouTube's captions for 12 videos. A fresh checker found 24 faults, all dealt with the same day: a wrong comparison (60 against 12), missing laws (land against money, land in a relative's name, online betting), a quotation that wasn't hers, conclusions stronger than the stories. No lawyer has read the land parts.
+- **Tried and dropped:** "ten business ideas" presenters; two videos whose title alone says that a man gave up going abroad.
+- **Open:** a lawyer's word on sections 95 and 95A and on land in a relative's name; whether people registered with RAISE are still paid; the changed pension rule in writing; a moneylender's rate in 2026; what PKB does after missed instalments.
+
+## 2026-12-18 · What the work really is and what is left each month; delivery riders by country · agent for Abrar
+
+- **Why:** people ask what the body does all day, where they sleep, and what is really left. The jobs guide told prices and offers, not this. A delivery rider who asked the bot got only Qatar.
+- **Done:** 61 videos read in full, 49 cited, with three studies (Equidem on riders, Nepal's cost survey of 2023, Vital Signs on heat) and three news pages.
+  - Jobs guide, new: "What is left at the end of the month" (seven men's months in one table, what Nepalis and Indians pay, rooms and food, what worked when pay stopped); a working day for building, herding, restaurants, guards, cleaning in Kuwait and Qatar, a welder, a house driver; "Delivery riders: which countries, and what it costs" with counts by month, and "Riding for a food app"; "Scrap, recycling and rubbish".
+  - UAE: no rider cleared in November or the first half of December 2026, after 323 in September. Serbia: 175 in half of December. Scrap: 72 people in all of 2026.
+  - Serbia: since 27 June 2026 a throttle e-bike is a moped (licence, registration, insurance, helmet). Nepal's 4.1 months for Saudi Arabia against Bangladesh's 19.7.
+  - Country guides corrected: Qatar (rooms, guards), Kuwait (new cleaners still on KD 75 in November 2025; Captech paid once through the Embassy, deported after a strike), UAE (guards, labourer, rider costs in 2026), Saudi Arabia (food with a company room, what each nation pays for a visa), Oman (a wage case won, with dates and fee), Singapore, Malaysia; pointers in Maldives and Other destinations.
+- **Where:** `global/jobs` (facts WK; `count_clearances.py` now counts riders and scrap), the guides above, `passes/2026-12-17-jobs-study/roads/work-money/` (`findings.md`, `videos.csv`, `answered.csv`, transcripts).
+- **Checked by:** build, `kb:check`, every WK quote against the saved files, minutes against YouTube's captions for six videos. A fresh checker found 21 points (`check.md`); all fixed, and `findings.md` says where our wording differs. Main's `global/jobs` merged in.
+- **Tried and dropped:** presenters who read a script; a video that says Maldives resorts pay workers up to Tk 5 lakh; income claims of Tk 2 lakh for riders.
+- **Limits:** one man's month is not an average, and men who are doing well film more. The Bangladesh and Nepal cost surveys cover different years.
+- **Open:** a full payslip for 2026; a Bangladeshi rider in the Maldives; how many sent to Serbia for delivery really deliver; why the UAE stopped clearing riders.
+
+---
+
+## 2026-12-18 · Checking papers and booking for Italy, Japan, the UK and seven more, from how-to videos · agent for Abrar
+
+- **Why:** the guides said what to check, but not which button to press. Two payment and login rules had also changed.
+- **Done:** 35 videos (2020 to December 2026) transcribed, 31 cited, checked against the official sites. 164 facts (EV).
+  - Italy: seeing the nulla osta in the employer's own ALI account, word by word; the post-office kit; the permit's status; booking the Questura; a missed or late fingerprint date. SPID needs an Italian identity card, not the permesso.
+  - Japan: bKash and Nagad no longer pay for the tests (Prometric, 17 September 2026); the care test is two tests; a COE lasts three months from its date; the waiting line; ISA's list of 822 schools; the residence card app; a false Japan visa.
+  - UK: checking an offer, a CAS and a CoS; Buckinghamshire New University lost its student licence on 3 December 2026.
+  - Romania: the free check of a visa sticker, and what is known about the permit. Shorter: Greece, Kyrgyzstan, Brunei, Portugal.
+- **Where:** `countries/italy`, `japan`, `united-kingdom`, `greece`, `kyrgyzstan`, `brunei`, `global/other-destinations`; `passes/2026-12-17-jobs-study/roads/portals-europe/` (`findings.md`, `videos.csv`, `answered.csv`: 1 question answered, 8 half, 6 not).
+- **Checked by:** build, quotes against the saved files, minutes against YouTube's captions where there are any. A fresh checker found 20 problems (`check.md`), all dealt with. `kb:check` passes.
+- **Tried and dropped:** nothing new for Germany and Cambodia in the videos that could be opened. YouTube refused five videos.
+- **Open:** the transcription account ran out of credit on 17 December (OpenRouter 402), so the pictures of some videos are unread. No video shows a forged nulla osta's mistakes or the price of a VFS date in Dhaka.
+
+## 2026-12-18 · Who said it: a guest is no longer mistaken for the channel's owner · agent for Abrar
+
+- **Done:** every point in the fresh reader's check, then the same kinds everywhere. Where the speaker isn't the channel's owner, the guides now say "interviewed by X", "told X" or "filmed by X" (about 140 places). Rakib Khan, who runs both Rakib On Camera and tGal, is one source under one name (Qatar, Germany, Jobs, FAQ). Bp Shojib Khan's own visa is told as his, with the note that his channel advertises Saudi visas. "Trainer" is gone from the Saudi skill test. Sajib is told by what his video shows, with his own denial that he trades in visas. Canada 176, Jobs 88, Departure 140 and the two loan lines of Aslam now say what the source says.
+- **Named now:** Puspita Overseas (RL-2648) in Cambodia, and Starling International (RL-2400) with LB Platinum Line in Mongolia; both licence numbers are on BMET's list of 28 October 2026.
+- **Where:** the guides' `doc.md`, `README.md` and .docx; the check is `passes/2026-12-17-who-said-it/check.md`.
+- **Checked by:** all changed guides rebuilt, no citation missing, cited ids unchanged, no figure lost (the only new ones are the two licence numbers and the figures and dates in the split sentence at Jobs 88), `npm run kb:check`. Host or guest was decided from our video lists, the speaker labels and the opening of each transcript, not from listening. No second independent check.
+- **Open:** our notes disagree on whether the channel Rittik In KSA advertises visas, so the guides don't say it.
+
+## 2026-12-18 · Every video fact now says who said it, where he is and in which video · agent for Abrar
+
+- **Done:** "one man says", "a presenter says", "a worker there", "a video maker" and the like, where the fact comes from a YouTube video, now give the person's job and place, and the channel with its month and year. About 740 places in 25 guides: Other destinations 204, Jobs 129, Germany 67, Saudi Arabia 40, UAE 30, Qatar 24, Malaysia 22, Italy 21, Oman 19, Japan 18, United States 18, Cambodia 17, Canada 16, Greece 16, Kuwait 15, Brunei 14, United Kingdom 13, South Korea 11, FAQ 11, Kyrgyzstan 9, Lebanon 9, Departure 7, Services 6, Singapore 1, Dalal scams 1. No figure, citation, advice or order changed. People are named only where they run the channel under that name or are public; a worker filmed by others is told by job and place.
+- **Where:** `doc.md`, `README.md` and the .docx of those guides. The rule is in `passes/2026-12-17-jobs-study/CORRIDOR.md`, "The rule on sources".
+- **Checked by:** each guide rebuilt; no citation missing; the cited ids are the same, in the same order, as before; a script checked that no number was lost; `npm run kb:check` run. Who each speaker is comes from the videos' lists, the logged facts and the transcript heads, with the transcript opened where those weren't clear. Then a fresh reader checked 120 random places (14 wrong), everything of that kind was fixed, and a second random 120 had 6 wrong, 2 of which could mislead about who speaks; those are fixed too, so expect a few more among the rest. Details: `passes/2026-12-17-who-said-it/check.md`.
+- **Corrected on the way:** Jobs said a "deported worker" was being interviewed in the Bp Shojib Khan video of December 2026. He works at a McDonald's and wasn't deported.
+- **Open:** three facts whose source is unclear. Greece: "more than 20" stranded men complained to the Embassy (our transcript says at least 30, YouTube's captions 23). Oman: "sometimes more" than Tk 4 lakh (the line is garbled). Lebanon: US$400 to 500 a month stands under Women, but the transcript doesn't show the speaker is a woman. Facts from saved files that don't start with `yt-` (comments, older video notes) were left as they are.
+
+## 2026-12-18 · For women going abroad to work: a new guide from women's own words and the studies that counted · agent for Abrar
+
+- **Why:** in the 581 videos read before, women hardly spoke, and the guides answer a woman's questions mostly with rules.
+- **Done:** new guide `global/women`: who decides, keeping her own pay, the children, the middleman, the course, the first days in the house, the phone, the key, more than one house, harassment, pregnancy, what the family can do, the safe home, the factory in Jordan and Mauritius, Hong Kong, carers, coming home. From 35 videos (27 cited) and 11 studies and reports read on the organisations' own pages.
+- **Corrected:** "94% abused, 47% sexually" now says it is 34 women who had asked OKUP for legal help (Saudi guide, FAQ); Tk 31,900 is what the 40% who paid gave, not all (Jobs); safe homes are Riyadh, Jeddah and Muscat by parliament in September 2026 (Saudi, FAQ, Jordan, Oman, Kuwait, Qatar); BOESL's September 2026 call for a carer in Japan (Japan); Hong Kong is a new short part in Other destinations; a woman's own pay and room in a Jordan factory (Jobs, Jordan).
+- **Where:** `global/women/` (facts WM), facts WN in the guides above, pointers in `global/services`, a line in `KB-STRUCTURE.md`, `README.md` and the bot's list of guide names; `passes/2026-12-17-jobs-study/roads/women/` (findings, videos, questions, `answered.csv`: 2 answered, 11 half, 46 not).
+- **Checked by:** build, `kb:check`, every quote against its saved file, the two BOESL notices read from the page image. A fresh checker on 18 December sent back 25 points (`roads/women/check.md`): the Saudi deadline (60 days, not 15), contacts with addresses for seven countries, the jail in two rescue stories, the 799 deaths and the BILS figures are now in; what wasn't followed is in `findings.md`. Not yet by a woman who has been through it. Nobody called the numbers.
+- **Tried and dropped:** a government desk study that says women pay Tk 2 to 5 lakh (nothing supports it); "87% unpaid" in a newspaper on the BILS study (not in the study); advice to slip out at night.
+- **Open:** nobody tells of the agency's house in Dhaka, of the safe home from inside, of nursing or of hospital cleaning. `CLAUDE.md` and the bot's prompt don't name the guide yet: for Abrar to decide.
+
+## 2026-12-17 · When it goes badly wrong abroad: the first hour, the first day, the first week · agent for Abrar
+
+- **Why:** the bot had rules and tables for an injury, an arrest or a death, but not what a worker or his family does first, who really answers, and how it went for others.
+- **Done:** in Services, a new part for each case: hurt at work, held by the police, a woman in danger, ended papers, no word from him, a scam compound, ransom, someone who can't go on, the debt that stays; with numbers for the first hour by country. The part on deaths has the first hour to the first week, Dhaka airport step by step, wages owed abroad and whom to give the power of attorney, and the second post-mortem. From 38 videos (21 where people or families tell it themselves), RMMRU, Human Rights Watch and official pages.
+- **New:** CID's trafficking hotline 01320-017060 and its page where the name stays secret; the embassy in Tripoli's labour numbers; the myGov forms for a worker in jail abroad and for a woman in danger; Red Crescent tracing; a helpline in Bangla for someone thinking of suicide.
+- **Corrected:** the price of the Welfare Board's ambulance (its page said free in April 2026, "according to the policy" on 30 November; 15 country guides and the FAQ); the Malaysia mission's number 0934 is its fax; the Chattogram desk's number in 7 guides; emergency numbers for Kuwait (112) and Saudi ambulances (997); in the Saudi guide, the injured worker must tell the employer within seven days; the FAQ's answer on arrest now starts with what to do.
+- **Where:** `global/services`, `global/faq`, `global/illegal-routes`, `countries/saudi-arabia`, one line in 14 other country guides; facts TR; `passes/2026-12-17-jobs-study/roads/trouble/` (findings, videos, answered, for-others).
+- **Checked by:** build, `kb:check`, every quote against its saved source, and a fresh checker on 18 December (`check.md`): his points on ransom, phone numbers that work from Bangladesh, Abiron's case, legal help and the seven days in Saudi Arabia are fixed; what was not done is at the end of `findings.md`. Nobody called the numbers.
+- **Tried and dropped:** YouTube searches for a Gulf injury that was paid, and for someone who came back from wanting to end his life: nobody tells it. Interviews needed.
+- **Open:** where bodies are handed over once the third terminal opens; the ambulance's price; whether the Bangla helpline can be reached from abroad; how the Barishal man's 20-year case ended.
+
+## 2026-12-17 · Apps and government sites in Malaysia, Singapore, the Maldives, Jordan and South Korea, from how-to videos and the sites themselves · agent for Abrar
+
+- **Why:** the guides named the checks but not what a worker taps, where the number he needs is printed, or what comes back.
+- **Done:** 39 videos transcribed, 27 cited (22 of them from 2026); each step compared with the public pages where they opened. New facts AV in each guide.
+  - Malaysia: reading a calling paper on Immigration's status page (the old address is closed), checking the eVISA and the ePass, the FWCMS list of centres (51 on 6 November, 50 on 17 December), the MiGRAMS slip, a free look at a company, the day of going home under PRM 2.0 and the ban that follows, sending money with Merchantrade, WFW is free.
+  - Singapore: what a real IPA check shows, the free company check on Bizfile, changing company without consent as one worker did it, TWC2's advice for a salary claim, DBS/POSB to bKash.
+  - Maldives: what the permit check shows and where the number is, Immigration's public visa check by passport number, and the 7 days to pay the deposit when changing employer (since 13 December 2026).
+  - Jordan: checking a visa by visa number or passport number.
+  - South Korea: someone got into HiKorea on 14 December 2026; a leak of passport numbers is possible, not confirmed, and the Visa Portal was attacked too; its checks now need an account; the EPS site in Bangla, and "Mediation" against "Hired".
+- **Where:** the five guides; `passes/2026-12-17-jobs-study/roads/portals-asia/` (transcripts, searches, `answered.csv`: 9 questions answered, 10 half, 9 not; `findings.md`).
+- **Checked by:** build, `kb:check`, quotes checked against the saved files. A fresh checker went through it on 18 December (`check.md`) and every point was dealt with: the advice on a bigger compound no longer steers people away from PRM 2.0, the steps that end at an Immigration office carry the detention warning, and four video dates were corrected.
+- **Tried and dropped:** a video that tells people to send their passport number to a Gmail address "of Immigration" (the guide warns against it); advice to hide whose money is sent, and to show a printed booking that isn't a real ticket. YouTube refused the picture of several videos, so their steps come from the sound.
+- **Open:** Jordan's Interior Ministry site, Malaysia's labour department and PERKESO did not open for us. No video found of a worker using the WFW app, Hemayah, a SOCSO claim as a foreigner, or Korea's labour office.
+
+## 2026-12-17 · Learning a trade before going abroad: a new guide · agent for Abrar
+
+- **Why:** people ask whether to train first, and the answer was spread over ten guides, without what it costs, what it pays or how often it leads abroad.
+- **Done:** new guide `global/skills/`: the answer in one minute, choosing a trade, government and private centres, what is open now, the tests that count, the trade-test day, learning on the job, driving, first words, courses for women. From 34 videos (28 cited), the Dhaka centres' own notices of November and December 2026, and studies.
+  - The main finding: a tradesman earns more than his helper on the same site, but nobody has shown that a course gets a Bangladeshi that job. BMET's own table (Services guide) puts those who got work abroad at 4 to 17 of every 100 trainees, by trade.
+  - New for other guides: the Saudi test at Khulna TTC suspended since 15 November 2026; the BRTC driver training running since May 2026; one centre's price for the housekeeping course (Tk 8,770).
+- **Where:** `global/skills/`; pointers and reworded open questions in jobs, FAQ, services, Dalal scams and the Saudi, Kuwait, Maldives, Qatar, Malaysia, UAE, Oman, Jordan, Singapore, South Korea and Japan guides; the lists in `README.md`, `CLAUDE.md`, `KB-STRUCTURE.md`; a Bangla name for the guide in `navigator-bot/src/ai/source-line.ts`; `passes/2026-12-17-jobs-study/roads/skills/` (1 question answered, 14 half, 16 not; step-by-step application and all test and payment dates for the January 2027 round added after the check). Facts TR (SK and SL were taken).
+- **Checked by:** build, `kb:check`, quotes checked against the saved files, times of the main quotes checked against YouTube's captions, and a fresh checker (`roads/skills/check.md`), every point dealt with.
+- **Tried and dropped:** a Nepal study of trade certificates (the page refused to load). YouTube refused one BRTC interview video twice.
+- **Open:** the table of courses open now goes out of date after 29 December 2026. Nobody found who trained at a TTC and works abroad in that trade.
+
+## 2026-12-17 · Apps and government sites in Qatar, Kuwait, Oman and the UAE, from how-to videos and the sites themselves · agent for Abrar
+
+- **Why:** the guides named many services but could not say what a worker taps, or where he sees a report or a ban against him.
+- **Done:** 48 videos transcribed, 43 cited (34 of them from 2026); new facts GV in each guide. The steps went into the parts where each task belongs.
+  - Qatar: seeing a travel ban in Metrash and on MOI's site, and who can lift it; the address and steps of the complaint platform, and a morning at the Sanaiya labour office; NAS account; contract after a change of employer; Ooredoo Money.
+  - Kuwait: MOI's visa status enquiry; the work permit with the salary on it in Sahel (KD 1); complaint and absence checks; fines; multiple-trip exit permit.
+  - Oman: seeing and appealing a work-abandonment report without PKI, with one to two weeks for an answer; approving and re-reading the contract; checking a visa and a permit application from Bangladesh.
+  - UAE: what ICP's page asks and answers; the MOL paper's QR code and MB number; following a complaint; filing by phone; leaving when the employer won't cancel; labour card fines; travel ban check.
+- **Wrong or old before:** Oman said only the sponsor can see the visa status; Qatar led with 90 days to leave after cancellation (an MOI officer said 14 at a webinar on 15 June 2026); Kuwait said MOI's enquiry is for visit visas only.
+- **Where:** `countries/qatar`, `countries/kuwait`, `countries/oman`, `countries/united-arab-emirates`; `passes/2026-12-17-jobs-study/roads/portals-gulf/` (transcripts, `findings.md`, `videos.csv`, `answered.csv`: 10 questions answered, 16 half, 11 not).
+- **Checked by:** build, `kb:check`, quotes checked against the saved files, and a fresh checker (`check.md`, 22 points, all dealt with; see the end of `findings.md`).
+- **Tried and dropped:** web addresses read from the picture are often wrong, so addresses come only from the sites. The saved copy of MOL Oman's public notices has its rows removed: they carry private people's names and passport numbers.
+- **Open:** the labour ministries of Qatar and Kuwait and the UAE's MOHRE could not be opened from here, so their steps rest on the videos and the guides' older saved pages. Seven videos were refused by YouTube (listed in `findings.md`).
+
+## 2026-12-17 · How brokers and false agencies work, step by step, from videos · agent for Abrar
+
+- **Why:** our guides told each trick by itself. A person in the middle of a deal needs to know which moment he is in, and where to stop.
+- **Done:** 50 videos from 2018 to December 2026 transcribed, 42 cited (TV investigations, raids, people who lost money, adverts), with news of the ministry's raids of November and December 2026.
+  - Dalal scams: new part "How a deal goes, step by step, and where to stop" (eight moments, the staged interview, what they say and what it means). Added to: the skill test, the medical, BMET cards (someone else's fingerprint), online adverts (bought foreign numbers, a false BOESL link, security money), passports, rented bank accounts, a second broker in Saudi Arabia, study firms, clearances on false or misdescribed visas.
+  - Departure: what an "airport contract" has cost since 2020, and what can go wrong.
+  - Agencies: names from the raids, and the agencies that two Taalash programmes name, The Ifthi Overseas first; 44 rows in `flags-press.csv`, 35 new rows in `agencies.csv`, each with the programme, the date and how sure the match is.
+- **Where:** `global/dalal-scams`, `global/departure`, `agencies`; facts SC; `passes/2026-12-17-jobs-study/roads/scams/` (findings, videos, answered questions, transcripts).
+- **Checked by:** build, `kb:check`, every quote against its transcript, and its minute against YouTube's captions where there are any. Then a fresh checker (`check.md`): when to pay, when the money really went in these stories, the airport contract and the agencies' names were corrected after that. Nobody who has been through it has read it yet.
+- **Tried and dropped:** a Somoy TV story about Creative International, because RAB later said that the case was staged. BRAC's "47,000" as Taalash gives it: not traced.
+- **Open:** what each broker keeps; what share of a deposit agencies give back; the price of an airport contract in 2026. No video has a broker who explains himself. These need the agency manager.
+
+## 2026-12-17 · Getting money back after being cheated: what each road really brings · agent for Abrar
+
+- **Why:** people who paid and did not go ask this most, and the answer was spread over six places with no deadlines.
+- **Done:** 24 videos, eight laws, the Legal Aid Directorate's charter, policy and gazette notice, a High Court judgment and six reports. In Dalal scams, one new path, "I paid and did not go, or found no job: what to do today, this week, this month", with the results in numbers; new parts "If his cheque bounces" and "The village court"; more in "Complain to BMET", "File a police case", "Sue for compensation", "Local committees and mediation", "Free legal help", "The passport kept by the dalal" and "People who offer to get your money back".
+  - New to us: 60 days for the village court (30 for cheating); three years for a suit, even while a police case runs; mediation first for cheques up to Tk 3 lakh in 30 districts since 31 July 2026; legal aid advice and mediation free for anyone, whatever his income.
+  - Results: BMET recovered about Tk 48,000 for each complaint it settled in 2025; the men in OKUP's study had spent Tk 4.58 lakh.
+- **Where:** `global/dalal-scams/` (facts MR), short parts in `global/faq/`, `global/services/`, pointers in Saudi Arabia, Kuwait, Malaysia, Qatar and the UAE; court deadlines in Saudi Arabia and Malaysia; corrected in Saudi Arabia: the income limit for legal aid. `passes/2026-12-17-jobs-study/roads/money-back/` (`findings.md`, `videos.csv`, `answered.csv`).
+- **Checked by:** build, quotes against the saved files, every lawyer's section and deadline against the law itself. Then a fresh checker against the laws as they stand today: every problem fixed, and his doubt about enforceable settlements settled by the gazette notice of 24 September 2025 (`findings.md`). No lawyer has read it yet. `kb:check` passes.
+- **Tried and dropped:** BMET's old online form (a 2020 video); claims against named BMET officials, unproved; YouTube searches for people who won: almost none exist.
+- **Limits:** nobody publishes results for section 31 cases, village courts or payments from agencies' deposits. The Legal Aid Directorate's PDFs have broken Bangla text, so those quotes were typed from the pictures of the pages.
+- **Open:** lawyers' prices and court fees; whether a small sum taken at BMET ends the claim; whether a civil court takes a small claim once the village court's days have passed.
 
 ## 2026-12-17 · Bot: warmer, more useful answers and the office near you; offices by district in the Services guide · agent for Angkon-Dutta-Joy
 

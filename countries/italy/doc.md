@@ -126,7 +126,7 @@ The contract of stay commits the employer to pay your journey home [W0067]. Work
 
 #### What people really pay
 
-- **Tk 25 to 26 lakh for a sponsor visa, Tk 12 to 16 lakh for a farm visa:** what brokers ask, says one man who had paid them, in September 2026 [YT0001].
+- **Tk 25 to 26 lakh for a sponsor visa, Tk 12 to 16 lakh for a farm visa:** what brokers ask, says a Bangladeshi who had paid them himself (Amir Bike64, September 2026) [YT0001].
 - **USD 10,000 to 15,000 (about Tk 12.4 to 18.7 lakh):** what brokers charge, the Embassy's November 2026 seminar heard [N0034, G0077].
 - **EUR 15,000 (about Tk 20.9 lakh):** what Prime Minister Meloni said migrants paid for click days, and the work-visa price of the 2025 embassy bribery ring [N0101, N0078, G0001].
 - **EUR 7,000 up front and as much again on the visa (about Tk 19.5 lakh in all):** a Gazipur man in 2025 [N0115, D0090, G0001].
@@ -158,7 +158,7 @@ Families sell land, pool savings and take bank loans: the Madaripur man took loa
 - **Hotels:** EUR 1,412.60 a month (about Tk 1.97 lakh) at the lowest level, paid 14 times a year [L0040, L0042, G0001].
 - **Cleaning:** EUR 1,413.50 a month (about Tk 1.97 lakh) full-time [L0046, G0001].
 
-Full tables are under Your rights at work. In practice, unskilled or seasonal workers earn at most Tk 1 to 1.5 lakh a month, and skilled workers EUR 1,500 to 2,500 (about Tk 2.1 to 3.5 lakh) [N0146, N0147, G0001]. Wages must be paid through a bank or post office, never in cash, and an employer who pays cash is fined EUR 1,000 to 5,000 [G0057, G0058]. Room and food took about EUR 300 to 400 (about Tk 42,000 to 56,000) a month in 2024, two workers said [YT0031, YT0018, G0001]. Income tax and the end of tax deductions for family in Bangladesh: see Sending money home.
+Full tables are under Your rights at work. In practice, unskilled or seasonal workers earn at most Tk 1 to 1.5 lakh a month, and skilled workers EUR 1,500 to 2,500 (about Tk 2.1 to 3.5 lakh) [N0146, N0147, G0001]. Wages must be paid through a bank or post office, never in cash, and an employer who pays cash is fined EUR 1,000 to 5,000 [G0057, G0058]. Room and food took about EUR 300 to 400 (about Tk 42,000 to 56,000) a month in 2024, said a car washer in Rome (interviewed by Voice Bangla, May 2024) and a restaurant worker in Italy (interviewed by Nadim Uddin Vlog's, June 2024) [YT0031, YT0018, G0001]. Income tax and the end of tax deductions for family in Bangladesh: see Sending money home.
 
 #### What goes unpaid
 
@@ -233,38 +233,38 @@ This comes from 18 YouTube videos, 2022 to 2026. Ten men speak about their own l
 
 **What it costs now, and who takes it**
 
-- One man said in September 2026 that brokers ask Tk 25 to 26 lakh for a sponsor visa and Tk 12 to 16 lakh for a farm ("agriculture") visa [YT0001]. He is one voice, and he praises some agencies under his video. The visa itself costs Tk 21,830 at VFS [M0018, M0019, M0020]. The rest goes to middlemen, and the Embassy says paying one can get your visa cancelled [K0012].
-- He had filed three or four times, at Tk 50,000 to 1 lakh each, and got nothing back [YT0002]. The paper he was shown was someone else's, with his name put in [YT0003].
-- In 2023, says a video maker in Italy, a man he knew paid Tk 17 lakh when a nulla osta came. It was fake. After he filed it, the broker, who lived in Italy, stopped answering [YT0004, YT0005].
-- People who filed in 2023 and 2024 were still waiting in July 2025 [YT0006] (see Status).
+- A Bangladeshi who paid brokers himself said in September 2026 (Amir Bike64) that brokers ask Tk 25 to 26 lakh for a sponsor visa and Tk 12 to 16 lakh for a farm ("agriculture") visa [YT0001]. He is one voice, and he praises some agencies under his video. The visa itself costs Tk 21,830 at VFS [M0018, M0019, M0020]. The rest goes to middlemen, and the Embassy says paying one can get your visa cancelled [K0012].
+- The same man had filed three or four times, at Tk 50,000 to 1 lakh each, and got nothing back [YT0002]. The paper he was shown was someone else's, with his name put in [YT0003].
+- In 2023, says Abir Raihan, who makes videos in Italy (Abir Raihan yash, May 2023), a man he knew paid Tk 17 lakh when a nulla osta came. It was fake. After he filed it, the broker, who lived in Italy, stopped answering [YT0004, YT0005].
+- People who filed in 2023 and 2024 were still waiting in July 2025, said a man at a protest over the visas (interviewed by Probashe Banglar Jibon) [YT0006] (see Status).
 
 **A real visa, and no job**
 
-- One man spent Tk 22 lakh to go on a farm visa through a broker, Tk 10 lakh of it borrowed [YT0068, YT0069, YT0008]. He found no work in Rome for seven months [YT0009], and his sister says he never told the family [YT0010]. He died by suicide [YT0070]. Nobody can know all his reasons.
+- A Bangladeshi whose story DBC News told in January 2024 spent Tk 22 lakh to go on a farm visa through a broker, Tk 10 lakh of it borrowed [YT0068, YT0069, YT0008]. He found no work in Rome for seven months [YT0009], and his sister says he never told the family [YT0010]. He died by suicide [YT0070]. Nobody can know all his reasons.
 - **If debt or having no work is weighing on you,** tell one person today: someone you live with, or your family. They would rather know. If you think about ending your life, call 112 now [V0042], or Telefono Amico, an Italian listening line, day and night: 02 2327 2327 [YT0063]. They may not speak Bangla.
-- A video maker in Italy says he has seen many come on a sponsor visa and get no papers, because the employer never did them [YT0011]. When it works, the first permit takes two or three months in a small place and about a year or more in a city [YT0012].
-- A video maker in Milan says people ask him about deals like this: the seller brings you, with no employer and no papers [YT0036]. Don't accept that.
+- The Bangladeshi in Italy who runs the channel Online World History says (November 2025) he has seen many come on a sponsor visa and get no papers, because the employer never did them [YT0011]. When it works, the first permit takes two or three months in a small place and about a year or more in a city [YT0012].
+- Naim Khan, who makes videos in Milan (Creation of Naim Khan, November 2025), says people ask him about deals like this: the seller brings you, with no employer and no papers [YT0036]. Don't accept that.
 
 **Work, hours and pay**
 
-- **New, no papers:** a Bangladeshi owner pays EUR 700 to 1,000 a month for 9 to 12 hours a day, six or seven days a week, a factory worker said in 2023. Italian owners pay more: EUR 1,000 to 1,300 [YT0045, YT0046, YT0065]. Another man said EUR 5 to 6 an hour in 2024 [YT0016].
-- **Farm work when new:** years ago, one man found only 10 to 15 days a month, for four or five months [YT0013].
-- **Vineyard:** EUR 6.50 an hour in 2025, in a video that looks rehearsed [YT0022]. The overseer says EUR 5 [YT0066]. This worker's contract says 4 hours, but he works five or six, and mornings on another farm too [YT0023, YT0024, YT0067]. He spent Tk 12 lakh to come; he doesn't say how he came. After a year and a half he still couldn't pay his debt [YT0025, YT0026].
-- **Restaurants in Rome, October 2026:** EUR 1,000 to 1,200 a month for washing dishes [YT0027]. Waiters in the tourist area start at EUR 1,600 to 2,000, with English and Italian [YT0028, YT0029]. This is one video maker who praises the work and gives no hours.
-- **Factory, with papers:** EUR 8.90 an hour in 2023, five days a week [YT0047].
-- **New shipyard welder, with papers:** EUR 8 to 9 an hour in 2024, no room or food, says a video maker [YT0030]. Some got less (see What goes unpaid).
+- **New, no papers:** a Bangladeshi owner pays EUR 700 to 1,000 a month for 9 to 12 hours a day, six or seven days a week, said a Bangladeshi factory worker in Italy in February 2023 (his channel Nazim Rana). Italian owners pay more: EUR 1,000 to 1,300 [YT0045, YT0046, YT0065]. A restaurant worker said EUR 5 to 6 an hour in June 2024 (interviewed by Nadim Uddin Vlog's) [YT0016].
+- **Farm work when new:** years ago, the man who runs Online World History (January 2026) found only 10 to 15 days a month, for four or five months [YT0013].
+- **Vineyard:** EUR 6.50 an hour in 2025, says a Bangladeshi vineyard worker in a video that looks rehearsed (interviewed by SB travel, February 2025) [YT0022]. The overseer says EUR 5 [YT0066]. This worker's contract says 4 hours, but he works five or six, and mornings on another farm too [YT0023, YT0024, YT0067]. He spent Tk 12 lakh to come; he doesn't say how he came. After a year and a half he still couldn't pay his debt [YT0025, YT0026].
+- **Restaurants in Rome, October 2026:** EUR 1,000 to 1,200 a month for washing dishes [YT0027]. Waiters in the tourist area start at EUR 1,600 to 2,000, with English and Italian [YT0028, YT0029]. This is from the man in Rome who runs Probashi Bangla Express, who praises the work and gives no hours.
+- **Factory, with papers:** EUR 8.90 an hour in 2023, five days a week, said the factory worker of February 2023 (Nazim Rana) [YT0047].
+- **New shipyard welder, with papers:** EUR 8 to 9 an hour in 2024, no room or food, says the man in Milan who runs Skr Europe (February 2024) [YT0030]. Some got less (see What goes unpaid).
 - **Selling:** a stall needs a licence [YT0042]. On beaches, police take your goods [YT0019].
 
 **What is left each month**
 
-Two men put room and food at about EUR 300 to 400 a month in 2024 [YT0031, YT0018]. These sums leave out interest, at EUR 1 = Tk 139.6 [G0001].
+The car washer in Rome (interviewed by Voice Bangla) and the restaurant worker (interviewed by Nadim Uddin Vlog's) put room and food at about EUR 300 to 400 a month in 2024 [YT0031, YT0018]. These sums leave out interest, at EUR 1 = Tk 139.6 [G0001].
 
 - **Goes well:** you pay Tk 25 lakh [YT0001] and the employer is real. At EUR 1,000 to 1,200 a month [YT0027], after EUR 400 for living, the debt takes about two to two and a half years, if you are never without work.
 - **Goes badly:** there is no employer. You get EUR 5.50 an hour [YT0016], 12 days a month [YT0013], 8 hours a day (our guess): about EUR 530. After EUR 400 for living, about Tk 18,000 is left. In a month with no work, the debt grows by about Tk 56,000. Seven such months add about Tk 3.9 lakh.
 
 **The sea route**
 
-Two men from Madaripur came through Libya. One said in January 2022 that he paid Tk 15 lakh [YT0037], after being told Tk 2.5 lakh would cover the crossing [YT0039]. The boy who slept beside him died on a later boat [YT0038]. The other was shut in crowded houses for about three months [YT0044]. He begs people not to come [YT0040]. Prices are higher now (see Irregular routes, and where an irregular stay ends).
+Two men from Madaripur came through Libya. One, aged 21, said in January 2022 (interviewed by Mizan Lifestyle) that he paid Tk 15 lakh [YT0037], after being told Tk 2.5 lakh would cover the crossing [YT0039]. The boy who slept beside him died on a later boat [YT0038]. The other was shut in crowded houses for about three months (interviewed by Sk's World, March 2025) [YT0044]. He begs people not to come [YT0040]. Prices are higher now (see Irregular routes, and where an irregular stay ends).
 
 **What decides it**
 
@@ -280,7 +280,7 @@ We think one thing matters most: an employer in Italy who really needs you and s
 
 - **Cheated:** complain as in "Work visa: Decreto Flussi worker (non-seasonal)", Step 1, item 7.
 - **The employer won't sign, or can't be found:** act in the first days. Ask for the permit within 8 working days of entering [W0060], keep proof that it isn't your fault [W0038], and ask in writing for a job-seeking permit, with a lawyer or a union. It is often refused, and a new job alone doesn't fix it. The steps, and what the courts say, are in If the employer never signs.
-- **"Just claim asylum":** two video makers tell people this [YT0035, YT0064]. Asylum is for people in danger at home, not for a missing employer [A0106]. In 2025 Italy refused about 89% of Bangladeshi claims [A0039]. A refusal is also an order to leave and an entry ban [A0087]. An asylum permit can't become a work permit [A0030]. If you are in real danger at home, ask, and tell the truth (see Asylum).
+- **"Just claim asylum":** Naim Khan in Milan (Creation of Naim Khan, November 2025) and the factory worker who runs Nazim Rana (February 2023) tell people this [YT0035, YT0064]. Asylum is for people in danger at home, not for a missing employer [A0106]. In 2025 Italy refused about 89% of Bangladeshi claims [A0039]. A refusal is also an order to leave and an entry ban [A0087]. An asylum permit can't become a work permit [A0030]. If you are in real danger at home, ask, and tell the truth (see Asylum).
 
 > **Need to know**
 > - Of the Bangladeshis who landed on a 2025 or 2026 visa, how many found the employer waiting? (The counts show permit requests, not real jobs.)
@@ -414,7 +414,7 @@ The employer, or its labour consultant or employer organisation, files the appli
 
 1. **The employer checks the Italian labour market first.** It asks the Centro per l'Impiego (public job centre) whether a worker already in Italy is available; if the centre does not answer within 8 days, the check counts as negative and the employer may hire from abroad [W0029, W0033].
 
-2. **The employer pre-fills the application** on the Portale Servizi ALI ([portaleservizi.dlci.interno.it](https://portaleservizi.dlci.interno.it/AliSportello/ali/home.htm)) from 9:00 on 23 October 2026 to 20:00 on 7 December 2026, on form B2020 for non-seasonal work [W0005, W0006, W0015, W0016]. Pre-filling is compulsory, and the authorities check the truth of the employer's declarations when it logs in [P0036, P0037]. From 9 to 13 December 2026 the portal reopens only to complete and save forms already started; no new applications can be added [W0007, W0008]. The INL (Ispettorato Nazionale del Lavoro, the labour inspectorate) may check pre-filled applications in advance, and can run random checks on employers with the Agenzia delle Entrate (tax agency) [P0010, W0053].
+2. **The employer pre-fills the application** on the Portale Servizi ALI ([portaleservizi.dlci.interno.it](https://portaleservizi.dlci.interno.it/AliSportello/ali/home.htm)) from 9:00 on 23 October 2026 to 20:00 on 7 December 2026, on form B2020 for non-seasonal work [W0005, W0006, W0015, W0016]. Pre-filling is compulsory, and the authorities check the truth of the employer's declarations when it logs in [P0036, P0037]. From 9 to 13 December 2026 the portal reopens only to complete and save forms already started; no new applications can be added [W0007, W0008]. He needs SPID or CIE (Italy's digital ID and its electronic identity card), a registered PEC (certified email), his INPS number, your details, the land-registry details of your housing and the revenue stamp [EV0025]. Ask him what status the form shows: "da inviare" means ready for click day [EV0026]. "Da completare" means unfinished. He could finish it by saving each section again, but only until 13 December 2026 [EV0027, EV0053]. Now it can't go on click day: only "da inviare" can [EV0054]. From the day after click day, 17 February 2027 for this form, he can fill in a new one, if places are left [EV0055]. The INL (Ispettorato Nazionale del Lavoro, the labour inspectorate) may check pre-filled applications in advance, and can run random checks on employers with the Agenzia delle Entrate (tax agency) [P0010, W0053].
 
 3. **The employer clicks "send" on click day.** For 2027 [W0009, W0010, W0011, W0012, W0013]:
 
@@ -513,12 +513,12 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
    1. Open [vfseu.mioot.com/forms/ITABDE](https://vfseu.mioot.com/forms/ITABDE/), enter your email and the captcha, and press "Get One Time Password" [W0129, M0012].
    2. Enter the code from your email, fill in the form and upload the nulla osta; the same login later shows the status of your application [W0129, M0030].
    3. Registering stops the nulla osta from expiring while you wait for an appointment [W0127].
-   4. The Embassy checks the nulla osta and then gives you an appointment, within a few days for a 2025 nulla osta [M0031]. Holders of a 2023 or 2024 nulla osta who already applied wait until the immigration office in Italy finishes its review, after which VFS contacts them [M0032].
+   4. The Embassy checks the nulla osta and then gives you an appointment, within a few days for a 2025 nulla osta [M0031]. Naim Khan, a Bangladeshi worker in Italy, said in October 2026 that it can take two or three weeks, or one or two months (Creation of Naim Khan) [EV0019]. Holders of a 2023 or 2024 nulla osta who already applied wait until the immigration office in Italy finishes its review, after which VFS contacts them [M0032].
 
    Give your own phone and email, so VFS reaches you directly and not through an intermediary [M0009]. Before the webform, in 2024, workers waited six to seven months after the nulla osta for an appointment, and local brokers took money promising to guarantee one [QA0033, QA0035]. An L/N nulla osta (Article 27, outside the quota) follows a walk-in route instead (see Work visa: highly skilled and out-of-quota (EU Blue Card, Article 27)) [W0130, M0013].
 
    > **Need to know**
-   > - In 2026, how many days pass between registering a nulla osta on the webform and getting the appointment email?
+   > - Has anyone who registered a 2026 nulla osta on the webform kept the dates: how many days until the appointment email?
    > - Do brokers still sell "guaranteed" VFS work-visa appointments in Dhaka in 2026, now that the Embassy gives them from the webform, and for how much?
 
 2. **Submit the application at VFS.** You'll need [W0110, W0111, W0112, W0113, W0114, W0117]:
@@ -542,7 +542,7 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
    > - Which work-visa applicants pay the lower fee of Tk 12,600 (EUR 90) that VFS also lists [M0018]?
    > - What do Dhaka agents charge in 2026 to fill in the form or "manage" the file, on top of the Tk 21,830?
 
-3. **The employer must confirm within 15 days.** When the Embassy finishes its checks, the SUI emails the employer by PEC (posta elettronica certificata, certified email) asking it to confirm it still wants to hire you; if it does not confirm within 15 days the request counts as refused and the nulla osta is revoked [W0039, W0115, W0139, W0017]. Only after this confirmation does the Embassy issue the visa [W0040]. Tell the employer to watch its PEC inbox once you have applied [W0018].
+3. **The employer must confirm within 15 days.** When the Embassy finishes its checks, the SUI emails the employer by PEC (posta elettronica certificata, certified email) asking it to confirm it still wants to hire you; if it does not confirm within 15 days the request counts as refused and the nulla osta is revoked [W0039, W0115, W0139, W0017]. Only after this confirmation does the Embassy issue the visa [W0040]. Tell the employer to watch its PEC inbox once you have applied [W0018]. **Ask him to look at that inbox, and at the spam folder, every few days from the first week,** and to confirm the same day. The law gives him 15 days, but VFS's webform page still says 7 [EV0056]. No visa comes until he confirms, says Naim Khan [EV0021]. He says many whose employers answer at once still get the visa within two days, and that for others it takes months, or even a year or two [EV0022, EV0057]. He tells people to ask the employer after four or five months [EV0020]. Don't wait that long: the nulla osta may be gone by then.
 
 4. **Follow the application and collect the passport.** If the Embassy wants more documents, VFS's passport tracker shows it with a deadline, and a wrong phone number or email is your loss [F0083]. Collect the passport within 90 days, or it goes back to the Embassy and on to Bangladesh's Ministry of Home Affairs [F0084, F0085]. To take your passport back before a decision, ask VFS in person with the signed withdrawal form, a copy of a valid ID and the VFS receipt [B0068]. By law the Embassy issues a Decreto Flussi work visa within 30 days of the application, but the deadline does not hold when checks with foreign authorities are needed [QA0049, QA0051]. Consulates also run their own checks and may ask for more documents or an interview [QA0017]. Across all consulates the wait for issue averaged 18 days in the 2025 round, but Dhaka took 290 days on average for the files suspended in 2024, and applicants from Bangladesh and the other countries under extra checks have waited up to almost ten months [QA0014, QA0016, QA0018]. A refusal comes without advance warning, so you cannot add missing papers first; it must give reasons, in a language you understand or else in English, French, Spanish or Arabic [QA0020, QA0021, V0049, QA0046]. You can appeal to the TAR (Tribunale Amministrativo Regionale, the regional administrative court) of Lazio within 60 days of notification, serving the appeal also on the Avvocatura dello Stato (the State Legal Service) [V0050, QA0048]. TAR appeals against a revoked nulla osta or visa can cost thousands of euros [QA0022]. A visa already issued is revoked if facts come to light that would have barred it [QA0056].
 
@@ -552,19 +552,26 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 **Check it is real:**
 
-1. **Your details.** The nulla osta, issued by the SUI, must carry your exact name, surname, sex and date of birth [W0113, W0036].
-2. **The Embassy's check.** The Embassy verifies every nulla osta registered on the webform before it gives an appointment; in May 2025 it said over 70% of webform entries carried fake or invalid nulla osta [M0031, M0005].
-3. **Ask the employer for the SUI's emails.** Verification of a nulla osta is done in Italy, and the Embassy tells holders to ask their employer for updates [W0090, W0018]. Official messages about the file usually go only to the employer, and there is no public portal to check a nulla osta by its number [QA0028, QA0027].
+1. **Your details.** The nulla osta, issued by the SUI, must carry your exact name, surname, sex and date of birth [W0113, W0036]. Good details prove nothing alone: a PDF that looks perfect can be completely false, warns the language school Global Bhasha School (December 2026) [EV0012].
+2. **The Embassy's check.** The Embassy verifies every nulla osta registered on the webform before it gives an appointment; in May 2025 it said over 70% of webform entries carried fake or invalid nulla osta [M0031, M0005]. So getting through the form proves nothing: wait for the Embassy's appointment. Travels Tech BD, a Bangla channel on Italian visas, says that the form gives a payment step only for a right nulla osta, and shows a message for a false one (February 2026) [EV0017, EV0018]. Don't rely on that: the form takes the upload first, the Embassy checks it later, and you pay in cash at VFS.
+3. **Ask the employer for the SUI's emails.** Verification of a nulla osta is done in Italy, and the Embassy tells holders to ask their employer for updates [W0090, W0018]. Official messages about the file usually go only to the employer, and there is no public portal to check a nulla osta by its number [QA0028, QA0027]. So ask the employer to open his own account while you watch on a video call. Don't settle for a screenshot: brokers edit papers [EV0011]. In most cases only the person who applied can see the file, with his SPID or CIE [EV0001, EV0002].
+
+   1. He opens [portaleservizi.dlci.interno.it](https://portaleservizi.dlci.interno.it/AliSportello/ali/home.htm), presses "Area riservata" (Reserved area) and logs in [EV0003, EV0004]. He never gives the password or the code to anyone, and nobody needs yours [EV0013].
+   2. Under "Sportello Unico Immigrazione" he opens "Ricerca domande" (search applications; some see "Le mie domande", my applications) [EV0005]. Match the number there with the number on your ricevuta, the receipt of the application [EV0006].
+   3. Read the "stato" (status). The exact words can differ, and we found no official list. GoSettly, a channel on moving to Italy, explains them so (November 2025): "inviato" is sent and not yet looked at [EV0007]; "in istruttoria" or "in lavorazione" is being checked [EV0008]; "preavviso di rigetto" is a warning of refusal, with a chance to send what is missing [EV0009]; "accolto" or "nulla osta rilasciato" is approved [EV0010]. "Step MAECI" (Italy's foreign ministry) means the visa is in process, says Ashraful Islam Lalon, a Bangladeshi channel owner in Italy (January 2025) [EV0059].
+   4. He opens "Comunicazioni" (messages) too. A nulla osta can be revoked after it was given. Then a file called "Provvedimento di revoca" is there, with the reason, as a Bangladeshi in Italy shows on the channel Ashraful Islam Lalon Italy (January 2025) [EV0014, EV0015, EV0016].
+
+   **The file may not be in his own account.** If a lawyer, a labour consultant or an employers' organisation sent the request, it is in theirs [EV0058, EV0059]. Ask for their name and office, find the phone number yourself, and ask them to show you in the same way. If nobody shows you, or you only ever speak to a broker, don't pay.
 4. **Ask the Embassy in writing** at visti.dhaka@esteri.it, attaching the nulla osta [W0106].
 5. **The webform status** on vfseu.mioot.com shows your application's progress, and VFS notices come by SMS and email [W0129, M0023].
 
 > **Need to know**
 > - Can a worker check an Italian visa sticker's number online, or only by writing to visti.dhaka@esteri.it?
-> - What does a forged nulla osta sold in Dhaka typically get wrong (protocol number, SUI name, QR code)? In one case it was a real paper with the name changed [YT0003].
+> - What does a forged nulla osta sold in Dhaka typically get wrong (protocol number, SUI name, QR code)? A Bangladeshi who had paid brokers said in September 2026 that his was a real paper with the name changed (Amir Bike64) [YT0003].
 
 **If any check fails:** complain as in Step 1, item 7 [B0139]. Neither the Embassy nor VFS asks for money beyond the published fees or holds a passport against your will, and the Embassy says such cases should be reported to the authorities [M0007].
 
-**Scams:** the Embassy and VFS take only the published fees, and paying an intermediary risks cancellation of the visa and legal action [M0007, N0043]. The Embassy has warned against brokers who sell a "Nulla Osta L/N code - carta blu": very few Bangladeshis with one got the visa, because most were not highly qualified, and a valid L/N nulla osta does not guarantee a visa [M0015, M0014, M0013]. Forging documents, signatures and seals is a crime [W0105].
+**Scams:** the Embassy and VFS take only the published fees, and paying an intermediary risks cancellation of the visa and legal action [M0007, N0043]. **"With a nulla osta the visa is 100% sure"** is false. The channel Oliur360, which sells CVs for Italy, says so (October 2026) [EV0024]. The Embassy said on 3 October 2024 that having a nulla osta "does not guarantee the issuing of a visa" [EV0065, EV0023]. The Embassy has warned against brokers who sell a "Nulla Osta L/N code - carta blu": very few Bangladeshis with one got the visa, because most were not highly qualified, and a valid L/N nulla osta does not guarantee a visa [M0015, M0014, M0013]. Forging documents, signatures and seals is a crime [W0105].
 
 ### Step 6: Orientation, BMET clearance and the flight
 
@@ -652,11 +659,13 @@ You have 8 working days from entry to apply for the permesso di soggiorno (resid
       - the ricevuta (receipt), with codes to follow your application on portaleimmigrazione.it;
       - the letter calling you to the Questura, with date, time and place; if no date can be set yet, the letter says it will come by registered post to the Italian address you gave [K0028].
    5. **Go to the Questura on the date** for fotosegnalamento (photo and fingerprints) [K0041, K0029]. Bring the original passport and originals of every document copied into the kit, the post-office receipt, the appointment letter and 4 passport-size photos [K0117, K0038, K0037].
-   6. **Check when the card is ready** on poliziadistato.it after the fingerprint appointment [K0029]. The card shows your photo, fingerprints, codice fiscale and reason for stay [K0041, K0042].
+   6. **Check when the card is ready** on poliziadistato.it after the fingerprint appointment [K0029]. Open [questure.poliziadistato.it/stranieri](https://questure.poliziadistato.it/stranieri/) and type the 10-character file number or the 12-character number of your post-office receipt [EV0033]. You also get an SMS with the day, time and place to collect it [EV0034]. The card shows your photo, fingerprints, codice fiscale and reason for stay [K0041, K0042].
+
+   **If you fill in the kit yourself,** mostly at a renewal (for your first permit the SUI gives you the form already filled in), do it so that it isn't sent back (the site Stranieri d'Italia, November 2026): tick one box only, and the right one. The commonest mistake is "rinnovo" (renewal) in place of "rilascio" (first permit), or the other way round [EV0028, EV0030]. Form 1 is for everyone. Form 2 is for people with income in Italy, for example from work, and for anyone who asks for a job-seeking permit (attesa occupazione) or the long-term permit [EV0029, EV0060]. Write in capital letters with a black pen, one letter in each box, and don't use correction fluid [EV0031]. The receipt has a user ID and password to follow the application online [EV0032].
 
    **What the receipt allows:** with the receipt of a first work-permit application you have the same rights as a permit holder, you are lawfully present and you may work while you wait, unless the police notify you and your employer of a reason to refuse [K0044, W0143, K0045]. Keep it with your passport: it lets you move around in Italy [K0026].
 
-   **How long it takes:** by law the permit is issued within 90 days [W0063, W0064]. In practice some Questure are far slower: in March 2024 Florence organisations reported first appointments being set for September 2025, and in February 2025 protesters there put the average wait to collect a permit at 1 year, 6 months and 15 days [K0108, K0109]. In January 2025 a man died of cold outside the Rome Questura's immigration office, where people queue overnight for appointments [K0110]. In March 2026 the founding president of BIMAS (Bangladesh Immigrants Association), a migrants' association in Rome, told Italian politicians that many Bangladeshis who came on Decreto Flussi visas since 2022 still had no residence permit despite a valid nulla osta and visa [PI0274, PI0275]. Renewing the permit is in Your residence permit [W0061].
+   **How long it takes:** by law the permit is issued within 90 days [W0063, W0064]. In practice some Questure are far slower: in March 2024 Florence organisations reported first appointments being set for September 2025, and in February 2025 protesters there put the average wait to collect a permit at 1 year, 6 months and 15 days [K0108, K0109]. In January 2025 a man died of cold outside the Rome Questura's immigration office, where people queue overnight for appointments [K0110]. **If your date is far away or the card doesn't come:** the Questura moves a date only for an urgent reason, such as serious illness or a death in the family, says Amiopari, a Bangla information site in Italy (January 2026) [EV0039]. Don't pay a broker who promises an earlier one. If the card is months late after the fingerprints, a lawyer can ask to see your file ("accesso agli atti"), and complain to the office's superior if no answer comes in a month, says an adviser on Cross Point, a Bangladeshi channel in Italy (December 2025) [EV0035]. In March 2026 the founding president of BIMAS (Bangladesh Immigrants Association), a migrants' association in Rome, told Italian politicians that many Bangladeshis who came on Decreto Flussi visas since 2022 still had no residence permit despite a valid nulla osta and visa [PI0274, PI0275]. Renewing the permit is in Your residence permit [W0061].
 
    > **Need to know**
    > - How long after the post-office kit are Questura fingerprint appointments being set in Rome, Milan, Venice, Bologna and Naples in November 2026?
@@ -707,7 +716,7 @@ You have 8 working days from entry to apply for the permesso di soggiorno (resid
    > **Need to know**
    > - In Rome and Milan in 2026, does the ASL enrol a newly arrived worker with only the post-office receipt and the provisional numeric codice fiscale?
 
-7. **Get an identity card (carta d'identità), if you want one.** Once registered as a resident, you can ask the comune for an electronic identity card (CIE); for non-EU residents it is valid only as ID in Italy, not for travel abroad [K0074]. In Rome, show a valid ID and your permit, book on prenotazionicie.interno.gov.it, and pay EUR 22.21 (about Tk 3,100); the card comes by post within 6 days [K0075, K0077, K0111, G0001, K0076].
+7. **Get an identity card (carta d'identità), if you want one.** Once registered as a resident, you can ask the comune for an electronic identity card (CIE); for non-EU residents it is valid only as ID in Italy, not for travel abroad [K0074]. In Rome, show a valid ID and your permit, book on prenotazionicie.interno.gov.it, and pay EUR 22.21 (about Tk 3,100); the card comes by post within 6 days [K0075, K0077, K0111, G0001, K0076]. You need it for public websites: foreigners living in Italy log in there with SPID or CIE [EV0052]. You can't get SPID with a permesso di soggiorno or a Bangladeshi passport. You need an Italian document, such as this card, with your health card or codice fiscale card, an email address and your own mobile number [EV0049, EV0050]. SPID is free to use. Some ways of opening it cost money, so look for a free one [EV0051]. Open it in your own name and on your own phone, and never give anyone the password [EV0013].
 
 8. **SIM card and bank account.** To activate a SIM online, an operator such as ho. Mobile asks for your name, surname and codice fiscale and checks your ID document by video selfie [K0089]. Opening a bank or post-office account is in Sending money home [G0053].
 
@@ -820,10 +829,10 @@ You'll need [K0017, K0019, K0020, W0138]:
 - EUR 30 (about Tk 4,188) to the post-office clerk when you hand in the kit [K0022, G0001];
 - one postal slip (bollettino): EUR 70.46 (about Tk 9,836) for a permit of up to 1 year, or EUR 80.46 (about Tk 11,232) for over 1 and up to 2 years [K0023, K0047, K0048, W0135, G0001].
 
-1. **Have the kit filled in.** Some comuni (town councils) and patronati fill it in free of charge [K0018].
+1. **Have the kit filled in.** Some comuni (town councils) and patronati fill it in free of charge [K0018]. How to fill it in yourself is in Step 7, item 3 of "Work visa: Decreto Flussi worker (non-seasonal)".
 2. **Hand it in, yourself, at a Sportello Amico post office** (the counters that take permit applications), open, with your passport and the copies; no agent or lawyer can do it for you [K0016, K0019, K0032]. Find the offices on poste.it or on 800.200.309, free, Monday to Saturday, 8:00 to 20:00 [K0030].
 3. **Keep the receipt and the Questura appointment letter** the clerk gives you; the receipt lets you stay and work while you wait (How long you can stay) [K0025, K0027, P0040].
-4. **Go to the Questura on the date** to be fingerprinted again [W0062, L0111]. Then check when the card is ready on poliziadistato.it [K0029].
+4. **Go to the Questura on the date** to be fingerprinted again [W0062, L0111]. Then check when the card is ready on poliziadistato.it [K0029]. **If you are stuck in Bangladesh on that date,** have a CAF (tax-help centre), patronato or lawyer in Italy write to the Questura with the real reason and the proof. Keep a copy of the letter and the proof with you, because the border police may ask questions [EV0036, EV0061]. When you are back, go to the Questura and ask for a new date [EV0037]. New receipts carry an end date: be back, and in touch with the Questura, before it [EV0038, EV0062]. This is what an adviser on Cross Point, a Bangladeshi channel in Italy, says (December 2025). If that date has passed, don't fly, and don't walk into the Questura alone. Ask a patronato or a lawyer first, and see "Going home on leave" about the re-entry visa.
 5. **Renew your residence registration at the comune within 60 days of every renewal,** or you are struck off the register one year after the permit expires [K0066, K0067].
 
 What you get back: a permit, issued or renewed by law within 90 days [W0063, L0110]. A permit is also revoked or not renewed if your integration agreement (accordo di integrazione, signed on arrival) ends with zero credits ("Work visa: Decreto Flussi worker (non-seasonal)", Step 7) [K0107].
@@ -1070,7 +1079,7 @@ You apply at VFS Global, the company that takes all Italian visa applications in
 2. **Find your SIISL account.** Once the contract is signed, INPS (Istituto Nazionale della Previdenza Sociale, the national social security institute) enrols you in SIISL (the Information System for Social and Labour Inclusion, the government's job-matching platform) [D0038]. Through SIISL you can take a seasonal job with another employer while your nulla osta is valid, without going home for a new visa [D0037].
 
    > **Need to know**
-   > - How does a seasonal worker log in to SIISL without SPID (Italy's digital identity)?
+   > - How does a seasonal worker log in to SIISL, when SPID (Italy's digital identity) needs an Italian identity card, which he may not have yet?
 
 ### Your rights as a seasonal worker
 
@@ -1550,7 +1559,7 @@ You apply online, on the Interior Ministry's immigration portal (ALI); the law g
 
 You'll need:
 
-- SPID (Sistema Pubblico di Identità Digitale, Italy's free digital ID), opened with an email, a mobile number, a valid ID and your health card with your codice fiscale (tax code) [F0038];
+- SPID (Sistema Pubblico di Identità Digitale, Italy's free digital ID), opened with an email, a mobile number, a valid Italian ID and your health card with your codice fiscale (tax code) [F0038]. Your permesso di soggiorno isn't enough: get the identity card from the comune first [EV0049, EV0050];
 - a EUR 16 revenue stamp [F0039];
 - scans of your passport and your family's passports (the pages with number and personal details), your valid permit (or the expired one with the renewal receipt), your codice fiscale and your family status certificate from the comune [F0042];
 - the housing certificate (Family reunification, Step 1), or the receipt of its request [F0044];
@@ -1808,6 +1817,16 @@ These rules apply to claims made from 12 June 2026; a claim made before that dat
 
 1. **Reception.** You get a reception place only if you ask for it when you apply, and you cannot choose the town [A0089]. Most people are placed in CAS (Centri di Accoglienza Straordinaria, emergency reception centres), which held 101,106 people on 31 December 2025 [A0095]. Pocket money is EUR 2.50 (about Tk 350) a day, and there is no allowance outside the system [A0093, G0001]. Italian lessons and job orientation are optional services [A0094]. You lose the place if you leave without permission, are violent or have enough money of your own [A0090]. If the centre's manager does not fix a problem, complain to the local Prefettura (the central government's office in each province) [A0092].
 2. **Work.** You may work once 90 days have passed since your claim was formalised, if no decision has been made and the delay is not your fault [A0027]. The asylum permit cannot be turned into a work permit, even if you have a job [A0030]. Employers are often wary of hiring someone who holds only an asylum receipt [A0031].
+
+3. **Renewing the paper permit: book the Questura yourself, free.** Some Questure take bookings on [prenotafacile.poliziadistato.it](https://prenotafacile.poliziadistato.it). It opens only inside Italy [EV0048]. Middlemen take 50 to 60 euros for this, says the Bangladeshi who runs ST Shariful Zone in Italy and shows the steps (November 2025) [EV0040]:
+   **If your claim was refused, or you were ordered to leave, don't book.** The Questura is the police. Ask the free legal desk at your centre or ARCI's line, 800 905 570, first [A0056, A0091].
+
+   1. Press "Register now" [EV0041]. Use a document that is still valid and attach a photo of it [EV0042, EV0063]. Give your own email and your own mobile number. One that someone already used for a booking account can't be used again [EV0043].
+   2. Confirm the email. Then call the number on the screen from your own phone and type the five-digit PIN shown there [EV0044].
+   3. On the second page choose "Renewal of paper residence permit for asylum request" [EV0045, EV0064]. Pick your Questura, then one of the dates it shows and a time [EV0046].
+   4. Save the PDF that comes by email [EV0047]. Take it with you.
+
+   If your Questura isn't on the list, ask its Ufficio immigrazione or your reception centre how it gives dates.
 
 > **Need to know**
 > - Under Decree-Law 100/2026, what permit does an asylum seeker hold after formalisation, for how long, and is it renewed at the Questura or the Prefettura?
@@ -2150,7 +2169,7 @@ In Italy, INAIL (Istituto nazionale per l'assicurazione contro gli infortuni sul
 2. **Tell the employer at once,** even for a small injury; if you don't and the employer doesn't know, the days before the employer learns of it are not paid [L0059, L0060].
 3. **Know what INAIL pays while you can't work:** see Injury at work [L0061, L0062].
 4. **If the employer won't report the injury or you worked off the books,** a patronato serves workers working legally in Italy, and the national anti-trafficking helpline, 800 290 290, takes calls from victims of exploitation, anonymously, 24 hours a day [L0012, D0114].
-5. **Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers free from Dhaka or Chattogram airport [B0107, B0169].
+5. **Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers from Dhaka or Chattogram airport [B0107, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 
 > **Need to know**
 > - Who issues the INAIL injury certificate (the hospital emergency department or the family doctor), and must the worker keep or send a copy?
@@ -2180,7 +2199,7 @@ These steps are for a relative or friend in Italy and the family in Bangladesh.
    > - How many days does the mission take to issue the nulla osta?
    > - How does a family arrange burial in Italy instead?
 
-3. **At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body free from Dhaka or Chattogram airport [B0108, B0137, B0169].
+3. **At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body from Dhaka or Chattogram airport [B0108, B0137, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. **The Tk 3 lakh grant.** The Welfare Board pays the family of a member who dies abroad a Tk 3 lakh grant [B0107]. Bangladeshis in Italy aged 18 to 65 can become members at the Embassy or Consulate (see Help from the Bangladesh Embassy in Rome and Consulate in Milan) [B0122, B0105, B0082].
 5. **The insurance.** Workers who left with BMET (Bureau of Manpower, Employment and Training) clearance since 1 January 2023 are insured for Tk 10 lakh for 5 years [ZZ0001], bought with a one-time Tk 1,000 premium paid at clearance ("Work visa: Decreto Flussi worker (non-seasonal)", Step 6) [B0131, B0132]. Call 16135 (+8809610102030 from abroad) to start a claim [B0144].
 6. **Italian pension.** If the worker died after pensionable age, the family can get a survivors' pension under the general rules [L0010].
@@ -2204,7 +2223,7 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
 
    How much and how long: 75% of average monthly pay up to a yearly reference amount, falling 3% a month from the sixth month, for half the weeks you contributed in the last four years [L0068, L0069, L0067].
 
-   1. Apply online on inps.it within 68 days of the job ending, or lose the right; apply within 8 days to be paid from the eighth day [L0072, L0075].
+   1. Apply online on inps.it within 68 days of the job ending, or lose the right; apply within 8 days to be paid from the eighth day [L0072, L0075]. For the website you need SPID or CIE [EV0052]. SPID needs an Italian document, such as the identity card or an Italian driving licence; your permit isn't enough. CIE is the identity card itself [EV0049, EV0050]. If you have neither, don't wait for it: use item 2.
    2. If you can't apply online, call the INPS contact centre, 803 164 (free from a landline) or 06 164 164 (from a mobile), or go to a patronato [L0073].
    3. Give a bank or postal account in your own name or joint name (see Your salary and bank account) [L0074].
 
@@ -2212,7 +2231,7 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
 4. **Check your final pay,** including the TFR (see Changing employer or leaving, Leaving at the end of the job) [L0028].
 
 > **Need to know**
-> - What login (SPID, Italy's digital identity, or CIE, the electronic ID card) does a Bangladeshi worker need to claim NASpI on inps.it, and do patronati charge to file it?
+> - Do patronati charge a Bangladeshi worker to file the NASpI claim?
 > - What must a NASpI claimant do to keep the payment during a trip to Bangladesh, and for how long?
 > - Does the BMET insurance pay anything to a worker sent home after losing the job?
 
@@ -2223,7 +2242,7 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
   - Up to 2 used mobile phones and 1 new phone once a year, without duty or tax [G0074].
   - At most 117 g (10 tola) of gold, one bar, once a year, declared at customs [G0075].
   - Declare foreign currency over USD 10,000 on the FMJ form [G0076].
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud [B0167, B0168, B0137]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 [B0170, B0138]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get a free ambulance from Dhaka or Chattogram airport [B0137, B0169].
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud [B0167, B0168, B0137]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists); Sylhet: 01558277904 [B0170, B0138]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get the Board's ambulance from Dhaka or Chattogram airport [B0137, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 - **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd [B0171]. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership [B0172].
 - **If your family needs legal help in Bangladesh,** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or the DEMO (District Employment and Manpower Office, BMET's district office) [B0173].
 - **A business loan.** Probashi Kallyan Bank (PKB, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence [B0165, B0166]. Helpline 16238, or +880 9677-787878 from abroad [B0164].
@@ -2319,7 +2338,7 @@ You can renew when 6 months or less are left [B0087]. If your passport is lost i
 - **BMET:** 89/2 Kakrail, Dhaka-1000; complaints against a recruiting agency, in writing with evidence, to the Director General, free, 30 working days [B0174, B0139]. Director (Emigration): +8802222222415, 01711-135901, diremi@bmet.gov.bd; Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd [B0135].
 - **Ministry of Expatriates' Welfare:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days [B0175, B0177].
 - **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka [B0176].
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0170, B0138].
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists), pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0170, B0138].
 - **PKB:** 16238, or +880 9677-787878 from abroad [B0164].
 - **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad [B0151].
 - **Italian Embassy, Dhaka,** visa queries: visti.dhaka@esteri.it [W0106, B0069].
