@@ -13,8 +13,9 @@ The Migration Navigator bot (WhatsApp, Telegram and the web chat, in `navigator-
   - every other guide applies to all countries.
   - The folder name is the guide's id (`saudi-arabia`, `faq`), so don't rename folders casually.
 - **Beside each `doc.md`:** `facts.csv` and `sources.csv`. The bot uses them to tell official facts from news reports and from YouTube videos (one person's word), and to show each fact's date.
-- **`global/videos.csv`:** who speaks in each video, whether it is his own story, how it went for him, and what it is worth (1 to 5). Built by `tools/build_videos.py`; run it again after adding videos. The bot says whose word a sentence is, and may end an answer with a link to one video: somebody's own story or a news report, worth 4 or 5, cited with a time (`&t=51s`) in a section it read. A story that went well is only for an answer that advises that road. A seller's video, one with no speaker named and one not in the file are never sent.
+- **`global/videos.csv`:** who speaks in each video the guides cite, so the bot can say whose word a sentence is. Built by `tools/build_videos.py`; run it again after adding videos.
 - **`global/clearances.csv`:** how many Bangladeshis the government cleared this year, by country, job name, kind of work and sex, one column a month. Built by `tools/build_clearances.py` from the jobs study's map. The bot's `who_hires` reads it.
+- **`global/people.csv`:** what one person said about his own time abroad, one line each, with the minute of the video: from the second reading of the transcripts (`passes/*/harvest/notes/*.ok.jsonl`, and `flags.csv` when there is one). Built by `tools/build_people.py`. The bot's `people_like_you` gives the nearest to the person it is talking to and links the minute of the one it tells; a note from someone who sells visas or courses, or about something against the law there, is never linked.
 - **What it ignores:** `README.md`, the `.docx` files, `notes.md`, `questions.md`, `sources/`, `passes/`, `datasets/`, `tools/`, `official-pdfs/` and `data/`.
 
 ## Inside `doc.md`

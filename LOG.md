@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · Bot: what people who were there said, with the minute of the video · agent for Abrar
+
+- **Why:** the second reading of the videos wrote down what each person paid, earned, did all day and how a complaint went: 1,333 notes from 239 videos. They are what makes an answer sound like it comes from someone who knows people there.
+- **Done:** `tools/build_people.py` joins the checked notes with each video's channel, date and minute into `global/people.csv`; the kind of work comes from a small table in the script, in the jobs map's names. The bot's `people_like_you` gives up to 12, nearest first (same country and work, the work elsewhere, the country), at most three from one video. When the AI reads a country's guide without asking, the people of that country come with it. It tells one or two, with who and where, and code links the minute of the first it tells. It replaces the "three close videos" of the first piece.
+- **Never linked or used as a reason to go or pay:** a note from someone who sells visas or courses (one so far), and what was done against the law there: 95 notes from videos held back, plus whatever the checker flags in `harvest/flags.csv` (read when it exists; "private" left out). A note with no time has no link.
+- **Where:** `tools/build_people.py`, `global/people.csv`, `navigator-bot/src/ai/people-like-you.ts`, `src/kb/people.ts`, `src/ai/video-line.ts`.
+- **Checked by:** bot tests and the guide check. The table of kinds of work was read by the agent that wrote it; 392 notes name no kind of work, so only their country finds them. Three questions asked by hand.
+- **Open:** flags.csv isn't there yet: run the script again when it is.
+
 ## 2026-12-18 · Bot: searches the web, knows who hires for a job, and has a second model · agent for Abrar
 
 - **Why:** a real tester, a scrap dealer, asked three times what he could do abroad and heard three times that the guides had nothing.
@@ -37,6 +46,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Checked by:** all bot tests and the guide check. 40 answers read by the agent that built it, not by a fresh checker or a person. Who sells was taken from our lists, not listened to again.
 - **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
 - **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
+
+## 2026-12-18 · Hard rule: no paid API without a yes · agent for Abrar
+
+- **Why:** an agent started a paid run for work that agents can do themselves. Abrar stopped it.
+- **Done:** the rule is in `CLAUDE.md` and in the method files of the jobs study. `scripts/transcribe.py` and `watch_screen.py` now have a limit of USD 0, so they stop until someone raises it for one approved run.
+- **Where:** `CLAUDE.md`, `passes/2026-12-17-jobs-study/`.
 
 ## 2026-12-18 · The video dashboard now has the ten topic batches and Germany · agent for Abrar
 

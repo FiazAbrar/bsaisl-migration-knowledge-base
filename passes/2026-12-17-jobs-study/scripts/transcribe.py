@@ -10,7 +10,7 @@ Stops before a video that could pass LIMIT_USD. Only Abrar raises the limit.
 import base64, csv, datetime, fcntl, glob, json, os, re, subprocess, sys, tempfile, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-LIMIT_USD = 18.00
+LIMIT_USD = 0.00            # HARD RULE: closed. Raise it only for one run that Abrar has said yes to, with its price, then set it back to 0
 PER_MINUTE = 0.004          # what we assume before knowing: nearly three times the 0.00144 measured
 MODEL = "google/gemini-3.5-flash-lite"
 CHUNK = 600                 # seconds: longer pieces made the model loop

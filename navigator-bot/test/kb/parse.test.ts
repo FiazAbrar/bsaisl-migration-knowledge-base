@@ -30,18 +30,16 @@ describe("citationMarker", () => {
     expect(citationMarker(["A0004", "N0002"], kinds)).toBe("");
     expect(citationMarker(["A0004", "N0003"], kinds)).toBe(" (2023)");
   });
-  it("says who speaks in a video, with the fact's id only when the video may be sent", () => {
+  it("says who speaks in a video", () => {
     const videos: FactKinds = new Map<string, NonNullable<ReturnType<FactKinds["get"]>>>([
       ...kinds,
-      ["V0001", { sourceType: "news", year: "2026", video: { speaker: "worker", send: true } }],
-      ["V0002", { sourceType: "news", year: "2022", video: { speaker: "seller", send: false } }],
-      ["V0003", { sourceType: "news", year: "2026", video: { speaker: "", send: false } }],
+      ["V0001", { sourceType: "news", year: "2026", speaker: "worker" }],
+      ["V0002", { sourceType: "news", year: "2022", speaker: "seller" }],
+      ["V0003", { sourceType: "news", year: "2026", speaker: "" }],
     ]);
-    expect(citationMarker(["V0001"], videos)).toBe(" (video V0001, worker)");
+    expect(citationMarker(["V0001"], videos)).toBe(" (video, worker)");
     expect(citationMarker(["V0002"], videos)).toBe(" (video, seller, 2022)");
     expect(citationMarker(["V0003"], videos)).toBe(" (video)");
-    // Of several videos, the one that may be sent is named.
-    expect(citationMarker(["V0002", "V0001"], videos)).toBe(" (video V0001, worker)");
     expect(citationMarker(["V0001", "N0002"], videos)).toBe(" (news report)");
     expect(citationMarker(["V0001", "A0001"], videos)).toBe("");
   });

@@ -7,10 +7,11 @@
 import { type LanguageModel, tool } from "ai";
 import { z } from "zod";
 import type { KnowledgeBase } from "../kb/index.ts";
+import type { PersonNote } from "../kb/people.ts";
 import { casesLike } from "./cases.ts";
 import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
-import { VIDEO_MARK } from "./video-line.ts";
+import { HOW_TO_TELL, noteLine, peopleLike } from "./people-like-you.ts";
 import { searchWeb, withoutPhones } from "./web-search.ts";
 import { isRare, whoHires } from "./who-hires.ts";
 
@@ -21,6 +22,8 @@ export interface ToolSession {
   sections: string[];
   /** Ids of the sections opened, for the source line. */
   ids: number[];
+  /** The notes of people it was given (people-like-you.ts). */
+  people?: PersonNote[];
   /** What the web searches cost. */
   searchCost?: number;
   /** Searches made and pages opened, against their limits. */
@@ -89,7 +92,7 @@ export function subsectionsOf(kb: KnowledgeBase, id: number): string[] {
  */
 const BEFORE_YOU_WRITE = `Now write to this person. They have a cheap phone and one minute, and everyone around them has already told them to "be careful".
 
-First look at "cases_like_theirs" and the stories in the text: did someone take this same job, visa or deal, or get into this same trouble? If one fits, what happened to that person (what they paid, earned, waited for, how it ended) is usually the most useful thing you can say. Use it only if it really fits: name its country, and if theirs is not known, say you are assuming that one. Open its section if you need more.
+First look at the people you were given, "cases_like_theirs" and the stories in the text: did someone take this same job, visa or deal, or get into this same trouble? If one fits, what happened to that person (what they paid, earned, waited for, how it ended) is usually the most useful thing you can say. Use it only if it really fits: name its country, and if theirs is not known, say you are assuming that one. Open its section if you need more.
 
 Find in the text above the one or two things they most likely don't know and that change what they do: what happened to people who took this same deal, what is really left each month, the trick that comes next, the rule that catches people, the cheaper or safer way. That is the reason to write. "Be careful", "verify first", "keep the receipt" or "ask for details" is not worth a line unless it says exactly what to ask or look at, where, and what a bad answer looks like.
 
@@ -150,60 +153,28 @@ function closestCases(
   ];
 }
 
-/**
- * One video the model may offer. The video has to agree with the advice: under "don't pay", the bot put a man content
- * with the same kind of visa (18 Dec 2026). So a story that went well comes with its condition in the name of its line.
- */
-interface VideoChoice {
-  line?: string;
-  line_only_if_you_advise_this_very_road?: string;
-  who: string;
-  about: string;
+/** The notes the model is given, remembered so code can link the one it tells (video-line.ts). */
+function tellOf(session: ToolSession, notes: PersonNote[]) {
+  const lines = notes.map(noteLine);
+  session.people = [...(session.people ?? []), ...notes];
+  session.seen.push(lines.join("\n"));
+  return { people: lines, how_to_use: HOW_TO_TELL };
 }
 
-/** Most videos the model is shown to choose one from. */
-const MAX_VIDEOS = 3;
-
 /**
- * The videos behind what was just read that come closest to this person's case, each with the line that offers it
- * (video-line.ts). Told only to look out for one, the model never did: 0 of 26 answers (18 Dec 2026).
+ * The same, when the model read a country's guide without asking for anybody: told only to look out for a video that
+ * fits, it never did (0 of 26 answers, 18 Dec 2026).
  */
-function videosToHear(
-  kb: KnowledgeBase,
-  session: ToolSession,
-  words: readonly string[],
-): { one_video_to_hear: { when: string; choices: VideoChoice[] } }[] {
-  const read = new Set(session.ids);
-  const slugs = new Set(session.ids.map((id) => kb.section(id)?.slug ?? ""));
-  const found = casesLike(kb, words, slugs, new Set(), (s, line) => read.has(s.id) && VIDEO_MARK.test(line));
-  const choices = new Map<string, VideoChoice>();
-  for (const { section, line } of found) {
-    const [, fact = "", who = ""] = VIDEO_MARK.exec(line) ?? [];
-    const link = kb.videoLink(section.slug, fact);
-    if (link && choices.size < MAX_VIDEOS) {
-      const offer = `ভিডিও: [${section.slug} ${fact}]`;
-      const well = kb.videoWentWell(section.slug, fact);
-      choices.set(link, {
-        ...(well ? { line_only_if_you_advise_this_very_road: offer } : { line: offer }),
-        who,
-        about: line,
-      });
-    }
-  }
-  if (choices.size === 0) return [];
-  return [
-    {
-      one_video_to_hear: {
-        when:
-          "This person can hear it for himself. If one of these speaks of what they are asking about now (the same country " +
-          "and kind of work or visa, or the same trick), your reply tells in a few words what he went through, and ends " +
-          "with its line, copied as it is, just above " +
-          "the source line. It must say the same as your advice: never a story that went well when you warn against that " +
-          "road. If none fits, leave it out: a wrong one is worse than none.",
-        choices: [...choices.values()],
-      },
-    },
-  ];
+function peopleThere(kb: KnowledgeBase, session: ToolSession, words: readonly string[]) {
+  if (session.people) return [];
+  const countries = new Set(kb.listGuides("country").map((g) => g.slug));
+  const opened = [...new Set(session.ids.map((id) => kb.section(id)?.slug ?? ""))].filter((s) =>
+    countries.has(s),
+  );
+  const names = opened.map((slug) => (kb.guide(slug)?.title.split(":")[0] ?? "").trim());
+  if (names.length === 0) return [];
+  const notes = peopleLike(kb.people, { countries: names, kindsOfWork: [], topics: [], words }).slice(0, 6);
+  return notes.length > 0 ? [{ people_like_them: tellOf(session, notes) }] : [];
 }
 
 /** The offices and training centres in their district, if they said where they live. */
@@ -353,10 +324,55 @@ function webSearchTool(searcher: LanguageModel, session: ToolSession) {
   });
 }
 
+function peopleTool(kb: KnowledgeBase, session: ToolSession) {
+  const list = (pick: (n: PersonNote) => string) =>
+    [...new Set(kb.people.map(pick))].filter(Boolean).sort() as [string, ...string[]];
+  return tool({
+    description:
+      "What Bangladeshis who were there said about it themselves: what they paid, earned and sent home, a working day, " +
+      "how a complaint or a court case went. Call it, at the same time as the other tools, whenever someone says what " +
+      "they do, where they are or want to go, or what has gone wrong. You get the nearest people first.",
+    inputSchema: z.object({
+      looking_for: z
+        .string()
+        .max(200)
+        .describe(
+          'Whom you are looking for, in plain English: "a man whose employer in Oman stopped paying him".',
+        ),
+      countries: z
+        .array(z.enum(list((n) => n.country)))
+        .max(4)
+        .describe("Where they are or want to go. Empty if unknown."),
+      kinds_of_work: z
+        .array(z.enum(list((n) => n.group)))
+        .max(3)
+        .describe("By meaning. Empty if unknown."),
+      topics: z
+        .array(z.enum(list((n) => n.topic)))
+        .max(4)
+        .describe("What they need to hear about."),
+    }),
+    execute: async ({ looking_for, countries, kinds_of_work, topics }) => {
+      session.people ??= [];
+      session.sections.push(`people: ${looking_for}`);
+      const notes = peopleLike(kb.people, {
+        countries,
+        kindsOfWork: kinds_of_work,
+        topics,
+        words: [looking_for],
+      });
+      return notes.length > 0
+        ? tellOf(session, notes)
+        : { people: [], how_to_use: "Nobody close. Don't invent one." };
+    },
+  });
+}
+
 /** The tools for one answer. `searcher` is the model that searches the web; without one, the web is closed. */
 export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: LanguageModel) {
   return {
     ...(kb.clearances.rows.length > 0 ? { who_hires: whoHiresTool(kb, session, searcher) } : {}),
+    ...(kb.people.length > 0 ? { people_like_you: peopleTool(kb, session) } : {}),
     ...(searcher ? { web_search: webSearchTool(searcher, session), open_page: openPageTool(session) } : {}),
     read_sections: tool({
       description:
@@ -396,40 +412,44 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
           ),
         section_ids: z.array(z.number().int().positive()).min(1).max(MAX_SECTIONS_PER_READ),
       }),
-      execute: async ({ section_ids, case_words, district, what_they_need }) => [
-        ...[...new Set(section_ids)].map((id) => {
-          const s = kb.section(id);
-          if (!s) return { section_id: id, error: `No section ${id}` };
-          // One short line per source ("Prothom Alo (news, 2026-09-12)") rather than JSON objects: the same
-          // facts in about half the tokens, read on every step of every answer.
-          const sources = kb
-            .sourcesFor(s.slug, s.facts)
-            .map(
-              (f) => `${f.publisher || "unknown"} (${[f.sourceType, f.pageDate].filter(Boolean).join(", ")})`,
-            );
-          const subsections = subsectionsOf(kb, id);
-          const opened = {
-            section_id: id,
-            guide: s.guide,
-            section: s.path,
-            part: s.part,
-            text: s.text,
-            sources: [...new Set(sources)].join("; "),
-            // A short lead-in: the answer is usually in a section under it.
-            ...(subsections.length > 0 ? { subsections: subsections.join("; ") } : {}),
-          };
-          session.seen.push(JSON.stringify(opened));
-          session.ids.push(id);
-          session.sections.push(`${s.slug} > ${s.path}${s.part > 1 ? ` (part ${s.part})` : ""}`);
-          return opened;
-        }),
-        ...closestCases(kb, session, section_ids, case_words ?? []),
-        ...nearThem(kb, session, district),
-        ...aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])]),
-        { before_you_write: BEFORE_YOU_WRITE },
-        // Last, because what comes last is followed best.
-        ...videosToHear(kb, session, case_words ?? []),
-      ],
+      execute: async ({ section_ids, case_words, district, what_they_need }) => {
+        // Calls made side by side start in order: let people_like_you begin first, so nobody is given twice.
+        await new Promise((resolve) => setImmediate(resolve));
+        return [
+          ...[...new Set(section_ids)].map((id) => {
+            const s = kb.section(id);
+            if (!s) return { section_id: id, error: `No section ${id}` };
+            // One short line per source ("Prothom Alo (news, 2026-09-12)") rather than JSON objects: the same
+            // facts in about half the tokens, read on every step of every answer.
+            const sources = kb
+              .sourcesFor(s.slug, s.facts)
+              .map(
+                (f) =>
+                  `${f.publisher || "unknown"} (${[f.sourceType, f.pageDate].filter(Boolean).join(", ")})`,
+              );
+            const subsections = subsectionsOf(kb, id);
+            const opened = {
+              section_id: id,
+              guide: s.guide,
+              section: s.path,
+              part: s.part,
+              text: s.text,
+              sources: [...new Set(sources)].join("; "),
+              // A short lead-in: the answer is usually in a section under it.
+              ...(subsections.length > 0 ? { subsections: subsections.join("; ") } : {}),
+            };
+            session.seen.push(JSON.stringify(opened));
+            session.ids.push(id);
+            session.sections.push(`${s.slug} > ${s.path}${s.part > 1 ? ` (part ${s.part})` : ""}`);
+            return opened;
+          }),
+          ...closestCases(kb, session, section_ids, case_words ?? []),
+          ...nearThem(kb, session, district),
+          ...aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])]),
+          ...peopleThere(kb, session, case_words ?? []),
+          { before_you_write: BEFORE_YOU_WRITE },
+        ];
+      },
     }),
   };
 }

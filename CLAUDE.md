@@ -79,6 +79,12 @@ Two drafts exist: Saudi Arabia (`countries/saudi-arabia/`) and Malaysia (`countr
 - **Read official PDFs in full,** page by page if the text layer garbles the Bangla.
 - **Never stop at the first answer.** Research every step more deeply than feels necessary.
 
+## Hard rule: no paid API
+
+No agent uses the paid API (OpenRouter, or any other paid service) unless the job can't be done without it **and the person who pays for it has said yes to that run and its price**. Reading, summarising, sorting, translating, checking and writing are done by Claude and its subagents, never by an API call.
+
+The API is needed only for turning sound into text, reading what is on a video's screen, and the bot's own answers. Before such a run: say what it is for and what it costs, then wait. Trying the bot by hand means three questions at most. Every brief for a subagent repeats this rule.
+
 ## Research process
 
 1. **Split the research by topic:** the main work route; every other visa (visit, family, tourist, student, pilgrimage and so on), visa change, asylum and children; the Bangladesh side and corridor numbers; scams and how to check each document is real. Subagents can run these in parallel.
@@ -102,6 +108,7 @@ Needs Python 3 and pandoc (`brew install pandoc` on a Mac). Every script is in `
 - `facts.py source` registers a saved source in `sources.csv`; `facts.py add` adds a fact to `facts.csv` and checks its quote; `facts.py cited doc.md` lists the facts behind a stretch of the doc, for checking. Give each person or agent working at the same time its own `--prefix` letter, so fact ids never clash.
 - `build_videos.py` (run from the repository's root) builds `global/videos.csv`, who speaks in each YouTube video, which the bot reads. Run it after adding videos.
 - `build_clearances.py` (also from the root) builds `global/clearances.csv`, this year's government count by job and country, which the bot reads.
+- `build_people.py` (from the root) builds `global/people.csv`, the notes of what people said in the videos, which the bot reads. Run it after notes or flags change.
 - `datepass.py` looks for real dates on undated or old sources.
 - `build.py` turns `doc.md` into `README.md`, `<Country>.docx` and, if LibreOffice is installed, `<Country>.pdf` for sharing (PDFs aren't committed; rebuild to get one). It numbers sources in order of first use (official `[n]`, news `[Nn]`), adds the year to sources older than 2025, links each citation to its reference, writes the reference list and the Contents list, and stops if a citation has no fact behind it.
 

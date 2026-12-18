@@ -1,0 +1,175 @@
+import { MockLanguageModelV4 } from "ai/test";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { AiAnswerer } from "../../src/ai/answerer.ts";
+import { noteLine, peopleLike } from "../../src/ai/people-like-you.ts";
+import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
+import { withVideo } from "../../src/ai/video-line.ts";
+import { followUpChoices } from "../../src/conversation/buttons.ts";
+import { headCounts } from "../../src/kb/check.ts";
+import { KnowledgeBase } from "../../src/kb/index.ts";
+import { makeKb } from "../helpers/kb-fixture.ts";
+
+const HEAD = "video,who,claim,quote,country,job,group,topic,use,sells,irregular,channel,date,url";
+const url = (v: string, t: string) => `https://www.youtube.com/watch?v=${v}${t}`;
+const ROWS = [
+  `oman0000001,"Cleaner in Muscat, man","Took his boss to the labour court and got four months' pay",q,Oman,cleaner,Cleaning,trouble,3,,,A,2024-05-01,${url("oman0000001", "&t=51s")}`,
+  `doha0000001,Cleaner in Doha,Earns QR 1200,q,Qatar,cleaner,Cleaning,pay,3,,,B,2026-05-01,${url("doha0000001", "&t=5s")}`,
+  `oman0000002,Driver in Salalah,Rent is OMR 25,q,Oman,driver,Driving,housing,3,,,C,2026-05-01,${url("oman0000002", "&t=9s")}`,
+  `lima0000001,Cook in Lima,Likes the food,q,Peru,cook,Cooking,food,3,,,D,2026-05-01,${url("lima0000001", "&t=9s")}`,
+  `sell0000001,"Man who sells visas",Oman is open,q,Oman,,,advice,3,yes,,E,2026-05-01,${url("sell0000001", "&t=9s")}`,
+  `irre0000001,Man without papers,Rented an app account,q,Oman,rider,Delivery,how to,3,,yes,F,2026-05-01,${url("irre0000001", "&t=9s")}`,
+  `oman0000003,Cleaner in Sur,No time given,q,Oman,cleaner,Cleaning,food,1,,,G,2020-05-01,${url("oman0000003", "")}`,
+];
+
+let kb: KnowledgeBase;
+let dir: string;
+let cleanup: () => Promise<void>;
+beforeAll(async () => {
+  ({ dir, cleanup } = await makeKb({ "global/people.csv": `${HEAD}\n${ROWS.join("\n")}\n` }));
+  kb = await KnowledgeBase.build(dir);
+});
+afterAll(() => cleanup());
+
+/** The note at this place in the file. */
+const note = (i: number) => {
+  const n = kb.people[i];
+  if (!n) throw new Error(`no note ${i}`);
+  return n;
+};
+const look = (over: Partial<Parameters<typeof peopleLike>[1]>) =>
+  peopleLike(kb.people, { countries: [], kindsOfWork: [], topics: [], words: [], ...over });
+const ids = (notes: { id: string }[]) => notes.map((n) => n.id);
+
+describe("people_like_you", () => {
+  it("puts the same country and work first, then the work elsewhere, then the country, and nobody else", () => {
+    const got = ids(look({ countries: ["Oman"], kindsOfWork: ["Cleaning"], topics: ["trouble"] }));
+    expect(got.slice(0, 3)).toEqual(["PN0001", "PN0007", "PN0002"]);
+    expect(got).toContain("PN0003");
+    expect(got).not.toContain("PN0004");
+  });
+  it("gives at most three from one video and twelve in all", () => {
+    const many = Array.from({ length: 40 }, (_, i) => ({
+      ...note(0),
+      id: `PN${100 + i}`,
+      video: `v${i % 10}`,
+    }));
+    const got = peopleLike(many, { countries: ["Oman"], kindsOfWork: [], topics: [], words: [] });
+    expect(got).toHaveLength(12);
+    expect(Math.max(...got.map((n) => got.filter((m) => m.video === n.video).length))).toBeLessThanOrEqual(3);
+  });
+  it("marks a seller's word and what is against the law, and links neither", () => {
+    const [sells, irregular] = [note(4), note(5)];
+    expect(noteLine(sells)).toContain("SELLS VISAS");
+    expect(noteLine(irregular)).toContain("never as a way to do it");
+    expect([sells.link, irregular.link, kb.people[6]?.link]).toEqual([undefined, undefined, undefined]);
+    expect(noteLine(note(0))).not.toContain("{");
+  });
+  it("gives the people of a country whose guide was read, if nobody was asked for, and not twice", async () => {
+    const people = `${HEAD}\n${ROWS[0]?.replace(",q,Oman,", ",q,Saudi Arabia,")}\n`;
+    const saudi = await makeKb({ "global/people.csv": people });
+    const own = await KnowledgeBase.build(saudi.dir);
+    const id = own.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
+    const options = { toolCallId: "t", messages: [], context: {} as never };
+    const read = { section_ids: [id], case_words: ["court"] };
+    const alone: ToolSession = { seen: [], sections: [], ids: [] };
+    expect(JSON.stringify(await guideTools(own, alone).read_sections.execute?.(read, options))).toContain(
+      "[PN0001]",
+    );
+    const both: ToolSession = { seen: [], sections: [], ids: [] };
+    const tools = guideTools(own, both);
+    const [sections, asked] = await Promise.all([
+      tools.read_sections.execute?.(read, options),
+      tools.people_like_you?.execute?.(
+        { looking_for: "unpaid", countries: ["Saudi Arabia"], kinds_of_work: [], topics: [] } as never,
+        options,
+      ),
+    ]);
+    expect(JSON.stringify(sections)).not.toContain("[PN0001]");
+    expect(JSON.stringify(asked)).toContain("[PN0001]");
+    await saudi.cleanup();
+  });
+  it("is offered only when there are notes, and an unreadable file fails the pull-request check", async () => {
+    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    const bare = await makeKb();
+    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual(["read_sections"]);
+    await bare.cleanup();
+    const broken = await makeKb({
+      "global/people.csv": `${HEAD}\nx,"never closed\n`,
+      "global/videos.csv": 'id\n"x\n',
+    });
+    const problems = (await headCounts(broken.dir)).problems.join();
+    expect(problems).toContain("global/people.csv: can't be read");
+    expect(problems).toContain("global/videos.csv: can't be read");
+    await broken.cleanup();
+  });
+});
+
+describe("the link under a story", () => {
+  const link = "🎥 নিজে শুনুন: https://youtu.be/oman0000001?t=51";
+  it("goes to the minute of the first person told of, above the source line, and no id is left", () => {
+    const text = "মাসকাটের এক ক্লিনার মামলা করে টাকা পেয়েছেন [PN0001]। দোহার একজন পান QR 1200 (PN0002)।\n\n*সূত্র:* [12]";
+    expect(withVideo(text, kb.people)).toBe(
+      `মাসকাটের এক ক্লিনার মামলা করে টাকা পেয়েছেন। দোহার একজন পান QR 1200।\n\n${link}\n\n*সূত্র:* [12]`,
+    );
+    expect(withVideo("He won [PN0001].", kb.people, "en")).toContain(
+      "🎥 Hear it yourself: https://youtu.be/",
+    );
+  });
+  it("is left out for a seller, something against the law, no time, or a note it wasn't shown", () => {
+    for (const id of ["PN0005", "PN0006", "PN0007", "PN9999"])
+      expect(withVideo(`কথা [${id}]।`, kb.people), id).toBe("কথা।");
+    expect(withVideo("কথা [PN0001]।", [])).toBe("কথা।");
+  });
+  it("strips marks, fact ids and the model's own links, and keeps ordinary brackets and licence numbers", () => {
+    expect(withVideo("ক (video, worker)। খ (YouTube video) [YT0001, YT0002]", [])).toBe("ক। খ");
+    expect(
+      withVideo("দেখুন https://www.youtube.com/watch?v=x এখন\n\n🎥 নিজে শুনুন: https://youtu.be/a?t=1", []),
+    ).toBe("দেখুন এখন");
+    const plain = "ক (BMET কার্ড) [212] (RL0579) (ভিডিও কলে কথা বলুন)";
+    expect(withVideo(plain, [])).toBe(plain);
+  });
+  it("doesn't hide the buttons of the numbered choices above it", () => {
+    expect(followUpChoices(`উত্তর\n\nখরচ জানতে **1**, মেডিকেল জানতে **2** লিখুন\n\n${link}`)).toHaveLength(2);
+  });
+  it("comes out of a whole answer", async () => {
+    const usage = {
+      inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
+      outputTokens: { total: 1, text: 1, reasoning: 0 },
+    };
+    const ask = {
+      looking_for: "unpaid cleaner",
+      countries: ["Oman"],
+      kinds_of_work: ["Cleaning"],
+      topics: ["trouble"],
+    };
+    let call = 0;
+    const model = new MockLanguageModelV4({
+      doGenerate: async () =>
+        ({
+          content:
+            call++ === 0
+              ? [
+                  {
+                    type: "tool-call",
+                    toolCallId: "c",
+                    toolName: "people_like_you",
+                    input: JSON.stringify(ask),
+                  },
+                ]
+              : [{ type: "text", text: "মাসকাটের এক ক্লিনার মামলা করে বেতন পেয়েছেন [PN0001]।" }],
+          finishReason: call === 1 ? { unified: "tool-calls", raw: "t" } : { unified: "stop", raw: "s" },
+          usage,
+          warnings: [],
+        }) as never,
+    });
+    const answer = await new AiAnswerer({ model, timeoutMs: 10_000 }).answer({
+      channel: "whatsapp",
+      userKey: "u",
+      text: "বেতন দেয় না",
+      lang: "bn",
+      kb,
+      context: { profile: {}, summary: "", turns: [], overflow: undefined },
+    });
+    expect(answer.text).toBe(`মাসকাটের এক ক্লিনার মামলা করে বেতন পেয়েছেন।\n\n${link}`);
+  });
+});

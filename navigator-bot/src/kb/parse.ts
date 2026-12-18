@@ -5,8 +5,7 @@
  * - `#` is the guide's title; every `##`..`######` heading starts a section whose path is its parent
  *   headings plus itself ("Work visa > Step 1 > Documents"). Text before the first heading is "Introduction".
  * - Citations like `[A0123, N0045]` are removed. When only news or NGO sources back a sentence it is marked
- *   "(news report)", and when only YouTube videos do, "(video YT0012, worker)": who speaks, and the fact's id if
- *   that video may be sent to a person (videos.ts). A year is added when the newest source, official or not, is older than
+ *   "(news report)", and when only YouTube videos do, "(video, worker)": who speaks (videos.ts). A year is added when the newest source, official or not, is older than
  *   2025.
  * - A `> **Need to know**` block becomes OPEN QUESTIONS, which the bot must never state as fact.
  * - Sections longer than MAX_WORDS are split into parts.
@@ -20,10 +19,7 @@ const HEADING_RE = /^(#{1,6})\s+(.*?)\s*$/;
 export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state these as facts):";
 
 /** For each fact id: its source type ("official", "news", ...), the year of its page and, for a video, who speaks. */
-export type FactKinds = ReadonlyMap<
-  string,
-  { sourceType: string; year: string; video?: { speaker: string; send: boolean; wentWell?: boolean } }
->;
+export type FactKinds = ReadonlyMap<string, { sourceType: string; year: string; speaker?: string }>;
 
 export interface ParsedSection {
   path: string;
@@ -50,10 +46,7 @@ function splitIds(group: string): string[] {
 
 /** What the reader sees in place of a citation. */
 export function citationMarker(ids: string[], kinds: FactKinds): string {
-  const found = ids.flatMap((id) => {
-    const kind = kinds.get(id);
-    return kind ? [{ id, ...kind }] : [];
-  });
+  const found = ids.map((id) => kinds.get(id)).filter((k) => k !== undefined);
   if (found.length === 0) return "";
   const official = found.filter((k) => k.sourceType.startsWith("official"));
   // The newest of all the sources, not only the official ones: a sentence with the 2019 legal maximum and a 2026
@@ -62,10 +55,8 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
   const year = years.length > 0 ? String(Math.max(...years.map(Number))) : "";
   const old = year && Number(year) < 2025 ? year : "";
   if (official.length > 0) return old ? ` (${old})` : "";
-  if (!found.every((k) => k.video)) return old ? ` (news report, ${old})` : " (news report)";
-  const shown = found.find((k) => k.video?.send) ?? found[0];
-  const label = shown?.video?.send ? `video ${shown.id}` : "video";
-  return ` (${[label, shown?.video?.speaker, shown?.video?.wentWell && "went well", old].filter(Boolean).join(", ")})`;
+  if (!found.every((k) => k.speaker !== undefined)) return old ? ` (news report, ${old})` : " (news report)";
+  return ` (${["video", found.find((k) => k.speaker)?.speaker, old].filter(Boolean).join(", ")})`;
 }
 
 /** A section's markdown as plain text, the fact ids it cites, and whether it holds open questions. */

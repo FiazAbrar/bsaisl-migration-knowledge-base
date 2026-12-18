@@ -315,7 +315,7 @@ export class AiAnswerer implements Answerer {
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = withoutLinks(text, badLinks());
     }
-    const withVideoLink = withVideo(text, input.kb, session.ids, input.lang);
+    const withVideoLink = withVideo(text, session.people ?? [], input.lang);
     return {
       text: withoutGarbledSympathy(
         tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang), input.lang),
