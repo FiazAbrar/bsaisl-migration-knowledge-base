@@ -19,7 +19,8 @@ Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
   `curl -s https://openrouter.ai/api/v1/key -H "Authorization: Bearer $OPENROUTER_API_KEY"` returns the key's
   limit, what is left, and spend today, this week and this month. The OpenRouter website shows each request
   under Activity.
-- **Privacy.** Requests only go to providers that don't keep or train on data (`data_collection: deny`).
+- **Privacy.** Since 18 December 2026 requests may go to any company that runs the model, so a company may keep or
+  train on them under its own rules (`docs/PRIVACY.md`). Before, the few that keep nothing were often rate-limited.
   Phone, NID, passport and card numbers are removed before a message reaches the model.
 
 ## Models
@@ -27,6 +28,8 @@ Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
 | Setting | Use | Now (Dec 2026) | Price per million tokens (input / output) |
 |---|---|---|---|
 | `answer` | Answers | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
+| `answerFallback` | Answers when the first model is rate-limited, down or too slow | `anthropic/claude-sonnet-5.5` | $2 / $10 |
+| `search` | Reads web search results (`src/ai/web-search.ts`) | `anthropic/claude-haiku-5.5` | $0.10 / $0.50, plus the search |
 | `memory` | The profile card and the running summary | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `documents` | Reading photos and PDFs | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `voice` | Writing down voice notes | `google/gemini-3.5-flash-lite` (default) | $0.30 audio / $2.50 |

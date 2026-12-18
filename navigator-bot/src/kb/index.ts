@@ -8,10 +8,13 @@ import { createHash } from "node:crypto";
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
-import { parse as parseCsv } from "csv-parse/sync";
+import { CLEARANCES_FILE, type Clearances, loadClearances, NO_CLEARANCES } from "./clearances.ts";
 import { countryButtons } from "./countries.ts";
+import { readRows } from "./csv.ts";
 import { discover, type GuideKind } from "./discover.ts";
 import { type FactKinds, parseDoc } from "./parse.ts";
+import { loadPeople, PEOPLE_FILE, type PersonNote } from "./people.ts";
+import { loadVideos, VIDEOS_FILE, videoId } from "./videos.ts";
 
 const run = promisify(execFile);
 
@@ -59,12 +62,25 @@ export class KnowledgeBase {
   readonly meta: KbMeta;
   readonly guides: readonly Guide[];
   readonly sections: readonly Section[];
+  /** The government's count of people cleared this year, by job and country (clearances.ts). */
+  readonly clearances: Clearances;
   private readonly facts: Map<string, Fact>;
+  /** What people who were there said (people.ts). */
+  readonly people: readonly PersonNote[];
 
-  private constructor(meta: KbMeta, guides: Guide[], sections: Section[], facts: Fact[]) {
+  private constructor(
+    meta: KbMeta,
+    guides: Guide[],
+    sections: Section[],
+    facts: Fact[],
+    people: readonly PersonNote[],
+    clearances: Clearances,
+  ) {
     this.meta = meta;
     this.guides = guides;
     this.sections = sections;
+    this.people = people;
+    this.clearances = clearances;
     this.facts = new Map(facts.map((f) => [`${f.slug}\u0000${f.id}`, f]));
   }
 
@@ -75,6 +91,24 @@ export class KnowledgeBase {
     const guides: Guide[] = [];
     const sections: Section[] = [];
     const facts: Fact[] = [];
+    let videos = new Map<string, string>();
+    try {
+      videos = await loadVideos(kbDir);
+    } catch (err) {
+      warnings.push(`${VIDEOS_FILE} unreadable (${(err as Error).name}); speakers not named`);
+    }
+    let clearances = NO_CLEARANCES;
+    try {
+      clearances = await loadClearances(kbDir);
+    } catch (err) {
+      warnings.push(`${CLEARANCES_FILE} unreadable (${(err as Error).name}); no counts of who hires`);
+    }
+    let people: PersonNote[] = [];
+    try {
+      people = await loadPeople(kbDir);
+    } catch (err) {
+      warnings.push(`${PEOPLE_FILE} unreadable (${(err as Error).name}); nobody's own words`);
+    }
 
     for (const file of files) {
       let factRows: Fact[] = [];
@@ -84,14 +118,17 @@ export class KnowledgeBase {
         warnings.push(`${file.slug}: facts.csv unreadable (${(err as Error).name}); sources not labelled`);
       }
       const kinds: FactKinds = new Map(
-        factRows.map((f) => [
-          f.id,
-          {
-            sourceType: f.sourceType,
-            year: f.pageDate.slice(0, 4),
-            video: /^https:\/\/(www\.)?youtube\.com\//.test(f.url),
-          },
-        ]),
+        factRows.map((f) => {
+          const video = videoId(f.url);
+          return [
+            f.id,
+            {
+              sourceType: f.sourceType,
+              year: f.pageDate.slice(0, 4),
+              ...(video ? { speaker: videos.get(video) ?? "" } : {}),
+            },
+          ];
+        }),
       );
       let raw: Buffer;
       try {
@@ -132,7 +169,7 @@ export class KnowledgeBase {
       commit,
       warnings,
     };
-    return new KnowledgeBase(meta, guides, sections, facts);
+    return new KnowledgeBase(meta, guides, sections, facts, people, clearances);
   }
 
   /** Number of sections per guide, used to refuse a broken update. */
@@ -175,17 +212,6 @@ export class KnowledgeBase {
   info(): KbMeta & { sections: number; guides: number } {
     return { ...this.meta, sections: this.sections.length, guides: this.guides.length };
   }
-}
-
-/** A CSV file's rows. Lines may end in either way, even mixed in one file, as when a tool adds rows to an old file. */
-function readRows(csv: string): Record<string, string>[] {
-  return parseCsv(csv, {
-    columns: true,
-    bom: true,
-    skip_empty_lines: true,
-    relax_column_count: true,
-    record_delimiter: ["\r\n", "\n"],
-  });
 }
 
 export async function loadFacts(folder: string, slug: string): Promise<Fact[]> {

@@ -18,6 +18,37 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · Bot: what people who were there said, with the minute of the video · agent for Abrar
+
+- **Why:** the second reading of the videos wrote down what each person paid, earned, did all day and how a complaint went: 1,333 notes from 239 videos; 1,298 used. They are what makes an answer sound like it comes from someone who knows people there.
+- **Done:** `tools/build_people.py` joins the checked notes with each video's channel, date and minute into `global/people.csv`; the kind of work comes from a small table in the script, in the jobs map's names. The bot's `people_like_you` gives up to 12, nearest first (same country and work, the work elsewhere, the country), at most three from one video. When the AI reads a country's guide without asking, the people of that country come with it. It tells one or two, with who and where, and code links the minute of the first it tells. It replaces the "three close videos" of the first piece. A note always comes with the next thing the same person says, and the one before if it is within a minute: the checker found notes that kept a statement and dropped the "but" after it.
+- **Never linked or used as a reason to go or pay:** a note from someone who sells visas or courses (8), and what was done against the law there (123: the checker's flags in `harvest/flags.csv` and every note from a video held back). The 32 flagged private are left out. A note with no time has no link.
+- **Where:** `tools/build_people.py`, `global/people.csv`, `navigator-bot/src/ai/people-like-you.ts`, `src/kb/people.ts`, `src/ai/video-line.ts`.
+- **Checked by:** bot tests and the guide check. The table of kinds of work was read by the agent that wrote it; 392 notes name no kind of work, so only their country finds them. Three questions asked by hand (food delivery, unpaid in Oman, a woman going to Japan as a carer).
+- **Checked by, the notes:** a fresh checker read 120 against the transcripts (`harvest/check.md`): 9 wrong or missing something (7.5%), corrected in the packs before `people.csv` was built.
+- **Then:** in three questions by hand the AI was given people but told none. Now the result ends with a line written for the nearest person, and a reply that names nobody after a very useful note is asked for once more. Asked again about three months unpaid in Oman: it told the Muscat labour-court worker, with the link.
+- **Open:** Run `build_people.py` again when the notes change.
+
+## 2026-12-18 · Bot: searches the web, knows who hires for a job, and has a second model · agent for Abrar
+
+- **Why:** a real tester, a scrap dealer, asked three times what he could do abroad and heard three times that the guides had nothing.
+- **Done:** `who_hires` gives the government's 2026 count for a kind of work picked by meaning, the exact job first, the last three months apart, and the section that says whether each country is open. `web_search` looks up what the guides don't hold: only the search words leave, and phone numbers are taken out of what comes back. The instructions say guides first, then search and thinking, and which is which; a trade is a skill; not possible means what would make it possible; one next step and one easy question. They went from 8,627 to about 7,700 words.
+- **Done, code:** a reply not in Bangla, or with a web address found in nothing it read, is written again. If the first model fails, Sonnet 5.5 answers. Requests may now go to any company that runs the model, and the privacy page says so; that includes photos of papers and voice notes. A video that went well is offered only with advice to take that road.
+- **Done, deeper search:** up to three searches and two opened pages an answer (`src/ai/open-page.ts`: only addresses a search returned, never a local or private one, also after a redirect). For a trade hardly anyone goes under, `who_hires` makes the first two searches itself, because the AI, told to search, didn't. Answers aim at about 120 words. A ratio turned over ("17 of every 100" as "1 in 17") is caught and written again. A second try keeps what was already looked up, so it takes one step.
+- **Where:** `navigator-bot/` (`src/ai/who-hires.ts`, `src/ai/web-search.ts`, `prompts/system.md`), `tools/build_clearances.py`, `global/clearances.csv`.
+- **Checked by:** all bot tests and the guide check; about 20 answers read by the agent that built it. Their facts are not checked yet. The second model was tried only in a test, not on a real rate limit.
+- **Open:** to a scrap dealer with Tk 1 lakh it still says what stands in the way better than what would make it possible. It hasn't chosen to open a page yet. Nothing is live.
+
+## 2026-12-18 · Bot: says who said it, and can end an answer with one video · agent for Abrar
+
+- **Why:** answers ended sentences with "(YouTube video)" and never said who was speaking; a person who could hear it himself had no way to.
+- **Done:** the guide text the AI reads now marks a video sentence with who speaks, "(video IQ0088, news)", with the fact's id only if that video may be sent. The AI says who in the sentence; code strips any mark, fact id or YouTube link it writes. Each time it opens sections, code hands it up to three videos close to the person's case; it may pick one, and code writes the link at the fact's second, above the source line.
+- **Never sent:** a seller's or agency's video, another video of a seller's channel, one that went well for the man, one marked "held back" in our lists, one worth under 4, one with no time, one whose speaker nobody noted. "Went well" was added after a test: under "don't pay" the bot put a man happy with the same kind of visa.
+- **Where:** `navigator-bot/` (`src/ai/video-line.ts`, `src/kb/videos.ts`), `tools/build_videos.py`, which builds `global/videos.csv` (1015 videos, 75 with no speaker named): run it after adding videos. Answers of main and the branch: `passes/2026-12-17-who-said-it/samples.md`.
+- **Checked by:** all bot tests and the guide check. 40 answers read by the agent that built it, not by a fresh checker or a person. Who sells was taken from our lists, not listened to again.
+- **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
+- **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
+
 ## 2026-12-18 · Second reading of the videos: what we had left behind · agent for Abrar
 
 - **Why:** the guides kept about three things from each video, from about a third of its minutes.

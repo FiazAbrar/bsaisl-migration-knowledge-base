@@ -25,6 +25,9 @@ jobs:
             doc.md
             facts.csv
             sources.csv
+            /global/videos.csv
+            /global/clearances.csv
+            /global/people.csv
             /navigator-bot/
             !sources/
       - name: Fetch the base branch (file list only; guides are fetched as needed)

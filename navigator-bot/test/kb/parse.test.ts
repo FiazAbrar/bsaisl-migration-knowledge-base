@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { citationMarker, MAX_WORDS, OPEN_QUESTIONS_LABEL, parseDoc, splitLong } from "../../src/kb/parse.ts";
+import {
+  citationMarker,
+  type FactKinds,
+  MAX_WORDS,
+  OPEN_QUESTIONS_LABEL,
+  parseDoc,
+  splitLong,
+} from "../../src/kb/parse.ts";
 import { SAUDI_DOC } from "../helpers/kb-fixture.ts";
 
 const kinds = new Map([
@@ -23,14 +30,16 @@ describe("citationMarker", () => {
     expect(citationMarker(["A0004", "N0002"], kinds)).toBe("");
     expect(citationMarker(["A0004", "N0003"], kinds)).toBe(" (2023)");
   });
-  it("marks what only YouTube videos say, so it isn't taken for a news report", () => {
-    const videos = new Map<string, { sourceType: string; year: string; video?: boolean }>([
+  it("says who speaks in a video", () => {
+    const videos: FactKinds = new Map<string, NonNullable<ReturnType<FactKinds["get"]>>>([
       ...kinds,
-      ["V0001", { sourceType: "news", year: "2026", video: true }],
-      ["V0002", { sourceType: "news", year: "2022", video: true }],
+      ["V0001", { sourceType: "news", year: "2026", speaker: "worker" }],
+      ["V0002", { sourceType: "news", year: "2022", speaker: "seller" }],
+      ["V0003", { sourceType: "news", year: "2026", speaker: "" }],
     ]);
-    expect(citationMarker(["V0001"], videos)).toBe(" (YouTube video)");
-    expect(citationMarker(["V0002"], videos)).toBe(" (YouTube video, 2022)");
+    expect(citationMarker(["V0001"], videos)).toBe(" (video, worker)");
+    expect(citationMarker(["V0002"], videos)).toBe(" (video, seller, 2022)");
+    expect(citationMarker(["V0003"], videos)).toBe(" (video)");
     expect(citationMarker(["V0001", "N0002"], videos)).toBe(" (news report)");
     expect(citationMarker(["V0001", "A0001"], videos)).toBe("");
   });

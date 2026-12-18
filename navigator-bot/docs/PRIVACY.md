@@ -1,6 +1,6 @@
 # Privacy Policy – Migration Navigator (test version)
 
-Last updated: 13 December 2026
+Last updated: 18 December 2026
 
 The Migration Navigator answers questions about working abroad from Bangladesh, using guides researched by the BSAISL team. You can use it on WhatsApp, on Telegram and on its web page. It is a prototype under development. The same text is published on the bot's web page at `/privacy` (`web/privacy.html`); keep the two the same.
 
@@ -30,7 +30,8 @@ Using the bot means you agree to this. The bot's "help" message and the web page
 
 ## Who it is shared with
 - **Meta (WhatsApp)** and **Telegram**, which carry the messages on those apps.
-- **An AI service** (accessed through OpenRouter), which reads your question and the relevant guide text to write the answer, reads any photo, screenshot or PDF you send, and writes down any voice message you send as text. We ask for providers that do not store or train on this data. Cover anything on a document you don't want read, such as your passport number or photo.
+- **An AI service** (accessed through OpenRouter), which reads your question and the relevant guide text to write the answer, reads any photo, screenshot or PDF you send, and writes down any voice message you send as text. OpenRouter passes it to whichever company is running that AI at the moment. That company may keep it for a while under its own rules, and some may use it to improve their AI. Cover anything on a document you don't want read, such as your passport number or photo.
+- **A web search service** (through OpenRouter), when the guides don't hold an answer: only a few search words, such as a job and a country, never your message or anything about you.
 - **Our hosting providers**, which run the bot and its database (servers in Singapore).
 - **Official company registers**, when you use "check company" or send a document that names an employer: only the company's name or registration number is sent to that country's official register, never anything about you.
 - **Sentry**, which receives error reports so we can fix problems. Error reports do not include your messages, number or address.
