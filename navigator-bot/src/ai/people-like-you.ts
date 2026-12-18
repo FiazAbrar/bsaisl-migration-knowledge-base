@@ -82,6 +82,18 @@ export function passageLine(all: readonly PersonNote[], n: PersonNote): string {
   return `${n.who} (${where}): ${parts.join(" ")}`;
 }
 
+/**
+ * The last line of the result, written for the nearest note. Told only in the instructions and in how_to_use, the model
+ * had the right person and told nobody (3 questions, 18 Dec 2026).
+ */
+export function tellNow(n: PersonNote): string {
+  const where = n.country ? ` in ${n.country}` : "";
+  return (
+    `Use the one closest to them, ${n.who}${where}: in one sentence say who it was, where and what happened to ` +
+    `them, end it with [${n.id}], then go on. It is one person's word.`
+  );
+}
+
 /** One note as the model reads it. */
 export function noteLine(n: PersonNote): string {
   const warnings = [

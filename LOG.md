@@ -26,7 +26,8 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `tools/build_people.py`, `global/people.csv`, `navigator-bot/src/ai/people-like-you.ts`, `src/kb/people.ts`, `src/ai/video-line.ts`.
 - **Checked by:** bot tests and the guide check. The table of kinds of work was read by the agent that wrote it; 392 notes name no kind of work, so only their country finds them. Three questions asked by hand (food delivery, unpaid in Oman, a woman going to Japan as a carer).
 - **Checked by, the notes:** a fresh checker read 120 against the transcripts (`harvest/check.md`): 9 wrong or missing something (7.5%), corrected in the packs before `people.csv` was built.
-- **Open:** in the three questions by hand the AI was given people but told none of them; a line in the reminder now asks for it, untried. Run `build_people.py` again when the notes change.
+- **Then:** in three questions by hand the AI was given people but told none. Now the result ends with a line written for the nearest person, and a reply that names nobody after a very useful note is asked for once more. Asked again about three months unpaid in Oman: it told the Muscat labour-court worker, with the link.
+- **Open:** Run `build_people.py` again when the notes change.
 
 ## 2026-12-18 · Bot: searches the web, knows who hires for a job, and has a second model · agent for Abrar
 

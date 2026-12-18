@@ -287,10 +287,11 @@ export class AiAnswerer implements Answerer {
     const links = badLinks();
     const turned = turnedRatios(text, checkedAgainst());
     const wrongScript = input.lang === "bn" && notInBangla(text);
-    const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript;
+    const nobody = session.tellNow !== undefined && !/PN\d{4}/.test(text);
+    const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript || nobody;
     if (retried) {
       logger.warn(
-        { numbers: unsupported.length, links: links.length, turned: turned.length, wrongScript },
+        { numbers: unsupported.length, links: links.length, turned: turned.length, wrongScript, nobody },
         "Answer failed a check; asking again",
       );
       await again(
@@ -305,6 +306,7 @@ export class AiAnswerer implements Answerer {
           turned.length > 0 &&
             `A first draft turned a ratio over: what you read says ${turned.map((n) => `${n} of every 100`).join(", ")}. ` +
               'Write it as "প্রতি 100 জনে … জন".',
+          nobody && session.tellNow,
           wrongScript && "A first draft wasn't in Bangla. Write it in Bangla, in Bangla script.",
         ]
           .filter(Boolean)

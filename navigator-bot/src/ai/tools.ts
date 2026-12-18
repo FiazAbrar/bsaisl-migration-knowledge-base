@@ -11,7 +11,7 @@ import type { PersonNote } from "../kb/people.ts";
 import { casesLike } from "./cases.ts";
 import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
-import { HOW_TO_TELL, passageLine, peopleLike } from "./people-like-you.ts";
+import { HOW_TO_TELL, passageLine, peopleLike, tellNow } from "./people-like-you.ts";
 import { searchWeb, withoutPhones } from "./web-search.ts";
 import { isRare, whoHires } from "./who-hires.ts";
 
@@ -24,6 +24,8 @@ export interface ToolSession {
   ids: number[];
   /** The notes of people it was given (people-like-you.ts). */
   people?: PersonNote[];
+  /** What to tell, when a very useful note was given: asked again with it if the reply names nobody. */
+  tellNow?: string;
   /** What the web searches cost. */
   searchCost?: number;
   /** Searches made and pages opened, against their limits. */
@@ -158,7 +160,9 @@ function tellOf(kb: KnowledgeBase, session: ToolSession, notes: PersonNote[]) {
   const lines = notes.map((n) => passageLine(kb.people, n));
   session.people = [...(session.people ?? []), ...notes];
   session.seen.push(lines.join("\n"));
-  return { people: lines, how_to_use: HOW_TO_TELL };
+  const [first] = notes;
+  session.tellNow ??= first && first.use >= 3 ? tellNow(first) : undefined;
+  return { people: lines, how_to_use: HOW_TO_TELL, ...(first ? { now: tellNow(first) } : {}) };
 }
 
 /**
@@ -446,8 +450,9 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
           ...closestCases(kb, session, section_ids, case_words ?? []),
           ...nearThem(kb, session, district),
           ...aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])]),
-          ...peopleThere(kb, session, case_words ?? []),
           { before_you_write: BEFORE_YOU_WRITE },
+          // Last, because what comes last is followed best.
+          ...peopleThere(kb, session, case_words ?? []),
         ];
       },
     }),

@@ -141,6 +141,56 @@ describe("the link under a story", () => {
   it("doesn't hide the buttons of the numbered choices above it", () => {
     expect(followUpChoices(`উত্তর\n\nখরচ জানতে **1**, মেডিকেল জানতে **2** লিখুন\n\n${link}`)).toHaveLength(2);
   });
+  it("asks once more when a very useful note was given and the reply names nobody", async () => {
+    const usage = {
+      inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
+      outputTokens: { total: 1, text: 1, reasoning: 0 },
+    };
+    const ask = {
+      looking_for: "unpaid cleaner",
+      countries: ["Oman"],
+      kinds_of_work: ["Cleaning"],
+      topics: ["trouble"],
+    };
+    const sent: string[] = [];
+    const model = new MockLanguageModelV4({
+      doGenerate: async (o) => {
+        sent.push(JSON.stringify(o.prompt));
+        const reply = (text: string) => ({
+          content: [{ type: "text", text }],
+          finishReason: { unified: "stop", raw: "s" },
+        });
+        const step =
+          sent.length === 1
+            ? {
+                content: [
+                  {
+                    type: "tool-call",
+                    toolCallId: "c",
+                    toolName: "people_like_you",
+                    input: JSON.stringify(ask),
+                  },
+                ],
+                finishReason: { unified: "tool-calls", raw: "t" },
+              }
+            : sent.length === 2
+              ? reply("আইনে দুই মাস পরে চাকরি ছাড়া যায়।")
+              : reply("মাসকাটের এক ক্লিনার মামলা করে বেতন পেয়েছেন [PN0001]। আইনে দুই মাস পরে চাকরি ছাড়া যায়।");
+        return { ...step, usage, warnings: [] } as never;
+      },
+    });
+    const answer = await new AiAnswerer({ model, timeoutMs: 10_000 }).answer({
+      channel: "whatsapp",
+      userKey: "u",
+      text: "বেতন দেয় না",
+      lang: "bn",
+      kb,
+      context: { profile: {}, summary: "", turns: [], overflow: undefined },
+    });
+    expect(sent.at(-1)).toContain("Use the one closest to them, Cleaner in Muscat, man in Oman");
+    expect(answer.text).toContain("মাসকাটের এক ক্লিনার");
+    expect(answer.text).toContain("https://youtu.be/oman0000001?t=51");
+  });
   it("comes out of a whole answer", async () => {
     const usage = {
       inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
