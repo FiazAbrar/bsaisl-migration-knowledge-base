@@ -11,7 +11,7 @@ import type { PersonNote } from "../kb/people.ts";
 import { casesLike } from "./cases.ts";
 import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
-import { HOW_TO_TELL, noteLine, peopleLike } from "./people-like-you.ts";
+import { HOW_TO_TELL, passageLine, peopleLike } from "./people-like-you.ts";
 import { searchWeb, withoutPhones } from "./web-search.ts";
 import { isRare, whoHires } from "./who-hires.ts";
 
@@ -154,8 +154,8 @@ function closestCases(
 }
 
 /** The notes the model is given, remembered so code can link the one it tells (video-line.ts). */
-function tellOf(session: ToolSession, notes: PersonNote[]) {
-  const lines = notes.map(noteLine);
+function tellOf(kb: KnowledgeBase, session: ToolSession, notes: PersonNote[]) {
+  const lines = notes.map((n) => passageLine(kb.people, n));
   session.people = [...(session.people ?? []), ...notes];
   session.seen.push(lines.join("\n"));
   return { people: lines, how_to_use: HOW_TO_TELL };
@@ -174,7 +174,7 @@ function peopleThere(kb: KnowledgeBase, session: ToolSession, words: readonly st
   const names = opened.map((slug) => (kb.guide(slug)?.title.split(":")[0] ?? "").trim());
   if (names.length === 0) return [];
   const notes = peopleLike(kb.people, { countries: names, kindsOfWork: [], topics: [], words }).slice(0, 6);
-  return notes.length > 0 ? [{ people_like_them: tellOf(session, notes) }] : [];
+  return notes.length > 0 ? [{ people_like_them: tellOf(kb, session, notes) }] : [];
 }
 
 /** The offices and training centres in their district, if they said where they live. */
@@ -362,7 +362,7 @@ function peopleTool(kb: KnowledgeBase, session: ToolSession) {
         words: [looking_for],
       });
       return notes.length > 0
-        ? tellOf(session, notes)
+        ? tellOf(kb, session, notes)
         : { people: [], how_to_use: "Nobody close. Don't invent one." };
     },
   });

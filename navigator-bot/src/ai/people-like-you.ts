@@ -53,6 +53,35 @@ export function peopleLike(notes: readonly PersonNote[], f: LookingFor): PersonN
   return out;
 }
 
+/** A note's own words and its marks, without who said it. */
+function said(n: PersonNote): string {
+  const warnings = [
+    n.sells && "SELLS VISAS OR COURSES: never a reason to go or to pay",
+    n.irregular && "AGAINST THE LAW THERE: tell it only as what happened to him, never as a way to do it",
+  ].filter(Boolean);
+  return `${n.claim}${warnings.length > 0 ? ` {${warnings.join("; ")}}` : ""}`;
+}
+
+/**
+ * A note with what the same person says around it: the next note of the video, and the one before if it is said within
+ * a minute. A note kept a statement and left out the "but" that came right after, in the next note (the check of 18 Dec
+ * 2026), so a note is never given alone.
+ */
+export function passage(all: readonly PersonNote[], n: PersonNote): PersonNote[] {
+  const i = all.indexOf(n);
+  const before = all.slice(0, i).findLast((m) => m.video === n.video);
+  const after = all.slice(i + 1).find((m) => m.video === n.video);
+  const close = before?.second !== undefined && n.second !== undefined && n.second - before.second <= 60;
+  return [...(close && before ? [before] : []), n, ...(after ? [after] : [])];
+}
+
+/** One note, with what was said around it, as the model reads it. */
+export function passageLine(all: readonly PersonNote[], n: PersonNote): string {
+  const where = [n.country, n.date.slice(0, 7)].filter(Boolean).join(", ");
+  const parts = passage(all, n).map((m) => (m === n ? `[${n.id}] ${said(m)}` : `(${said(m)})`));
+  return `${n.who} (${where}): ${parts.join(" ")}`;
+}
+
 /** One note as the model reads it. */
 export function noteLine(n: PersonNote): string {
   const warnings = [
@@ -66,6 +95,7 @@ export function noteLine(n: PersonNote): string {
 export const HOW_TO_TELL =
   "If one of these has been where this person is or wants to go, tell it: one, at most two, each in a sentence that " +
   'says who and where in plain words ("মাসকাটে লেবার কোর্টে গিয়েছিলেন এমন এক কর্মী বলেছেন, …"), and end that sentence with ' +
-  "its id, like [PN0123]. The bot takes the id out and adds the link to that minute, so never write a link. It is what " +
-  "happened to one person: never the rule, the normal price or pay, and where a guide says otherwise the guide wins. " +
+  "its id, like [PN0123]. What is in brackets around a note is what the same person says just before or after it: " +
+  "read it, because it may change what the note means. The bot takes the id out and adds the link to that minute, so never write a link. It is what " +
+  "happened to one person, said as his word: never an instruction to the person you are talking to, never the rule, the normal price or pay, and where a guide says otherwise the guide wins. " +
   "It must fit your advice: no happy story of a road you warn against. If none fits, use none.";

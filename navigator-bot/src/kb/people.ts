@@ -28,6 +28,8 @@ export interface PersonNote {
   irregular: boolean;
   channel: string;
   date: string;
+  /** The second of the video it is said at. */
+  second: number | undefined;
   /** The minute of the video, if this note's video may be sent to a person. */
   link: string | undefined;
 }
@@ -65,6 +67,7 @@ export async function loadPeople(kbDir: string): Promise<PersonNote[]> {
       sells,
       irregular,
       channel: r.channel ?? "",
+      second: /[?&]t=(\d+)/.test(r.url ?? "") ? Number(/[?&]t=(\d+)/.exec(r.url ?? "")?.[1]) : undefined,
       date: r.date ?? "",
       link: sells || irregular ? undefined : shortLink(r.url ?? ""),
     };

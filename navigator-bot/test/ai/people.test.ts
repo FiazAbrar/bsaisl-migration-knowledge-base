@@ -1,7 +1,7 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { AiAnswerer } from "../../src/ai/answerer.ts";
-import { noteLine, peopleLike } from "../../src/ai/people-like-you.ts";
+import { noteLine, passageLine, peopleLike } from "../../src/ai/people-like-you.ts";
 import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import { withVideo } from "../../src/ai/video-line.ts";
 import { followUpChoices } from "../../src/conversation/buttons.ts";
@@ -18,6 +18,7 @@ const ROWS = [
   `lima0000001,Cook in Lima,Likes the food,q,Peru,cook,Cooking,food,3,,,D,2026-05-01,${url("lima0000001", "&t=9s")}`,
   `sell0000001,"Man who sells visas",Oman is open,q,Oman,,,advice,3,yes,,E,2026-05-01,${url("sell0000001", "&t=9s")}`,
   `irre0000001,Man without papers,Rented an app account,q,Oman,rider,Delivery,how to,3,,yes,F,2026-05-01,${url("irre0000001", "&t=9s")}`,
+  `oman0000001,"Cleaner in Muscat, man","But it took him a year",q,Oman,cleaner,Cleaning,trouble,2,,,A,2024-05-01,${url("oman0000001", "&t=200s")}`,
   `oman0000003,Cleaner in Sur,No time given,q,Oman,cleaner,Cleaning,food,1,,,G,2020-05-01,${url("oman0000003", "")}`,
 ];
 
@@ -43,9 +44,18 @@ const ids = (notes: { id: string }[]) => notes.map((n) => n.id);
 describe("people_like_you", () => {
   it("puts the same country and work first, then the work elsewhere, then the country, and nobody else", () => {
     const got = ids(look({ countries: ["Oman"], kindsOfWork: ["Cleaning"], topics: ["trouble"] }));
-    expect(got.slice(0, 3)).toEqual(["PN0001", "PN0007", "PN0002"]);
+    expect(got.slice(0, 3)).toEqual(["PN0001", "PN0007", "PN0008"]);
     expect(got).toContain("PN0003");
     expect(got).not.toContain("PN0004");
+  });
+  it("gives a note with the next one the same person says, and the one before if it is within a minute", () => {
+    expect(passageLine(kb.people, note(0))).toBe(
+      "Cleaner in Muscat, man (Oman, 2024-05): [PN0001] Took his boss to the labour court and got four months' pay (But it took him a year)",
+    );
+    expect(passageLine(kb.people, note(6))).toBe(
+      "Cleaner in Muscat, man (Oman, 2024-05): [PN0007] But it took him a year",
+    );
+    expect(passageLine(kb.people, note(1))).toBe("Cleaner in Doha (Qatar, 2026-05): [PN0002] Earns QR 1200");
   });
   it("gives at most three from one video and twelve in all", () => {
     const many = Array.from({ length: 40 }, (_, i) => ({
@@ -61,7 +71,7 @@ describe("people_like_you", () => {
     const [sells, irregular] = [note(4), note(5)];
     expect(noteLine(sells)).toContain("SELLS VISAS");
     expect(noteLine(irregular)).toContain("never as a way to do it");
-    expect([sells.link, irregular.link, kb.people[6]?.link]).toEqual([undefined, undefined, undefined]);
+    expect([sells.link, irregular.link, kb.people[7]?.link]).toEqual([undefined, undefined, undefined]);
     expect(noteLine(note(0))).not.toContain("{");
   });
   it("gives the people of a country whose guide was read, if nobody was asked for, and not twice", async () => {
@@ -116,7 +126,7 @@ describe("the link under a story", () => {
     );
   });
   it("is left out for a seller, something against the law, no time, or a note it wasn't shown", () => {
-    for (const id of ["PN0005", "PN0006", "PN0007", "PN9999"])
+    for (const id of ["PN0005", "PN0006", "PN0008", "PN9999"])
       expect(withVideo(`কথা [${id}]।`, kb.people), id).toBe("কথা।");
     expect(withVideo("কথা [PN0001]।", [])).toBe("কথা।");
   });
