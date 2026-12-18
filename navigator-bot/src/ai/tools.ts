@@ -49,6 +49,8 @@ export interface ToolSession {
   people?: PersonNote[];
   /** What to tell, when a very useful note was given: asked again with it if the reply names nobody. */
   tellNow?: string;
+  /** The questions earlier replies ended on (prompt.ts), told again with the reminder that is read last. */
+  askedBefore?: string[];
   /** The model looked for people itself (people_like_you), rather than being given them with a guide. */
   askedForPeople?: boolean;
   /** What the web searches cost. */
@@ -327,6 +329,19 @@ function registering(
   session.howToRegister = how.text;
   session.ids.push(how.section.id);
   return [{ how_to_register: { section_id: how.section.id, text: how.text } }];
+}
+
+/**
+ * The questions earlier replies asked, at the end of the reminder. Told only at the top of the instructions, the model
+ * asked "what job did the agent offer?" again two replies later, in Bangla after English (19 Dec 2026).
+ */
+export function alreadyAsked(questions: readonly string[]): string {
+  if (questions.length === 0) return "";
+  return (
+    `\n\nAlready asked in earlier replies: ${questions.map((q) => `«${q}»`).join("; ")}. Unless their messages since ` +
+    "answered it, it is still open: don't ask it again, in other words or in another language. End with a different " +
+    "question only if its answer would change your advice now; otherwise end without one."
+  );
 }
 
 /** The notes the model is given, remembered so code can link the one it tells (video-line.ts). */
@@ -660,11 +675,12 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
             ? []
             : aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])])),
           {
-            before_you_write: starting
-              ? guideThem(session.roadShown ?? false, session.aboutJob?.[0])
-              : asked
-                ? askedFor(session.hasTheList ?? false)
-                : BEFORE_YOU_WRITE,
+            before_you_write:
+              (starting
+                ? guideThem(session.roadShown ?? false, session.aboutJob?.[0])
+                : asked
+                  ? askedFor(session.hasTheList ?? false)
+                  : BEFORE_YOU_WRITE) + alreadyAsked(session.askedBefore ?? []),
           },
           // Last, because what comes last is followed best. Not for someone finding their way, who asked for the way
           // and not for other people's stories (17 Dec 2026).

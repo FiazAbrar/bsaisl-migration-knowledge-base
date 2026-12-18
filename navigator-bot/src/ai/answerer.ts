@@ -34,7 +34,7 @@ import {
   womenTold,
 } from "./leading.ts";
 import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
-import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
+import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 import { withVideo } from "./video-line.ts";
@@ -144,8 +144,39 @@ export function notInBangla(text: string): boolean {
  */
 export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
   // A marker copied whole loses the claims it names: the reply has said them already.
-  const digits = englishDigits(withoutNamedParts(text.trim()));
-  return toMarkdownBold(lang === "en" ? digits : banglaNewsMarkers(digits)).replace(/\n{3,}/g, "\n\n");
+  const digits = numberedBullets(englishDigits(withoutNamedParts(text.trim())));
+  return toMarkdownBold(lang === "en" ? digits : banglaTaka(banglaNewsMarkers(digits))).replace(
+    /\n{3,}/g,
+    "\n\n",
+  );
+}
+
+/**
+ * Taka in a Bangla reply is the word after the number ("1,500 টাকা"), as the prompt asks; a reply copying the guides'
+ * "Tk 1,500" mixed the two in one list (19 Dec 2026).
+ */
+export function banglaTaka(text: string): string {
+  return text.replace(
+    /\bTk\.?\s?(\d[\d,.]*\d|\d)(\s?(?:লাখ|হাজার|কোটি))?(?:\s?টাকা)?/gu,
+    (_all, n: string, scale = "") => `${n}${scale} টাকা`,
+  );
+}
+
+/** A list written with "•" (which WhatsApp doesn't treat as one) is numbered: the prompt's lists are steps or papers. */
+export function numberedBullets(text: string): string {
+  let n = 0;
+  return text
+    .split("\n")
+    .map((line) => {
+      const item = /^\s*•\s+(.*)$/u.exec(line);
+      if (!item) {
+        if (line.trim() !== "") n = 0;
+        return line;
+      }
+      n += 1;
+      return `${n}. ${item[1]}`;
+    })
+    .join("\n");
 }
 
 const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };
@@ -252,6 +283,7 @@ export class AiAnswerer implements Answerer {
         JSON.stringify(input.context.profile),
       ].join("\n"),
       wantsToGo: wantsToGo(input.text) || answersUs(input.text, input.context.turns),
+      askedBefore: questionsAsked(input.context),
     };
     const parts = systemPromptParts(input.kb, {
       lang: input.lang,

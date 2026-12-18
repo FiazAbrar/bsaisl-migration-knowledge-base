@@ -5,10 +5,10 @@
  */
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer } from "../../src/ai/answerer.ts";
+import { AiAnswerer, banglaTaka, numberedBullets, tidyAnswer } from "../../src/ai/answerer.ts";
 import { unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { questionsAsked, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
-import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
+import { alreadyAsked, guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import type { ConversationContext } from "../../src/conversation/context.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
@@ -250,5 +250,89 @@ describe("a stranger's story is pressed for only where it helps decide", () => {
   });
   it("still asks once more for the story when the person is weighing an offer", async () => {
     expect(await calls("deciding", "I have an offer as a cleaner in Riyadh. Should I take it?")).toBe(3);
+  });
+});
+
+describe("leftovers from the replay of 19 Dec 2026", () => {
+  it("writes taka as the word after the number in a Bangla reply, and leaves English alone", () => {
+    expect(banglaTaka("সরকারি ফি Tk 200, এখন Tk 1,500, তারপর Tk 1,725।")).toBe(
+      "সরকারি ফি 200 টাকা, এখন 1,500 টাকা, তারপর 1,725 টাকা।",
+    );
+    expect(banglaTaka("Tk 1.8 লাখ টাকা থেকে Tk 3.5 লাখ")).toBe("1.8 লাখ টাকা থেকে 3.5 লাখ টাকা");
+    expect(tidyAnswer("Fee Tk 200.", "en")).toBe("Fee Tk 200.");
+  });
+  it("numbers a list written with • , one run at a time", () => {
+    expect(numberedBullets("যা লাগবে:\n• NID\n• পাসপোর্ট\n\nআর:\n• মেডিকেল")).toBe(
+      "যা লাগবে:\n1. NID\n2. পাসপোর্ট\n\nআর:\n1. মেডিকেল",
+    );
+    expect(tidyAnswer("যা লাগবে:\n• OEP, Tk 200\n• পাসপোর্ট")).toBe("যা লাগবে:\n1. OEP, 200 টাকা\n2. পাসপোর্ট");
+  });
+  it("puts the questions already asked at the end of the reminder the model reads last", async () => {
+    expect(alreadyAsked([])).toBe("");
+    expect(alreadyAsked(["What job did the agent offer?"])).toContain(
+      "Already asked in earlier replies: «What job did the agent offer?». Unless their messages since answered it, it " +
+        "is still open: don't ask it again, in other words or in another language.",
+    );
+    const id = kb.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
+    const session: ToolSession = {
+      seen: [],
+      sections: [],
+      ids: [],
+      askedBefore: ["What job did the agent offer?"],
+    };
+    const out = JSON.stringify(
+      await guideTools(kb, session).read_sections.execute?.(
+        { they_are: "asking_one_thing", section_ids: [id], case_words: ["papers"] },
+        { toolCallId: "t", messages: [], context: {} as never },
+      ),
+    );
+    expect(out).toContain("Already asked in earlier replies: «What job did the agent offer?»");
+  });
+  it("hands the answerer's reminder the question an earlier reply asked", async () => {
+    const id = kb.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
+    const usage = {
+      inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
+      outputTokens: { total: 1, text: 1, reasoning: 0 },
+    };
+    const sent: string[] = [];
+    const model = new MockLanguageModelV4({
+      doGenerate: async (o) => {
+        sent.push(JSON.stringify(o.prompt));
+        const step =
+          sent.length === 1
+            ? {
+                content: [
+                  {
+                    type: "tool-call",
+                    toolCallId: "c",
+                    toolName: "read_sections",
+                    input: JSON.stringify({
+                      they_are: "asking_one_thing",
+                      section_ids: [id],
+                      case_words: ["papers"],
+                    }),
+                  },
+                ],
+                finishReason: { unified: "tool-calls", raw: "t" },
+              }
+            : {
+                content: [{ type: "text", text: "পাসপোর্ট লাগবে।" }],
+                finishReason: { unified: "stop", raw: "s" },
+              };
+        return { ...step, usage, warnings: [] } as never;
+      },
+    });
+    await new AiAnswerer({ model, timeoutMs: 10_000 }).answer({
+      channel: "whatsapp",
+      userKey: "u",
+      text: "Oman jawar age ki ki kagoj lagbe?",
+      lang: "bn",
+      kb,
+      context: withTurns([
+        user(1, "An agent wants 3 lakh."),
+        bot(2, "Don't pay yet. What job did the agent offer?"),
+      ]),
+    });
+    expect(sent.at(-1)).toContain("Already asked in earlier replies: «What job did the agent offer?»");
   });
 });
