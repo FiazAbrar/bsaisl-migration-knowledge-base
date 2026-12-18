@@ -71,7 +71,7 @@ describe("opening a short lead-in section", () => {
     const read = guideTools(kb, session).read_sections;
     const visa = idOf("oman", "Work visa");
     const out = (await read.execute?.(
-      { section_ids: [visa] },
+      { they_are: "asking_one_thing", case_words: [], section_ids: [visa] },
       { toolCallId: "t", messages: [], context: {} as never },
     )) as { section: string; subsections?: string }[];
     // The guide text, then the reminder on how to write, last so it is the last thing read.
@@ -79,6 +79,21 @@ describe("opening a short lead-in section", () => {
     expect(Object.keys(out.at(-1) ?? {})).toEqual(["before_you_write"]);
     expect(out[0]?.subsections).toContain("Step 2: Medical");
     expect(session.ids).toEqual([visa]);
+  });
+
+  // Phase 3 (18 Dec 2026): a brother unpaid for three months got no warm word; the debt sum came back in every reply;
+  // the Saudi medical was added on top of the Tk 19,800 that already holds it.
+  it("reminds the model of warmth for a hard case, of a sum already given, and of what a total holds", async () => {
+    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    const read = guideTools(kb, session).read_sections;
+    const out = (await read.execute?.(
+      { they_are: "in_trouble", case_words: [], section_ids: [idOf("oman", "Work visa")] },
+      { toolCallId: "t", messages: [], context: {} as never },
+    )) as { before_you_write?: string }[];
+    const reminder = out.at(-1)?.before_you_write ?? "";
+    expect(reminder).toContain("wages unpaid, someone who doesn't answer the phone, money lost, a job gone");
+    expect(reminder).toContain("If your last reply already gave this sum and nothing in it has changed");
+    expect(reminder).toContain("A total with a list under it already has every fee in that list in it");
   });
 });
 
@@ -181,7 +196,7 @@ describe("AiAnswerer safeguards", () => {
               type: "tool-call" as const,
               toolCallId: `c${toolChoices.length}`,
               toolName: "read_sections",
-              input: JSON.stringify({ section_ids: [open] }),
+              input: JSON.stringify({ they_are: "asking_one_thing", case_words: [], section_ids: [open] }),
             },
           ],
           finishReason: { unified: "tool-calls" as const, raw: "tool_calls" },
@@ -240,7 +255,11 @@ describe("AiAnswerer safeguards", () => {
                 type: "tool-call" as const,
                 toolCallId: `c${call}`,
                 toolName: "read_sections",
-                input: JSON.stringify({ section_ids: [call === 1 ? open : step] }),
+                input: JSON.stringify({
+                  they_are: "asking_one_thing",
+                  case_words: [],
+                  section_ids: [call === 1 ? open : step],
+                }),
               },
             ],
             finishReason: { unified: "tool-calls" as const, raw: "tool_calls" },
@@ -292,7 +311,7 @@ describe("AiAnswerer safeguards", () => {
                 type: "tool-call" as const,
                 toolCallId: "c1",
                 toolName: "read_sections",
-                input: JSON.stringify({ section_ids: [open] }),
+                input: JSON.stringify({ they_are: "asking_one_thing", case_words: [], section_ids: [open] }),
               },
             ],
             finishReason: { unified: "tool-calls" as const, raw: "tool_calls" },

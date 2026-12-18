@@ -8,7 +8,7 @@ import type { Guard } from "../guard/guard.ts";
 import type { MemoryStore } from "../memory/store.ts";
 import { AiAnswerer } from "./answerer.ts";
 import { createMemoryUpdater } from "./memory.ts";
-import { MODELS } from "./models.ts";
+import { ANSWER_TEMPERATURE, MODELS } from "./models.ts";
 
 export interface AnswererSetup {
   answerer: Answerer;
@@ -49,6 +49,7 @@ export function createAnswerer(config: Config, deps: { store: MemoryStore; guard
     fallback: openRouterModel(apiKey, MODELS.answerFallback, ai.reasoningTokens),
     search: openRouterSearchModel(apiKey, MODELS.search),
     timeoutMs: ai.timeoutMs,
+    ...(ai.reasoningTokens > 0 ? {} : { temperature: ANSWER_TEMPERATURE }),
   });
   const afterAnswer = createMemoryUpdater({
     model: openRouterModel(apiKey, ai.smallModel),

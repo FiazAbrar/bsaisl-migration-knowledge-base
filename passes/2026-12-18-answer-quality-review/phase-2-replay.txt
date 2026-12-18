@@ -1,0 +1,47 @@
+
+## Chat 1: Saudi Arabia, cleaner (17 Dec, after the earlier fixes)
+
+> saudi te cleaner er kaj korte chai, ki kora lagbe?
+  reply language: before bn, now bn
+  "list stands" reminder: no
+
+> ami 3 bochor office e cleaner er kaj kori
+  reply language: before bn, now bn
+  "list stands" reminder: no
+  The last reply drew on: BRAC সৌদি আরব গাইড › Background › Is it open now, and who can go?; Background › Is it open now, and who can go? › Who qualifies | BRAC J
+
+> ki ki kagoj lagbe shob bolen
+  reply language: before bn, now bn
+  "list stands" reminder: no
+  The last reply drew on: BRAC Jobs abroad by what you can do গাইড › Cleaning › Cleaning work in Saudi Arabia; How long until you get your money back | BRAC প্রবা
+
+> ekhon eksathe shob info den
+  reply language: before bn, now bn
+  "list stands" reminder: yes
+  The last reply drew on: BRAC সৌদি আরব গাইড › Work visa: company worker; Work visa: company worker › Step 1: Find a real job › While you look: register on OEP an
+
+## Chat 2: Oman (18 Dec, the latest version)
+
+> oman e jete ekjon bangladeshi nagoriker ki ki documents lagbe? abong sekhane koto taka bet
+  reply language: before bn, now bn
+  "list stands" reminder: no
+
+> Who pays for visa, medical, insurance, and flight costs—and are there repayment clauses?
+  reply language: before bn, now en   <-- changed
+  "list stands" reminder: no
+  The last reply drew on: BRAC ওমান গাইড › Background › Is it open now, and who can go? › Status; Work visa: company worker › Step 2: OEP registration, passport, 
+
+> What are the real living, housing, and healthcare costs?
+  reply language: before bn, now en   <-- changed
+  "list stands" reminder: no
+  The last reply drew on: BRAC ওমান গাইড › Work visa: company worker › Who pays what › What Omani law says; Work visa: company worker › Step 7: Orientation, BMET 
+
+> What happens to my legal status if I get laid off, resign, or need to switch employers?
+  reply language: before bn, now en   <-- changed
+  "list stands" reminder: no
+  The last reply drew on: BRAC ওমান গাইড › Background › What you pay, and what you earn and keep; Work visa: company worker › Your rights at work › Housing, food 
+
+> desertion report ki?
+  reply language: before bn, now bn
+  "list stands" reminder: no
+  The last reply drew on: BRAC ওমান গাইড › Work visa: company worker › Changing employer or leaving › Resigning; Changing visa type › Changing employer without an

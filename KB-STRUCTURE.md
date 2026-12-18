@@ -12,7 +12,7 @@ The Migration Navigator bot (WhatsApp, Telegram and the web chat, in `navigator-
   - every folder directly under `countries/` is a destination;
   - every other guide applies to all countries.
   - The folder name is the guide's id (`saudi-arabia`, `faq`), so don't rename folders casually.
-- **Beside each `doc.md`:** `facts.csv` and `sources.csv`. The bot uses them to tell official facts from news reports and from YouTube videos (one person's word), and to show each fact's date.
+- **Beside each `doc.md`:** `facts.csv` and `sources.csv`. The bot uses them to tell official facts from news reports and from YouTube videos (one person's word), to show each fact's date, and, where one sentence cites both kinds, to name the news fact's own `claim` so the rest of the sentence still reads as official.
 - **`global/videos.csv`:** who speaks in each video the guides cite, so the bot can say whose word a sentence is. Built by `tools/build_videos.py`; run it again after adding videos.
 - **`global/clearances.csv`:** how many Bangladeshis the government cleared this year, by country, job name, kind of work and sex, one column a month. Built by `tools/build_clearances.py` from the jobs study's map. The bot's `who_hires` reads it.
 - **`global/people.csv`:** what one person said about his own time abroad, one line each, with the minute of the video: from the second reading of the transcripts (`passes/*/harvest/notes/*.ok.jsonl`, and `flags.csv` when there is one). Built by `tools/build_people.py`. The bot's `people_like_you` gives the nearest to the person it is talking to and links the minute of the one it tells; a note from someone who sells visas or courses, or about something against the law there, is never linked.

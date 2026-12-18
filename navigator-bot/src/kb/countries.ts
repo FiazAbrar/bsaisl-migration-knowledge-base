@@ -49,3 +49,46 @@ export function countryButtons(guides: readonly CountryGuide[]): { slug: string;
     .map((g) => ({ slug: g.slug, en: shortTitle(g.title), bn: shortTitle(g.title) }));
   return [...fixed, ...extra];
 }
+
+/**
+ * Other ways people write a country's name, beside DISPLAY's English and Bangla (the guide id's words count too:
+ * "saudi", "south korea"). Used only to notice that a message names a country other than the one the conversation was
+ * about (src/ai/prompt.ts), never to decide which country a message is about: "I live in Dubai, I want to go to
+ * Germany" names both.
+ */
+const ALSO: Record<string, readonly string[]> = {
+  "saudi-arabia": ["saudi", "soudi", "sowdi", "ksa", "সৌদি"],
+  malaysia: ["malaysia", "malaysiya", "malayasia", "মালয়েশিয়া", "মালয়েশিয়া", "মালেশিয়া"],
+  "united-arab-emirates": ["uae", "dubai", "emirates", "abu dhabi", "দুবাই", "আমিরাত", "আবুধাবি"],
+  qatar: ["qatar", "katar", "kator", "কাতার"],
+  oman: ["oman", "ওমান"],
+  kuwait: ["kuwait", "kuwet", "kuwet", "কুয়েত", "কুয়েত"],
+  singapore: ["singapore", "singapur", "সিঙ্গাপুর"],
+  maldives: ["maldives", "maldip", "মালদ্বীপ"],
+  jordan: ["jordan", "জর্ডান"],
+  italy: ["italy", "itali", "ইতালি"],
+  germany: ["germany", "jarmani", "জার্মানি"],
+  "south-korea": ["korea", "koriya", "কোরিয়া", "কোরিয়া"],
+  japan: ["japan", "জাপান"],
+  brunei: ["brunei", "ব্রুনাই"],
+  cambodia: ["cambodia", "কম্বোডিয়া", "কম্বোডিয়া"],
+  kyrgyzstan: ["kyrgyzstan", "kirgizstan", "কিরগিজস্তান"],
+  "united-kingdom": ["uk", "england", "london", "ইংল্যান্ড", "লন্ডন", "যুক্তরাজ্য"],
+  "united-states": ["usa", "america", "আমেরিকা", "যুক্তরাষ্ট্র"],
+  canada: ["canada", "কানাডা"],
+  greece: ["greece", "gris", "গ্রিস", "গ্রীস"],
+  lebanon: ["lebanon", "লেবানন"],
+  india: ["india", "ইন্ডিয়া", "ভারত"],
+};
+
+/** The guide ids of the countries a message names, in the order of DISPLAY. */
+export function countriesIn(text: string): string[] {
+  const t = text.normalize("NFC").toLowerCase();
+  return DISPLAY.filter(([slug, en, bn]) =>
+    [en.toLowerCase(), bn, slug.replaceAll("-", " "), ...(ALSO[slug] ?? [])].some((name) =>
+      /[a-z]/.test(name)
+        ? new RegExp(`(?<![a-z])${name.replaceAll(" ", "\\s+")}(?![a-z])`).test(t)
+        : t.includes(name.normalize("NFC")),
+    ),
+  ).map(([slug]) => slug);
+}

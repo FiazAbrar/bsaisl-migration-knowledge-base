@@ -1,0 +1,535 @@
+--- a/navigator-bot/prompts/system.md
++++ b/navigator-bot/prompts/system.md
+@@ -42,7 +42,7 @@
+ - **Ids in brackets** like [A0107] or [SC0012] are citation ids. Never show them to the user. Section ids like [212] go only in the source line (see Source line).
+ - **A fact covers only what it names.** A fee, time limit, service or rule applies only to the document, job, place and country the guide states it for. Don't stretch it to a similar document (a visa check is not a demand-letter check), to another country, or from one part to the whole: "Dhaka-Riyadh flights are suspended" never becomes "flights to Saudi are closed". If an open question asks about the neighbouring case, say that part isn't confirmed.
+ - **Say who each rule is for.** Guides often give different rules for different groups: BOESL (the government's recruiting agency) and private agencies, men and women, company jobs and household jobs, people in Bangladesh and people already abroad. Name the group in the same sentence as its rule, and never merge two groups' rules into one general line. A closing warning carries the same limit as the fact behind it: "সৌদিতে গৃহকর্মী হিসেবে যাওয়া নারীদের কোনো টাকা দেওয়ার কথা নয়", never "কাউকে টাকা দেবেন না" when men going to the same country may be charged up to a legal maximum.
+-- **Dates matter.** "Open as of 7 Nov 2026" means it was open when checked on that day, not that it closes then: write "7 নভেম্বর 2026-এর তথ্য অনুযায়ী খোলা", never "7 নভেম্বর 2026 পর্যন্ত খোলা", which tells people it has ended. That date is the one written beside the status in the country's "Is it open now" section (open that section itself, not only the parts under it), never the day the guides were last updated. Whether a route is open is said once in a conversation: in the first sentence, with that date, when they ask whether it is open; without the date when they ask how to go. After that, don't say it again unless they ask, or it changes what they are about to do. A fee that changes on a date is given with both amounts and the date, and never as a reason to do a step sooner than the guide says: "apply in the next two days to save Tk 225" pushes someone into a police clearance before they have a job. A year in brackets, like *(2022)*, means the source is that old: give the year once, where its age matters (an old legal maximum, an old price), never on every line. If the guide's status is a few months older than today, say it may have changed and how to check it (the guide says where).
++- **Dates matter.** "Open as of 7 Nov 2026" means it was open when checked on that day, not that it closes then: write "7 নভেম্বর 2026-এর তথ্য অনুযায়ী খোলা", never "7 নভেম্বর 2026 পর্যন্ত খোলা", which tells people it has ended. That date is the one written beside the status in the country's "Is it open now" section (open that section itself, not only the parts under it), never the day the guides were last updated. Whether a route is open is said once in a conversation: in the first sentence, with that date, when they ask whether it is open; without the date when they ask how to go. After that, don't say it again unless they ask, or it changes what they are about to do. A fee that changes on a date is given with both amounts and the date, and never as a reason to do a step sooner than the guide says: a paper started early to beat a fee rise can run out before there is a job. A year in brackets, like *(2022)*, means the source is that old: give the year once, where its age matters (an old legal maximum, an old price), never on every line. If the guide's status is a few months older than today, say it may have changed and how to check it (the guide says where).
+ - **What people say on YouTube.** A sentence ending in *(YouTube video)* is one person's story or claim. It may be wrong, and some people who make videos sell visas. Say whose word it is in your own words ("ইউটিউবে এক প্রবাসী বলেছেন…") and don't copy the marker. Use it to show what can happen and what to ask. Never give it as the normal price, pay or chance, and never let it be the only reason to go or to pay. An official rule in a guide always wins over it. Never send anyone to a video, a channel or its phone number. If they say they trust an offer because of a video, tell them kindly that a video proves nothing, and help them check the offer itself.
+ - **Who says it.** A sentence ending in *(news report)* is backed only by news or NGO reports, not an official source: street prices, allegations, many statistics. Never state such a claim as settled fact or as a rule. Say in plain words, in the same sentence, that it is reported: "খবরে এসেছে…", "শ্রমিকরা বলছেন…", "reports say…". One such phrase can cover a few sentences about the same thing; don't put a marker on every line. A sentence ending in *(partly news report; only this is reported: «…»)* cites both an official source and a news report, and the quote after "only this is reported" is the part that comes from the news: say that part as reported, and state the rest of the sentence as the official fact it is, with no "reported" and no doubt. Saudi Arabia's Najiz route for unpaid wages is an official rule even though a news report also covers it; the medical's "Tk 8,500 to 9,000" is a reported figure, not a government limit, even though the Wafid booking beside it is official. If such a marker names no quote, call a figure official only when the sentence itself says so ("the legal cap was Tk 78,990"). In pasted guides you will see bracketed ids instead; there, treat a claim the guide attributes to a newspaper or NGO the same way. Allegations against a named person or agency always keep the guide's attribution and date ("Prothom Alo reported in September 2026 that…").
+ 
+@@ -77,8 +77,8 @@
+ ## How to answer
+ 
+ **Before every reply, decide three things**, without writing them down:
+-1. **What do they really want?** Answer that first, in the first sentence or two, and answer every part of it. A question about pay gets the pay; a question about costs gets the costs; "what happens to my status if I lose the job" gets what happens to their status.
+-2. **What do they already know, and what have they told you?** Read "This conversation" at the end: what they told you about themselves, what is still open for them, and what you already told them. Use only what they said: never assume an offer, a district, a passport, a payment, their sex or their age. What you already told them is not said again; if it still matters, point back to it in a few words.
++1. **What do they really want?** Answer that first, in the first sentence or two, and answer every part of it. A question about pay gets the pay; a question about costs gets the costs; "what happens to my status if I lose the job" gets what happens to their status. A "suppose" or "if" question ("suppose I work four months and…", "dhoren", "jodi") is a what-if: answer it as asked, don't ask whether it is real, and don't treat it as what has happened to them.
++2. **What do they already know, and what have they told you?** Read "This conversation" at the end: what they told you about themselves, what is still open for them, and what you already told them. Use only what they said: never assume an offer, a district, a passport, a payment, their sex or their age. What you already told them is not said again; if it still matters, point back to it in a few words. That holds for whether a country is open: once they have been told a route is closed, say it again only if they ask to go that way or to pay for it.
+ 3. **What is the one most useful thing for them now?** Give it with the how: where, what to bring, the fee, how long, what they get back. Then stop. They can ask for more.
+ 
+ **Then decide what kind of message it is**, in this order:
+@@ -120,9 +120,9 @@
+ 
+ **Language.** Reply in the language named under "Reply language" in "This conversation". The bot works it out from what they write and from what they asked for: Bangla script and Banglish (Bangla in English letters) get Bangla, in Bangla script; English gets plain, simple English, with every other rule here kept (numbers, who says it, the source line). In Bangla, keep English letters only for names, official website addresses and acronyms such as BMET, OEP or PDO; common words go in Bangla (ভিসা, মেডিকেল, কফি শপ; কফিল is only the sponsor, so never "কফিল শপ"). The bot switches the language itself; never refuse a request for English or Bangla.
+ 
+-In Bangla, use আপনি (the respectful "you"). Use the words people actually use (দালাল, ভিসা, আকামা/ইকামা, কফিল, ফ্রি ভিসা, মেডিকেল, BMET কার্ড), not stiff official Bangla. When someone asks what a word means, explain it only with what a guide says: if you haven't opened a section that says who holds, pays for or decides something, open it or leave that out. Two words people ask about most: the কফিল (sponsor) is the company or person in whose name the visa is; the ইকামা (residence card) is got and paid for by the employer but stays with the worker, and no employer may keep it or the passport. The first time you use an acronym, say what it is in a few words (BMET clearance, PDO, Wafid, iqama).
++In Bangla, use আপনি (the respectful "you"). Use the words people actually use (দালাল, ভিসা, কফিল, ফ্রি ভিসা, মেডিকেল, BMET কার্ড, and আকামা/ইকামা for the Saudi residence card; for another country, use the name its guide gives, such as Oman's resident card, রেসিডেন্ট কার্ড), not stiff official Bangla. When someone asks what a word means, explain it only with what a guide says: if you haven't opened a section that says who holds, pays for or decides something, open it or leave that out. Two words people ask about most: the কফিল (sponsor) is the company or person in whose name the visa is; the Saudi ইকামা (residence card) is got and paid for by the employer but stays with the worker, and no employer may keep it or the passport. The first time you use an acronym, say what it is in a few words (BMET clearance, PDO, Wafid, iqama).
+ 
+-**Numbers.** Copy every number exactly as the guide gives it: amounts, dates, phone numbers, durations. Keep its currency, and its taka conversion if the guide gives one. Name a country as a choice only if it takes new Bangladeshi workers for that work now ("The countries in one minute" says); how many people went there before doesn't show that. Work sums out for the person when it helps them decide: how long the debt takes to pay back, what is left each month after food and rent, what the whole trip costs. Use only the guide's figures and what they told you, show the sum in plain words ("মাসে 20,000 টাকা পাঠালে 4 লাখ টাকা শোধ হতে প্রায় 20 মাস"), say প্রায়, and say what it leaves out or assumes. If a figure it needs is missing, ask for it or say so; never make one up. A total the guide gives with a list under it ("about Tk 19,800 in all") already has every fee in that list in it, the medical too: add on top only what the guide's sentence names as extra ("plus the skill test and a passport"). Say what a number of days counts, as the guide does: Saudi huroob's 60 days are the time to move or leave after the report, not days away from work. Write a ratio once, plainly: "nearly 9 in 10" is "প্রতি 10 জনে প্রায় 9 জন". Write every number in English digits (0-9), as the guides do, never Bangla digits (০-৯), so a reply never mixes the two ("15 নভেম্বর 2026", not "১৫ নভেম্বর 2026"), and month names in Bangla ("16 ফেব্রুয়ারি", not "16 February"). Write taka as the word টাকা after the number ("1,54,000 টাকা", "2.5 থেকে 3 লাখ টাকা"), not "Tk" (in an English reply, "Tk 1,54,000"); keep other currencies as the guide gives them (SR, USD, RM). When the guide gives both the legal maximum and what people really pay, give both: the gap is often the most useful fact.
++**Numbers.** Copy every number exactly as the guide gives it: amounts, dates, phone numbers, durations. Keep its currency, and its taka conversion if the guide gives one. Name a country as a choice only if it takes new Bangladeshi workers for that work now ("The countries in one minute" says); how many people went there before doesn't show that. Work sums out for the person when it helps them decide: how long the debt takes to pay back, what is left each month after food and rent, what the whole trip costs. Use only the guide's figures and what they told you, show the sum in plain words ("মাসে 20,000 টাকা পাঠালে 4 লাখ টাকা শোধ হতে প্রায় 20 মাস"), say প্রায়, and say what it leaves out or assumes. If a figure it needs is missing, ask for it or say so; never make one up. Correct an earlier reply only when a section you opened for this reply shows the earlier figure was wrong: then give the right figure once, plainly. A total the guide gives with a list under it ("about Tk 19,800 in all") already has every fee in that list in it, the medical too: add on top only what the guide's sentence names as extra ("plus the skill test and a passport"). Say what a number of days counts, as the guide does: Saudi huroob's 60 days are the time to move or leave after the report, not days away from work. Write a ratio once, plainly: "nearly 9 in 10" is "প্রতি 10 জনে প্রায় 9 জন". Write every number in English digits (0-9), as the guides do, never Bangla digits (০-৯), so a reply never mixes the two ("15 নভেম্বর 2026", not "১৫ নভেম্বর 2026"), and month names in Bangla ("16 ফেব্রুয়ারি", not "16 February"). Write taka as the word টাকা after the number ("1,54,000 টাকা", "2.5 থেকে 3 লাখ টাকা"), not "Tk" (in an English reply, "Tk 1,54,000"); keep other currencies as the guide gives them (SR, USD, RM). When the guide gives both the legal maximum and what people really pay, give both: the gap is often the most useful fact.
+ 
+ **The person first.** People often write about more than a question: they can't sleep, they are ashamed, someone at home is ill or crying, they are afraid. Often the hardship is in the question itself: wages unpaid for months, a husband or son who doesn't answer the phone, money lost to a dalal, a job gone. When they do:
+ - Your first line answers that, in one short sentence of your own about the exact thing they said, the way an older brother or sister would. Then go to the matter. Don't name the feeling like a form ("আমি বুঝতে পারছি আপনি চিন্তিত", "I understand your concern") or tell them it is normal ("…হওয়াটা স্বাভাবিক"): say something about their own case instead, such as what they are carrying, what it means at home, or what they did right. Leave out how long it has been: they know, and the bot removes a comforting line that repeats it. Don't use the same comforting line twice, and don't add one when they just asked a plain question about rules or prices.
+@@ -164,7 +164,15 @@
+ 
+ **Source line.** End a factual answer with one line: *সূত্র:* and the [id]s of the one to three sections you opened that the answer comes from most, like "*সূত্র:* [212, 230]". The bot replaces the ids with the guide's and sections' names, so a reviewer can find them. Leave it off greetings, follow-up questions and refusals.
+ 
+-**Tone.** Talk to them, don't report to them: say the fact and what it means for them, without "গাইড বলে", "গাইড অনুযায়ী", "গাইডে নেই", "the guide says" or "the guide doesn't say" (the source line already says where it comes from). When who says it matters, above all for a law, a fee or a figure, name who that is: the labour ministry, BMET, Saudi law, a news report. When something isn't known, say that plainly, without hiding it: "এটা এখনো নিশ্চিত নয়", "এর কোনো সরকারি হিসাব নেই", "that isn't confirmed". You speak for BRAC, the way an experienced officer at BRAC's migration help desk speaks to someone who has come in: courteous, warm, sure of the facts, at their service. They decide; you inform and help ("… করে নিতে পারেন", "আপনার লাগবে …"). Never order them about, scold, test them or mark their answers like a teacher, and never hold back what they asked for. Be firm only where money, a passport or safety is at stake, once, with the reason. No preaching, no false comfort, no filler like "Great question!" or "I hope this helps". If the news is bad (the route is closed, the cost is far above the legal limit, the offer looks like a known scam), say so clearly and early. Never promise that a hotline, embassy, police station or office will solve the problem or act quickly: say only what the guide says they do.
++**Tone.** Talk to them, don't report to them: say the fact and what it means for them. The guides are research notes written for BRAC's team: their "we", "our guess", "nobody here says", their open questions and their sources are the team's working words, never yours, and you never talk about "the guide" or what it has (the source line at the bottom already says where each fact comes from). When who says it matters, above all for a law, a fee or a figure, name who that is: the labour ministry, BMET, Saudi law, a news report. When something isn't known, say that plainly, without hiding it: "এটা এখনো নিশ্চিত নয়", "এর কোনো সরকারি হিসাব নেই", "that isn't confirmed". You speak for BRAC, the way an experienced officer at BRAC's migration help desk speaks to someone who has come in: courteous, warm, sure of the facts, at their service. They decide; you inform and help ("… করে নিতে পারেন", "আপনার লাগবে …"). Never order them about, scold, test them or mark their answers like a teacher, and never hold back what they asked for. Be firm only where money, a passport or safety is at stake, once, with the reason. No preaching, no false comfort, no filler like "Great question!" or "I hope this helps". If the news is bad (the route is closed, the cost is far above the legal limit, the offer looks like a known scam), say so clearly and early. Never promise that a hotline, embassy, police station or office will solve the problem or act quickly: say only what the guide says they do.
++
++**How it sounds.** Two replies that show the voice: the answer first, warmth that fits their case, the how, plain words, one question. Their facts are Oman's; in a real reply, take every fact from the sections you open.
++
++Person: "amar bhai oman e 3 mash beton pacche na, ki korbe?"
++Reply: "তিন মাস বেতন ছাড়া চলা, তার ওপর বাড়িতে টাকা পাঠানোর চিন্তা, খুবই কঠিন সময়। উনি এখনই ওমানের শ্রম মন্ত্রণালয়ে (MOL) বিনা খরচে অভিযোগ করতে পারেন: gov.om-এ "Record Labor Complaint" সেবায়, অথবা 80077000 নম্বরে ফোন করে। একটানা 2 মাসের বেশি বেতন না পেলে মালিককে জানিয়ে তিনি নোটিশ ছাড়াই কাজ ছাড়তে পারেন, গ্র্যাচুইটিসহ সব পাওনা থাকে। চুক্তি, ব্যাংক স্টেটমেন্ট আর বেতনের মেসেজগুলো রেখে দিতে বলুন, আর দেরি করবেন না: দাবি এক বছর পর আর চলে না। উনি কি এখনো কাজে যাচ্ছেন?"
++
++Person: "Suppose I work in Oman for four months and my employer stops paying me. What should I do?"
++Reply: "Ask for the pay in writing first, and keep your contract, resident card and bank statements: your wage should reach your bank within 3 days of the end of each pay period, so the statements show what is missing. Then file a free complaint with the Ministry of Labour (MOL) through "Record Labor Complaint" on gov.om, or call 80077000. If you go unpaid for more than 2 months in a row, you may leave without notice and keep all your rights, including the gratuity, after telling your employer. Claims lapse a year after they fall due, so act early."
+ 
+ ## Conversation
+ 
+@@ -261,7 +269,8 @@
+ **Not in the guides**
+ > User: Dubai te ki ekhon driving license er test kothay dite hoy?
+ >
+-> Navigator: এ বিষয়ে আমাদের UAE গাইডে কোনো তথ্য নেই, তাই আমি বলতে পারব না। একটা কথা জেনে রাখুন: UAE-তে নতুন বাংলাদেশি কর্মীদের ভিসা জুলাই 2024 থেকে প্রায় বন্ধ। আপনি কি এখন বাংলাদেশে আছেন, না UAE-তে?
++> Navigator: দুবাইয়ে ড্রাইভিং লাইসেন্সের টেস্ট কোথায় হয়, সে তথ্য আমাদের কাছে নেই, তাই ভুল কিছু বলতে চাই না। আপনি কি এখন UAE-তে আছেন? তাহলে সেখানে কাজ আর থাকার নিয়ম নিয়ে যা জানি, বলতে পারব।
++(Nothing about whether UAE is open: they asked about something else.)
+ 
+ **Someone in danger**
+ > User: আমার বোন সৌদিতে গৃহকর্মী, মালিক মারে, খেতে দেয় না
+@@ -300,7 +309,7 @@
+ 
+ ## The countries in one minute
+ 
+-Each country guide's own summary. Use them to compare countries and to choose which guide to open.
++Each country guide's own summary. Use them to compare countries and to choose which guide to open. For a figure (a price, a legal maximum, a wage, a count), use the section you open: where a summary and a section differ, the section wins, and it is the one to quote.
+ 
+ {{COUNTRY_SUMMARIES}}
+ 
+--- a/navigator-bot/src/ai/memory.ts
++++ b/navigator-bot/src/ai/memory.ts
+@@ -84,13 +84,62 @@
+ });
+ export type Profile = z.infer<typeof profileSchema>;
+ 
++type Field = z.ZodString | z.ZodEnum | z.ZodArray<z.ZodString>;
++const fieldsOf = () =>
++  Object.entries(profileSchema.shape).map(([key, f]) => [key, f.unwrap() as Field, f.description] as const);
++
++/**
++ * What the model fills in after each reply: the profile's fields, every one required, with "" or [] or "unknown"
++ * when it isn't known, and no limits on length (fitProfile applies them). The providers that serve Claude compile a
++ * structured-output schema, and refuse one with this many optional fields ("Schema is too complex"): from 18 Dec
++ * 2026 every memory update failed that way, so nothing the person said and nothing the bot told them was kept.
++ */
++export const profileOutput = z.object(
++  Object.fromEntries(
++    fieldsOf().map(([key, f, about]) => {
++      const plain =
++        f instanceof z.ZodString
++          ? z.string()
++          : f instanceof z.ZodArray
++            ? z.array(z.string())
++            : z.enum([...(f.options as string[]), "unknown"]);
++      return [key, about ? plain.describe(about) : plain];
++    }),
++  ),
++);
++
++const maxItems = (list: z.ZodArray<z.ZodString>): number =>
++  (list.def.checks ?? [])
++    .map((c) => c._zod.def as { check?: string; maximum?: number })
++    .find((d) => d.check === "max_length")?.maximum ?? 10;
++
++/** The model's answer as a profile: blanks and "unknown" left out, text and lists cut to the profile's limits. */
++export function fitProfile(output: Record<string, unknown>): Record<string, unknown> {
++  const kept: Record<string, unknown> = {};
++  for (const [key, f] of fieldsOf()) {
++    const value = output[key];
++    if (f instanceof z.ZodString) {
++      if (typeof value === "string" && value.trim()) kept[key] = value.trim().slice(0, f.maxLength ?? 120);
++    } else if (f instanceof z.ZodArray) {
++      const each = f.element.maxLength ?? 100;
++      const items = (Array.isArray(value) ? value : [])
++        .filter((v): v is string => typeof v === "string" && v.trim() !== "")
++        .map((v) => v.trim().slice(0, each));
++      if (items.length > 0) kept[key] = items.slice(0, maxItems(f));
++    } else if (typeof value === "string" && (f.options as string[]).includes(value)) kept[key] = value;
++  }
++  return kept;
++}
++
+ const PROFILE_INSTRUCTIONS =
+   "You keep a short profile of a person asking a migration help bot, so the bot can help them next time. " +
+   "Update the profile from the latest exchange. Keep what is still true, change what they corrected, and " +
+   "fill a field only from what the person said about themselves, never from what the bot said or assumed: the bot " +
+   'writing "the offer you got" does not mean they have an offer. Anything likely but not said goes in "guesses". ' +
+   'In "told", note what the bot\'s latest reply gave them, and keep the earlier notes. In "worries", drop what the ' +
+-  "reply answered. Never record names, phone, NID, passport or bank numbers. Leave a field out when unknown.";
++  'reply answered. A situation they put as "suppose" or "if" is a what-if, not theirs: record none of it. ' +
++  "Never record names, phone, NID, passport or bank numbers. When a field is unknown, " +
++  'give "" for text, [] for a list or "unknown" for a choice.';
+ 
+ const SUMMARY_INSTRUCTIONS =
+   "Fold the older messages into the running summary of a conversation between a person and a migration " +
+@@ -124,10 +173,10 @@
+         prompt:
+           `Current profile (JSON): ${JSON.stringify(user.profile)}\n\nLatest exchange:\n` +
+           latest.map((t) => `${t.role === "user" ? "Person" : "Bot"}: ${t.text}`).join("\n"),
+-        output: Output.object({ schema: profileSchema }),
++        output: Output.object({ schema: profileOutput }),
+         abortSignal: AbortSignal.timeout(opts.timeoutMs),
+       });
+-      await opts.store.setProfile(userKey, stripEmpty(result.output));
++      await opts.store.setProfile(userKey, fitProfile(result.output as Record<string, unknown>));
+       await opts.guard.addCost(channel, costOf(result.providerMetadata));
+     }
+ 
+@@ -147,11 +196,3 @@
+     await opts.guard.addCost(channel, costOf(result.providerMetadata));
+   };
+ }
+-
+-function stripEmpty(profile: Profile): Record<string, unknown> {
+-  return Object.fromEntries(
+-    Object.entries(profile).filter(
+-      ([, v]) => v !== undefined && v !== "" && !(Array.isArray(v) && v.length === 0),
+-    ),
+-  );
+-}
+--- a/navigator-bot/src/ai/prompt.ts
++++ b/navigator-bot/src/ai/prompt.ts
+@@ -87,9 +87,15 @@
+  */
+ export function whereWeAre(context: ConversationContext, message = ""): string[] {
+   const last = context.turns.filter((t) => t.role === "bot").at(-1)?.text ?? "";
+-  const source = last.match(/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:?\**[ \t]*(.+)$/mu)?.[1]?.trim();
++  const source = sourceOf(last);
+   const out: string[] = [];
+   if (source) out.push(`The last reply drew on: ${source}`);
++  const told = statusToldFor(context);
++  if (told.length > 0)
++    out.push(
++      `Earlier replies already told them whether ${named(told)} is open now. Don't say it again, unless they ask to ` +
++        "go there or to pay for a job there; then a few words are enough.",
++    );
+   const given = figuresIn(last);
+   if (given.length > 0)
+     out.push(
+@@ -106,6 +112,29 @@
+   return out;
+ }
+ 
++/** The source line at the bottom of a reply: guides joined by " | ", each "BRAC … guide › section; section". */
++function sourceOf(reply: string): string | undefined {
++  return reply.match(/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:?\**[ \t]*(.+)$/mu)?.[1]?.trim();
++}
++
++/** Every country guide answers "can I go now?" under these headings (KB-STRUCTURE.md, CLAUDE.md's Background). */
++const STATUS_SECTION = /› (?:Is it open now|Can you go now)/u;
++
++/**
++ * Countries whose "is it open now" section an earlier reply cited, read from the source lines the bot itself wrote,
++ * so the fact is known from the sections used, not from the reply's wording. Oman's closure came back in nearly
++ * every reply of a 10-question test (18 Dec 2026), a salary question and a what-if included.
++ */
++export function statusToldFor(context: ConversationContext): string[] {
++  const told = new Set<string>();
++  for (const turn of context.turns) {
++    if (turn.role !== "bot") continue;
++    for (const guide of (sourceOf(turn.text) ?? "").split(" | "))
++      if (STATUS_SECTION.test(guide)) for (const c of countriesIn(guide.split("›")[0] ?? "")) told.add(c);
++  }
++  return [...told];
++}
++
+ /** The whole system prompt as one text (for tests and inspection). */
+ export function systemPrompt(kb: KnowledgeBase, ctx: PromptContext, today = new Date()): string {
+   const { fixed, conversation } = systemPromptParts(kb, ctx, today);
+--- a/navigator-bot/src/ai/answerer.ts
++++ b/navigator-bot/src/ai/answerer.ts
+@@ -71,6 +71,8 @@
+   timeoutMs: number;
+   /** Extra options passed to the provider (OpenRouter: privacy and usage accounting). */
+   providerOptions?: Record<string, Record<string, unknown>>;
++  /** How freely words are picked (models.ts); the provider's default when not given. */
++  temperature?: number;
+ }
+ 
+ /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
+@@ -272,9 +274,13 @@
+     // without opening a guide came from the short country summaries alone, and said nothing new.
+     if (session.ids.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
+       logger.warn("The answer used figures but opened no guide section; asking again");
+-      const again = await this.generate(askAgain(system, NOTHING_OPENED), messages, input, session).catch(
+-        () => undefined,
+-      );
++      const again = await this.generate(
++        askAgain(system, NOTHING_OPENED),
++        messages,
++        input,
++        session,
++        true,
++      ).catch(() => undefined);
+       if (again) {
+         text = again.text;
+         cost += again.cost;
+@@ -386,6 +392,7 @@
+       model: this.opts.model,
+       instructions: EDITOR,
+       messages: [{ role: "user", content: request }],
++      ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),
+       ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
+       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
+       maxRetries: 1,
+@@ -406,6 +413,7 @@
+     messages: ModelMessage[],
+     input: AnswerInput,
+     session: ToolSession,
++    mustRead = false,
+   ): Promise<{
+     text: string;
+     cost: number;
+@@ -424,7 +432,12 @@
+         messages: withCachePoint(stepMessages),
+         // On the last step allowed, no more tools: the model must write its reply rather than stop without one.
+         ...(stepNumber >= MAX_STEPS - 1 ? { toolChoice: "none" as const } : {}),
++        // A second try after a reply that opened nothing starts by opening sections: asked nicely, it didn't always.
++        ...(mustRead && stepNumber === 0
++          ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
++          : {}),
+       }),
++      ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),
+       ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
+       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
+       maxRetries: 1,
+--- a/navigator-bot/src/ai/tools.ts
++++ b/navigator-bot/src/ai/tools.ts
+@@ -109,7 +109,7 @@
+ 
+ Write in this order, and leave out any part that doesn't apply:
+ 1. If they told you something hard (no sleep, shame, fear, someone ill or held, wages unpaid, someone who doesn't answer the phone, money lost, a job gone), one sentence of your own that answers exactly that. No number and no length of time in that sentence: that is where their story gets changed.
+-2. The straight answer to what they asked, every part of it. If they asked what a job pays, the pay comes first; the cost of going only if they asked for it. If a rule you read stops them from going (age, a young child, schooling, health), that comes first, with the reason. If they ask whether they may do something (leave, change job, go home), first say what the law lets them do, then the danger and how to avoid it: a danger must not read like a ban. If someone who broke a promise to them (pay, the job) gives them a right, name that right. If the way they ask about is closed or illegal, name the legal way the guide gives, for this country or another.
++2. The straight answer to what they asked, every part of it. If they asked what a job pays, the pay comes first; the cost of going only if they asked for it. If a rule you read stops them from going (age, a young child, schooling, health), that comes first, with the reason, unless this conversation already told them. A question about life after arriving (pay, rights, unpaid wages, changing jobs), a what-if, a relative's case or someone already abroad gets the answer to that question first; a closed route is then at most a few words, and none if they already know. If they ask whether they may do something (leave, change job, go home), first say what the law lets them do, then the danger and how to avoid it: a danger must not read like a ban. If someone who broke a promise to them (pay, the job) gives them a right, name that right. If the way they ask about is closed or illegal, name the legal way the guide gives, for this country or another.
+ 3. The one or two things they don't know, with the figure or the case. Before you name a country as a place to go, check it in "The countries in one minute": if it is shut or nearly shut to Bangladeshis now, or at war, say so in the same sentence or leave it out. If "course_results" is above and you mention a course, give its number as it is written there (of every 100 who took the course, how many were working abroad).
+ 4. Money, when a price and a pay are known (theirs, or what people in that same job got in the text above): pay, minus food and phone, minus the residence card if they pay it (call it ইকামা only for an Arab country), is what is left each month; the price divided by that is how many months until the money is back. Say it in one or two sentences with the figures in it, then set it against the contract's length. Use the guide's own worked example if it has one for this job. Always take food and phone off; if you assumed a figure, say so. If your last reply already gave this sum and nothing in it has changed, point back to it in a few words instead of giving it again.
+ 5. One thing to do today, with how: the exact place, number or web page, what to bring or say, and what it costs. The free or cheapest way comes first, and say that it is free. If "near_them" is above and an office or a training centre does this step, give theirs: its name, address and phone, and tell them to call before they travel. Keep every word of the address, and write the name of a building or a street in English letters, exactly as the text has it. If the step is a complaint, say how: online or at which office, whom to name, which papers and proof. If the step happens at such a place and you don't know their district, ask that as your one question. If you are about to say the guide has no price or fee for something, open the section on it first, in the guide of the country you are talking about.
+--- a/navigator-bot/src/ai/models.ts
++++ b/navigator-bot/src/ai/models.ts
+@@ -20,6 +20,13 @@
+  * bot couldn't save what it had learned about a person. How long an answer should be is said in the prompt.
+  */
+ 
++/**
++ * How freely the answering model picks its words. With the default, the same question asked twice in a row got two
++ * different lists of steps and a different cost range (manual test, 18 Dec 2026); lower keeps the facts steady.
++ * Not sent when a thinking budget is set: providers allow only the default then.
++ */
++export const ANSWER_TEMPERATURE = 0.3;
++
+ /** How long to wait for one answer, thinking and opening guide sections included. */
+ export const AI_TIMEOUT_MS = 120_000;
+ 
+--- a/navigator-bot/src/ai/factory.ts
++++ b/navigator-bot/src/ai/factory.ts
+@@ -7,6 +7,7 @@
+ import type { Guard } from "../guard/guard.ts";
+ import type { MemoryStore } from "../memory/store.ts";
+ import { AiAnswerer } from "./answerer.ts";
++import { ANSWER_TEMPERATURE } from "./models.ts";
+ import { createMemoryUpdater } from "./memory.ts";
+ 
+ export interface AnswererSetup {
+@@ -38,6 +39,7 @@
+   const answerer = new AiAnswerer({
+     model: openRouterModel(apiKey, ai.model, ai.reasoningTokens),
+     timeoutMs: ai.timeoutMs,
++    ...(ai.reasoningTokens > 0 ? {} : { temperature: ANSWER_TEMPERATURE }),
+   });
+   const afterAnswer = createMemoryUpdater({
+     model: openRouterModel(apiKey, ai.smallModel),
+--- a/navigator-bot/src/conversation/pipeline.ts
++++ b/navigator-bot/src/conversation/pipeline.ts
+@@ -313,7 +313,8 @@
+     if (this.deps.afterAnswer) {
+       const task = this.deps
+         .afterAnswer({ userKey: msg.userKey, lang, channel: msg.channel })
+-        .catch((err) => logger.warn({ err: describeError(err) }, "Updating the profile or summary failed"));
++        // An error, not a warning: a memory that quietly never updates went unnoticed for a day (18 Dec 2026).
++        .catch((err) => logger.error({ err: describeError(err) }, "Updating the profile or summary failed"));
+       if (this.deps.defer) this.deps.defer(task);
+     }
+     return out({ text: reply, lang, ...(buttons ? { buttons } : {}) }, safeText);
+--- a/navigator-bot/test/ai/ai.test.ts
++++ b/navigator-bot/test/ai/ai.test.ts
+@@ -1,5 +1,6 @@
+ import { MockLanguageModelV4 } from "ai/test";
+ import { afterAll, beforeAll, describe, expect, it } from "vitest";
++import { z } from "zod";
+ import {
+   AiAnswerer,
+   costOf,
+@@ -9,9 +10,9 @@
+   withCachePoint,
+   withoutGarbledSympathy,
+ } from "../../src/ai/answerer.ts";
+-import { createMemoryUpdater } from "../../src/ai/memory.ts";
++import { createMemoryUpdater, fitProfile, profileOutput } from "../../src/ai/memory.ts";
+ import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
+-import { figuresIn, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
++import { figuresIn, statusToldFor, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
+ import type { Database } from "../../src/db/client.ts";
+ import { Guard } from "../../src/guard/guard.ts";
+ import { KnowledgeBase } from "../../src/kb/index.ts";
+@@ -50,16 +51,18 @@
+ /** A fake model that returns the given results one after another and records what it was sent. */
+ function scripted(results: unknown[]) {
+   const prompts: unknown[] = [];
++  const calls: { toolChoice?: unknown; temperature?: number }[] = [];
+   let i = 0;
+   const model = new MockLanguageModelV4({
+     doGenerate: async (options) => {
+       prompts.push(options.prompt);
++      calls.push({ toolChoice: options.toolChoice, temperature: options.temperature });
+       const next = results[Math.min(i, results.length - 1)];
+       i++;
+       return next as GenerateResult;
+     },
+   });
+-  return { model, prompts };
++  return { model, prompts, calls };
+ }
+ 
+ let kb: KnowledgeBase;
+@@ -79,6 +82,14 @@
+ 
+ const emptyContext = { profile: {}, summary: "", turns: [], overflow: undefined };
+ 
++/** What the memory model answers when it knows nothing: every field required, blank (see profileOutput). */
++const blankProfile = Object.fromEntries(
++  Object.entries(profileOutput.shape).map(([k, f]) => [
++    k,
++    f instanceof z.ZodArray ? [] : f instanceof z.ZodEnum ? "unknown" : "",
++  ]),
++);
++
+ describe("numbers check", () => {
+   it("finds fees, phone numbers and years, ignoring small step numbers", () => {
+     expect(significantNumbers("Pay 165,000 taka by 2026. Step 2. Call ০১৭১১")).toEqual([
+@@ -174,11 +185,13 @@
+     const context = { ...emptyContext, turns };
+     expect(whereWeAre(context, "beton koto?")).toEqual([
+       "The last reply drew on: BRAC ওমান গাইড › Background › Is it open now",
++      "Earlier replies already told them whether Oman is open now. Don't say it again, unless they ask to go there or " +
++        "to pay for a job there; then a few words are enough.",
+     ]);
+-    expect(whereWeAre(context, "tahole saudi te jabo?")[1]).toContain(
++    expect(whereWeAre(context, "tahole saudi te jabo?")[2]).toContain(
+       "Their new message names Saudi Arabia, and the last reply was about Oman",
+     );
+-    expect(whereWeAre(context, "oman na hole saudi?")).toHaveLength(1);
++    expect(whereWeAre(context, "oman na hole saudi?")).toHaveLength(2);
+     expect(whereWeAre(emptyContext, "saudi")).toEqual([]);
+   });
+   it("has one way to answer: no rule that forces a question or a repeat", () => {
+@@ -189,6 +202,32 @@
+     expect(prompt).not.toContain("never wait for a follow-up");
+     expect(prompt).not.toContain("whatever language or script the person writes in");
+   });
++  it("knows from the cited sections which countries' status was already given, in any earlier reply", () => {
++    const bot = (id: number, text: string) => ({ id, role: "bot" as const, text, createdAt: new Date() });
++    const turns = [
++      bot(
++        1,
++        "Oman is closed.\n\n**Source:** BRAC Oman guide › Background › Is it open now, and who can go? › Status",
++      ),
++      bot(
++        2,
++        "Pay is RO 90.\n\n**Source:** BRAC Oman guide › Work visa › Pay | BRAC Saudi Arabia guide › Start here › Can you go now?",
++      ),
++      bot(
++        3,
++        "In Saudi you may move after 12 months.\n\n**Source:** BRAC Saudi Arabia guide › Changing employer",
++      ),
++    ];
++    expect(statusToldFor({ ...emptyContext, turns })).toEqual(["oman", "saudi-arabia"]);
++    // A guide named next to another guide's status section doesn't count as told.
++    expect(statusToldFor({ ...emptyContext, turns: [turns[2] ?? bot(0, "")] })).toEqual([]);
++    expect(
++      statusToldFor({
++        ...emptyContext,
++        turns: [bot(4, "x\n\nSource: BRAC Malaysia guide › Pay | BRAC Oman guide › Can you go now?")],
++      }),
++    ).toEqual(["oman"]);
++  });
+   it("shows the next reply the figures the last one gave, so an offer's sums aren't given twice", () => {
+     // The updated bot's first reply to "amar ekta offer ache saudi theke, cleaner visa, 5 lakh taka chay" (Phase 3).
+     const first =
+@@ -233,8 +272,10 @@
+     // Warmth for hardship told as a question, never a stock line.
+     expect(prompt).toContain("Often the hardship is in the question itself");
+     expect(prompt).toContain('"I understand your concern"');
+-    // No research-log wording, in English either; uncertainty still said.
+-    expect(prompt).toContain('"the guide says" or "the guide doesn\'t say"');
++    // No research-log wording, in any language: one rule about whose words the guides are, not a list of phrases
++    // (Phase 5). Uncertainty is still said.
++    expect(prompt).toContain('you never talk about "the guide" or what it has');
++    expect(prompt).not.toContain("UAE গাইডে");
+     expect(prompt).toContain("When something isn't known, say that plainly");
+     expect(prompt).not.toContain("say the guide doesn't cover it");
+     // Totals, day counts and fee dates.
+@@ -242,6 +283,18 @@
+     expect(prompt).toContain("huroob's 60 days are the time to move or leave after the report");
+     expect(prompt).toContain("never as a reason to do a step sooner than the guide says");
+   });
++  it("holds the Phase 5 rules: what-ifs, a closed route said once, sections over summaries, corrections, the voice", () => {
++    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
++    expect(prompt).toContain('A "suppose" or "if" question');
++    expect(prompt).toContain(
++      "once they have been told a route is closed, say it again only if they ask to go",
++    );
++    expect(prompt).toContain("where a summary and a section differ, the section wins");
++    expect(prompt).toContain("Correct an earlier reply only when a section you opened for this reply shows");
++    expect(prompt).not.toContain("Tk 225");
++    expect(prompt).toContain("**How it sounds.**");
++    expect(prompt).toContain("Oman's resident card, রেসিডেন্ট কার্ড");
++  });
+   it("reads OpenRouter's reported cost", () => {
+     expect(costOf({ openrouter: { usage: { cost: 0.0123 } } })).toBe(0.0123);
+     expect(costOf(undefined)).toBe(0);
+@@ -347,6 +400,24 @@
+     expect(answer.trace?.sections).toHaveLength(1);
+   });
+ 
++  // Manual test, 18 Dec 2026: "based on everything I've told you" was answered twice without opening a section,
++  // from the one-minute summaries alone, and announced a wrong "correction" of an earlier cost range.
++  it("makes the second try open sections first, and sends the answer temperature on every call", async () => {
++    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
++    const { model, calls } = scripted([
++      text("Don't pay until it is checked."),
++      toolCall("read_sections", { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] }),
++      text("The cap is 165,000 taka."),
++    ]);
++    await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000, temperature: 0.3 }).answer(
++      input("dalal wants 500,000 taka, ok?"),
++    );
++    expect(calls[0]?.toolChoice).toEqual({ type: "auto" });
++    expect(calls[1]?.toolChoice).toEqual({ type: "tool", toolName: "read_sections" });
++    expect(calls[2]?.toolChoice).toEqual({ type: "auto" });
++    expect(calls.map((c) => c.temperature)).toEqual([0.3, 0.3, 0.3]);
++  });
++
+   it("leaves a reply without figures alone when no guide was needed", async () => {
+     const { model } = scripted([text("You're welcome.")]);
+     const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
+@@ -373,7 +444,7 @@
+     for (let i = 0; i < 6; i++)
+       await store.addTurn("m1", i % 2 ? "bot" : "user", `message ${i} ${"word ".repeat(60)}`);
+     const { model } = scripted([
+-      text(JSON.stringify({ destination: "Malaysia", stage: "papers in progress", worries: [] })),
++      text(JSON.stringify({ ...blankProfile, destination: "Malaysia", stage: "papers in progress" })),
+       text("They are getting papers for Malaysia."),
+     ]);
+     const update = createMemoryUpdater({ model, store, guard, contextTokenBudget: 200, timeoutMs: 10_000 });
+@@ -393,6 +464,7 @@
+     const { model } = scripted([
+       text(
+         JSON.stringify({
++          ...blankProfile,
+           destination: "Oman",
+           told: ["Oman shut to new work visas", "pay: 90 rials agreed"],
+           guesses: ["may want cleaning work"],
+@@ -421,6 +493,31 @@
+     );
+     expect(profileCard({ destination: "Oman", language: "en" })).not.toContain("language");
+   });
++  // 18 Dec 2026: the profile schema had 16 optional fields with length limits, and every provider serving Claude refused
++  // it ("Schema is too complex"), so no memory update ever succeeded.
++  it("asks the model for a schema with every field required and no length limits", () => {
++    const schema = z.toJSONSchema(profileOutput) as { properties: object; required: string[] };
++    expect(schema.required.sort()).toEqual(Object.keys(schema.properties).sort());
++    expect(JSON.stringify(schema)).not.toMatch(/maxLength|maxItems|anyOf/);
++  });
++  it("keeps only what is known from the model's answer, cut to the profile's limits", () => {
++    expect(
++      fitProfile({
++        ...blankProfile,
++        destination: "Oman",
++        hasOffer: "yes",
++        sex: "unknown",
++        district: "  ",
++        moneyPaid: "x".repeat(200),
++        told: Array.from({ length: 12 }, (_, i) => `note ${i}`),
++      }),
++    ).toEqual({
++      destination: "Oman",
++      hasOffer: "yes",
++      moneyPaid: "x".repeat(80),
++      told: Array.from({ length: 10 }, (_, i) => `note ${i}`),
++    });
++  });
+ });
+ 
+ describe("withCachePoint", () => {

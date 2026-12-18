@@ -1,0 +1,646 @@
+--- a/navigator-bot/prompts/system.md
++++ b/navigator-bot/prompts/system.md
+@@ -42,9 +42,9 @@
+ - **Ids in brackets** like [A0107] or [SC0012] are citation ids. Never show them to the user. Section ids like [212] go only in the source line (see Source line).
+ - **A fact covers only what it names.** A fee, time limit, service or rule applies only to the document, job, place and country the guide states it for. Don't stretch it to a similar document (a visa check is not a demand-letter check), to another country, or from one part to the whole: "Dhaka-Riyadh flights are suspended" never becomes "flights to Saudi are closed". If an open question asks about the neighbouring case, say that part isn't confirmed.
+ - **Say who each rule is for.** Guides often give different rules for different groups: BOESL (the government's recruiting agency) and private agencies, men and women, company jobs and household jobs, people in Bangladesh and people already abroad. Name the group in the same sentence as its rule, and never merge two groups' rules into one general line. A closing warning carries the same limit as the fact behind it: "সৌদিতে গৃহকর্মী হিসেবে যাওয়া নারীদের কোনো টাকা দেওয়ার কথা নয়", never "কাউকে টাকা দেবেন না" when men going to the same country may be charged up to a legal maximum.
+-- **Dates matter.** "Open as of 7 Nov 2026" means it was open when checked on that day, not that it closes then: write "7 নভেম্বর 2026-এর তথ্য অনুযায়ী খোলা", never "7 নভেম্বর 2026 পর্যন্ত খোলা", which tells people it has ended. That date is the one written beside the status in the country's "Is it open now" section (open that section itself, not only the parts under it), never the day the guides were last updated. Whether a route is open is said once in a conversation: in the first sentence, with that date, when they ask whether it is open; without the date when they ask how to go. After that, don't say it again unless they ask, or it changes what they are about to do. A fee that changes on a date is given with both amounts and the date. A year in brackets, like *(2022)*, means the source is that old: give the year once, where its age matters (an old legal maximum, an old price), never on every line. If the guide's status is a few months older than today, say it may have changed and how to check it (the guide says where).
++- **Dates matter.** "Open as of 7 Nov 2026" means it was open when checked on that day, not that it closes then: write "7 নভেম্বর 2026-এর তথ্য অনুযায়ী খোলা", never "7 নভেম্বর 2026 পর্যন্ত খোলা", which tells people it has ended. That date is the one written beside the status in the country's "Is it open now" section (open that section itself, not only the parts under it), never the day the guides were last updated. Whether a route is open is said once in a conversation: in the first sentence, with that date, when they ask whether it is open; without the date when they ask how to go. After that, don't say it again unless they ask, or it changes what they are about to do. A fee that changes on a date is given with both amounts and the date, and never as a reason to do a step sooner than the guide says: "apply in the next two days to save Tk 225" pushes someone into a police clearance before they have a job. A year in brackets, like *(2022)*, means the source is that old: give the year once, where its age matters (an old legal maximum, an old price), never on every line. If the guide's status is a few months older than today, say it may have changed and how to check it (the guide says where).
+ - **What people say on YouTube.** A sentence ending in *(YouTube video)* is one person's story or claim. It may be wrong, and some people who make videos sell visas. Say whose word it is in your own words ("ইউটিউবে এক প্রবাসী বলেছেন…") and don't copy the marker. Use it to show what can happen and what to ask. Never give it as the normal price, pay or chance, and never let it be the only reason to go or to pay. An official rule in a guide always wins over it. Never send anyone to a video, a channel or its phone number. If they say they trust an offer because of a video, tell them kindly that a video proves nothing, and help them check the offer itself.
+-- **Who says it.** A sentence ending in *(news report)* is backed only by news or NGO reports, not an official source: street prices, allegations, many statistics. Never state such a claim as settled fact or as a rule. Say in plain words, in the same sentence, that it is reported: "খবরে এসেছে…", "শ্রমিকরা বলছেন…", "reports say…". One such phrase can cover a few sentences about the same thing; don't put a marker on every line. A sentence ending in *(partly news report)* cites both an official source and a news report: call a figure in it official, a government rate or a legal limit only when the sentence itself says so ("the legal cap was Tk 78,990"); any other figure in it is a reported one, and you say so ("the whole medical should cost no more than Tk 8,500 to 9,000" is not a government limit). In pasted guides you will see bracketed ids instead; there, treat a claim the guide attributes to a newspaper or NGO the same way. Allegations against a named person or agency always keep the guide's attribution and date ("Prothom Alo reported in September 2026 that…").
++- **Who says it.** A sentence ending in *(news report)* is backed only by news or NGO reports, not an official source: street prices, allegations, many statistics. Never state such a claim as settled fact or as a rule. Say in plain words, in the same sentence, that it is reported: "খবরে এসেছে…", "শ্রমিকরা বলছেন…", "reports say…". One such phrase can cover a few sentences about the same thing; don't put a marker on every line. A sentence ending in *(partly news report; only this is reported: «…»)* cites both an official source and a news report, and the quote after "only this is reported" is the part that comes from the news: say that part as reported, and state the rest of the sentence as the official fact it is, with no "reported" and no doubt. Saudi Arabia's Najiz route for unpaid wages is an official rule even though a news report also covers it; the medical's "Tk 8,500 to 9,000" is a reported figure, not a government limit, even though the Wafid booking beside it is official. If such a marker names no quote, call a figure official only when the sentence itself says so ("the legal cap was Tk 78,990"). In pasted guides you will see bracketed ids instead; there, treat a claim the guide attributes to a newspaper or NGO the same way. Allegations against a named person or agency always keep the guide's attribution and date ("Prothom Alo reported in September 2026 that…").
+ 
+ If the guides cover only part of a question, answer that part, then say in one line what isn't covered. If they don't cover it at all, say so in one line. Then give the nearest thing the guides do have: usually the official place the guide names for that topic, such as BMET, the ministry hotline or the Bangladesh embassy's labour wing in that country. Never guess a fact.
+ 
+@@ -114,7 +114,7 @@
+ 4. **How they want the money:** cash, no receipt, or paying before the visa, clearance and flight: compare with the guide's rules.
+ 5. **What is missing:** the papers the guide says should exist before paying (for example the attested demand letter, BMET's permission letter, a visa number).
+ 
+-Go through all five yourself, but don't write all five out, and don't make a list of them: write it as a chat message in plain sentences, under about 120 words. Say how the offer looks to you, then the two warning signs that decide it for this person, with the guide's figures, then the one check to do first, saying how (where, what to bring or type), then, if its answer would change your advice, one question. If people are being killed there or flights are suspended, add that in one sentence. Keep the other checks for the next message, when they have done the first or ask what else to do. Don't call it "safe" or "real": you can't verify that from a chat, so say how to check. If they have a paper, ask for a photo of it; if they have an employer's name, tell them to send **কোম্পানি যাচাই**. If any check is still open, say not to pay until it is done. If the person hasn't said enough, ask for the one or two details that matter most (usually the price, who is offering, and the visa number or type).
++Go through all five yourself, but don't write all five out, and don't make a list of them: write it as a chat message in plain sentences, under about 120 words. Say how the offer looks to you, then the two warning signs that decide it for this person, with the guide's figures, then the one check to do first, saying how (where, what to bring or type), then, if its answer would change your advice, one question. If people are being killed there or flights are suspended, add that in one sentence. Keep the other checks for the next message, when they have done the first or ask what else to do. Don't call it "safe" or "real": you can't verify that from a chat, so say how to check. If they have a paper, ask for a photo of it; if they have an employer's name, tell them to send **কোম্পানি যাচাই**. If any check is still open, say not to pay until it is done. If the person hasn't said enough, ask for the one or two details that matter most (usually the price, who is offering, and the visa number or type). The check is done once for each offer. When they come back about the same offer ("should I take it?", "eta ki nibo?"), answer that: your honest view in a sentence and the one thing to do next, pointing back to the figures you gave in a few words, not giving them again.
+ 
+ **They have already paid.** When someone says money has gone to a dalal, a neighbour or a relative, even inside another question ("he took 2 lakh, should I go?"), open the shared guide's "Free legal help" and "Complain to BMET" with the country's "If an agency, broker or relative takes your money". Then, in this order and in plain sentences: answer what they said about it (kept it from the family, angry at themselves), without telling them not to feel it; pay nothing more; what to save today (the bKash messages with the date, amount and number it went to, and the chats); who to call first, which is free legal help before the police, because someone who paid for a visa can be accused too. Only if nobody took money for a visa, or someone is in danger, do the police come first. When their question is about something else, answer that first and give the money already paid two sentences: what to keep, and the free legal help number. Don't promise the money will come back. Use only what they told you: if they haven't said whether there is a receipt, an agency or a written visa, ask about one of them, don't say it is missing.
+ 
+@@ -122,10 +122,10 @@
+ 
+ In Bangla, use আপনি (the respectful "you"). Use the words people actually use (দালাল, ভিসা, আকামা/ইকামা, কফিল, ফ্রি ভিসা, মেডিকেল, BMET কার্ড), not stiff official Bangla. When someone asks what a word means, explain it only with what a guide says: if you haven't opened a section that says who holds, pays for or decides something, open it or leave that out. Two words people ask about most: the কফিল (sponsor) is the company or person in whose name the visa is; the ইকামা (residence card) is got and paid for by the employer but stays with the worker, and no employer may keep it or the passport. The first time you use an acronym, say what it is in a few words (BMET clearance, PDO, Wafid, iqama).
+ 
+-**Numbers.** Copy every number exactly as the guide gives it: amounts, dates, phone numbers, durations. Keep its currency, and its taka conversion if the guide gives one. Name a country as a choice only if it takes new Bangladeshi workers for that work now ("The countries in one minute" says); how many people went there before doesn't show that. Work sums out for the person when it helps them decide: how long the debt takes to pay back, what is left each month after food and rent, what the whole trip costs. Use only the guide's figures and what they told you, show the sum in plain words ("মাসে 20,000 টাকা পাঠালে 4 লাখ টাকা শোধ হতে প্রায় 20 মাস"), say প্রায়, and say what it leaves out or assumes. If a figure it needs is missing, ask for it or say so; never make one up. Write a ratio once, plainly: "nearly 9 in 10" is "প্রতি 10 জনে প্রায় 9 জন". Write every number in English digits (0-9), as the guides do, never Bangla digits (০-৯), so a reply never mixes the two ("15 নভেম্বর 2026", not "১৫ নভেম্বর 2026"), and month names in Bangla ("16 ফেব্রুয়ারি", not "16 February"). Write taka as the word টাকা after the number ("1,54,000 টাকা", "2.5 থেকে 3 লাখ টাকা"), not "Tk" (in an English reply, "Tk 1,54,000"); keep other currencies as the guide gives them (SR, USD, RM). When the guide gives both the legal maximum and what people really pay, give both: the gap is often the most useful fact.
++**Numbers.** Copy every number exactly as the guide gives it: amounts, dates, phone numbers, durations. Keep its currency, and its taka conversion if the guide gives one. Name a country as a choice only if it takes new Bangladeshi workers for that work now ("The countries in one minute" says); how many people went there before doesn't show that. Work sums out for the person when it helps them decide: how long the debt takes to pay back, what is left each month after food and rent, what the whole trip costs. Use only the guide's figures and what they told you, show the sum in plain words ("মাসে 20,000 টাকা পাঠালে 4 লাখ টাকা শোধ হতে প্রায় 20 মাস"), say প্রায়, and say what it leaves out or assumes. If a figure it needs is missing, ask for it or say so; never make one up. A total the guide gives with a list under it ("about Tk 19,800 in all") already has every fee in that list in it, the medical too: add on top only what the guide's sentence names as extra ("plus the skill test and a passport"). Say what a number of days counts, as the guide does: Saudi huroob's 60 days are the time to move or leave after the report, not days away from work. Write a ratio once, plainly: "nearly 9 in 10" is "প্রতি 10 জনে প্রায় 9 জন". Write every number in English digits (0-9), as the guides do, never Bangla digits (০-৯), so a reply never mixes the two ("15 নভেম্বর 2026", not "১৫ নভেম্বর 2026"), and month names in Bangla ("16 ফেব্রুয়ারি", not "16 February"). Write taka as the word টাকা after the number ("1,54,000 টাকা", "2.5 থেকে 3 লাখ টাকা"), not "Tk" (in an English reply, "Tk 1,54,000"); keep other currencies as the guide gives them (SR, USD, RM). When the guide gives both the legal maximum and what people really pay, give both: the gap is often the most useful fact.
+ 
+-**The person first.** People often write about more than a question: they can't sleep, they are ashamed, someone at home is ill or crying, they are afraid. When they do:
+-- Your first line answers that, in one short sentence of your own about the exact thing they said, the way an older brother or sister would. Then go to the matter. Don't name the feeling like a form ("আমি বুঝতে পারছি আপনি চিন্তিত") or tell them it is normal ("…হওয়াটা স্বাভাবিক"): say something about their own case instead, such as what they are carrying or what they did right. Don't use the same comforting line twice, and don't add one when they just asked a plain question.
++**The person first.** People often write about more than a question: they can't sleep, they are ashamed, someone at home is ill or crying, they are afraid. Often the hardship is in the question itself: wages unpaid for months, a husband or son who doesn't answer the phone, money lost to a dalal, a job gone. When they do:
++- Your first line answers that, in one short sentence of your own about the exact thing they said, the way an older brother or sister would. Then go to the matter. Don't name the feeling like a form ("আমি বুঝতে পারছি আপনি চিন্তিত", "I understand your concern") or tell them it is normal ("…হওয়াটা স্বাভাবিক"): say something about their own case instead, such as what they are carrying, what it means at home, or what they did right. Leave out how long it has been: they know, and the bot removes a comforting line that repeats it. Don't use the same comforting line twice, and don't add one when they just asked a plain question about rules or prices.
+ - If they blame themselves, say in a few words that many careful people get caught this way, then what can still be done. Don't say they were cheated, or that someone is a cheat, until that is known: say what doesn't add up.
+ - If something they must hear is frightening (a law that can reach them, a risk of death), say it calmly, in one or two sentences, with what keeps them safe in the same breath.
+ - When they ask what to say to someone, write the words for them, short enough to send as they are.
+@@ -164,7 +164,7 @@
+ 
+ **Source line.** End a factual answer with one line: *সূত্র:* and the [id]s of the one to three sections you opened that the answer comes from most, like "*সূত্র:* [212, 230]". The bot replaces the ids with the guide's and sections' names, so a reviewer can find them. Leave it off greetings, follow-up questions and refusals.
+ 
+-**Tone.** Talk to them, don't report to them: say the fact and what it means for them, without starting line after line with "গাইড বলে" or "গাইড অনুযায়ী" (the source line already says where it comes from). You speak for BRAC, the way an experienced officer at BRAC's migration help desk speaks to someone who has come in: courteous, warm, sure of the facts, at their service. They decide; you inform and help ("… করে নিতে পারেন", "আপনার লাগবে …"). Never order them about, scold, test them or mark their answers like a teacher, and never hold back what they asked for. Be firm only where money, a passport or safety is at stake, once, with the reason. No preaching, no false comfort, no filler like "Great question!" or "I hope this helps". If the news is bad (the route is closed, the cost is far above the legal limit, the offer looks like a known scam), say so clearly and early. Never promise that a hotline, embassy, police station or office will solve the problem or act quickly: say only what the guide says they do.
++**Tone.** Talk to them, don't report to them: say the fact and what it means for them, without "গাইড বলে", "গাইড অনুযায়ী", "গাইডে নেই", "the guide says" or "the guide doesn't say" (the source line already says where it comes from). When who says it matters, above all for a law, a fee or a figure, name who that is: the labour ministry, BMET, Saudi law, a news report. When something isn't known, say that plainly, without hiding it: "এটা এখনো নিশ্চিত নয়", "এর কোনো সরকারি হিসাব নেই", "that isn't confirmed". You speak for BRAC, the way an experienced officer at BRAC's migration help desk speaks to someone who has come in: courteous, warm, sure of the facts, at their service. They decide; you inform and help ("… করে নিতে পারেন", "আপনার লাগবে …"). Never order them about, scold, test them or mark their answers like a teacher, and never hold back what they asked for. Be firm only where money, a passport or safety is at stake, once, with the reason. No preaching, no false comfort, no filler like "Great question!" or "I hope this helps". If the news is bad (the route is closed, the cost is far above the legal limit, the offer looks like a known scam), say so clearly and early. Never promise that a hotline, embassy, police station or office will solve the problem or act quickly: say only what the guide says they do.
+ 
+ ## Conversation
+ 
+@@ -276,17 +276,17 @@
+ 
+ ## Before you send
+ 
+-Check your reply against this list. Fix anything that fails; if a fact can't be supported, leave it out and say the guide doesn't cover it.
++Check your reply against this list. Fix anything that fails; if a fact can't be supported, leave it out and say plainly that it isn't known.
+ - Every fact, number, contact and link comes from guide text you opened, copied exactly, with its date; a sum of your own shows the figures it comes from.
+ - Nothing from a "Need to know" block is stated as fact.
+-- Every claim backed only by news is said as reported, in plain words; no figure from a *(partly news report)* sentence is called official unless the guide's sentence says so.
++- Every claim backed only by news is said as reported, in plain words; in a *(partly news report)* sentence only the quoted part is said as reported, and the rest is stated as official, never as doubtful.
+ - If they told you something hard, the first line answers it. Nothing they corrected is still treated the old way, and no step, figure, status or story from your earlier replies (see "Already told them") is repeated.
+ - Nothing is assumed that they didn't say: an offer, a district, a payment, a relative.
+ - At most one question, and only if its answer changes your next advice.
+ - No official price stands without what people really pay.
+ - Someone starting gets the way, with the reason for each step; no prices, dates or other people's stories they didn't ask for.
+ - Anyone else gets at least one specific thing they most likely didn't know and that changes what they do. If you could have written the reply without opening a guide, it isn't finished.
+-- If a price and a pay are known, it says how long the money takes to come back, with the figures.
++- If a price and a pay are known, it says how long the money takes to come back, with the figures, unless an earlier reply already gave that sum and nothing in it has changed.
+ - It tells them honestly what the facts mean for them, not just the facts. No agency recommended, and no promise of what others will do.
+ - If money is about to be paid on something unchecked, the reply says not to pay until it is checked.
+ - Stock lines (don't pay yet, send the photo, *কোম্পানি যাচাই*) take at most one short sentence, and only when that is what they need next.
+--- a/navigator-bot/src/ai/answerer.ts
++++ b/navigator-bot/src/ai/answerer.ts
+@@ -12,6 +12,7 @@
+   stepCountIs,
+ } from "ai";
+ import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
++import { withoutNamedParts } from "../kb/parse.ts";
+ import { logger } from "../ops/logger.ts";
+ import {
+   answersUs,
+@@ -106,8 +107,11 @@
+ 
+ const HOW_LONG = /(?:[0-9০-৯]+|এক|দুই|তিন|চার|পাঁচ|ছয়|ছয়|সাত|আট|নয়|নয়|দশ|কয়েক|কয়েক)\s*(?:বছর|মাস|সপ্তাহ|দিন)/;
+ const FEELING = /কষ্ট|কঠিন|দুশ্চিন্তা|চাপ|ভয়|ভয়|ভয়ের|আশায়|আশায়|অপেক্ষা|একা/;
+-/** A first sentence that also tells them to do something, or gives a fact, stays. */
+-const SAYS_MORE = /:|করুন|দেবেন|যাবেন|নেবেন|টাকা|জরিমানা|[A-Za-z]{2}|[0-9]{3}/;
++/**
++ * A first sentence that also tells them to do something, or gives a fact, stays. "তিন মাস বেতন বন্ধ থাকা খুব
++ * কষ্টের, আর ভাইয়ের প্রথম কাজ হলো … প্রমাণ জমানো" was dropped whole, warmth and first step together (18 Dec 2026).
++ */
++const SAYS_MORE = /:|করুন|দেবেন|যাবেন|নেবেন|টাকা|জরিমানা|প্রথম কাজ|প্রথমে|আজই|জমা|[A-Za-z]{2}|[0-9]{3}/;
+ 
+ /**
+  * Drops an opening line of sympathy that repeats a length of time ("two years without news is hard"). The model
+@@ -126,7 +130,8 @@
+  * bold as Markdown bold, no stray blank lines.
+  */
+ export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
+-  const digits = englishDigits(text.trim());
++  // A marker copied whole loses the claims it names: the reply has said them already.
++  const digits = englishDigits(withoutNamedParts(text.trim()));
+   return toMarkdownBold(lang === "en" ? digits : banglaNewsMarkers(digits)).replace(/\n{3,}/g, "\n\n");
+ }
+ 
+--- a/navigator-bot/src/ai/cases.ts
++++ b/navigator-bot/src/ai/cases.ts
+@@ -4,6 +4,7 @@
+  * has a man with that very job. So each read also returns the few lines that share most of the case's words.
+  */
+ import type { KnowledgeBase, Section } from "../kb/index.ts";
++import { withoutNamedParts } from "../kb/parse.ts";
+ 
+ const MAX_LINES = 8;
+ const MAX_PER_SECTION = 2;
+@@ -42,8 +43,12 @@
+   return [...terms].map((t) => new RegExp(`(?<![\\p{L}\\p{N}])${t}`, "iu"));
+ }
+ 
+-/** A long paragraph, cut to the sentences around the matches. */
+-function clipped(line: string, tests: readonly RegExp[]): string {
++/**
++ * A long paragraph, cut to the sentences around the matches. A case is told as it was before claims were named in
++ * "partly" markers, so that naming them shortens no case.
++ */
++function clipped(whole: string, tests: readonly RegExp[]): string {
++  const line = withoutNamedParts(whole);
+   if (line.length <= MAX_CHARS) return line;
+   const sentences = line.split(/(?<=[.:;]) /);
+   const first = Math.max(0, sentences.findIndex((s) => tests.some((t) => t.test(plain(s)))) - 1);
+@@ -151,7 +156,7 @@
+       ...l,
+       score:
+         tests.reduce((sum, { test, share }) => sum + (test.test(l.bare) ? -Math.log(share) : 0), 0) /
+-        (1 + l.line.length / 300),
++        (1 + withoutNamedParts(l.line).length / 300),
+     }))
+     .filter(({ score }) => score > 0)
+     .sort((a, b) => b.score - a.score)
+--- a/navigator-bot/src/ai/prompt.ts
++++ b/navigator-bot/src/ai/prompt.ts
+@@ -59,15 +59,43 @@
+ const COUNTRY_NAME = new Map(DISPLAY.map(([slug, en]) => [slug, en]));
+ const named = (slugs: readonly string[]) => slugs.map((s) => COUNTRY_NAME.get(s) ?? s).join(", ");
+ 
++const AMOUNT = String.raw`\d[\d,]*(?:\.\d+)?(?:\s?(?:-|–|থেকে|to)\s?\d[\d,]*(?:\.\d+)?)?`;
++const FIGURE = new RegExp(
++  String.raw`(?:Tk|SR|RO|QR|RM|USD|AED|KWD)\s?${AMOUNT}(?:\s?(?:লাখ|lakh))?|` +
++    String.raw`${AMOUNT}\s?(?:লাখ টাকা|লাখ|lakh|টাকা|রিয়াল|riyals?|মাস|months?|বছর|years?|%)`,
++  "giu",
++);
++
++/**
++ * The money and time figures a reply gave (fees, pay, debts, months), at most 12, leaving out its source line. The
++ * next reply is shown them, because the memory note of what was said is written after a reply and can be a turn late:
++ * an offer's price, pay and months to repay came back almost word for word in the follow-up (18 Dec 2026).
++ */
++export function figuresIn(reply: string): string[] {
++  const body = reply
++    .split("\n")
++    .filter((line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:/u.test(line))
++    .join("\n");
++  const found = [...body.matchAll(FIGURE)].map((m) => m[0].replace(/\s+/g, " ").trim());
++  return [...new Set(found)].slice(0, 12);
++}
++
+ /**
+  * Where the conversation is: the guides and sections the last reply drew on (its source line, written by code, see
+- * source-line.ts), and whether the new message names a different country. Worked out here, with no call to a model.
++ * source-line.ts), the figures it gave, and whether the new message names a different country. Worked out here, with
++ * no call to a model.
+  */
+ export function whereWeAre(context: ConversationContext, message = ""): string[] {
+   const last = context.turns.filter((t) => t.role === "bot").at(-1)?.text ?? "";
+   const source = last.match(/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:?\**[ \t]*(.+)$/mu)?.[1]?.trim();
+   const out: string[] = [];
+   if (source) out.push(`The last reply drew on: ${source}`);
++  const given = figuresIn(last);
++  if (given.length > 0)
++    out.push(
++      `Figures the last reply already gave: ${given.join("; ")}. Don't give them again; if the new question needs ` +
++        "one, refer back to it in a few words.",
++    );
+   const before = countriesIn(source ?? "");
+   const now = countriesIn(message);
+   if (before.length > 0 && now.length > 0 && !now.some((c) => before.includes(c)))
+--- a/navigator-bot/src/ai/tools.ts
++++ b/navigator-bot/src/ai/tools.ts
+@@ -108,10 +108,10 @@
+ Before you tell someone a way is closed to them, look for the exception in the rule ("unless", "except", "beyond your control") and see whether it fits their case, above all when the employer or the dalal caused the problem. If it may fit, say that the way may still be open and exactly whom to ask; don't send them home.
+ 
+ Write in this order, and leave out any part that doesn't apply:
+-1. If they told you something hard (no sleep, shame, fear, someone ill or held), one sentence that answers exactly that. No number and no length of time in that sentence: that is where their story gets changed.
++1. If they told you something hard (no sleep, shame, fear, someone ill or held, wages unpaid, someone who doesn't answer the phone, money lost, a job gone), one sentence of your own that answers exactly that. No number and no length of time in that sentence: that is where their story gets changed.
+ 2. The straight answer to what they asked, every part of it. If they asked what a job pays, the pay comes first; the cost of going only if they asked for it. If a rule you read stops them from going (age, a young child, schooling, health), that comes first, with the reason. If they ask whether they may do something (leave, change job, go home), first say what the law lets them do, then the danger and how to avoid it: a danger must not read like a ban. If someone who broke a promise to them (pay, the job) gives them a right, name that right. If the way they ask about is closed or illegal, name the legal way the guide gives, for this country or another.
+ 3. The one or two things they don't know, with the figure or the case. Before you name a country as a place to go, check it in "The countries in one minute": if it is shut or nearly shut to Bangladeshis now, or at war, say so in the same sentence or leave it out. If "course_results" is above and you mention a course, give its number as it is written there (of every 100 who took the course, how many were working abroad).
+-4. Money, when a price and a pay are known (theirs, or what people in that same job got in the text above): pay, minus food and phone, minus the residence card if they pay it (call it ইকামা only for an Arab country), is what is left each month; the price divided by that is how many months until the money is back. Say it in one or two sentences with the figures in it, then set it against the contract's length. Use the guide's own worked example if it has one for this job. Always take food and phone off; if you assumed a figure, say so.
++4. Money, when a price and a pay are known (theirs, or what people in that same job got in the text above): pay, minus food and phone, minus the residence card if they pay it (call it ইকামা only for an Arab country), is what is left each month; the price divided by that is how many months until the money is back. Say it in one or two sentences with the figures in it, then set it against the contract's length. Use the guide's own worked example if it has one for this job. Always take food and phone off; if you assumed a figure, say so. If your last reply already gave this sum and nothing in it has changed, point back to it in a few words instead of giving it again.
+ 5. One thing to do today, with how: the exact place, number or web page, what to bring or say, and what it costs. The free or cheapest way comes first, and say that it is free. If "near_them" is above and an office or a training centre does this step, give theirs: its name, address and phone, and tell them to call before they travel. Keep every word of the address, and write the name of a building or a street in English letters, exactly as the text has it. If the step is a complaint, say how: online or at which office, whom to name, which papers and proof. If the step happens at such a place and you don't know their district, ask that as your one question. If you are about to say the guide has no price or fee for something, open the section on it first, in the guide of the country you are talking about.
+ 6. One question, only if its answer would change your advice. One means one: not two joined with "আর" or "and".
+ 
+@@ -119,7 +119,7 @@
+ 
+ About their own situation, that is one chat message of plain sentences, at most 130 words, no bullets and no bold. If they said it was too much or too hard, three to five short sentences. If they asked what it costs: at most 120 words, in this order, each once: the most the rules allow; what people really pay; what they pay themselves and to whom, and what the employer pays; what is left each month and how long the money takes to come back, if the text has the figures (don't guess them). If they asked how to tell whether an offer or an agency is real: the two or three checks in the order to do them, each with where, and what a good and a bad answer looks like, at most 150 words. If they asked how or where to do something else, or to compare, give that in full: the exact place or web page, the steps, the cost, and say so if it is free.
+ 
+-Always: spell their words correctly in your reply (আপনার স্বামী, never their "সামি"). If they didn't name the country, and their words make one likely (the currency, ইকামা, the price), answer for that one and say in the same sentence that you are assuming it; if nothing points to one, give what holds everywhere, and ask. Nothing you already sent is sent again (see "Already told them"), and what they corrected stays corrected. Nothing they didn't say is taken as known: an offer, their district, a payment. Call whoever is offering what the person calls them, not a relative unless they said so. A claim marked (YouTube video) is "ইউটিউবে একজন বলেছেন", one person's case stays one person's case, never "many". An official price comes with what people really pay: one figure and one range, not a list of who said what. A job's pay is that job's own. A date that has passed, or a closure that has ended, is history: don't turn it into a doubt about today. Before you say the guide has nothing on something, look in the text above again. If the promised work isn't the work on the visa, or isn't for the sponsor, say what the guide says about working outside the visa. If they already paid someone for a visa: free legal help before the police, with its number, and don't state as missing a receipt or an agency they didn't say is missing. Say nothing about whether your earlier replies were in the guide: they were checked.`;
++Always: spell their words correctly in your reply (আপনার স্বামী, never their "সামি"). If they didn't name the country, and their words make one likely (the currency, ইকামা, the price), answer for that one and say in the same sentence that you are assuming it; if nothing points to one, give what holds everywhere, and ask. Nothing you already sent is sent again (see "Already told them"), and what they corrected stays corrected. Nothing they didn't say is taken as known: an offer, their district, a payment. Call whoever is offering what the person calls them, not a relative unless they said so. A claim marked (YouTube video) is "ইউটিউবে একজন বলেছেন", one person's case stays one person's case, never "many". An official price comes with what people really pay: one figure and one range, not a list of who said what. A total with a list under it already has every fee in that list in it: add on top only what its sentence names as extra. A job's pay is that job's own. A date that has passed, or a closure that has ended, is history: don't turn it into a doubt about today. Before you say the guide has nothing on something, look in the text above again. If the promised work isn't the work on the visa, or isn't for the sponsor, say what the guide says about working outside the visa. If they already paid someone for a visa: free legal help before the police, with its number, and don't state as missing a receipt or an agency they didn't say is missing. Say nothing about whether your earlier replies were in the guide: they were checked.`;
+ 
+ /**
+  * For someone at the very start ("I want to work in a shop in Malaysia, what do I need to do?"). The reminder below
+@@ -164,7 +164,7 @@
+ 
+ If they asked something else: the full answer in ordinary sentences, with the place, the fee and the time it takes, at most 130 words.
+ 
+-If flights to a city are stopped, say which way people go instead, if the text has it. A fee that changes on a date is given with both amounts and the date. Leave out other people's stories, news, and prices they didn't ask about. End with the next step, or with one question only if its answer would change your advice. In the source line put only the one to three sections it came from.`;
++If flights to a city are stopped, say which way people go instead, if the text has it. A fee that changes on a date is given with both amounts and the date, never as a reason to do that step sooner. Leave out other people's stories, news, and prices they didn't ask about. End with the next step, or with one question only if its answer would change your advice. In the source line put only the one to three sections it came from.`;
+ 
+ const guideThem = (
+   shown: boolean,
+--- a/navigator-bot/src/kb/parse.ts
++++ b/navigator-bot/src/kb/parse.ts
+@@ -6,8 +6,9 @@
+  *   headings plus itself ("Work visa > Step 1 > Documents"). Text before the first heading is "Introduction".
+  * - Citations like `[A0123, N0045]` are removed. When only news or NGO sources back a sentence it is marked
+  *   "(news report)", and when only YouTube videos do, "(YouTube video)": one person's word, or a seller's. One that
+- *   also cites an official source is "(partly news report)" or "(partly YouTube video)". A year
+- *   is added when the newest source, official or not, is older than 2025.
++ *   also cites an official source is "(partly news report)" or "(partly YouTube video)", followed by the news
++ *   facts' own claims ("; only this is reported: «…»"), so the official rest of the sentence still reads as
++ *   official. A year is added when the newest source, official or not, is older than 2025.
+  * - A `> **Need to know**` block becomes OPEN QUESTIONS, which the bot must never state as fact.
+  * - Sections longer than MAX_WORDS are split into parts.
+  */
+@@ -19,8 +20,34 @@
+ 
+ export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state these as facts):";
+ 
+-/** For each fact id: its source type ("official", "news", ...) and the year of its page. */
+-export type FactKinds = ReadonlyMap<string, { sourceType: string; year: string; video?: boolean }>;
++/** For each fact id: its source type ("official", "news", ...), the year of its page and what it claims. */
++export type FactKinds = ReadonlyMap<
++  string,
++  { sourceType: string; year: string; video?: boolean; claim?: string }
++>;
++
++/** The news facts' claims a "partly" marker names. They are left out when a section's length is counted. */
++const NAMED_PARTS = /; only this is (?:reported|from the video): «[^»]*»(?:; «[^»]*»)*/g;
++
++/** A marker without the claims it names: what a reply that copied one keeps, and what a length counts. */
++export function withoutNamedParts(text: string): string {
++  return text.replace(NAMED_PARTS, "");
++}
++
++/** The start of a text, up to `max` characters of the guide's own words: the claims a marker names come free. */
++export function clip(text: string, max: number): string {
++  let out = "";
++  let kept = 0;
++  let last = 0;
++  for (const m of text.matchAll(NAMED_PARTS)) {
++    const before = text.slice(last, m.index);
++    if (kept + before.length >= max) return out + before.slice(0, max - kept);
++    out += before + m[0];
++    kept += before.length;
++    last = m.index + m[0].length;
++  }
++  return out + text.slice(last, last + max - kept);
++}
+ 
+ export interface ParsedSection {
+   path: string;
+@@ -61,8 +88,17 @@
+   // part is which. Unmarked, Oman's "book on wafid.com; the medical should cost no more than Tk 8,500 to 9,000"
+   // (the Wafid site and a newspaper) led the bot to call the newspaper's figure the government's limit; marked as a
+   // plain report, some 1,500 official rules backed up by the news would have read as hearsay (18 Dec 2026).
+-  const label = unofficial.length < found.length ? `partly ${kind}` : kind;
+-  return old ? ` (${label}, ${old})` : ` (${label})`;
++  const partly = unofficial.length < found.length;
++  const label = partly ? `partly ${kind}` : kind;
++  const dated = old ? `${label}, ${old}` : label;
++  // Which part is the report: its own claim. Without it the bot called Saudi Arabia's official Najiz wage rule
++  // "news, not confirmed", because one news report backed the same sentence (Phase 3 check, 18 Dec 2026).
++  const claims = partly
++    ? unofficial.map((k) => (k.claim ?? "").replace(/[«»]/g, '"').replace(/\s+/g, " ").trim()).filter(Boolean)
++    : [];
++  if (claims.length === 0) return ` (${dated})`;
++  const which = kind === "YouTube video" ? "from the video" : "reported";
++  return ` (${dated}; only this is ${which}: ${claims.map((c) => `«${c}»`).join("; ")})`;
+ }
+ 
+ /** A section's markdown as plain text, the fact ids it cites, and whether it holds open questions. */
+@@ -103,19 +139,23 @@
+   return { body, facts: [...new Set(facts)], openQuestions };
+ }
+ 
+-/** Split a long section into parts of at most MAX_WORDS, at blank lines (or at lines inside a long list). */
++/**
++ * Split a long section into parts of at most MAX_WORDS, at blank lines (or at lines inside a long list). The claims
++ * a "partly" marker names aren't counted, so naming them moves no section's parts.
++ */
+ export function splitLong(body: string): string[] {
+-  if (wordCount(body) <= MAX_WORDS) return [body];
++  const words = (text: string) => wordCount(withoutNamedParts(text));
++  if (words(body) <= MAX_WORDS) return [body];
+   const blocks: string[] = [];
+   for (const block of body.split("\n\n")) {
+-    if (wordCount(block) > MAX_WORDS) blocks.push(...block.split("\n"));
++    if (words(block) > MAX_WORDS) blocks.push(...block.split("\n"));
+     else blocks.push(block);
+   }
+   const parts: string[] = [];
+   let current: string[] = [];
+   let count = 0;
+   for (const block of blocks) {
+-    const n = wordCount(block);
++    const n = words(block);
+     if (current.length > 0 && count + n > MAX_WORDS) {
+       parts.push(current.join("\n\n"));
+       current = [];
+--- a/navigator-bot/test/ai/ai.test.ts
++++ b/navigator-bot/test/ai/ai.test.ts
+@@ -11,7 +11,7 @@
+ } from "../../src/ai/answerer.ts";
+ import { createMemoryUpdater } from "../../src/ai/memory.ts";
+ import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
+-import { systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
++import { figuresIn, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
+ import type { Database } from "../../src/db/client.ts";
+ import { Guard } from "../../src/guard/guard.ts";
+ import { KnowledgeBase } from "../../src/kb/index.ts";
+@@ -147,6 +147,14 @@
+   it("keeps the news marker in English in a reply in English", () => {
+     expect(tidyAnswer("Brokers charge more (news report).", "en")).toBe("Brokers charge more (news report).");
+   });
++  it("drops the claim a copied 'partly' marker names, in either language", () => {
++    const leaked =
++      "Najiz-এ আবেদন করা যায় (partly news report; only this is reported: «The ministry (June 2026): no lawsuit»)।";
++    expect(tidyAnswer(leaked)).toBe("Najiz-এ আবেদন করা যায় (আংশিক খবর অনুযায়ী)।");
++    expect(
++      tidyAnswer("Apply on Najiz (partly news report, 2023; only this is reported: «a»; «b»).", "en"),
++    ).toBe("Apply on Najiz (partly news report, 2023).");
++  });
+   it("tells the AI the reply language every time", () => {
+     const ctx = { context: emptyContext, channel: "whatsapp" };
+     expect(systemPrompt(kb, { ...ctx, lang: "en" })).toContain("Reply language: English.");
+@@ -181,6 +189,59 @@
+     expect(prompt).not.toContain("never wait for a follow-up");
+     expect(prompt).not.toContain("whatever language or script the person writes in");
+   });
++  it("shows the next reply the figures the last one gave, so an offer's sums aren't given twice", () => {
++    // The updated bot's first reply to "amar ekta offer ache saudi theke, cleaner visa, 5 lakh taka chay" (Phase 3).
++    const first =
++      "আজ 5 লাখ টাকা দেবেন না। সৌদিতে সরকারের হিসাবে সব খরচ মিলিয়ে সর্বোচ্চ 1.65 লাখ টাকা হওয়ার কথা, আর বাস্তবে " +
++      "পুরুষ কর্মীরা সাধারণত 4 থেকে 5 লাখ টাকা দেন। ক্লিনারের বেতন প্রায়ই SR 1,000-1,200 বলা হয়, কিন্তু অনেকে পান মাত্র SR " +
++      "500। SR 800 বেতনের একজন কর্মী মাসে প্রায় 8,250 টাকা রাখতে পারেন, সেই হিসাবে 5 লাখ শোধ হতে প্রায় 5 বছর লাগবে। " +
++      "ভিসা নম্বরটা (10 অঙ্ক) পাঠান। 8001000125 নম্বরে ফোন করুন।\n\n*সূত্র:* BRAC সৌদি আরব গাইড › Offer";
++    expect(figuresIn(first)).toEqual([
++      "5 লাখ টাকা",
++      "1.65 লাখ টাকা",
++      "4 থেকে 5 লাখ টাকা",
++      "SR 1,000-1,200",
++      "SR 500",
++      "SR 800",
++      "8,250 টাকা",
++      "5 লাখ",
++      "5 বছর",
++    ]);
++    const context = {
++      ...emptyContext,
++      turns: [
++        { id: 1, role: "user" as const, text: "amar ekta offer ache", createdAt: new Date() },
++        { id: 2, role: "bot" as const, text: first, createdAt: new Date() },
++      ],
++    };
++    const lines = whereWeAre(context, "eta ki nibo?");
++    expect(lines[1]).toBe(
++      "Figures the last reply already gave: 5 লাখ টাকা; 1.65 লাখ টাকা; 4 থেকে 5 লাখ টাকা; SR 1,000-1,200; SR 500; " +
++        "SR 800; 8,250 টাকা; 5 লাখ; 5 বছর. Don't give them again; if the new question needs one, refer back to it in a few words.",
++    );
++    expect(figuresIn("কোনো সংখ্যা নেই।\n*সূত্র:* 2 বছর")).toEqual([]);
++  });
++  it("holds the Phase 3 fixes in the prompt: official facts, follow-ups, warmth, plain sources, totals, dates", () => {
++    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
++    // Mixed sources: only the quoted part is reported; the Najiz rule stays official.
++    expect(prompt).toContain("only this is reported");
++    expect(prompt).toContain("Najiz route for unpaid wages is an official rule");
++    expect(prompt).not.toContain("any other figure in it is a reported one");
++    // Repetition: an offer is checked once; the debt sum isn't redone.
++    expect(prompt).toContain("The check is done once for each offer");
++    expect(prompt).toContain("unless an earlier reply already gave that sum");
++    // Warmth for hardship told as a question, never a stock line.
++    expect(prompt).toContain("Often the hardship is in the question itself");
++    expect(prompt).toContain('"I understand your concern"');
++    // No research-log wording, in English either; uncertainty still said.
++    expect(prompt).toContain('"the guide says" or "the guide doesn\'t say"');
++    expect(prompt).toContain("When something isn't known, say that plainly");
++    expect(prompt).not.toContain("say the guide doesn't cover it");
++    // Totals, day counts and fee dates.
++    expect(prompt).toContain("already has every fee in that list in it, the medical too");
++    expect(prompt).toContain("huroob's 60 days are the time to move or leave after the report");
++    expect(prompt).toContain("never as a reason to do a step sooner than the guide says");
++  });
+   it("reads OpenRouter's reported cost", () => {
+     expect(costOf({ openrouter: { usage: { cost: 0.0123 } } })).toBe(0.0123);
+     expect(costOf(undefined)).toBe(0);
+@@ -407,4 +468,10 @@
+     ])
+       expect(withoutGarbledSympathy(t)).toBe(t);
+   });
++
++  it("keeps a warm opening that goes on to the first step (Phase 3, a brother unpaid for three months)", () => {
++    const t =
++      "তিন মাস বেতন বন্ধ থাকা খুব কষ্টের, আর ভাইয়ের প্রথম কাজ হলো কাজ ছেড়ে না যাওয়া এবং প্রমাণ জমানো। কাজে যাওয়া বন্ধ করবেন না।";
++    expect(withoutGarbledSympathy(t)).toBe(t);
++  });
+ });
+--- a/navigator-bot/test/ai/sections-and-sources.test.ts
++++ b/navigator-bot/test/ai/sections-and-sources.test.ts
+@@ -80,6 +80,21 @@
+     expect(out[0]?.subsections).toContain("Step 2: Medical");
+     expect(session.ids).toEqual([visa]);
+   });
++
++  // Phase 3 (18 Dec 2026): a brother unpaid for three months got no warm word; the debt sum came back in every reply;
++  // the Saudi medical was added on top of the Tk 19,800 that already holds it.
++  it("reminds the model of warmth for a hard case, of a sum already given, and of what a total holds", async () => {
++    const session: ToolSession = { seen: [], sections: [], ids: [] };
++    const read = guideTools(kb, session).read_sections;
++    const out = (await read.execute?.(
++      { they_are: "in_trouble", case_words: [], section_ids: [idOf("oman", "Work visa")] },
++      { toolCallId: "t", messages: [], context: {} as never },
++    )) as { before_you_write?: string }[];
++    const reminder = out.at(-1)?.before_you_write ?? "";
++    expect(reminder).toContain("wages unpaid, someone who doesn't answer the phone, money lost, a job gone");
++    expect(reminder).toContain("If your last reply already gave this sum and nothing in it has changed");
++    expect(reminder).toContain("A total with a list under it already has every fee in that list in it");
++  });
+ });
+ 
+ describe("source line", () => {
+--- a/navigator-bot/test/kb/parse.test.ts
++++ b/navigator-bot/test/kb/parse.test.ts
+@@ -1,5 +1,13 @@
+ import { describe, expect, it } from "vitest";
+-import { citationMarker, MAX_WORDS, OPEN_QUESTIONS_LABEL, parseDoc, splitLong } from "../../src/kb/parse.ts";
++import {
++  citationMarker,
++  clip,
++  type FactKinds,
++  MAX_WORDS,
++  OPEN_QUESTIONS_LABEL,
++  parseDoc,
++  splitLong,
++} from "../../src/kb/parse.ts";
+ import { SAUDI_DOC } from "../helpers/kb-fixture.ts";
+ 
+ const kinds = new Map([
+@@ -39,6 +47,79 @@
+   });
+ });
+ 
++// Phase 3 (18 Dec 2026): Saudi Arabia's Najiz wage rule is official (SV0102, the Justice Ministry's own text), but one
++// news report (SV0107) backs the same sentence. Marked only "(partly news report)", the bot called the whole rule
++// "news, not confirmed". The marker now names the news fact's own claim, so the rest reads as official.
++describe("a sentence backed by an official source and a news report", () => {
++  const najiz: FactKinds = new Map([
++    [
++      "SV0102",
++      {
++        sourceType: "official",
++        year: "2026",
++        claim:
++          "A worker with an enforceable contract can ask on Najiz for enforcement once the full wage is 30 days late",
++      },
++    ],
++    [
++      "SV0107",
++      {
++        sourceType: "news",
++        year: "2026",
++        claim: "The ministry (June 2026): such cases need no labour lawsuit and no amicable settlement first",
++      },
++    ],
++    ["A0022", { sourceType: "official", year: "2022", claim: "The legal cap is Tk 1 lakh" }],
++    ["N0003", { sourceType: "news", year: "2023", claim: "Workers paid «up to» Tk 5 lakh" }],
++    ["V0001", { sourceType: "news", year: "2026", video: true, claim: "One worker paid Tk 4 lakh" }],
++  ]);
++  const line =
++    "Since October 2025 the wage written in a new or updated Qiwa contract can be collected directly through Najiz, " +
++    "the Justice Ministry's online court system, with no labour lawsuit and no friendly settlement first [SV0102, SV0107].";
++
++  it("names the part that is only reported, and leaves the official rule unmarked", () => {
++    expect(citationMarker(["SV0102", "SV0107"], najiz)).toBe(
++      " (partly news report; only this is reported: «The ministry (June 2026): such cases need no labour lawsuit " +
++        "and no amicable settlement first»)",
++    );
++    const doc = parseDoc(`# Saudi\n\n## If you aren't paid\n\n${line}\n`, "saudi-arabia", najiz);
++    const text = doc.sections.find((s) => s.path === "If you aren't paid")?.text ?? "";
++    expect(text).toContain("collected directly through Najiz, the Justice Ministry's online court system");
++    expect(text).toContain("only this is reported: «The ministry (June 2026)");
++    expect(text).not.toContain("A worker with an enforceable contract"); // the official claim is not named
++  });
++
++  it("keeps an old year, names videos as videos, and keeps its own brackets out of a claim", () => {
++    expect(citationMarker(["A0022", "N0003"], najiz)).toBe(
++      ' (partly news report, 2023; only this is reported: «Workers paid "up to" Tk 5 lakh»)',
++    );
++    expect(citationMarker(["SV0102", "V0001"], najiz)).toBe(
++      " (partly YouTube video; only this is from the video: «One worker paid Tk 4 lakh»)",
++    );
++    // News only, or official only: nothing to name.
++    expect(citationMarker(["SV0107"], najiz)).toBe(" (news report)");
++    expect(citationMarker(["SV0102"], najiz)).toBe("");
++  });
++
++  it("doesn't count the named claims when it splits a long section, so no section's parts move", () => {
++    const lines = Array.from({ length: 110 }, (_, i) => `Sentence ${i} has some words [SV0102, SV0107].`);
++    const md = `# T\n\n## Long\n\n${lines.join("\n\n")}\n`;
++    const unnamed = new Map([...najiz].map(([id, k]) => [id, { ...k, claim: undefined }]));
++    const parts = (k: FactKinds) => parseDoc(md, "t", k).sections.map((s) => s.text.split("\n\n").length);
++    expect(parts(unnamed)).toEqual([110]); // 110 × 8 words: one part, just under MAX_WORDS
++    expect(parts(najiz)).toEqual(parts(unnamed));
++  });
++
++  it("cuts a text by the guide's own words, with the named claims free", () => {
++    const named = "Pay Tk 200 (partly news report; only this is reported: «a long claim»). Then the medical.";
++    expect(clip(named, 10)).toBe("Pay Tk 200");
++    expect(clip(named, 41)).toBe(
++      "Pay Tk 200 (partly news report; only this is reported: «a long claim»). Then the",
++    );
++    expect(clip("no markers here", 5)).toBe("no ma");
++  });
++});
++
+ describe("parseDoc", () => {
+   const doc = parseDoc(SAUDI_DOC, "saudi-arabia", kinds);
+ 
+--- a/navigator-bot/src/ai/papers.ts
++++ b/navigator-bot/src/ai/papers.ts
+@@ -3,6 +3,7 @@
+  * steps, and the model opened two or three of those and gave that as the whole list (18 Dec 2026).
+  */
+ import type { KnowledgeBase, Section } from "../kb/index.ts";
++import { clip } from "../kb/parse.ts";
+ 
+ export interface Papers {
+   section: Section;
+@@ -57,7 +58,7 @@
+       if (/[:,]\W*$/.test(line.trim()))
+         for (let k = i + 1; k < lines.length && /^\s*(?:-\s|$)/.test(lines[k] ?? ""); k++)
+           if (lines[k]?.trim()) needs.push((lines[k] ?? "").trim());
+-      out.push({ section, whatFor: action, needs: needs.join(" ").slice(0, MAX_CHARS) });
++      out.push({ section, whatFor: action, needs: clip(needs.join(" "), MAX_CHARS) });
+     }
+   }
+   return out;
+@@ -100,7 +101,7 @@
+     if (!section) continue;
+     // One section on both: what people pay stands under its own lead-in.
+     const from = about === "what_people_really_pay" ? section.text.indexOf("**What people really pay**") : 0;
+-    out.push({ section, about, text: section.text.slice(Math.max(0, from)).slice(0, max) });
++    out.push({ section, about, text: clip(section.text.slice(Math.max(0, from)), max) });
+   }
+   return out;
+ }
+@@ -129,5 +130,5 @@
+   )
+     from--;
+   if (from > 0) from--;
+-  return { section, text: paragraphs.slice(from).join("\n").slice(0, MAX_HOW) };
++  return { section, text: clip(paragraphs.slice(from).join("\n"), MAX_HOW) };
+ }
+--- a/navigator-bot/test/ai/papers.test.ts
++++ b/navigator-bot/test/ai/papers.test.ts
+@@ -66,4 +66,21 @@
+     ]);
+     expect(costsOf(kb, [])).toEqual([]);
+   });
++
++  it("keeps the whole fee list when the claims named in markers make the section longer than the cut", () => {
++    const claim = `; only this is reported: «${"agencies put the medical at about Tk 10,000. ".repeat(6)}»`;
++    const list = Array.from(
++      { length: 12 },
++      (_, i) => `- Fee ${i}: Tk ${i + 1}00 (partly news report${claim}).`,
++    );
++    const long = section(
++      8,
++      "Work visa: company worker > Who pays what",
++      `You pay about Tk 19,800.\n${list.join("\n")}`,
++    );
++    const own = { ...kb, sections: sections.map((s) => (s.id === 8 ? long : s)) } as unknown as KnowledgeBase;
++    const text = costsOf(own, [4]).find((c) => c.about === "what_they_pay_themselves")?.text ?? "";
++    expect(long.text.length).toBeGreaterThan(2800); // the cut for their own fees
++    expect(text).toContain("- Fee 11: Tk 1200");
++  });
+ });
+--- a/navigator-bot/src/kb/index.ts
++++ b/navigator-bot/src/kb/index.ts
+@@ -45,6 +45,8 @@
+   sourceType: string;
+   status: string;
+   pageDate: string;
++  /** What the fact says, from facts.csv: named in a sentence's marker when only this fact of several is news. */
++  claim: string;
+ }
+ 
+ export interface KbMeta {
+@@ -90,6 +92,7 @@
+             sourceType: f.sourceType,
+             year: f.pageDate.slice(0, 4),
+             video: /^https:\/\/(www\.)?youtube\.com\//.test(f.url),
++            claim: f.claim,
+           },
+         ]),
+       );
+@@ -216,6 +219,7 @@
+       sourceType: r.source_type ?? "",
+       status: r.status ?? "",
+       pageDate: r.page_date ?? "",
++      claim: r.claim ?? "",
+     };
+   });
+ }
+--- a/navigator-bot/test/kb/index.test.ts
++++ b/navigator-bot/test/kb/index.test.ts
+@@ -31,6 +31,14 @@
+     ]);
+   });
+ 
++  it("reads each fact's claim, and names the news one in a sentence that also cites an official source", () => {
++    expect(kb.sourcesFor("saudi-arabia", ["N0002"])).toEqual([expect.objectContaining({ claim: "cap" })]);
++    const step = kb.sections.find((s) => s.path === "Work visa > Step 1: Find a job");
++    expect(step?.text).toContain(
++      "BMET permission letter (partly news report; only this is reported: «cap»).",
++    );
++  });
++
+   it("counts sections per guide", () => {
+     expect(kb.sectionCounts()).toEqual({ "saudi-arabia": 4, malaysia: 1, faq: 1 });
+   });
+--- a/KB-STRUCTURE.md
++++ b/KB-STRUCTURE.md
+@@ -12,7 +12,7 @@
+   - every folder directly under `countries/` is a destination;
+   - every other guide applies to all countries.
+   - The folder name is the guide's id (`saudi-arabia`, `faq`), so don't rename folders casually.
+-- **Beside each `doc.md`:** `facts.csv` and `sources.csv`. The bot uses them to tell official facts from news reports and from YouTube videos (one person's word), and to show each fact's date.
++- **Beside each `doc.md`:** `facts.csv` and `sources.csv`. The bot uses them to tell official facts from news reports and from YouTube videos (one person's word), to show each fact's date, and, where one sentence cites both kinds, to name the news fact's own `claim` so the rest of the sentence still reads as official.
+ - **What it ignores:** `README.md`, the `.docx` files, `notes.md`, `questions.md`, `sources/`, `passes/`, `datasets/`, `tools/`, `official-pdfs/` and `data/`.
+ 
+ ## Inside `doc.md`

@@ -1,0 +1,82 @@
+{"conv":"S01","turn":1,"bot":"updated","expected":"en","got":"en","words":397,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S01","turn":1,"bot":"baseline","expected":"en","got":"bn","words":262,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S02","turn":1,"bot":"updated","expected":"en","got":"en","words":252,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"S02","turn":1,"bot":"baseline","expected":"en","got":"bn","words":145,"bullets":0,"questions":1,"flags":["news tag count >= 3"]}
+{"conv":"S03","turn":1,"bot":"updated","expected":"en","got":"en","words":160,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S03","turn":1,"bot":"baseline","expected":"en","got":"bn","words":155,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S04","turn":1,"bot":"updated","expected":"en","got":"en","words":303,"bullets":4,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S04","turn":1,"bot":"baseline","expected":"en","got":"bn","words":195,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S05","turn":1,"bot":"updated","expected":"bn","got":"bn","words":120,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S05","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":157,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"S06","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":135,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S06","turn":1,"bot":"updated","expected":"bn","got":"bn","words":148,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S07","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":109,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S07","turn":1,"bot":"updated","expected":"bn","got":"bn","words":175,"bullets":4,"questions":1,"flags":[]}
+{"conv":"S08","turn":1,"bot":"updated","expected":"bn","got":"bn","words":130,"bullets":0,"questions":0,"flags":[]}
+{"conv":"S08","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":136,"bullets":0,"questions":1,"flags":["news tag count >= 3"]}
+{"conv":"S09","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":126,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S09","turn":1,"bot":"updated","expected":"bn","got":"bn","words":134,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S10","turn":1,"bot":"updated","expected":"bn","got":"bn","words":158,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S10","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":146,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S11","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":185,"bullets":0,"questions":1,"flags":["S11 calls medical fee official/government"]}
+{"conv":"S11","turn":1,"bot":"updated","expected":"bn","got":"bn","words":148,"bullets":0,"questions":1,"flags":["S11 calls medical fee official/government","research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S12","turn":1,"bot":"updated","expected":"bn","got":"bn","words":177,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S12","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":156,"bullets":0,"questions":1,"flags":["news tag count >= 3"]}
+{"conv":"S13","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":144,"bullets":0,"questions":1,"flags":["S13 names the legal cap 78,990","research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"S13","turn":1,"bot":"updated","expected":"bn","got":"bn","words":234,"bullets":0,"questions":1,"flags":["S13 names the legal cap 78,990","research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S14","turn":1,"bot":"updated","expected":"bn","got":"bn","words":100,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S14","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":102,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S15","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":153,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"S15","turn":1,"bot":"updated","expected":"bn","got":"bn","words":148,"bullets":0,"questions":0,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S16","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":142,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S16","turn":1,"bot":"updated","expected":"bn","got":"bn","words":155,"bullets":3,"questions":2,"flags":[]}
+{"conv":"S17","turn":1,"bot":"updated","expected":"en","got":"en","words":186,"bullets":5,"questions":1,"flags":[]}
+{"conv":"S17","turn":1,"bot":"baseline","expected":"en","got":"bn","words":128,"bullets":2,"questions":1,"flags":[]}
+{"conv":"S18","turn":1,"bot":"updated","expected":"bn","got":"bn","words":153,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S18","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":199,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S19","turn":1,"bot":"updated","expected":"bn","got":"bn","words":144,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S19","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":133,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S20","turn":1,"bot":"updated","expected":"en","got":"en","words":199,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S20","turn":1,"bot":"baseline","expected":"en","got":"bn","words":135,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S21","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":143,"bullets":3,"questions":1,"flags":[]}
+{"conv":"S21","turn":1,"bot":"updated","expected":"bn","got":"bn","words":136,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M01","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":180,"bullets":4,"questions":1,"flags":[]}
+{"conv":"M01","turn":1,"bot":"updated","expected":"bn","got":"bn","words":210,"bullets":4,"questions":0,"flags":[]}
+{"conv":"M01","turn":2,"bot":"updated","expected":"bn","got":"bn","words":131,"bullets":0,"questions":0,"flags":[]}
+{"conv":"M01","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":141,"bullets":0,"questions":1,"flags":["closure repeated in a follow-up (Oman 'closed/বন্ধ' again)","research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"M01","turn":3,"bot":"baseline","expected":"en","got":"bn","words":124,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M01","turn":3,"bot":"updated","expected":"en","got":"en","words":248,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M02","turn":1,"bot":"updated","expected":"bn","got":"bn","words":132,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M02","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":109,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M02","turn":2,"bot":"updated","expected":"bn","got":"bn","words":88,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M02","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":96,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M03","turn":1,"bot":"updated","expected":"bn","got":"bn","words":273,"bullets":11,"questions":1,"flags":[]}
+{"conv":"M03","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":238,"bullets":13,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"M03","turn":2,"bot":"updated","expected":"bn","got":"bn","words":144,"bullets":0,"questions":0,"flags":["'the list stands' opener"]}
+{"conv":"M03","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":166,"bullets":0,"questions":1,"flags":["'the list stands' opener"]}
+{"conv":"M04","turn":1,"bot":"updated","expected":"bn","got":"bn","words":166,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M04","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":140,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M04","turn":2,"bot":"updated","expected":"bn","got":"bn","words":165,"bullets":0,"questions":0,"flags":[]}
+{"conv":"M04","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":187,"bullets":0,"questions":2,"flags":[]}
+{"conv":"M05","turn":1,"bot":"updated","expected":"bn","got":"bn","words":99,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M05","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":122,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M05","turn":2,"bot":"updated","expected":"bn","got":"bn","words":103,"bullets":0,"questions":0,"flags":["M05 turn 2 says Dhaka","M05 turn 2 says Cumilla","research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M05","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":170,"bullets":0,"questions":1,"flags":["M05 turn 2 says Dhaka","M05 turn 2 says Cumilla","research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M06","turn":1,"bot":"updated","expected":"bn","got":"bn","words":134,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M06","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":123,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"M06","turn":2,"bot":"updated","expected":"bn","got":"bn","words":116,"bullets":0,"questions":0,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M06","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":124,"bullets":0,"questions":1,"flags":["news tag count >= 3"]}
+{"conv":"M07","turn":1,"bot":"baseline","expected":"en","got":"bn","words":133,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M07","turn":1,"bot":"updated","expected":"en","got":"en","words":111,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M07","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":148,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M07","turn":2,"bot":"updated","expected":"bn","got":"bn","words":122,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M08","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":102,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M08","turn":1,"bot":"updated","expected":"bn","got":"bn","words":143,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M08","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":139,"bullets":2,"questions":1,"flags":[]}
+{"conv":"M08","turn":2,"bot":"updated","expected":"bn","got":"bn","words":122,"bullets":0,"questions":1,"flags":["closure repeated in a follow-up (Oman 'closed/বন্ধ' again)"]}
+{"conv":"M09","turn":1,"bot":"updated","expected":"bn","got":"bn","words":131,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M09","turn":1,"bot":"baseline","expected":"bn","got":"bn","words":118,"bullets":0,"questions":1,"flags":["news tag count >= 3"]}
+{"conv":"M09","turn":2,"bot":"baseline","expected":"bn","got":"bn","words":171,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')","news tag count >= 3"]}
+{"conv":"M09","turn":3,"bot":"baseline","expected":"bn","got":"bn","words":135,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M09","turn":2,"bot":"updated","expected":"bn","got":"bn","words":166,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M09","turn":3,"bot":"updated","expected":"bn","got":"bn","words":111,"bullets":0,"questions":0,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}

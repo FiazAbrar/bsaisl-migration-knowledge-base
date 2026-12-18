@@ -5,8 +5,10 @@
  * - `#` is the guide's title; every `##`..`######` heading starts a section whose path is its parent
  *   headings plus itself ("Work visa > Step 1 > Documents"). Text before the first heading is "Introduction".
  * - Citations like `[A0123, N0045]` are removed. When only news or NGO sources back a sentence it is marked
- *   "(news report)", and when only YouTube videos do, "(video, worker)": who speaks (videos.ts). A year is added when the newest source, official or not, is older than
- *   2025.
+ *   "(news report)", and when only YouTube videos do, "(video, worker)": who speaks (videos.ts). One that also
+ *   cites an official source is "(partly news report)" or "(partly video, worker)", followed by the unofficial facts'
+ *   own claims ("; only this is reported: «…»"), so the official rest of the sentence still reads as official. A year
+ *   is added when the newest source, official or not, is older than 2025.
  * - A `> **Need to know**` block becomes OPEN QUESTIONS, which the bot must never state as fact.
  * - Sections longer than MAX_WORDS are split into parts.
  */
@@ -18,8 +20,36 @@ const HEADING_RE = /^(#{1,6})\s+(.*?)\s*$/;
 
 export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state these as facts):";
 
-/** For each fact id: its source type ("official", "news", ...), the year of its page and, for a video, who speaks. */
-export type FactKinds = ReadonlyMap<string, { sourceType: string; year: string; speaker?: string }>;
+/**
+ * For each fact id: its source type ("official", "news", ...), the year of its page, for a video who speaks, and what
+ * it claims.
+ */
+export type FactKinds = ReadonlyMap<
+  string,
+  { sourceType: string; year: string; speaker?: string; claim?: string }
+>;
+/** The news facts' claims a "partly" marker names. They are left out when a section's length is counted. */
+const NAMED_PARTS = /; only this is (?:reported|from the video): «[^»]*»(?:; «[^»]*»)*/g;
+
+/** A marker without the claims it names: what a reply that copied one keeps, and what a length counts. */
+export function withoutNamedParts(text: string): string {
+  return text.replace(NAMED_PARTS, "");
+}
+
+/** The start of a text, up to `max` characters of the guide's own words: the claims a marker names come free. */
+export function clip(text: string, max: number): string {
+  let out = "";
+  let kept = 0;
+  let last = 0;
+  for (const m of text.matchAll(NAMED_PARTS)) {
+    const before = text.slice(last, m.index);
+    if (kept + before.length >= max) return out + before.slice(0, max - kept);
+    out += before + m[0];
+    kept += before.length;
+    last = m.index + m[0].length;
+  }
+  return out + text.slice(last, last + max - kept);
+}
 
 export interface ParsedSection {
   path: string;
@@ -48,15 +78,31 @@ function splitIds(group: string): string[] {
 export function citationMarker(ids: string[], kinds: FactKinds): string {
   const found = ids.map((id) => kinds.get(id)).filter((k) => k !== undefined);
   if (found.length === 0) return "";
-  const official = found.filter((k) => k.sourceType.startsWith("official"));
   // The newest of all the sources, not only the official ones: a sentence with the 2019 legal maximum and a 2026
   // report of the real price was marked "(2019)", and the bot told people the price was from 2019.
   const years = found.map((k) => k.year).filter((y) => /^\d+$/.test(y));
   const year = years.length > 0 ? String(Math.max(...years.map(Number))) : "";
   const old = year && Number(year) < 2025 ? year : "";
-  if (official.length > 0) return old ? ` (${old})` : "";
-  if (!found.every((k) => k.speaker !== undefined)) return old ? ` (news report, ${old})` : " (news report)";
-  return ` (${["video", found.find((k) => k.speaker)?.speaker, old].filter(Boolean).join(", ")})`;
+  const unofficial = found.filter((k) => !k.sourceType.startsWith("official"));
+  if (unofficial.length === 0) return old ? ` (${old})` : "";
+  const video = unofficial.every((k) => k.speaker !== undefined);
+  const kind = video
+    ? ["video", unofficial.find((k) => k.speaker)?.speaker].filter(Boolean).join(", ")
+    : "news report";
+  // A sentence backed by both an official source and a report is "partly" a report: the citation can't say which
+  // part is which. Unmarked, Oman's "book on wafid.com; the medical should cost no more than Tk 8,500 to 9,000"
+  // (the Wafid site and a newspaper) led the bot to call the newspaper's figure the government's limit; marked as a
+  // plain report, some 1,500 official rules backed up by the news would have read as hearsay (18 Dec 2026).
+  const partly = unofficial.length < found.length;
+  const label = partly ? `partly ${kind}` : kind;
+  const dated = old ? `${label}, ${old}` : label;
+  // Which part is the report: its own claim. Without it the bot called Saudi Arabia's official Najiz wage rule
+  // "news, not confirmed", because one news report backed the same sentence (Phase 3 check, 18 Dec 2026).
+  const claims = partly
+    ? unofficial.map((k) => (k.claim ?? "").replace(/[«»]/g, '"').replace(/\s+/g, " ").trim()).filter(Boolean)
+    : [];
+  if (claims.length === 0) return ` (${dated})`;
+  return ` (${dated}; only this is ${video ? "from the video" : "reported"}: ${claims.map((c) => `«${c}»`).join("; ")})`;
 }
 
 /** A section's markdown as plain text, the fact ids it cites, and whether it holds open questions. */
@@ -97,19 +143,23 @@ export function cleanSection(
   return { body, facts: [...new Set(facts)], openQuestions };
 }
 
-/** Split a long section into parts of at most MAX_WORDS, at blank lines (or at lines inside a long list). */
+/**
+ * Split a long section into parts of at most MAX_WORDS, at blank lines (or at lines inside a long list). The claims
+ * a "partly" marker names aren't counted, so naming them moves no section's parts.
+ */
 export function splitLong(body: string): string[] {
-  if (wordCount(body) <= MAX_WORDS) return [body];
+  const words = (text: string) => wordCount(withoutNamedParts(text));
+  if (words(body) <= MAX_WORDS) return [body];
   const blocks: string[] = [];
   for (const block of body.split("\n\n")) {
-    if (wordCount(block) > MAX_WORDS) blocks.push(...block.split("\n"));
+    if (words(block) > MAX_WORDS) blocks.push(...block.split("\n"));
     else blocks.push(block);
   }
   const parts: string[] = [];
   let current: string[] = [];
   let count = 0;
   for (const block of blocks) {
-    const n = wordCount(block);
+    const n = words(block);
     if (current.length > 0 && count + n > MAX_WORDS) {
       parts.push(current.join("\n\n"));
       current = [];

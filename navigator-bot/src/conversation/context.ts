@@ -26,11 +26,31 @@ export interface ConversationContext {
   overflow: { fromId: number; toId: number } | undefined;
 }
 
+const present = (v: unknown) =>
+  v !== null && v !== undefined && v !== "" && !(Array.isArray(v) && v.length === 0);
+const listOf = (v: unknown) =>
+  (Array.isArray(v) ? v.map(String) : [String(v)]).map((x) => `- ${x}`).join("\n");
+
+/**
+ * The profile as the AI sees it, in four parts, so what the person said is never mixed with guesses (src/ai/memory.ts):
+ * what they told us, what is still open for them, what the bot already told them, and guesses.
+ */
 export function profileCard(profile: Record<string, unknown>): string {
-  const lines = Object.entries(profile)
-    .filter(([, v]) => v !== null && v !== undefined && v !== "" && !(Array.isArray(v) && v.length === 0))
+  // `language` was written by the AI until 18 Dec 2026; the reply language now comes from code.
+  const { told, worries, guesses, language: _language, ...stated } = profile;
+  const facts = Object.entries(stated)
+    .filter(([, v]) => present(v))
     .map(([k, v]) => `- ${k}: ${Array.isArray(v) ? v.join("; ") : String(v)}`);
-  return lines.join("\n");
+  const parts: string[] = [];
+  if (facts.length > 0) parts.push(`What they told you about themselves:\n${facts.join("\n")}`);
+  if (present(worries)) parts.push(`Still open for them:\n${listOf(worries)}`);
+  if (present(told))
+    parts.push(
+      `Already told them (don't say it again; point back in a few words if it still matters):\n${listOf(told)}`,
+    );
+  if (present(guesses))
+    parts.push(`Guesses, not confirmed (never state them as fact; ask if it matters):\n${listOf(guesses)}`);
+  return parts.join("\n\n");
 }
 
 export async function buildContext(

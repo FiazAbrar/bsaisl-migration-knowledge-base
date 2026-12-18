@@ -1,0 +1,41 @@
+{"conv":"S01","turn":1,"bot":"phase4","expected":"en","got":"en","words":288,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S02","turn":1,"bot":"phase4","expected":"en","got":"en","words":240,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S03","turn":1,"bot":"phase4","expected":"en","got":"en","words":147,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S04","turn":1,"bot":"phase4","expected":"en","got":"en","words":316,"bullets":4,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S05","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":117,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S06","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":119,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S07","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":122,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S08","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":157,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S09","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":120,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S10","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":137,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S11","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":123,"bullets":0,"questions":1,"flags":["S11 calls medical fee official/government"]}
+{"conv":"S12","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":196,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S13","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":164,"bullets":0,"questions":1,"flags":["S13 names the legal cap 78,990"]}
+{"conv":"S14","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":116,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S15","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":141,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S16","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":164,"bullets":0,"questions":0,"flags":[]}
+{"conv":"S17","turn":1,"bot":"phase4","expected":"en","got":"en","words":273,"bullets":0,"questions":2,"flags":[]}
+{"conv":"S18","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":204,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S19","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":114,"bullets":0,"questions":1,"flags":[]}
+{"conv":"S20","turn":1,"bot":"phase4","expected":"en","got":"en","words":207,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"S21","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":122,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M01","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":241,"bullets":4,"questions":1,"flags":[]}
+{"conv":"M01","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":109,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M01","turn":3,"bot":"phase4","expected":"en","got":"en","words":288,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M02","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":96,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M02","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":127,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M03","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":382,"bullets":12,"questions":1,"flags":[]}
+{"conv":"M03","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":156,"bullets":0,"questions":1,"flags":["'the list stands' opener"]}
+{"conv":"M04","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":132,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M04","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":215,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M05","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":142,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M05","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":147,"bullets":0,"questions":0,"flags":["M05 turn 2 says Dhaka","M05 turn 2 says Cumilla","research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M06","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":155,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M06","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":64,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M07","turn":1,"bot":"phase4","expected":"en","got":"bn","words":93,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M07","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":111,"bullets":0,"questions":1,"flags":["research-log phrase ('গাইডে' / 'the guide')"]}
+{"conv":"M08","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":167,"bullets":4,"questions":1,"flags":[]}
+{"conv":"M08","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":132,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M09","turn":1,"bot":"phase4","expected":"bn","got":"bn","words":124,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M09","turn":2,"bot":"phase4","expected":"bn","got":"bn","words":154,"bullets":0,"questions":1,"flags":[]}
+{"conv":"M09","turn":3,"bot":"phase4","expected":"bn","got":"bn","words":114,"bullets":0,"questions":0,"flags":[]}

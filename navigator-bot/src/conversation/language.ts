@@ -1,7 +1,10 @@
 /**
- * "Answer in English" and "answer in Bangla". Answers are in Bangla unless the person asks for English; the
- * choice is kept (users.reply_lang) until they ask for Bangla again or delete their data. Only a request
- * counts: a question about English ("do I need an English test?") changes nothing.
+ * Which language to answer in. The person's own language: a message in Bangla script gets Bangla, one in English
+ * gets English, and Banglish (Bangla in English letters) gets Bangla. "Answer in English" or "answer in Bangla" is
+ * a request, kept (users.reply_lang) until they ask for the other or delete their data: it decides Banglish and
+ * messages whose language can't be told. Only a request counts: a question about English ("do I need an English
+ * test?") changes nothing. Until 18 Dec 2026 every answer was in Bangla unless English was asked for, and people who
+ * wrote whole questions in English got Bangla back.
  */
 import type { Lang } from "./i18n.ts";
 
@@ -78,6 +81,69 @@ export function languageAsked(text: string): Lang | undefined {
   if (!t || t.length > 600) return undefined;
   for (const lang of ["en", "bn"] as const) if (ASKS[lang].some((re) => re.test(t))) return lang;
   return undefined;
+}
+
+// Words that show a message in English letters is English, and words that show it is Banglish. Short, common words
+// only: a message is judged by how many of each it has, so a stray English word in Banglish ("on average") or a
+// place name changes nothing.
+const ENGLISH_WORDS = new Set(
+  (
+    "the a an is are was were be been am do does did can could will would should shall may must have has had i my me " +
+    "mine we our you your he she they their it its this that these those what which who whom whose when where why how " +
+    "to for of in on at from with about into after before if then than and or but not no yes there here any some much " +
+    "many more most need want get go going come work working job pay paid cost costs please thanks thank tell know " +
+    "help also still just only really every all happen happens happened status legal real living housing now open " +
+    "closed new long old salary money country countries"
+  ).split(" "),
+);
+const BANGLISH_WORDS = new Set(
+  (
+    "ami amar amra amader apni apnar apnara tumi tomar se tar ki kii kivabe kibhabe kemne koto kotto kothay kothai " +
+    "keno kobe kokhon kon kono ke jabo jete jaite jaowa jawa jai jay jaben lagbe lage lagse den din diben deben " +
+    "dao bolen bolun bolo korbo korte kora kori korchi korsi korechi koren korun kaj kaje kajer beton taka takar kagoj " +
+    "kagoz ekhon akhon shob sob chai cai chacchi ache ase achhe nai nei hobe hoy hoi hoise hoyeche jodi tahole " +
+    "kemon bhai vai apa kintu abar theke er te na ar ta ti gula gulo dite nite pabo pawa paowa pai pabe disi dici " +
+    "diyechi niche nise bolche bolse dorkar ekta kichu kisu jani janina bujhi bujhina bidesh bideshe"
+  ).split(" "),
+);
+
+/** What a message is written in, or undefined when it can't be told ("ok", "Cumilla", a number). */
+export function writtenIn(text: string): "bn" | "banglish" | "en" | undefined {
+  const bangla = (text.match(/[\u0980-\u09FF]/gu) ?? []).length;
+  const latin = (text.match(/[a-z]/giu) ?? []).length;
+  if (bangla > 0 && bangla >= latin) return "bn";
+  const words = normalise(text).match(/[a-z']+/g) ?? [];
+  let english = 0;
+  let banglish = 0;
+  for (const w of words) {
+    if (ENGLISH_WORDS.has(w)) english++;
+    else if (BANGLISH_WORDS.has(w)) banglish++;
+  }
+  if ((english >= 2 && english > 2 * banglish) || (english >= 1 && banglish === 0 && words.length >= 3))
+    return "en";
+  if (banglish >= 1) return "banglish";
+  return undefined;
+}
+
+/**
+ * The language to answer this message in, when it doesn't ask for one itself. `chosen` is the language they asked for
+ * earlier (users.reply_lang), `earlier` their earlier messages, newest first.
+ */
+export function replyLanguage(
+  text: string,
+  chosen: string | null | undefined,
+  earlier: readonly string[] = [],
+): Lang {
+  const own = writtenIn(text);
+  if (own === "bn" || own === "en") return own;
+  if (chosen === "en") return "en";
+  if (own === "banglish") return "bn";
+  for (const before of earlier) {
+    const was = writtenIn(before);
+    if (was === "en") return "en";
+    if (was) return "bn";
+  }
+  return "bn";
 }
 
 /** True when the message asks for a language and nothing else ("English please", "বাংলায় বলুন"). */

@@ -80,7 +80,7 @@ describe("people_like_you", () => {
     const own = await KnowledgeBase.build(saudi.dir);
     const id = own.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
     const options = { toolCallId: "t", messages: [], context: {} as never };
-    const read = { section_ids: [id], case_words: ["court"] };
+    const read = { they_are: "deciding" as const, section_ids: [id], case_words: ["court"] };
     const alone: ToolSession = { seen: [], sections: [], ids: [] };
     expect(JSON.stringify(await guideTools(own, alone).read_sections.execute?.(read, options))).toContain(
       "[PN0001]",

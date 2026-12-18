@@ -27,7 +27,7 @@ import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { type Abilities, bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
-import { languageAsked, onlyAsksLanguage } from "./language.ts";
+import { languageAsked, onlyAsksLanguage, replyLanguage, writtenIn } from "./language.ts";
 import { charCount, cleanText, maskPersonal } from "./safeguards.ts";
 import type { VisaFlow } from "./visa-flow.ts";
 
@@ -101,6 +101,21 @@ export class Conversation {
     return chosen === "en" ? "en" : "bn";
   }
 
+  /**
+   * The language to answer a message in that doesn't ask for one (conversation/language.ts): the message's own,
+   * then the one they chose, then that of their last message whose language can be told.
+   */
+  private async languageFor(userKey: string, text: string): Promise<Lang> {
+    const chosen = await this.chosenLang(userKey);
+    if (writtenIn(text) !== undefined || chosen === "en") return replyLanguage(text, chosen);
+    // "ok" or a place name: their earlier messages decide, newest first.
+    const earlier = (await this.deps.store.recentTurns(userKey, 8))
+      .filter((t) => t.role === "user")
+      .map((t) => t.text)
+      .reverse();
+    return replyLanguage(text, chosen, earlier);
+  }
+
   /** The language this person chose earlier, if any. */
   private async chosenLang(userKey: string): Promise<string | null | undefined> {
     return (await this.deps.store.get(userKey))?.replyLang;
@@ -161,9 +176,9 @@ export class Conversation {
     opts: HandleOptions,
     voice?: { lang: Lang; echo?: false },
   ): Promise<Reply | null> {
-    // "English please" or "বাংলায় বলুন" sets the language from this message on.
+    // "English please" or "বাংলায় বলুন" sets the language from this message on; otherwise it is the language they write in.
     const asked = languageAsked(text);
-    const lang = asked ?? this.replyLang(await this.chosenLang(msg.userKey));
+    const lang = asked ?? (await this.languageFor(msg.userKey, text));
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
     const out = <R extends Reply | null>(reply: R, shown: string): R =>
@@ -298,7 +313,8 @@ export class Conversation {
     if (this.deps.afterAnswer) {
       const task = this.deps
         .afterAnswer({ userKey: msg.userKey, lang, channel: msg.channel })
-        .catch((err) => logger.warn({ err: describeError(err) }, "Updating the profile or summary failed"));
+        // An error, not a warning: a memory that quietly never updates went unnoticed for a day (18 Dec 2026).
+        .catch((err) => logger.error({ err: describeError(err) }, "Updating the profile or summary failed"));
       if (this.deps.defer) this.deps.defer(task);
     }
     return out({ text: reply, lang, ...(buttons ? { buttons } : {}) }, safeText);

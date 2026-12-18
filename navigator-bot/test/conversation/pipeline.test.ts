@@ -74,19 +74,24 @@ describe("Conversation", () => {
     expect((await conversation(ai).handle(msg("ami bidesh jaite chai")))?.text).toBe("উত্তর");
   });
 
-  it("replies in Bangla, whatever the person writes in, unless they asked for English", async () => {
+  it("replies in the language the person writes in; Banglish gets Bangla unless they asked for English", async () => {
     const answerer = new StandInAnswerer();
     const c = conversation(answerer);
+    // "hi" alone can't be told: it follows their earlier message.
     for (const text of ["হাই", "hi"]) {
       const reply = await c.handle(msg(text));
       expect(reply?.lang).toBe("bn");
       expect(reply?.text).toBe(MESSAGES.bn.welcome);
     }
-    expect((await c.handle(msg("How much does a Saudi visa cost?")))?.lang).toBe("bn");
+    // Oman, 18 Dec 2026: a whole question in English got a reply in Bangla.
+    expect((await c.handle(msg("How much does a Saudi visa cost?")))?.lang).toBe("en");
+    expect((await c.handle(msg("saudi te jete koto taka lagbe?")))?.lang).toBe("bn");
     await askedForEnglish(store, user);
     expect((await c.handle(msg("hi")))?.text).toBe(MESSAGES.en.welcome);
-    expect((await c.handle(msg("ভিসার খরচ কত?")))?.lang).toBe("en");
-    expect(answerer.inputs.map((i) => i.lang)).toEqual(["bn", "en"]);
+    expect((await c.handle(msg("ki korbo ekhon?")))?.lang).toBe("en");
+    // Writing in Bangla script is a switch.
+    expect((await c.handle(msg("ভিসার খরচ কত?")))?.lang).toBe("bn");
+    expect(answerer.inputs.map((i) => i.lang)).toEqual(["en", "bn", "en", "bn"]);
   });
 
   it("gives the AI each question with the conversation so far, and answers a later greeting itself", async () => {
@@ -106,7 +111,7 @@ describe("Conversation", () => {
   it("removes personal numbers before storing and says so", async () => {
     const answerer = new StandInAnswerer();
     const reply = await conversation(answerer).handle(msg("Malaysia, my passport is AB1234567"));
-    expect(reply?.text).toContain(MESSAGES.bn.personalRemoved);
+    expect(reply?.text).toContain(MESSAGES.en.personalRemoved);
     expect(answerer.inputs.map((i) => i.text)).toEqual(["Malaysia, my passport is [number removed]"]);
     const turns = await store.recentTurns(user, 10);
     expect(turns[0]?.text).toBe("Malaysia, my passport is [number removed]");
@@ -162,16 +167,19 @@ describe("Conversation", () => {
     expect(langs).toEqual([]); // a bare request isn't sent to the AI
     expect((await store.get(user))?.replyLang).toBe("en");
 
-    // From now on: English answers and English fixed texts, even for a message in Bangla.
-    expect((await c.handle(msg("মালয়েশিয়া ভিসা")))?.lang).toBe("en");
+    // From now on: English for Banglish and for what can't be told, and English fixed texts.
+    expect((await c.handle(msg("Malaysia visa")))?.lang).toBe("en");
+    expect((await c.handle(msg("malaysia jete ki lagbe")))?.lang).toBe("en");
     expect((await c.handle(msg("help")))?.text).toContain("Some ways to use me");
-    expect(langs).toEqual(["en"]);
+    // Bangla script is answered in Bangla: they have switched.
+    expect((await c.handle(msg("মালয়েশিয়া ভিসা")))?.lang).toBe("bn");
+    expect(langs).toEqual(["en", "en", "bn"]);
 
     const back = await c.handle(msg("বাংলায় বলুন"));
     expect(back?.text).toBe(MESSAGES.bn.langSet);
     expect((await store.get(user))?.replyLang).toBeNull();
     await c.handle(msg("Malaysia visa"));
-    expect(langs).toEqual(["en", "bn"]);
+    expect(langs).toEqual(["en", "en", "bn", "bn"]);
   });
 
   it("answers a question that also asks for English, in English", async () => {
@@ -186,10 +194,12 @@ describe("Conversation", () => {
     expect(reply?.text).toContain("answer");
     expect(langs).toEqual(["en"]);
     expect((await store.get(user))?.replyLang).toBe("en");
-    // A question about English changes nothing.
+    // A question about English is not a request: it is answered in English because it is written in English,
+    // and the choice stays unset.
     await conversation(ai).handle(msg("বাংলায় বলুন"));
     await conversation(ai).handle(msg("Do I need an English test for Korea?"));
-    expect(langs).toEqual(["en", "bn"]);
+    expect(langs).toEqual(["en", "en"]);
+    expect((await store.get(user))?.replyLang).toBeNull();
   });
 });
 

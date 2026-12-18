@@ -1,0 +1,122 @@
+{
+  "S01": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S02": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S03": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "S04": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S05": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S06": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "S07": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "S08": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S09": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S10": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S11": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "S12": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S13": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S14": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S15": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "S16": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "S17": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "S18": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S19": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S20": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "S21": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "M01": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "M02": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "M03": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "M04": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "M05": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "M06": {
+    "A": "phase4",
+    "B": "phase3"
+  },
+  "M07": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "M08": {
+    "A": "phase3",
+    "B": "phase4"
+  },
+  "M09": {
+    "A": "phase3",
+    "B": "phase4"
+  }
+}

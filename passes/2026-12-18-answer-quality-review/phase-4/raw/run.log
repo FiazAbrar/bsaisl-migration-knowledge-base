@@ -1,0 +1,72 @@
+-- S01 (spent so far 0.000)
+S01 phase4 t1: 200 15.2s
+-- S02 (spent so far 0.109)
+S02 phase4 t1: 200 17.1s
+-- S03 (spent so far 0.131)
+S03 phase4 t1: 200 10.2s
+-- S04 (spent so far 0.152)
+S04 phase4 t1: 200 11.4s
+-- S05 (spent so far 0.274)
+S05 phase4 t1: 200 34.9s
+-- S06 (spent so far 0.330)
+S06 phase4 t1: 200 15.1s
+-- S07 (spent so far 0.351)
+S07 phase4 t1: 200 19.3s
+-- S08 (spent so far 0.368)
+S08 phase4 t1: 200 16.8s
+-- S09 (spent so far 0.396)
+S09 phase4 t1: 200 17.0s
+-- S10 (spent so far 0.418)
+S10 phase4 t1: 200 16.1s
+-- S11 (spent so far 0.448)
+S11 phase4 t1: 200 15.1s
+-- S12 (spent so far 0.469)
+S12 phase4 t1: 200 17.9s
+-- S13 (spent so far 0.491)
+S13 phase4 t1: 200 17.3s
+-- S14 (spent so far 0.517)
+S14 phase4 t1: 200 11.4s
+-- S15 (spent so far 0.538)
+S15 phase4 t1: 200 14.6s
+-- S16 (spent so far 0.544)
+S16 phase4 t1: 200 15.5s
+-- S17 (spent so far 0.579)
+S17 phase4 t1: 200 10.6s
+-- S18 (spent so far 0.601)
+S18 phase4 t1: 200 20.8s
+-- S19 (spent so far 0.621)
+S19 phase4 t1: 200 56.1s
+-- S20 (spent so far 0.698)
+S20 phase4 t1: 200 16.7s
+-- S21 (spent so far 0.701)
+S21 phase4 t1: 200 17.0s
+-- M01 (spent so far 0.729)
+M01 phase4 t1: 200 26.7s
+M01 phase4 t2: 200 12.9s
+M01 phase4 t3: 200 17.4s
+-- M02 (spent so far 0.802)
+M02 phase4 t1: 200 40.7s
+M02 phase4 t2: 200 35.1s
+-- M03 (spent so far 0.877)
+M03 phase4 t1: 200 60.3s
+M03 phase4 t2: 200 53.9s
+-- M04 (spent so far 0.962)
+M04 phase4 t1: 200 24.5s
+M04 phase4 t2: 200 27.1s
+-- M05 (spent so far 1.028)
+M05 phase4 t1: 200 32.5s
+M05 phase4 t2: 200 14.6s
+-- M06 (spent so far 1.066)
+M06 phase4 t1: 200 20.2s
+M06 phase4 t2: 200 11.5s
+-- M07 (spent so far 1.148)
+M07 phase4 t1: 200 34.9s
+M07 phase4 t2: 200 27.4s
+-- M08 (spent so far 1.247)
+M08 phase4 t1: 200 18.9s
+M08 phase4 t2: 200 10.3s
+-- M09 (spent so far 1.292)
+M09 phase4 t1: 200 29.4s
+M09 phase4 t2: 200 16.8s
+M09 phase4 t3: 200 12.2s
+DONE: spent 1.377

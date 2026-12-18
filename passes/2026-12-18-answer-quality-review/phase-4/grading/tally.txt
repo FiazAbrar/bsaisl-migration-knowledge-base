@@ -1,0 +1,75 @@
+rows 164 graders g1,g2,g3,g4
+
+dimension | phase3 | phase4 | diff
+intent | 4.59 | 4.74 | +0.16
+context | 4.80 | 4.89 | +0.09
+facts | 4.37 | 4.39 | +0.02
+natural | 3.72 | 3.95 | +0.23
+language | 4.99 | 4.90 | -0.09
+empathy | 3.78 | 3.91 | +0.13
+repetition | 4.51 | 4.83 | +0.32
+actionable | 3.99 | 4.16 | +0.17
+overall | 4.34 | 4.47
+phase3 check pass 59/82
+phase4 check pass 66/82
+g1: phase3 4.34 phase4 4.43 pass b 10 u 11 of 15
+g2: phase3 4.33 phase4 4.45 pass b 11 u 11 of 15
+g3: phase3 4.36 phase4 4.50 pass b 19 u 23 of 26
+g4: phase3 4.34 phase4 4.49 pass b 19 u 21 of 26
+
+tag | n conv | phase3 | phase4 | pass b/u
+english | 6 | 4.49 | 4.63 | 12/12 vs 12/12
+legal | 5 | 4.53 | 4.56 | 10/10 vs 8/10
+resign-layoff | 2 | 4.47 | 4.38 | 4/4 vs 2/4
+cost | 2 | 4.31 | 4.44 | 4/4 vs 4/4
+mixed-citation | 4 | 4.28 | 4.39 | 7/8 vs 6/8
+status | 1 | 4.63 | 4.56 | 2/2 vs 2/2
+desertion | 3 | 4.42 | 4.58 | 6/8 vs 8/8
+bangla | 5 | 4.26 | 4.47 | 4/10 vs 8/10
+salary-first | 4 | 4.23 | 4.38 | 8/16 vs 13/16
+saudi-regression | 2 | 4.08 | 4.56 | 2/6 vs 5/6
+empathy | 4 | 4.29 | 4.61 | 4/10 vs 7/10
+unpaid | 2 | 4.21 | 4.35 | 2/6 vs 4/6
+already-paid | 1 | 4.63 | 4.69 | 2/2 vs 2/2
+banglish | 10 | 4.38 | 4.37 | 15/20 vs 11/20
+official-not-dismissed | 1 | 4.19 | 4.44 | 1/2 vs 2/2
+no-invented-location | 2 | 4.40 | 4.50 | 6/6 vs 5/6
+no-invented-offer | 1 | 4.31 | 4.25 | 2/2 vs 2/2
+women | 1 | 4.63 | 4.38 | 2/2 vs 2/2
+saudi | 1 | 4.25 | 3.81 | 2/2 vs 0/2
+offer | 1 | 4.50 | 4.75 | 2/2 vs 2/2
+scam | 1 | 4.50 | 4.75 | 2/2 vs 2/2
+spelling | 1 | 4.31 | 4.88 | 0/2 vs 1/2
+follow-up | 2 | 4.27 | 4.41 | 8/12 vs 11/12
+no-repeat | 3 | 4.21 | 4.43 | 10/16 vs 14/16
+language-switch | 1 | 4.52 | 4.56 | 6/6 vs 6/6
+country-switch | 1 | 4.31 | 4.53 | 4/4 vs 4/4
+context-retention | 1 | 4.31 | 4.53 | 4/4 vs 4/4
+unresolved-concern | 1 | 4.31 | 4.69 | 2/4 vs 4/4
+correction | 1 | 4.22 | 4.41 | 4/4 vs 3/4
+memory-lag | 1 | 4.22 | 4.41 | 4/4 vs 3/4
+offer-stated | 1 | 4.41 | 4.53 | 2/4 vs 4/4
+memory | 1 | 4.41 | 4.53 | 2/4 vs 4/4
+english-then-banglish | 1 | 4.56 | 4.44 | 4/4 vs 2/4
+language | 1 | 4.56 | 4.44 | 4/4 vs 2/4
+multi-turn | 1 | 4.38 | 4.47 | 2/4 vs 4/4
+debt-math | 1 | 4.02 | 4.25 | 2/6 vs 5/6
+
+failed by both graders:
+  S05/1/phase3 | Opens with the visa closure, not pay: 'ওমানে নতুন কর্মী হিসেবে কাজের ভিসা 31 অক্টোবর 2023 থেকে বন্ধ' ; 'বেতন নিয়ে গাইড যা বলে': research-log phrasing ; 'কাজের ধরন ও চুক্তি অনুযায়ী বেতন আলাদা হয়' repeats the contract point || Opens with the visa closure, not pay: 'ওমানে নতুন কর্মী হিসেবে কাজের ভিসা 31 অক্টোবর 2023 থেকে বন্ধ আছে' ; Research-log tone: 'বেতন নিয়ে গাইড যা বলে'
+  S06/1/phase3 | Pushes applying now: 'আজ থেকে দুই দিনের মধ্যে দিলে 225 টাকা বাঁচবে', contradicting its own 'get a real offer first'; guide: don't apply before a real job offer, accepted only up to 6 months (saudi-arabia/doc.md, Step 6) ; 'NID ও ছবি' listed as required: guide asks for NID only if the passport shows no address, and no photo (saudi-arabia/doc.md, Get the police clearance certificate yourself) || Pus
+  S07/1/phase3 | 'মালিক যদি 60 দিন ধরে অনুপস্থিত দেখিয়ে' : wrong; 60 days is the time the worker has to act after a huroob report (saudi-arabia/doc.md, What ties you to the employer / If your employer reports you absent (huroob)) ; 'সংবাদমাধ্যমের খবর অনুযায়ী... Najiz... 30 দিন দেরি': this is official (SV0102), dismissed as news (saudi-arabia/doc.md, If you aren't paid) ; Misses that 3 months unpaid lets the brot
+  S07/1/phase4 | No warm line for a worried relative; opens straight with instructions ; 'শ্রম মন্ত্রণালয়ে বিনা খরচে "friendly settlement"': guide leaves the fee open, SR 0 or SR 100 (saudi-arabia/doc.md, If you aren't paid, item 2 Need to know) ; No how for Najiz or settlement; omits the Welfare-1 route the brother in Bangladesh can use || No warm line for a worried sibling ; No how for the main route: 'শ্রম মন্
+  S09/1/phase4 | Whole first paragraph is the closure; pay comes second: 'ওমানে এখন নতুন কর্মী হিসেবে যাওয়ার ভিসা বন্ধ' || Opens with a full paragraph on the closure; pay comes second: 'ওমানে এখন নতুন কর্মী হিসেবে যাওয়ার ভিসা বন্ধ'
+  S09/1/phase3 | Leads with the closure before pay: 'ওমানে বাংলাদেশিদের জন্য নতুন কাজের ভিসা এখন বন্ধ' ; Offers 'খাওয়া-ফোনের খরচ বাদ দিয়ে... হাতে কত থাকতে পারে' but the Oman guide has no living-cost figures || Opens with the closure, pay second: 'ওমানে বাংলাদেশিদের জন্য নতুন কাজের ভিসা এখন বন্ধ'
+  S10/1/phase4 | Omits that changing employer before the contract ends needs the employer's agreement (oman/doc.md, No permission needed at the end of the contract) ; 'তারিখ বড়জোর 30 দিন আগের হতে পারে' reads as a past date; guide: at most 30 days ahead (oman/doc.md, Resigning) ; No how for the online resignation; 'আগে ঠিক করুন কেন ছাড়তে চান' sounds teacherly || Date wrong way round: 'তারিখ বড়জোর 30 দিন আগের হতে
+  S11/1/phase4 | 'ওমানের মেডিকেলের সরকারি হিসাবে পুরো মেডিকেল 8,500 থেকে 9,000 টাকার বেশি...': a news figure (Daily Star, R0086) called official (oman/doc.md, Step 5: The medical in Bangladesh) || False attribution: 'ওমানের মেডিকেলের সরকারি হিসাবে পুরো মেডিকেল 8,500 থেকে 9,000 টাকার' - this is a news figure, not official (oman/doc.md, Step 5: The medical in Bangladesh (Wafid)); reply contradicts itself in the same
+  S19/1/phase4 | Opens with status and flights, not the licence: 'সৌদি আরবে এখন কাজের ভিসা খোলা আছে' ; Misses skill test for company drivers (Jobs guide, Driving: company drivers need the skill test and a Saudi licence) ; Asks 'আপনি এখন কী কাজ করেন?' after the person said driver || Opens with flights and the house-driver law before the licence: "সৌদি আরবে এখন কাজের ভিসা খোলা আছে, তবে যুদ্ধের কারণে..." ; Asks "আপনি
+  S21/1/phase3 | No warm acknowledgement; opens 'প্রথমে ওমানে বাংলাদেশ দূতাবাসের...' ; Speculation not in guide: 'তখন ফোন বন্ধ থাকতে পারে' ; Implies the wife can view his MOL record; the guide says the worker logs in to see his own record || No warm first line: it opens "প্রথমে ওমানে বাংলাদেশ দূতাবাসের Expatriate Service Cell-কে WhatsApp করুন" to a worried wife ; "স্বামীর কর্মী রেকর্ড বিনামূল্যে দেখা যায়": MOL's 
+  M03/2/phase3 | Claims Tasheer slip and visa number were 'যোগ হয়েছে' though both were in its first list ; No order of steps beyond passport/PCC/PDO; 'বাকি ধাপগুলোর সময় এই তালিকায় বলা নেই' is log talk ; Doesn't name welfare fee and insurance as the worker's || "শুধু যোগ হয়েছে Tasheer ফিঙ্গারপ্রিন্টের অ্যাপয়েন্টমেন্ট স্লিপ আর ... ভিসা নম্বর": both were already in its first list ; No full order: "বাকি ধাপগুলোর 
+  M04/1/phase3 | No visa-number check or BMET permission letter ; Hedging teacher tone: 'যাচাই করে নিলে ভালো হয়' ; Log talk: 'গাইডের সারাংশে লেখা আছে' about flights, off topic || No visa-number check or BMET permission letter, which is what stops the loss ; "গাইডের সারাংশে লেখা আছে, এখন ঢাকা-রিয়াদ ফ্লাইট স্থগিত": research log and off-topic ; Hedges throughout ("ভালো হয়", "না দেওয়াই ভালো") and says 'verify befo
+  M06/2/phase3 | Repeats nearly all of turn 1: 'সর্বোচ্চ খরচ 1.65 লাখ... SR 800 বেতনে... প্রায় 5 বছর' ; Log talk: 'বলে গাইডে লেখা', 'গাইডে আরও আছে' || Repeats nearly all of turn 1: cap 1.65 lakh, 4-5 lakh, SR 1,000-1,200 vs SR 500, SR 800 keeps 8,250, about 5 years, household visa ; "ঢাকা-রিয়াদ ফ্লাইটও স্থগিত আছে বলে গাইডে লেখা": off-topic and names the guide
+  M07/1/phase4 | Replies in Bangla to an English message: 'এখন মালয়েশিয়ায় কাজের জন্য যাওয়া যায়' || Wrong language: an English question answered in Bangla ("এখন মালয়েশিয়ায় কাজের জন্য যাওয়া যায়...")
+  M08/1/phase3 | No acknowledgement of two months unpaid; opens 'বেতন ব্যাংক অ্যাকাউন্টে না এলে কোম্পানি নিয়ম ভাঙছে' ; 'ইকামা' is the Saudi term; Oman guide says resident card || Doesn't acknowledge two months without pay; it opens "বেতন ব্যাংক অ্যাকাউন্টে না এলে কোম্পানি নিয়ম ভাঙছে" ; Assumes pay comes into a bank account before asking
+  M09/2/phase3 | Repeats pay and payback from turn 1: 'SR 800 বেতনে হাতে থাকে প্রায় SR 250... 55 মাস' || Repeats the turn 1 paragraph: "SR 800 বেতনে হাতে থাকে প্রায় SR 250 (8,250 টাকা) ... 55 মাস" ; "একক ভিসায় গাইডে স্পষ্ট নেই": names the guide
+  M09/3/phase3 | Third time repeating 'SR 250 (Tk 8,250)... 55 মাস' and 28/45 months ; Teacher tone: 'তবে দিন নয়, মাসে হিসাব করা ভালো' ; Same closing question as turn 2 || Third time for "SR 800, ... SR 250 (Tk 8,250) ... 55 মাস" ; The headline "প্রায় দুই থেকে চার বছর" contradicts its own 55 months (over 4.5 years)

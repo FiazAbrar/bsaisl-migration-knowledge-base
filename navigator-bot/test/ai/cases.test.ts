@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { casesLike } from "../../src/ai/cases.ts";
+import { casesLike, jobRules, womenRule } from "../../src/ai/cases.ts";
 import type { KnowledgeBase, Section } from "../../src/kb/index.ts";
 
 const section = (id: number, slug: string, path: string, text: string) =>
@@ -57,5 +57,40 @@ describe("casesLike with the phrases the model really writes", () => {
 
   it("gives nothing for words every case shares", () => {
     expect(casesLike(kb, ["paid money", "visa work"], saudi, new Set())).toEqual([]);
+  });
+});
+
+describe("rules for someone at the start", () => {
+  const filler = Array.from(
+    { length: 200 },
+    (_, i) => `Workers read this line about the job, number ${i}.`,
+  ).join("\n");
+  const malaysia = {
+    sections: [
+      section(
+        1,
+        "malaysia",
+        "Status",
+        `No agreement covers recruiting women, and the High Commission tells women not to go for general work.\n${filler}`,
+      ),
+      section(
+        2,
+        "malaysia",
+        "Life there",
+        "Don't count on a cashier's job. Work-pass holders may not do customer-facing work in a supermarket.\nA supermarket worker may not get more than RM2,800 a month.",
+      ),
+    ],
+  } as unknown as KnowledgeBase;
+
+  it("gives the rule on the job they named, never the one about women or somebody's pay", () => {
+    const lines = jobRules(malaysia, ["supermarket", "worker", "job", "general"], new Set(["malaysia"]));
+    expect(lines.map((l) => l.section.id)).toEqual([2]);
+    expect(lines[0]?.line).toContain("cashier");
+    expect(jobRules(malaysia, ["worker", "job"], new Set(["malaysia"]))).toEqual([]);
+  });
+
+  it("finds the High Commission's word to women, in that country only", () => {
+    expect(womenRule(malaysia, new Set(["malaysia"]))?.line).toContain("tells women not to go");
+    expect(womenRule(malaysia, new Set(["qatar"]))).toBeUndefined();
   });
 });
