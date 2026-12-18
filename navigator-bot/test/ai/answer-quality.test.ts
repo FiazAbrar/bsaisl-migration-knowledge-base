@@ -80,6 +80,9 @@ describe("1. money sums use only figures that were read or given", () => {
     expect(p).toContain("If the pay or the price itself is missing, say the sum can't be done without it");
     expect(p).toContain("Never put in a living cost, deduction, exchange rate or pay of your own");
     expect(p).toContain("never join figures from different sources into one");
+    // The replay of 19 Dec 2026 based "6 months" on one mall worker's RO 150, not the agreed RO 90 (about 10 months).
+    expect(p).toContain("one person's higher pay may follow as one case, never as the basis");
+    expect(p).toContain('3 lakh against 1,00,780 is "almost three times", not "more than three times"');
   });
   it("no longer tells it to take off food and phone with an assumed figure (the reminder after reading)", async () => {
     const id = kb.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
