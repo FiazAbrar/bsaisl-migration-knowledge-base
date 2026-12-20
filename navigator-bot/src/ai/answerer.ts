@@ -147,7 +147,10 @@ export function banglaTaka(text: string): string {
         (_all, n: string, scale = "") => `${n}${scale} টাকা`,
       )
       // "টাকা 4 থেকে 6 লাখ" and "প্রায় টাকা 13,000" put the word before the number (20 Dec 2026): it goes after.
-      .replace(/টাকা[ \t]+(\d[\d,.]*(?:[ \t]*(?:থেকে|-|–)[ \t]*\d[\d,.]*)?(?:[ \t]*(?:লাখ|হাজার|কোটি))?)(?![ \t]*টাকা)/gu, "$1 টাকা")
+      .replace(
+        /টাকা[ \t]+(\d[\d,.]*(?:[ \t]*(?:থেকে|-|–)[ \t]*\d[\d,.]*)?(?:[ \t]*(?:লাখ|হাজার|কোটি))?)(?![ \t]*টাকা)/gu,
+        "$1 টাকা",
+      )
   );
 }
 
