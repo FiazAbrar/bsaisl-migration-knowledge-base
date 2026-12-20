@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot: the old prompt back, audited; read_transcript; no choice buttons; Probash · agent for Abrar
+
+- **Done:** the 3,650-word prompt rewrite gave bad first replies (a menu of jobs, an unasked broker warning, "glad to hear it"), so the earlier full prompt is back (Abrar), named Probash. Audited and changed: no numbered menus or option lists in questions, no praise of the wish, no default "what work" question, stories allowed for people just starting, no 120-word cap, the judgment on stories with its reasons (a story shows what can happen, not how often; "usually" needs a count; sellers named; a fee or rule from a video alone is never fact). Kept out: the notes added after each lookup, the edit pass, the choice buttons under replies (web and WhatsApp). New tool `read_transcript`: given a people_like_you note id, the transcript around that minute (`src/kb/transcripts.ts`, every timestamp form; a long untimed stretch is cut around the note's own quote); its words are not added to what figures are checked against, so a number only a transcript gives is caught.
+- **Where:** `navigator-bot/prompts/system.md`, `src/ai/tools.ts`, `src/kb/transcripts.ts`, `src/kb/people.ts`, `src/ai/answerer.ts` (Angkon's live streaming from #58 kept, the edit pass left out), `web/src/main.ts`, `src/conversation/pipeline.ts`, tests.
+- **Checked by:** `npm run check` (713 tests), `kb:check`; read_transcript finds a passage for all 3,781 notes (local script). First reply tried by hand on localhost.
+- **Tried and dropped:** the short rewrite (bad first replies); Jev, a decision model, to pick guides before the answer (75% right on 95 labelled messages, $0.003; speed isn't the problem; `bot-sessions/decision-model/`).
+- **Open:** Abrar to chat with it and edit the prompt; then push and merge.
+
 ## 2026-12-20 · people_like_you: who each speaker is and how many said the same · agent for Abrar
 
 - **Why:** a note on its own doesn't show whether it happened to the speaker or is hearsay, whether he sells, or whether he is one voice or one of many. The model needs that to judge a story (prompts/system.md already says how).

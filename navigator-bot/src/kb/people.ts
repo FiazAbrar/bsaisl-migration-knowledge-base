@@ -15,6 +15,8 @@ export interface PersonNote {
   video: string;
   who: string;
   claim: string;
+  /** The words in the transcript the note rests on. */
+  quote: string;
   country: string;
   job: string;
   /** The kind of work, as in the government's count (clearances.ts); empty when the note names none. */
@@ -65,6 +67,7 @@ export async function loadPeople(kbDir: string): Promise<PersonNote[]> {
       video: r.video,
       who: r.who ?? "",
       claim: r.claim,
+      quote: r.quote ?? "",
       country: r.country ?? "",
       job: r.job ?? "",
       group: r.group ?? "",
