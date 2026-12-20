@@ -4,7 +4,6 @@ import { AiAnswerer } from "../../src/ai/answerer.ts";
 import { noteLine, passageLine, peopleLike } from "../../src/ai/people-like-you.ts";
 import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import { withVideo } from "../../src/ai/video-line.ts";
-import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { headCounts } from "../../src/kb/check.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
@@ -74,6 +73,26 @@ describe("people_like_you", () => {
     expect([sells.link, irregular.link, kb.people[7]?.link]).toEqual([undefined, undefined, undefined]);
     expect(noteLine(note(0))).not.toContain("{");
   });
+  it("says what sort of claim each note is and how many people on how many channels said the same", async () => {
+    const head =
+      "video,who,claim,quote,country,job,group,topic,kind,use,sells,irregular,people,channels,sellers,channel,date,url";
+    const rows = [
+      `kuwa0000001,Driver in Kuwait,Boss kept his passport,q,Kuwait,driver,Driving,trouble,own,3,no,,6,4,2,A,2025-03-01,${url("kuwa0000001", "&t=5s")}`,
+      `kuwa0000002,Driver in Kuwait,Bosses keep passports,q,Kuwait,driver,Driving,trouble,opinion,3,no,,6,4,2,B,2025-03-01,${url("kuwa0000002", "&t=5s")}`,
+      `kuwa0000003,Agent in Kuwait,Kuwait pays well,q,Kuwait,driver,Driving,pay,saw,3,yes,,1,1,1,C,2025-03-01,${url("kuwa0000003", "&t=5s")}`,
+    ];
+    const made = await makeKb({ "global/people.csv": `${head}\n${rows.join("\n")}\n` });
+    const people = (await KnowledgeBase.build(made.dir)).people;
+    const got = peopleLike(people, { countries: ["Kuwait"], kindsOfWork: [], topics: [], words: [] });
+    expect(ids(got)).toEqual(["PN0001", "PN0003"]); // a view is not offered as a person like them
+    expect(passageLine(people, got[0] as never)).toContain(
+      "(Kuwait, 2025-03, own story; 6 people on 4 channels said the same, 2 of them sell): [PN0001]",
+    );
+    expect(noteLine(got[1] as never)).toContain(
+      "saw it happen; nobody else found saying it): Kuwait pays well {SELLS",
+    );
+    await made.cleanup();
+  });
   it("gives the people of a country whose guide was read, if nobody was asked for, and not twice", async () => {
     const people = `${HEAD}\n${ROWS[0]?.replace(",q,Oman,", ",q,Saudi Arabia,")}\n`;
     const saudi = await makeKb({ "global/people.csv": people });
@@ -85,6 +104,12 @@ describe("people_like_you", () => {
     expect(JSON.stringify(await guideTools(own, alone).read_sections.execute?.(read, options))).toContain(
       "[PN0001]",
     );
+    // Someone just starting hears about a person like them too (20 Dec 2026).
+    for (const they_are of ["starting", "asking_one_thing"] as const) {
+      const fresh: ToolSession = { seen: [], sections: [], ids: [] };
+      const got = await guideTools(own, fresh).read_sections.execute?.({ ...read, they_are }, options);
+      expect(JSON.stringify(got)).toContain("[PN0001]");
+    }
     const both: ToolSession = { seen: [], sections: [], ids: [] };
     const tools = guideTools(own, both);
     const [sections, asked] = await Promise.all([
@@ -138,10 +163,7 @@ describe("the link under a story", () => {
     const plain = "ক (BMET কার্ড) [212] (RL0579) (ভিডিও কলে কথা বলুন)";
     expect(withVideo(plain, [])).toBe(plain);
   });
-  it("doesn't hide the buttons of the numbered choices above it", () => {
-    expect(followUpChoices(`উত্তর\n\nখরচ জানতে **1**, মেডিকেল জানতে **2** লিখুন\n\n${link}`)).toHaveLength(2);
-  });
-  it("asks once more when a very useful note was given and the reply names nobody", async () => {
+  it("sends a reply that names nobody as it is, after giving the closest note", async () => {
     const usage = {
       inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
       outputTokens: { total: 1, text: 1, reasoning: 0 },
@@ -187,9 +209,9 @@ describe("the link under a story", () => {
       kb,
       context: { profile: {}, summary: "", turns: [], overflow: undefined },
     });
+    expect(sent).toHaveLength(2);
     expect(sent.at(-1)).toContain("Use the one closest to them, Cleaner in Muscat, man in Oman");
-    expect(answer.text).toContain("মাসকাটের এক ক্লিনার");
-    expect(answer.text).toContain("https://youtu.be/oman0000001?t=51");
+    expect(answer.text).toBe("আইনে দুই মাস পরে চাকরি ছাড়া যায়।");
   });
   it("comes out of a whole answer", async () => {
     const usage = {

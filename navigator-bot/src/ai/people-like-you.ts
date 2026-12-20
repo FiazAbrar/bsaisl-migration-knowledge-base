@@ -3,7 +3,8 @@
  * of work and the topic by meaning, from fixed lists, and says in a few words whom it is looking for.
  *
  * Nearest: same country and work, then the same work elsewhere, then the same country. Within each, a note on the
- * topic asked about, sharing words with the description, more useful, and newer comes first.
+ * topic asked about, sharing words with the description, more useful, and newer comes first. Only what happened to the
+ * speaker or what he saw happen is offered as a person like them; hearsay, views and rules read out are not.
  */
 import type { PersonNote } from "../kb/people.ts";
 import { termsOf } from "./cases.ts";
@@ -26,10 +27,14 @@ function nearness(n: PersonNote, f: LookingFor): number {
   return country ? 1 : 0;
 }
 
+/** It happened to him, or he saw it happen. A note of an older file, with no kind, counts. */
+export const isStory = (n: PersonNote) => n.kind === "" || n.kind === "own" || n.kind === "saw";
+
 export function peopleLike(notes: readonly PersonNote[], f: LookingFor): PersonNote[] {
   const tests = termsOf(f.words);
   const year = Math.max(...notes.map((n) => Number(n.date.slice(0, 4)) || 0));
   const scored = notes
+    .filter(isStory)
     .map((n) => {
       const near = nearness(n, f);
       const topic = f.topics.includes(n.topic);
@@ -75,9 +80,32 @@ export function passage(all: readonly PersonNote[], n: PersonNote): PersonNote[]
   return [...(close && before ? [before] : []), n, ...(after ? [after] : [])];
 }
 
+const KIND: Record<string, string> = {
+  own: "own story",
+  saw: "saw it happen",
+  heard: "heard it from others",
+  opinion: "his view",
+  official: "reads out a rule",
+};
+
+/**
+ * What the model can't see in one note: what sort of claim it is, and how many separate people, on how many channels,
+ * said the same thing (build_people.py). "own story; 6 people on 4 channels said the same, 2 of them sell".
+ */
+export function voices(n: PersonNote): string {
+  const others =
+    n.people > 1
+      ? `${n.people} people on ${n.channels} channel${n.channels > 1 ? "s" : ""} said the same` +
+        (n.sellers > 0 ? `, ${n.sellers} of them sell${n.sellers > 1 ? "" : "s"}` : "")
+      : n.kind === ""
+        ? ""
+        : "nobody else found saying it";
+  return [KIND[n.kind], others].filter(Boolean).join("; ");
+}
+
 /** One note, with what was said around it, as the model reads it. */
 export function passageLine(all: readonly PersonNote[], n: PersonNote): string {
-  const where = [n.country, n.date.slice(0, 7)].filter(Boolean).join(", ");
+  const where = [n.country, n.date.slice(0, 7), voices(n)].filter(Boolean).join(", ");
   const parts = passage(all, n).map((m) => (m === n ? `[${n.id}] ${said(m)}` : `(${said(m)})`));
   return `${n.who} (${where}): ${parts.join(" ")}`;
 }
@@ -100,7 +128,7 @@ export function noteLine(n: PersonNote): string {
     n.sells && "SELLS VISAS OR COURSES: never a reason to go or to pay",
     n.irregular && "AGAINST THE LAW THERE: tell it only as what happened to him, never as a way to do it",
   ].filter(Boolean);
-  const where = [n.country, n.date.slice(0, 7)].filter(Boolean).join(", ");
+  const where = [n.country, n.date.slice(0, 7), voices(n)].filter(Boolean).join(", ");
   return `[${n.id}] ${n.who} (${where}): ${n.claim}${warnings.length > 0 ? ` {${warnings.join("; ")}}` : ""}`;
 }
 
