@@ -1,0 +1,13 @@
+{
+  "about": "Trusted-news test, 20 Dec 2026: 8 single questions that name a country, where news newer than the guides could matter (open or shut, new rules, women, visit visas), plus one about pay as a control. Written before the bot was run.",
+  "conversations": [
+    { "id": "N1", "turns": [{ "q": "malaysia e ki ekhon lok neya hocche?", "lang": "bn" }] },
+    { "id": "N2", "turns": [{ "q": "Is Saudi Arabia still taking Bangladeshi workers? Any new rules?", "lang": "en" }] },
+    { "id": "N3", "turns": [{ "q": "ওমানের ভিসা কি এখন খোলা?", "lang": "bn" }] },
+    { "id": "N4", "turns": [{ "q": "kuwait e mohila kormi jete parbe ekhon?", "lang": "bn" }] },
+    { "id": "N5", "turns": [{ "q": "Italy r visa er notun khobor ki?", "lang": "bn" }] },
+    { "id": "N6", "turns": [{ "q": "japan e restaurant er kaj e ekhon jawa jay?", "lang": "bn" }] },
+    { "id": "N7", "turns": [{ "q": "UAE te visit visa niye giye kaj khuja jay ekhon?", "lang": "bn" }] },
+    { "id": "N8", "turns": [{ "q": "qatar e beton koto?", "lang": "bn" }] }
+  ]
+}

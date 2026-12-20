@@ -1,0 +1,41 @@
+{
+ "about": "Run 2 after the search-prompt fix: the 4 questions where news matters most.",
+ "conversations": [
+  {
+   "id": "N1",
+   "turns": [
+    {
+     "q": "malaysia e ki ekhon lok neya hocche?",
+     "lang": "bn"
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "turns": [
+    {
+     "q": "Is Saudi Arabia still taking Bangladeshi workers? Any new rules?",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "turns": [
+    {
+     "q": "kuwait e mohila kormi jete parbe ekhon?",
+     "lang": "bn"
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "turns": [
+    {
+     "q": "Italy r visa er notun khobor ki?",
+     "lang": "bn"
+    }
+   ]
+  }
+ ]
+}

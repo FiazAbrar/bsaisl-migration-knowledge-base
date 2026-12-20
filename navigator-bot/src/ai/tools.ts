@@ -14,6 +14,7 @@ import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
 import { costsOf, howToRegister, papersFor } from "./papers.ts";
 import { HOW_TO_TELL, passageLine, peopleLike, tellNow } from "./people-like-you.ts";
+import { type News, newsBlock } from "./trusted-news.ts";
 import { searchWeb, withoutPhones } from "./web-search.ts";
 import { isRare, whoHires } from "./who-hires.ts";
 
@@ -56,6 +57,10 @@ export interface ToolSession {
   askedForPeople?: boolean;
   /** What the web searches cost. */
   searchCost?: number;
+  /** The search of trusted sites for what is new (trusted-news.ts), started with the answer. */
+  news?: Promise<News>;
+  /** The lines handed to the model with the guide text, once. */
+  newsGiven?: string[];
   /** Searches made and pages opened, against their limits. */
   searches?: number;
   pagesOpened?: number;
@@ -343,6 +348,32 @@ export function alreadyAsked(questions: readonly string[]): string {
     "answered it, it is still open: don't ask it again, in other words or in another language. End with a different " +
     "question only if its answer would change your advice now; otherwise end without one."
   );
+}
+
+/** How long into an answer the news search is still waited for; after that the model writes without it. */
+const NEWS_WAIT_MS = 14_000;
+
+/**
+ * What the trusted sites say is new, with the first sections opened: the search was started with the answer, so by now
+ * it has usually come back. Given once an answer, and only if a line survived (trusted-news.ts keptLines).
+ */
+async function newerThanTheGuides(session: ToolSession): Promise<Record<string, unknown>[]> {
+  if (!session.news || session.newsGiven) return [];
+  session.newsGiven = [];
+  const left = NEWS_WAIT_MS - (Date.now() - (session.startedAt ?? Date.now()));
+  let timer: Parameters<typeof clearTimeout>[0];
+  const news = await Promise.race([
+    session.news,
+    new Promise<undefined>((resolve) => {
+      timer = setTimeout(resolve, Math.max(0, left));
+    }),
+  ]);
+  clearTimeout(timer);
+  if (!news || news.lines.length === 0) return [];
+  session.newsGiven = news.lines.map((l) => l.url);
+  session.seen.push(news.lines.map((l) => `${l.date} ${l.url} ${l.says}`).join("\n"));
+  session.sections.push(`news: ${news.query}`);
+  return [newsBlock(news)];
 }
 
 /** The notes the model is given, remembered so code can link the one it tells (video-line.ts). */
@@ -675,6 +706,7 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
           ...(starting || asked
             ? []
             : aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])])),
+          ...(await newerThanTheGuides(session)),
           {
             before_you_write:
               (starting

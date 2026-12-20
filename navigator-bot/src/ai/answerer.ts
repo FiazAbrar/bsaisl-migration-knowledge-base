@@ -39,6 +39,7 @@ import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutL
 import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
+import { newsCountry, searchNews } from "./trusted-news.ts";
 import { withVideo } from "./video-line.ts";
 
 export const MAX_STEPS = 8;
@@ -73,6 +74,8 @@ export interface AiAnswererOptions {
   fallback?: LanguageModel;
   /** Searches the web (web-search.ts); without it the AI has no web_search. */
   search?: LanguageModel;
+  /** Searches only trusted sites for what is new (trusted-news.ts); without it there is no such search. */
+  news?: LanguageModel;
   /** Only for tests: the bot sets no limit (models.ts). */
   maxOutputTokens?: number;
   timeoutMs: number;
@@ -314,6 +317,15 @@ export class AiAnswerer implements Answerer {
       wantsToGo: wantsToGo(input.text) || answersUs(input.text, input.context.turns),
       askedBefore: questionsAsked(input.context),
     };
+    // Started now, read with the first sections the model opens, so it runs while the model thinks.
+    const lastReply = input.context.turns.filter((t) => t.role === "bot").at(-1)?.text;
+    const newsFor = this.opts.news ? newsCountry(input.text, lastReply) : undefined;
+    let newsCost = 0;
+    if (this.opts.news && newsFor)
+      session.news = searchNews(this.opts.news, newsFor).then((n) => {
+        newsCost = n.cost;
+        return n;
+      });
     const parts = systemPromptParts(input.kb, {
       lang: input.lang,
       context: input.context,
@@ -499,13 +511,19 @@ export class AiAnswerer implements Answerer {
       }
     }
     // One line for every answer, so a log shows how often a first draft stood, by who it was for.
-    logger.info({ theyAre: session.theyAre, redone }, "Reply checked");
+    const newsUsed = (session.newsGiven ?? []).filter((u) =>
+      text.includes(new URL(u).hostname.replace(/^www\./, "")),
+    );
+    logger.info(
+      { theyAre: session.theyAre, redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed },
+      "Reply checked",
+    );
     const withVideoLink = withVideo(text, session.people ?? [], input.lang);
     return {
       text: withoutGarbledSympathy(
         tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang), input.lang),
       ),
-      costUsd: cost + (session.searchCost ?? 0),
+      costUsd: cost + (session.searchCost ?? 0) + newsCost,
       trace: {
         seen: session.seen,
         sections: session.sections,
@@ -513,6 +531,7 @@ export class AiAnswerer implements Answerer {
         retried,
         unsupported,
         redone,
+        ...(session.newsGiven?.length ? { news: session.newsGiven } : {}),
         ...(session.theyAre ? { theyAre: session.theyAre } : {}),
         ...usage,
       },

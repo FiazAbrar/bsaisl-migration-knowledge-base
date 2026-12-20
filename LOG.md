@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot: looks for news newer than the guides on government sites and national newspapers only · agent for Angkon-Dutta-Joy
+
+- **Why:** the user asked for something like Claude or ChatGPT checking the web for newer data, with the guides weighted higher. Narrow, because the people asking can't tell a dalal's post or an old report from a real change.
+- **Done:** `src/ai/trusted-news.ts`. When a message asks something and names a destination, or the last reply was about one, code starts one search as the answer starts: the country and fixed words only, through OpenRouter's Exa search limited to `*.gov.bd`, the main destinations' labour and immigration ministries, the ILO and eight national newspapers. A line is kept only if its site is on the list, the search returned that address, and it is dated within 90 days. The lines go to the model with the first guide sections it opens: guide first, used only if it changes what they do, who and when, no fee or visa rule from a newspaper, a contradiction said plainly. Logged per answer ("Trusted news", "Reply checked"); the privacy page and model table say so.
+- **Where:** `navigator-bot/src/ai/trusted-news.ts` (new), `src/ai/tools.ts`, `src/ai/answerer.ts`, `src/ai/factory.ts`, `docs/`, `test/ai/trusted-news.test.ts`; `passes/2026-12-20-trusted-news/`.
+- **Checked by:** 759 tests (6 new), tsc, Biome on an LF copy. Paid runs, $0.50 in all: in the first, 8 of 8 searches kept nothing, because OpenRouter's own search instruction overrode the line form; fixed with our own. Then 4 questions: 1 to 4 lines kept each, all trusted and recent; the Malaysia agreement's expiry and Italy's 2027 quota were used, the Italy one beside the guide's figure as "not confirmed". Both checked against their pages by a separate reader: dates and facts right. Replies took 13 to 22 s, as before; about $0.008 a search.
+- **Open:** replies didn't give the news line's address though told to; lines are dated by a cheap model (two checked); the model-called web search for rare trades still searches the whole web. Not committed.
+
 ## 2026-12-20 · Bot: the model is told before it writes what code checks after; every redo is logged with its reason · agent for Angkon-Dutta-Joy
 
 - **Why:** replies to people finding their way were nearly always redone after writing, which is why they can't be shown live. In the Phase 4 log of 18 Dec (41 replies), 9 were edited by a second call (9 of about 10 such replies) and 3 written again for leaving out the way.
