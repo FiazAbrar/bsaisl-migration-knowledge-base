@@ -1,0 +1,8 @@
+count_id	doc	phrase
+mn-lost-at-home	global/money/doc.md	We found {w} people on video who told how they lost money
+mn-lost-at-home	global/money/doc.md	All {w} had put it in other hands
+mn-lost-at-home	global/money/doc.md	of the {w} say they sent it through a bank
+mn-lost-bank	global/money/doc.md	{W} of the four say they sent it through a bank, and neither has it back
+mn-lost-at-home	global/money/doc.md	We found {w} people on video who lost it
+mn-comments-well	global/money/doc.md	**{W} who say they arranged it well**
+mn-comments-well	global/money/doc.md	only {w} viewers, in comments, who say they arranged it well

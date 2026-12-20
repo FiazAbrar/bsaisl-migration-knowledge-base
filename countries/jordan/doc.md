@@ -184,7 +184,7 @@ What workers say is left at month end, and how long the money takes to come back
   - March 2025, Tusker: Tk 21,311 [PD0025];
   - July 2026, Tusker: Tk 22,500 [A0083];
   - September 2026: USD 183.61, about Tk 22,587 [PD0031].
-- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) [A0092]. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) [A0058]. A sewing worker from Narail, a year in Jordan, said Tk 26,000, and up to Tk 30,000 with more overtime (Somota Global Vlogs, May 2024) [WN0002].
+- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) [A0092]. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) [A0058]. A garment worker from Narail, a year in Jordan in a Somota Global Vlogs video of May 2024, said she gets about Tk 26,000, and Tk 28,000 to 30,000 when there is more overtime [WN0002].
 
 At JD 130, about Tk 22,000, a Tk 40,000 to 60,000 recruitment cost equals two to three months' cash pay [A0023, A0018, A0089].
 
@@ -201,7 +201,7 @@ Wage information, use and deductions was the most common pay violation in 2024, 
 Factories must house all migrant workers, mostly in dormitories [A0037]. In 2024, 66% of factories were cited on dormitory safety and health, and 36% for lacking cooking space, so workers cook in their rooms, a practice linked to dissatisfaction with factory food [A0036, A0038].
 
 > **Need to know**
-> - How many women share a dormitory room in 2026? A sewing worker from Narail said ten (Somota Global Vlogs, May 2024) [WN0003].
+> - How many women share a dormitory room in 2026? A garment worker from Narail said ten shared her room (Somota Global Vlogs, May 2024) [WN0003].
 > - Is the food given in kind or as an allowance?
 
 #### Money sent home
@@ -441,14 +441,14 @@ This happens in Jordan, between the factory, MOL and MOI [G0052, G0058].
 2. **It pays the work permit fee in advance.** After approval it pays the fee (JD 225 plus JD 50, Who pays what); the approval lasts four months, and the permit's year starts from your entry into Jordan [G0056, G0063, G0064].
 3. **It gets your entry visa from MOI.** Jordan's visas are issued only through MOI's e-services, eservices.moi.gov.jo, and since July 2023 work visas and work residence are applied for online there [G0071, G0072]. BMET's letter records the factory's block visa number, the number of visas and their issue date [G0037].
 
-   **Check your visa yourself, free.** ITBD.Canada, a visa company, showed this with a Jordan group visa in October 2025 [AV0002]:
+   **Check your visa yourself, free.** The YouTube channel ITBD.Canada showed how, with a Jordan group visa, in October 2025 [AV0002]:
 
    1. Open the Ministry of Interior's e-services site, [eservices.moi.gov.jo](https://eservices.moi.gov.jo/MOI_EVISA/), and press "Visa Search" [AV0001]. On 17 December 2026 it didn't open for us from outside Jordan; if that happens, try again later.
    2. Search in one of two ways: by the visa or application number on your visa copy [AV0003], or by your passport number and date of birth [AV0004, AV0006].
    3. Answer the small question on the page (a sum, or which number is lowest) and press "Search" [AV0004, AV0008].
    4. A real visa shows its number, your name, your nationality and how long it is valid [AV0005].
 
-   If nothing comes up, it isn't proof that the visa is false. The YouTube channel Ctq360 said in January 2025 that only BOESL can check the visas of the workers it sends [AV0007]; ITBD.Canada found a group visa online in October 2025 [AV0002]. If BOESL is sending you, ask BOESL. If anyone else is, ask before you pay or fly.
+   If the site won't open or nothing comes up: the presenter of the YouTube channel Ctq360 said in January 2025 that many people tell him they look for a way to check their Jordan visa online and can't find one [VJ0001], and that only BOESL can check the visa of anyone coming to Jordan, so ask BOESL rather than search online [AV0007]. He gave no source, and a private agency, Al-Sourav Overseas, held a 2023 Ministry permission and a BMET letter for 100 Jordan factory visas [A0084, G0042]. ITBD.Canada's video of October 2025 shows the search returning a visa record (number, name, nationality, how long it is valid) [AV0002, AV0005].
 
    > **Need to know**
    > - If MOL refuses the factory's recruitment approval or MOI the visa, is there an appeal, and is the worker told?
@@ -2115,7 +2115,11 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
    > **Need to know**
    > - What phone number or office does a returnee from Jordan use to reach BRAC's Migration Programme [R0086]?
-4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [R0114, R0115]. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child [PV0001], at most 2 children per worker [PV0002] (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [R0114, R0115]. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child [PV0001]; the Welfare Board's notice, as shown in a Neel Official video of March 2026, allows at most 2 children per worker [VJ0002] (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+
+   > **Need to know**
+   > - Where is the Welfare Board's 2026 notice on the disabled-child allowance published, and does it cap the allowance at 2 children per worker?
+
 5. **If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the DC's office or the DEMO; WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police [R0087, R0116].
 6. **Savings.** An NRCTA can be kept after coming home for good, and Probash pension contributions can continue in taka (Sending money home) [R0012, R0015].
 

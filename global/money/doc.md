@@ -13,8 +13,8 @@ This part is about money before the first pay comes. People tell it on video and
 ### Three sums to write down before you borrow
 
 1. **The whole cost.** Not only the visa: the passport, the medical, the ticket, the clothes, and the interest until it is paid back.
-2. **The first months with nothing.** An electrician from Pabna, about twenty years in Saudi Arabia, says: don't come on a loan thinking you will pay the instalments from there. It can be six months or a year before you can pay anything (Kebria RJ, January 2026) [HM0015]. A PKB manager says the same of many borrowers: four or five months or longer without work, with about Tk 14,000 due each month (FAQ, Can I get a government loan to go abroad?). Five such months are Tk 70,000. Put that aside before you fly, or don't take the loan yet.
-3. **What the house eats.** Count rice, school, medicine and the old loans for six months. When the electrician went in 2002, his family had sold a bigha for Tk 60,000 and borrowed the rest [HM0013]. For years he could send almost nothing. His parents and sister went two or three days at a time without food, and nobody told him until he came home [HM0014].
+2. **The first months with nothing.** An electrician from Pabna who went to Saudi Arabia in 2002 and worked there about twenty years says in January 2026: don't come on a loan thinking you will pay the instalments from there; in his view it can be six months or a year before you can pay anything (Kebria RJ) [HM0013, HM0015]. A PKB manager says the same of many borrowers: four or five months or longer without work, with about Tk 14,000 due each month (FAQ, Can I get a government loan to go abroad?). Five such months are Tk 70,000. Put that aside before you fly, or don't take the loan yet.
+3. **What the house eats.** Count rice, school, medicine and the old loans for six months. When the electrician went in 2002, the visa and journey cost Tk 1.4 lakh; his family sold a bigha for Tk 60,000 and borrowed the rest at interest and as an instalment loan [HM0013]. For his first two to two and a half years he washed stairs and cars in Saudis' houses, SR 50 a month for one car [MV0001, MV0002]. His parents and sister went two or three days at a time without food, and nobody told him until he came home four years later [HM0014]. By then he had paid off the loans and got a few plots back [MV0003].
 
 If the three sums together are more than you can find without selling the house or the last land, wait. Look for a cheaper country or a licensed agency with a lower price, or learn a trade first (Skills and training guide). Waiting a year costs less than losing the land.
 
@@ -24,11 +24,11 @@ Take them in this order, and stop when you have enough:
 
 1. **What you have saved,** and jewellery you can spare.
 2. **Family who ask no interest.** Write it down all the same: how much, and when it is paid back. A loan from a brother can break a family too.
-3. **PKB, the government bank for migrants:** up to Tk 3 lakh at 9% simple interest (Services guide, The PKB migration loan). It pays out only after the visa and the clearance card. So an agency that wants all its money before that can't be paid from it. A man who wanted to go to Saudi Arabia says that he was asked for Tk 12,000 and a government officer's cheques first (News Flash 71, May 2025) [HM0006, HM0007]. What it should really cost is in the Services guide, What borrowers say.
+3. **PKB, the government bank for migrants:** up to Tk 3 lakh at 9% simple interest (Services guide, The PKB migration loan). It pays out only after the visa and the clearance card. So an agency that wants all its money before that can't be paid from it. A man who wanted Tk 3 lakh from PKB to go to Saudi Arabia said angrily on News Flash 71 in May 2025 that Tk 12,000 was asked before the loan was paid, and the signature of an officer who works at a government bank and three of that officer's blank cheques, though he knows no officer [HM0006, HM0007]. What it should really cost is in the Services guide, What borrowers say.
 4. **A microcredit NGO:** it may charge at most 24% a year (FAQ, Should I borrow from a moneylender?). The weekly or monthly instalment starts at once, long before your first pay.
 5. **A moneylender is last, or never.** In a survey of 2020 most such debt cost 50 to 150% a year (the same part of the FAQ).
 
-**Never borrow from the person who sells you the job,** and take no loan he "arranges". An engineer who works at PKB showed ten loan files that the bank had cancelled in one day, because the guarantors' bank statements were false. One borrower said an agency had promised all ten of them the loan and prepared the papers (RIFAT OVI - Life Talks, October 2025) [HM0008, HM0009]. The borrower signs for a false paper, not the agency. Go to the branch yourself [HM0010].
+**Never borrow from the person who sells you the job,** and take no loan he "arranges". Mohammad Rifatul Islam, an assistant engineer at PKB, showed ten loan files that the bank had cancelled in one day, because the guarantors' bank statements were false. One borrower told the bank that an agency had promised all ten of them the loan and prepared the papers (RIFAT OVI - Life Talks, October 2025) [MV0025, HM0008, HM0009]. The bank had a borrower sign, with the cheque numbers, that he had submitted a false statement, though the agency had prepared the papers [MV0026, HM0009]. Come to the bank on your own feet, not through a broker, he says [HM0010].
 
 ### The guarantor carries it too
 
@@ -53,7 +53,7 @@ This is the old way in the village. You get the money, the lender gets the land 
 - **It must be registered** at the sub-registry office. A paper that isn't registered is void [HM0062].
 - **If he won't give the land back,** you can apply to the magistrate, or to an officer the government has named for it, who can order him to [HM0063].
 
-A man from Fulbaria, Mymensingh, did it for a job abroad and lost about Tk 18 lakh in eight months (Amin Agro, July 2026) [HM0016].
+Abdullah Al Noman of Borbila, Fulbaria, Mymensingh, paid for going abroad with money from home: land given against money, some savings and a savings plan [MV0027, MV0029, HM0016]. He came back after eight months about Tk 18 lakh down [MV0028]. He told it in July 2026 on Amin Agro, a farm channel that filmed the quail farm where he now raises and sells quail chicks [MV0030].
 
 - Never give the plot with the house on it.
 - Have it written as a **complete** usufructuary mortgage, **খায়খালাসী বন্ধক**, for a fixed number of years, seven at most, and **registered**. It must say that the harvest of those years pays off the whole loan, and that the land then comes back with nothing to pay. If it says that you must return the money, it isn't the kind the law allows, and it is void.
@@ -70,7 +70,7 @@ A man from Fulbaria, Mymensingh, did it for a job abroad and lost about Tk 18 la
 
 - **Speak first.** Go to the branch, or send your guarantor, before the date and not after it. Say what happened and what you can pay.
 - **Know the clock.** Since 1 April 2025 a bank loan is overdue from the day after the date, the managing director of Mutual Trust Bank explained (The Business Standard, December 2024) [HM0004]. After about three months it is a classified loan, the first of three steps. After six months it is doubtful, after twelve it is bad [HM0078]. An overdue loan already shows on the credit list, and penal interest may be added [HM0005]. This is for banks. An NGO has its own rules: ask for them in writing.
-- **Pay something each month and keep the slip.** A man who lost what he had earned in South Korea, and then his shop, owes Tk 20 lakh. He earns Tk 500 to 1,000 a day on foot, and the day he was filmed he had just paid Tk 7,000 into the bank. He was afraid of a court case if he didn't pay Tk 20,000 that month (Traveler Mijan, September 2026) [HM0024].
+- **Pay something each month and keep the slip.** Hafiz (Abir in the video's title) lost what he had sent home from South Korea, and then, over twelve and a half years, a cosmetics business that took his land and gold; in September 2026 he owed about Tk 20 lakh [MV0031, MV0005, MV0006]. He walks 15 to 20 km a day for Tk 500 to 1,000 [MV0008, MV0009]. The day Traveler Mijan filmed him he had just paid Tk 7,000 into the bank, and he was afraid of a court case if he didn't pay Tk 20,000 that month [MV0007, HM0024].
 - **Don't take a new loan to pay the old one.** When a second NGO comes to the door, stop and talk to the first.
 - If you came home within six months of taking a PKB loan, or the borrower has died, part or all of it can be written off (Services guide, The loan risk cover).
 - If the debt makes someone say that he can't go on: Services guide, If someone says he can't go on. A debt can be talked about. He can't be replaced.
@@ -159,20 +159,20 @@ To cash out remittance money at an ATM:
 
 ### False money apps
 
-A man in Riyadh put his money into an app that copied TapTap Send. The screen showed Tk 10.9 lakh, and he can't get it. A man from the next village tells how it went (hasan tech probashi, June 2025) [HM0034]:
+A man in Riyadh put his money into an app that copied TapTap Send. The screen showed about Tk 10.9 lakh, and he could not move it [HM0034, HM0037]. The presenter of hasan tech probashi, who makes videos on sending money home, told the story in June 2025 from what the man, who comes from the next village, told him and the screenshot he gave him [HM0034]:
 
 1. He saw an advert on Facebook. It promised him a business and cashback, not just a cheap transfer [HM0086]. He installed the app and gave it his ID.
 2. He sent SR 50, then SR 200. Both arrived [HM0035].
 3. The app gave more than Tk 33 for a riyal when the banks gave Tk 32.30 to 32.50 [HM0036].
 4. He put in SR 6,000. It showed on the screen, but didn't move. They told him to put in more to free it. He put in SR 10,000, then more, until he had no more [HM0037].
 
-What to take from it:
+What his case shows:
 
-- **A small sum that arrives proves nothing.** It is the bait.
-- **Money that needs more money to be set free is gone.** Stop there.
+- **The first small sums arrived.** That, and a better rate than the banks', made him put in more, the presenter says [HM0035, HM0036, HM0037].
+- **Once his money stuck, he was told to put in more to free it.** None of it came out [HM0037].
 - Install a money app only from Google Play or the App Store, from a link on the company's own website. Never from an advert, a message or a file someone sends.
 - Check that the company works in your country. The real TapTap Send did not open accounts in Saudi Arabia at that time, the video maker says [HM0038].
-- Never read out a code that comes by SMS. A family lost Tk 1.5 lakh when someone took over their son's imo account in Italy and asked them for money in his name (News24, June 2021) [HM0039]. If he asks for money by message, call him and hear his voice.
+- Never give a PIN or a code from a message to anyone you don't know: fraudsters ask for exactly that, a deputy commissioner of the police's Cyber and Special Crime division says (News24, June 2021) [HM0039, ZP0005]. Mohammad Mansur Ali, whose son is in Italy, sent Tk 1.5 lakh to five numbers after someone took over his son's imo account (News24, June 2021) [MV0033, MV0034]. If he asks for money by message, call him and hear his voice.
 
 If it has happened: call your bank's number at once and ask them to stop the transfer, then go to the police where you are. Keep the screenshots.
 
@@ -415,7 +415,7 @@ A Prothom Alo personal-finance piece of 4 March 2026, written as the Middle East
 
 ### Land and houses at home
 
-Land is what most people trust, and it can pay. A man who worked in South Korea bought land near Boalmari, Faridpur, in 2010-11 at Tk 8,000 a decimal. It is now worth Tk 50,000 to one lakh (Khamar BD, November 2026) [HM0051]. But somebody must guard it.
+Land can pay: Sohel, of Mora village near Boalmari, Faridpur, who went to South Korea in 2008, bought land there in 2010-11 at Tk 8,000 a decimal; the presenter of Khamar BD, a farm channel, said in November 2026 that it is now worth Tk 50,000 to one lakh a decimal [MV0011, HM0051]. The same man lost Tk 1.65 crore on a farm run by hired men while he was away (see Who holds the money at home) [MV0013]. His own advice: run a business from abroad only if your own family can control it; otherwise buy land, come home, and then decide [MV0018].
 
 A large part of the money migrants send goes into buying land or building houses, and because the owner is usually abroad, this often leads to land grabbing, forged papers, boundary and inheritance disputes and court cases, often against close relatives, Selim Reza of North South University's Centre for Migration Studies wrote in July 2026 [GM0319, GM0318, GM0320]. On 13 October 2026 the State Minister for Expatriates' Welfare and Overseas Employment, Md Nurul Haque, said the government planned, after talks with the land and law ministries, to resolve migrants' land disputes on priority within seven days [GM0382].
 
@@ -450,18 +450,19 @@ Whoever's name is on the registered deed owns the land (see Who holds the money 
 
 ### Who holds the money at home
 
-Nearly everyone who lost his money in these stories lost it to someone he loved. They all say the same thing: it was never written down, and it was all in somebody else's name.
+We found four people on video who told how they lost money they had sent or put into something at home [HM0017, HM0021, HM0025, MV0013]. All four had put it in other hands: a father, mother and sister; a wife; a man hired to run the family's shop; men hired to run a farm [HM0017, HM0021, HM0025, MV0017]. Two of the four say they sent it through a bank, and neither has it back [MV0020, HM0026, HM0019, HM0084].
 
 **What happened**
 
-- **Father, mother and sister.** A man from Bhola, 17 years in the Gulf, says he sent about Tk 5.5 crore to their three accounts. He built a large house there. In 2026 he married and asked for one bhori of the 15 bhori of gold he had bought. The quarrel began with that. Now he can't enter the house, and he has spent two days in custody in a case for Tk 16 lakh (Prothom News and Star News, October 2026) [HM0017, HM0018, HM0019, HM0052]. This is his side: the family did not answer the reporters. A local representative says that each side in turn has refused to sit down for a settlement [HM0083]. Neighbours had warned him for years. He had not believed them [HM0020]. A man with 12 years in Oman writes under the film that his mother and sisters keep him out of his house too, with five cases against him [HM0058].
-- **The manager.** A man who worked in South Korea from 2009 to 2013 sent Tk 70 lakh. Most of it went to the manager of the family's shop, month after month. When he came home the goods and the cash were gone. He doesn't blame his father, "an honest man" (Traveler Mijan, September 2026) [HM0021].
-- **A brother's children.** A man he worked with sent his father about Tk 1 crore. The father built a two-storey house and wrote it over to them [HM0022].
-- **A wife's account.** A man from Sirajganj, eight years in Malaysia, put everything and the savings plans in his wife's name. When the marriage broke he took bank papers for Tk 95 lakh to court. The case was dismissed: not proved, the magistrate said [HM0084]. Afterwards his lawyer told him that such a case doesn't work against a wife (RJ Nirob, October 2026) [HM0025, HM0026]. This is his side of a divorce.
+- **Father, mother and sister.** Mosharraf Hossain of Lalmohan, Bhola, about nine years in Oman and eight in Kuwait, says he sent about Tk 5.5 crore through banks to their three accounts [MV0019, MV0020, HM0017]. He built a large house there [HM0019]. On leave from 31 July 2026 he married and asked for one bhori of the 15 bhori of gold he had sent home [MV0022, HM0018]. The quarrel began with that, a man who spoke for him in the report says [HM0018]. Now he can't enter the house, and he has spent two days in custody in a case for Tk 16 lakh (Prothom News and Star News, October 2026) [HM0019, HM0052]. This is his side: when local reporters went to the house for the family's side, family members set on them, Prothom News says it was told [MV0023]. A local representative says that each side in turn has refused to sit down for a settlement [HM0083]. Neighbours had warned him for years. He had not believed them [HM0020]. A man with 12 years in Oman writes under the film that his mother and sisters keep him out of his house too, with five cases against him [HM0058].
+- **The shop manager.** Hafiz (Abir in the video's title), who worked in South Korea from 2009 to 2013, sent about Tk 70 lakh [MV0031, HM0021]. Tk 30 lakh went to his father, who had a stroke in 2011 [MV0004]. The rest went to the manager of the family's shop, Tk 40 lakh in two years, about Tk 1.75 lakh month after month [HM0021, ZP0003]. When he came home the goods and the cash were gone [HM0021]. He doesn't blame his father, "an honest man" (Traveler Mijan, September 2026) [ZP0001, ZP0002].
+- **The farm manager.** Sohel started a dairy farm at home in 2019, from South Korea, and men he hired ran it; one of its managers was Ashraful, from Khulna, whom he calls a thief [MV0012, MV0017]. He says it lost Tk 1.65 crore in six years, to December 2025 [MV0013]. A cow bought for Tk 1.75 to 2 lakh was put down as Tk 3 lakh; a cow sold for Tk 2.5 lakh was shown to him as Tk 1.5 lakh; and from each Tk 1 lakh of feed the man in charge took Tk 6,000 to 8,000 (Khamar BD, November 2026) [MV0014, MV0015, MV0016].
+- **A brother's children.** A colleague of Hafiz's sent his father about Tk 1 crore [HM0022]. The father built a two-storey house and wrote it over to the brother's children, Hafiz says [HM0022].
+- **A wife's account.** Alim, from Sirajganj, eight years in Malaysia, put everything and the savings plans in his wife's name [MV0032, HM0025]. When the marriage broke he took bank papers for Tk 95 lakh to court. The case was dismissed: not proved, the magistrate said [HM0084]. Afterwards his lawyer told him that such a case doesn't work against a wife (RJ Nirob, October 2026) [HM0025, HM0026]. This is his side of a divorce.
 
-Wives lose it the same way, when a husband or a father keeps their pay (guide For women going abroad to work, Keep the pay in your own name). So this isn't about who is good or bad. It is about one person having all of it.
+Wives lose it the same way, when a husband or a father keeps their pay (guide For women going abroad to work, Keep the pay in your own name).
 
-**Two who arranged it well** (they wrote under these videos in October and November 2026)
+**Two who say they arranged it well** (viewers who wrote under these videos, about October and November 2026)
 
 - A man who had worked abroad: "My money came to my own account. The mason's money went through one person I trusted. So nobody smelled the rest." They are all still on good terms [HM0056].
 - A wife: her husband first gave everything to his mother and brother, and got nothing back. Now there is one account in his name and two in hers. "We are well" [HM0057].
@@ -469,23 +470,24 @@ Wives lose it the same way, when a husband or a father keeps their pay (guide Fo
 **What people who thought about it do**
 
 1. **Your own account first.** Open it before you fly, in your name alone, with your phone number. A worker can open one with no money in it (see Foreign-currency accounts in Bangladeshi banks). Nobody else has the card, the PIN or a signed cheque.
-2. **The same sum home every month.** A man abroad who makes videos says: if you can send Tk 20,000, send Tk 20,000 every month and say that this is all. The house learns to live on it. If you send Tk 50,000, Tk 50,000 goes (Arif Jahan, June 2020) [HM0031]. Send it to the person who runs the kitchen: what the house needs, and no more [HM0028].
-3. **Save on pay day, before you send** [HM0032]. The man back from South Korea says: keep a quarter of it for yourself, until you die, and touch it for nobody. "However good a person is, never give anybody all of it" [HM0023].
-4. **Tell them that you save, and why.** If you send everything, nobody will believe you later when you say you have nothing [HM0033]. If you hide the savings, they find out, and then nothing you say is believed.
-5. **Land and house in your own name,** or in both names, husband and wife. Then her part is hers for good, whoever paid. Whoever's name is on the registered deed owns the land. The law forbids buying land in another's name for yourself. If you paid and the deed names your brother, the law takes it that you paid for his good, and no court may hear proof that you meant it for yourself (Land Reform Act 2023, section 5) [HM0065, HM0066]. How to do it from abroad: Land and houses at home, Buying land in your own name while you are abroad. Pay the seller straight into his own bank account, not through a relative, and keep every slip, a Dhaka lawyer says (Bangladesh Legal Support Program, July 2022) [HM0029, HM0030].
+2. **The same sum home every month.** Arif Jahan, a Bangladeshi abroad who makes videos on saving, says: if you can send Tk 20,000, send Tk 20,000 every month and say that this is all. The house learns to live on it. If you send Tk 50,000, Tk 50,000 goes (June 2020) [HM0031]. Send your wife what the family's upkeep needs and keep the rest, says Advocate Mohammad Zakir Hossain, who presents the channel Bangladesh Legal Support Program and asks viewers with such cases to contact him (July 2022) [MV0024, HM0028].
+3. **Save on pay day, before you send,** Arif Jahan says [HM0032]. Hafiz, back from South Korea, says: keep at least a quarter for yourself and don't touch it until you die, not even if your own mother, sister, brother, child or wife dies [MV0010, ZP0004]. "However good a person is, never give anybody all of it" [HM0023].
+4. **Tell them that you save, and why.** If you send everything, nobody will believe you later when you say you have nothing, Arif Jahan says [HM0033].
+5. **Land and house in your own name,** or in both names, husband and wife. Then her part is hers for good, whoever paid. Whoever's name is on the registered deed owns the land. The law forbids buying land in another's name for yourself. If you paid and the deed names your brother, the law takes it that you paid for his good, and no court may hear proof that you meant it for yourself (Land Reform Act 2023, section 5) [HM0065, HM0066]. How to do it from abroad: Land and houses at home, Buying land in your own name while you are abroad. Pay the seller straight into his own bank account, not through someone else, and keep every slip, the same lawyer says [HM0029, HM0030].
 6. **Once a year, count it together.** On leave or by video: what came, what it became, whose name is on it. Do it in the good years.
 7. **Name who gets it if you die,** on every account, and tell that person.
 
 **If you and your wife save together:** ask the bank for an account where both must sign to take money out. With the other kind, either one can empty it. She needs an account of her own too. It is fair to her, and it is safer for both.
 
-**If it has already gone wrong.** Money given to a wife is seen as upkeep of the family, the same lawyer says, so a court gives little of it back [HM0027]. Money given to in-laws or others as a loan, or for something they then didn't do, is different: with the bank papers you can bring a case, he says [HM0030].
+**If it has already gone wrong.** Money given to a wife is seen as upkeep of the family, the same lawyer says, so a court gives little of it back [HM0027]. Alim's case against his wife was dismissed [HM0084]. Money given to in-laws or others as a loan, or for something they then didn't do, is different: with the bank papers you can bring a case, he says [HM0030].
 
 **If the land was already bought and registered in a relative's name, it is his or hers by law** [HM0066]. The way back is that they register it to you, for example as a gift or a sale. So ask while everyone is on good terms, and do it at the sub-registry office, not on paper between you. A house you built on your father's land stands on his land: ask him now to register your part to you.
 
-If they refuse, collect the papers first, then go to legal aid, before you go to the house. In Sirajganj the quarrel ended in blows and then in a dowry case against the man, which was later found false, he says [HM0054, HM0085]. In Bhola the cases came first: he found two when he came home on leave, went to jail, and was beaten when he came to the house after that, he says [HM0019, HM0055, HM0082].
+If they refuse, collect the papers first, then go to legal aid, before you go to the house. For Alim the quarrel ended in blows and then in a dowry case against him, which was later found false, he says [HM0054, HM0085]. For Mosharraf the cases came first: he found two when he came home on leave, went to jail, and was beaten when he came to the house after that, he says [HM0019, HM0055, HM0082].
 
 > **Need to know**
-> - Which families agreed about the money before he left, and what did they agree? We found many who wish they had, and only a few who did.
+> - Which families agreed about the money before he left, and what did they agree? We found four people on video who lost it, and only two viewers, in comments, who say they arranged it well [HM0056, HM0057].
+> - Is money a husband sends to his wife's account treated in court as the family's upkeep, as one lawyer says [HM0027]? A lawyer should confirm.
 > - Has a worker got back money or a house from his parents or brother through the village court or legal aid?
 > - What can a man still claim, if anything, for land he paid for and a house he built, when the deed is in a relative's name? A lawyer should confirm.
 
@@ -518,7 +520,7 @@ What he gets: from age 60, a monthly pension for life into a bank account or mob
 
 We found no changed rule for the 30% or the 80 years. So call 16131 before you count on them, and ask: "Has the rule been changed, and are loans being given yet?"
 
-**Who joins.** By September 2026 only 1,171 people abroad had joined, 97 of them women [HM0044]. A man in Saudi Arabia who makes videos calls it a risk and asks people to do the sum. Pay Tk 5,000 a month for 30 years and you have put in Tk 18 lakh. At about Tk 65,000 a month, the first 27 months only give you back your own money, and it all begins many years from now (Tareq im tv, April 2026) [HM0050]. Subscribers also say that a bank deposit pays more [HM0053]. What a bank doesn't give is a payment every month for as long as you live. The hard part is this: you can't take the money out when you come home at 40 and need it. Prothom Alo writes that someone who stops paying can in effect lose it; the Authority's own page says that he still gets a pension on what he paid [HM0045, OM0074]. So put in only what you will never need before you are 60, and keep your coming-home money somewhere else.
+**Who joins.** By September 2026 only 1,171 people abroad had joined, 97 of them women [HM0044]. The presenter of Tareq im tv, a Bangladeshi in Saudi Arabia who makes videos for people abroad, calls it a risk and asks people to do the sum [HM0050]. Pay Tk 5,000 a month for 30 years and you have put in Tk 18 lakh [HM0050, OM0064]. At the Tk 64,700, about Tk 65,000, a month he took, the first 27 months only give you back your own money; at the Tk 62,330 in the Authority's own table it is about 29 months [HM0050, OM0064]. And it all begins many years from now (April 2026) [HM0050]. Subscribers also say that a bank deposit pays more [HM0053]. What a bank doesn't give is a payment every month for as long as you live. The hard part is this: you can't take the money out when you come home at 40 and need it. Prothom Alo writes that someone who stops paying can in effect lose it; the Authority's own page says that he still gets a pension on what he paid [HM0045, OM0074]. So put in only what you will never need before you are 60, and keep your coming-home money somewhere else.
 
 ## Remittance numbers, kept short
 

@@ -1,0 +1,80 @@
+count_id	doc	phrase
+jobs-lu-told	global/jobs/doc.md	{n} people told their own case
+jobs-lu-working	global/jobs/doc.md	**Working, {n} of the 21:**
+jobs-lu-unpaid	global/jobs/doc.md	**Worked and not paid, {n} of the 21:**
+jobs-lu-nowork	global/jobs/doc.md	**No work when they wrote, {n} of the 21:**
+jobs-lu-other	global/jobs/doc.md	**The other {n}** wrote
+jobs-lu-noiqama	global/jobs/doc.md	**No iqama, or only a 3-month one, {n} of the 21:**
+jobs-lu-promised	global/jobs/doc.md	**Promised other work, {n} of the 21:**
+jobs-lu-paid	global/jobs/doc.md	{n} of the 21 people above said what they paid
+jobs-lu-earn	global/jobs/doc.md	Only {n} of the 21 said what they earn
+jobs-lu-comments	global/jobs/doc.md	{n} in YouTube comments
+jobs-lu-video	global/jobs/doc.md	and {n} on video
+jobs-amel-men	global/jobs/doc.md	For the {n} men on video whose work we saw or heard first-hand
+jobs-amel-men	global/jobs/doc.md	We found {n} men on this visa whose work was shown first-hand
+jobs-amel-pay	global/jobs/doc.md	{n} of the 3 gave their pay
+jobs-amel-price	global/jobs/doc.md	and {n} gave his price
+sg-told	global/jobs/doc.md	{W} people's own Singapore stories were told
+sg-cost	global/jobs/doc.md	**Cost:** {n} of the 11 said what they paid
+sg-start	global/jobs/doc.md	Of the {n} workers whose starting pay was given on video
+sg-start	global/jobs/doc.md	of the {w} men whose starting pay was given on video
+sg-start	global/jobs/doc.md	**Starting pay:** {n} of the 11 gave it
+jobs-sg-senthome	global/jobs/doc.md	**Sent home:** {n} of the 11 was sent home
+sg-tested	global/jobs/doc.md	**The test:** {n} of the 11 were tested in Bangladesh
+jobs-build-told	global/jobs/doc.md	{W} building workers spoke from their own work
+jobs-build-pay	global/jobs/doc.md	Only {n} of the 7 gave their own pay
+jobs-kwc-told	global/jobs/doc.md	{W} Bangladeshi men who clean in Kuwait told their own case
+jobs-kwc-cost	global/jobs/doc.md	**Cost:** {n} of the 11 said what they paid
+kw-cleaners-pay	global/jobs/doc.md	**Pay:** {n} of the 11 gave their own pay
+kw-cleaners-pay75	global/jobs/doc.md	KD 75 for {n} of them
+jobs-kwc-promised	global/jobs/doc.md	**Promise and pay:** {n} of the 4 newcomers
+kw-cleaners-sent	global/jobs/doc.md	**Money sent home:** {n} of the 11
+jobs-kwc-known	global/jobs/doc.md	**Who brought them:** {n} of the 11 came through someone they knew
+jobs-shop-employ	global/jobs/doc.md	Of the {n} shop and pump workers on video who said who employs them
+jobs-shop-employ	global/jobs/doc.md	3 of the {n} who said who employs them came through a supplier
+jobs-shop-pay	global/jobs/doc.md	Of the {n} shop and pump workers on video who gave their own pay
+jobs-shop-hours	global/jobs/doc.md	All {n} who gave their hours worked 11 or 12 hours a day
+jobs-guard-shift	global/jobs/doc.md	All {n} people on video who told their own guard shifts
+jobs-guard-shift	global/jobs/doc.md	All {n} who told their own shifts did 12 hours or more
+jobs-guard-pay	global/jobs/doc.md	All {n} guards who gave their own pay were paid
+jobs-guard-dayoff	global/jobs/doc.md	Days off were scarce for 3 of the {n} who said
+jobs-kwd-told	global/jobs/doc.md	{W} drivers in Kuwait spoke from their own work
+jobs-kwd-licence	global/jobs/doc.md	Of the {n} company drivers who told how the licence went
+jobs-kwd-pay	global/jobs/doc.md	Only {n} of the 4 gave his own pay
+jobs-qa-told	global/jobs/doc.md	{W} people working in Qatar spoke from their own work
+jobs-riders-told	global/jobs/doc.md	{W} riders in this part told their own work on video
+jobs-riders-told	global/jobs/doc.md	None of the {n} said what he paid to go
+jobs-sariders-told	global/jobs/doc.md	{W} riders in this part filmed their own work
+jobs-sariders-month	global/jobs/doc.md	{n} of the 3, Lavlo, gave what a month brings at his own company
+jobs-sariders-crash	global/jobs/doc.md	{n} of the 3, Lavlo, told of crashes of his own
+jobs-mv-told	global/jobs/doc.md	{W} Bangladeshis on video told what happened to them in the Maldives
+jobs-mv-2025	global/jobs/doc.md	{w} who came in 2025
+jobs-mv-2025	global/jobs/doc.md	Of the {n} who came in 2025
+jobs-mv-nowork	global/jobs/doc.md	{n} found no work at all
+jobs-mv-promised	global/jobs/doc.md	{n} of the 3 with no work said they had been promised
+jobs-mv-paid	global/jobs/doc.md	The {n} who said what they paid spent Tk 5.5 lakh in all
+jobs-mv-long	global/jobs/doc.md	and {w} who have been there seven to about ten years
+jobs-mv-long	global/jobs/doc.md	Of the {n} who have been there seven years or more
+jobs-mv-steady	global/jobs/doc.md	seven years or more, {n} have work
+jobs-keep-told	global/jobs/doc.md	Of these {n} men
+jobs-keep-paycost	global/jobs/doc.md	{n} gave their own pay and costs
+jobs-keep-bd	global/jobs/doc.md	The {n} Bangladeshis among the 6
+jobs-room-told	global/jobs/doc.md	Of the {n} men who filmed their own room
+jobs-room-4to6	global/jobs/doc.md	{n} showed four to six men to a room
+jobs-room-fewer	global/jobs/doc.md	and {n} showed fewer
+jobs-herd-told	global/jobs/doc.md	We found {n} herders whose work was shown first-hand
+jobs-herd-pay	global/jobs/doc.md	{n} of the 4 gave their pay
+jobs-herd-bd	global/jobs/doc.md	Only {n} of the 4 are Bangladeshi
+jobs-keep-filmed	global/jobs/doc.md	{n} of the 6, Sabbir, filmed his pay
+jobs-mv-dish	global/jobs/doc.md	{n} found dishwashing after many months
+jobs-mv-landed	global/jobs/doc.md	{n} had just landed
+jobs-jo-women	global/jobs/doc.md	{W} women speak of their own time
+jobs-jo-how	global/jobs/doc.md	Of the {n} who said how they came
+jobs-jo-gov	global/jobs/doc.md	{n} women went, or were about to go, through the government
+jobs-jo-broker	global/jobs/doc.md	and {n} people paid a broker
+jobs-jo-pay	global/jobs/doc.md	{W} woman gave her own pay
+jobs-jo-stay	global/jobs/doc.md	{n} of the women said how long they stayed
+jobs-rest-hours	global/jobs/doc.md	All {n} people on video who gave their own hours
+jobs-rest-hours	global/jobs/doc.md	All {n} who gave their own hours worked
+jobs-rest-nodayoff	global/jobs/doc.md	and {n} of the 3 who said had no day off
+jobs-rest-dayoff	global/jobs/doc.md	of the {n} who said had no day off

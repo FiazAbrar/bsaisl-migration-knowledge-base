@@ -38,8 +38,8 @@ B1 is the level of German where you manage everyday talk. A visit visa never let
 
 ### What it really costs
 
-- **Student:** about Tk 19 to 21.5 lakh before you fly [GV0001, GV0009]. About Tk 16.9 lakh of it is locked in your name and pays your rent and food in the first year [GC0024]. About Tk 2 to 4 lakh never comes back [GV0011].
-- **Training:** about Tk 3.4 to 4.8 lakh for a person who does it alone. That is our sum from the bills of Sajjadur Rahman, a Bangladeshi trainee in Germany (his own channel, March 2026) [GV0052, GV0054, GV0056]. If the pay is under EUR 1,048 a month you also lock in the gap [GB0103]. Unpaid school training needs about Tk 16.3 lakh in the account.
+- **Student:** the 2 students on video who added up their whole bill for 2026 spent Tk 21.4 lakh and about Tk 21.5 lakh before they flew, the blocked money included [GV0009, GV0001]. Of that, Tk 17.3 lakh and Tk 17.8 lakh was the blocked money [GV0010, GV0002]; the minimum, about Tk 16.9 lakh, is locked in your name and pays your rent and food in the first year [GC0024]. For one of them, Rokon, the cost once the blocked money comes back is about Tk 4.2 lakh, or Tk 3.8 lakh by his own sum after a 2.5% bonus he counts on sending that money home [GV0011, GC0171].
+- **Training:** about Tk 3.4 to 4.8 lakh for a person who does it alone, by our sum from the estimates of Sajjadur Rahman, a Bangladeshi trainee in Germany (his own channel, March 2026) [GV0052, GV0054, GV0056], with the visa fee and a check of papers added [GC0045, GF0107]. He is the only trainee on video who added up what it costs [GV0052]. If the pay is under EUR 1,048 a month you also lock in the gap [GB0103]. Unpaid school training needs about Tk 16.3 lakh in the account.
 - **Opportunity Card:** about Tk 18.6 lakh to lock in for the year, plus the check of your papers, the visa fee, insurance and the flight.
 - **Skilled job or recognition partnership:** about Tk 40,000 with a degree and Tk 32,000 with a diploma, for the check of your papers and the visa fee. A diploma holder who wants full recognition first pays EUR 100 to 600 (Tk 14,200 to 85,200) for that instead of the EUR 150 paper [GA0246]. Add Tk 35,000 if the embassy checks your papers [GF0107], about Tk 7,150 for BMET clearance, the flight and the first weeks.
 
@@ -58,7 +58,7 @@ B1 is the level of German where you manage everyday talk. A visit visa never let
 
 ### In one minute
 
-Germany is a study road first, not a labour road. In 2025, 3,997 Bangladeshis got their first German residence permit: 1,782 to study, 1,515 to join family and 287 to work [GF0017, GF0015, GF0016, GF0012]. Many who work there came as students and stayed, or moved from another EU country. Germany is short of skilled workers and pays trainees in companies and hospitals from the first month, yet only 316 Bangladeshis were in paid training there in March 2026 [GF0028]. For training the price is German: plan one and a half to two and a half years of learning and applying before you fly. That is our estimate from what trainees say. No agency is needed for any road. For a young person with an SSC or HSC and no experience, training is the shortest paid road to a job. A nurse trainee on public-hospital pay with a cheap room earns the cost back in about a year, a cook in one and a half to two and a half years. But many training contracts break off early, more often for foreigners (see "If it goes wrong").
+Germany is a study road first, not a labour road. In 2025, 3,997 Bangladeshis got their first German residence permit: 1,782 to study, 1,515 to join family and 287 to work [GF0017, GF0015, GF0016, GF0012]. Many who work there came as students and stayed, or moved from another EU country. Germany is short of skilled workers and pays trainees in companies and hospitals from the first month, yet only 316 Bangladeshis were in paid training there in March 2026 [GF0028]. For training the price is German. Of the 3 trainees on video who said how long it took, two needed 14 and 16 months to pass B1, and one close to three years from his first full-time lessons in 2023 to landing in late 2025 [GV0069, GV0070, GW0008, FC0006]. No agency is needed for any road. For a young person with an SSC or HSC and no experience, training is the shortest paid road to a job. Counted on the one trainee's cost estimate we have, a nurse trainee on public-hospital pay with a cheap room earns the cost back in about a year, a cook in one and a half to two and a half years (see "What it costs and what you keep"). But many training contracts break off early, more often for foreigners (see "If it goes wrong").
 
 ### Is it open now, and who can go?
 
@@ -236,10 +236,10 @@ Less than in the Gulf, but more than most people think.
 #### What goes wrong
 
 - **The wait eats the plan.** Admission letters and language certificates run out while people wait for the embassy.
-- **No work in the first months.** Rokon, a Bangladeshi master's student in Koblenz and then Cologne, found none for two or three months and lived on his blocked money (Rokon on the Road, September 2026) [GV0020].
+- **Months without a student job.** Of the 2 students on video who said how long they looked, Rokon, a master's student in Koblenz and then Cologne, found nothing for two or three months in 2026 and lived on his blocked money (Rokon on the Road, September 2026) [GV0020]. Asif Rahaman in Stuttgart found a job in about 20 days in 2023, through an older student [GW0007, GV0039].
 - **A university that doesn't count.** Berlin refused almost 200 students of mostly online or mixed courses by January 2026 [GC0196].
 - **Training breaks off.** The company can end it in the first months without a reason [GB0130]. See "If it goes wrong" for how often it happens.
-- **A computing degree brings no quick job.** A Bangladeshi who leads a computing team there told the channel Mostafiz (September 2026) that he has hired nobody in four years [GV0108].
+- **A degree and no job yet.** One Bangladeshi who leads a computing team in Germany told the channel Mostafiz (September 2026) that in his four years as team lead he has hired nobody, in that one workplace, and that he knows many graduates still without work 10 to 15 months after finishing, some with their job-search permits running out [GV0108, GV0107]. In 2025, 215 Bangladeshis changed from a study permit to a work permit in Germany [GF0020].
 
 #### What people believe, and the facts
 
@@ -327,7 +327,7 @@ Read the university's own fee page for the semester you start. If your course ha
 3. **Pay** €75 (about Tk 10,700) for the first course and €30 (about Tk 4,300) for each further course in the same semester [GC0114]. Pay only inside your My assist account, by Visa or Mastercard or by bank transfer. uni-assist works with no agency and sends payment requests nowhere else [GC0113].
 4. **Send for Bangladesh:** your SSC and HSC certificates with mark sheets, your degree and transcripts if you have them, and your university's grading system [GC0112]. If you apply after one year of study, the transcript must show the courses by semester or year [GC0111].
 5. **Start early.** HTW Berlin, for example, advises sending papers two months before the last date [GC0134]. It keeps only 5% of its places for people from outside Europe, and 12% in international courses [GC0133].
-6. **Apply to several.** Offers are uneven: a bachelor's student who came in 2026 got three from four applications (Bindu Cristiano, August 2026) [GV0004], and Rokon, a master's student, got one from twelve (Rokon on the Road, October 2026) [GV0012].
+6. **Apply to several.** Of the 2 students on video who gave their count, a bachelor's student who came in 2026 got three offers from four applications (Bindu Cristiano, August 2026) [GV0004], and Rokon, a master's student, got one from twelve (Rokon on the Road, October 2026) [GV0012].
 
 The admission letter is called "Zulassungsbescheid". Without it you can't enter the visa portal [GC0006].
 
@@ -335,7 +335,7 @@ The admission letter is called "Zulassungsbescheid". Without it you can't enter 
 
 **What you don't get back,** for one person at a public university with no tuition:
 
-- IELTS, one try: about Tk 25,000 [GV0003]. The bachelor's student who gives this price had to sit it twice (Bindu Cristiano, August 2026).
+- IELTS, one try: about Tk 25,000, for a bachelor's student who had to sit it twice (Bindu Cristiano, August 2026) [GV0003].
 - uni-assist, three courses: €135, about Tk 19,000 [GC0114]
 - Student file at the bank: Tk 8,625 at Eastern Bank [GC0156]
 - Blocked account fees for 12 months: about €209 to €327, or Tk 30,000 to 46,000 [GC0095]
@@ -348,7 +348,7 @@ That adds up to about Tk 1.8 to 2.3 lakh. Travel insurance, translations, a room
 
 **What you lock away and get back:** €11,904, about Tk 16.9 lakh [GC0024].
 
-**What it came to in real life in 2026.** A bachelor's student spent about Tk 21.5 lakh in all (Bindu Cristiano, August 2026) [GV0001], and Rokon, a master's student who landed in March 2026, Tk 21,39,832 (Rokon on the Road, October 2026) [GV0009]. Rokon says about Tk 4.2 lakh of that never comes back [GV0011]. He had no work in his first two or three months and lived on the blocked money [GV0020]. So don't count on that money to repay a loan.
+**What it came to in real life in 2026.** A bachelor's student spent about Tk 21.5 lakh in all (Bindu Cristiano, August 2026) [GV0001], and Rokon, a master's student who landed in March 2026, Tk 21,39,832 (Rokon on the Road, October 2026) [GV0009]. Rokon says that once the blocked money comes back his cost is about Tk 4.2 lakh, or Tk 3.8 lakh by his own sum after a 2.5% bonus he counts on sending that money home [GV0011, GC0171]. In September he said he had no work in his first two or three months and lived on the blocked money [GV0020]. In October he said he had sent all his blocked-account payments so far to Bangladesh [GV0131].
 
 ### Step 6: Put the money in place
 
@@ -417,7 +417,7 @@ The portal has been open for all student visas since mid-November 2026 [GC0032],
 - Money proof [GC0024]
 - An English or German translation of everything in Bangla [GC0027]. Send one language, not both. The embassy prefers German [GC0247].
 
-**The motivation letter** must answer the embassy's own questions: what you studied and why, what you will study and why, why Germany and not another country, and what you will do after the degree [GC0021]. A bachelor's student who moved from law to engineering (Bindu Cristiano, August 2026) was told at his interview that his reason was not good enough. He still got the visa [GV0006]. Explain any change of subject in the letter.
+**The motivation letter** must answer the embassy's own questions: what you studied and why, what you will study and why, why Germany and not another country, and what you will do after the degree [GC0021]. A bachelor's student who moved from law to engineering (Bindu Cristiano, August 2026) was told at the interview that the reason was not good enough, and still got the visa [GV0006]. Explain any change of subject in the letter.
 
 **Not too early.** The embassy gives a visa only within 3 months before you arrive [GC0012]. It asks you not to apply if your arrival is further away [GC0240]. It doesn't say how this fits with the portal's waiting list.
 
@@ -430,7 +430,7 @@ The portal has been open for all student visas since mid-November 2026 [GC0032],
 5. Send it. VFS, the embassy's service company, does a first check [GC0232].
 6. Log in often and answer every request by its date. A missing paper is likely to end in refusal [GC0029].
 
-The embassy can't say how long the wait is, and doesn't promise it gets shorter [GC0010]. It also doesn't hurry for your semester dates [GC0036]. Many people called from the old list no longer had a valid admission letter, says Asif Rahaman, a graduate in Stuttgart who follows the list (February 2026) [GV0043]. Ask your university how long your letter stays valid, and apply again for the next semester if it runs out.
+The embassy can't say how long the wait is, and doesn't promise it gets shorter [GC0010]. It also doesn't hurry for your semester dates [GC0036]. Asif Rahaman, a graduate in Stuttgart who follows the list, said in February 2026 that many people called from the old list had trouble with their admission letter and many had none, without giving a count [GV0043]. Ask your university how long your letter stays valid, and apply again for the next semester if it runs out.
 
 > **Need to know**
 > - Can you register in the portal more than 3 months before your semester starts, to hold a place on the waiting list? Or must you wait?
@@ -442,7 +442,7 @@ The embassy can't say how long the wait is, and doesn't promise it gets shorter 
 1. **Book and pay.** When the first check is done, you book a date with VFS [GC0002]. Pay its fee first. You don't get it back [GC0056]. VFS shows Tk 1,422 for master's students and for qualified students [GC0051]. If you go for a bachelor's, check the amount shown to you. Upload the receipt to the portal [GC0055].
 2. **Go to the VFS Germany centre in Banani, Dhaka** [GC0053]. Be early: more than 15 minutes late means a new date [GC0011].
 3. **Bring the originals** of every certificate. Certified copies are refused [GC0026]. Bring your passport, and the visa fee of Tk 10,600 in cash [GC0234, GV0015]. They take your fingerprints and photo [GC0233].
-4. **You may be called for an interview** at the embassy. Your case isn't looked at until after it [GC0003]. A bachelor's student who came in 2026 says only bachelor's applicants are called (Bindu Cristiano, August 2026) [GV0005]; the embassy says it depends on the case.
+4. **You may be called for an interview** at the embassy. Your case isn't looked at until after it [GC0003]. A bachelor's student who came in 2026 says, without giving a source, that only bachelor's applicants are called (Bindu Cristiano, August 2026) [GV0005]; the embassy says it depends on the case [GC0003].
 5. **Wait at least about four weeks** for the decision [GC0004]. Rokon, a master's student who landed in March 2026, had his visa three to four days after he handed in his papers (Rokon on the Road) [GV0013]. If the embassy checks your papers with the places that issued them, you pay Tk 35,000 more [GC0046].
 6. **VFS calls you** to collect your passport [GC0005]. Check the name, passport number and dates on the visa at once.
 
@@ -494,7 +494,7 @@ Student assistant jobs at the university don't count at all [GC0068]. All other 
 - Rokon found no work for two or three months in a small city [GV0020]. Shifts appeared when he set the job app to bigger cities nearby [GV0021].
 - Rokon says work hurts his studies, but his loans at home come first [GV0025].
 
-At €184 a month, earning back Tk 4.2 lakh takes about 17 months, if you find work at once. At €70 to €80 it takes more than three years.
+By our sum, €184 a month from Asif's figures earns back Rokon's Tk 4.2 lakh in about 17 months, if work comes at once [GV0033, GV0011]. At €70 to €80 it takes more than three years [GV0035].
 
 ### If you change your subject or university
 
@@ -553,6 +553,18 @@ You pay the school before you know the visa answer, so ask for its refund rule i
 
 Health insurance costs more now: Asif Rahaman, the graduate in Stuttgart (October 2026), counts €260 to €270 a month on this permit [GV0035].
 
+### What people who went found
+
+Three Bangladeshis told their own student road on video: a bachelor's student who came in 2026 (Bindu Cristiano), Rokon, a master's student who landed in March 2026 (Rokon on the Road), and Asif Rahaman, a master's graduate in Stuttgart (his own channel) [GV0001, GV0009, GV0039, GV0033].
+
+- **Cost.** The two who came in 2026 spent about Tk 21.5 lakh and Tk 21.4 lakh before they flew, the blocked money included [GV0001, GV0009].
+- **Offers.** Three from four applications, and one from twelve [GV0004, GV0012].
+- **The visa.** Both got it [GV0006, GV0013]. Rokon had his three to four days after handing in his papers [GV0013]. The bachelor's student was told at the interview that the reason for changing subject was not good enough [GV0006].
+- **A job beside study.** Asif, who came in October 2023, found one in about 20 days through an older student, as he told it in September 2024 [GW0007, GV0039]. Rokon found none for two or three months in a small city, until he set the job app to bigger cities nearby [GV0020, GV0021].
+- **What is left.** Asif's own sums leave about EUR 184 in a month of 80 hours, but they use the health price for people under 30; at the EUR 260 to 270 he gives for people over 30 or on the job-search permit, by our sum about EUR 70 to 80 would be left [GV0033, GV0035]. Rokon says work hurts his studies, but his loans at home come first [GV0025].
+
+All three filmed after they had arrived in Germany [GV0001, GV0009, GV0039]. We found no student on video who was refused a visa, ran out of money, failed or went home. In 2025 the embassy in Dhaka processed 1,853 study visas [GC0207], and 215 Bangladeshis changed from a study permit to a work permit in Germany [GF0020].
+
 ### Scams on students
 
 **Agents.** The embassy works with no agency in Bangladesh, only with VFS [GC0043]. It says you don't need an agent, and that you answer for whatever an agent does in your name [GC0049]. The man in Germany who runs Rakibul on Point and sells services himself said in November 2026 that agencies were busy selling help with the new portal [GV0046]. If you still pay one, keep the email address and passwords in your own hands, and read every paper before it is sent.
@@ -577,7 +589,7 @@ This is the main road to work in Germany for a young person with an SSC, HSC or 
 
 It is a real road, but a narrow one. On 31 March 2026 only 316 Bangladeshis were in paid training in all of Germany [GB0148]. A year before it was 206 [GB0149]. Of the 316, 130 were in hospitals, care homes and social care, and 66 in hotels and restaurants [GB0151]. These are all Bangladeshi citizens, also those who were already living there. The embassy in Dhaka doesn't publish how many training visas it gives. We also found no count of people who learn German for this and never get a contract.
 
-Many contracts break off early. In company trades it was 29.7% in 2024 [GB0260], and 38.2% for foreign trainees against 28.3% for Germans [GB0261]. Nursing is not in this count. Some of these people start again elsewhere.
+Many contracts break off early. In company trades it was 29.7% in 2024 [GB0260], and 38.2% for foreign trainees against 28.3% for Germans [GB0261]. Nursing is not in this count. About half of the trainees whose contract ends early sign a new training contract [GB0269].
 
 The hard part is here in Bangladesh: learning German to B1, then finding a company that says yes. Tanjil Hossen, a Bangladeshi building trainee (his own channel, May 2026), planned one year for it. He began German in 2023 and arrived in 2025 [GV0079].
 
@@ -588,7 +600,7 @@ The hard part is here in Bangladesh: learning German to B1, then finding a compa
 
 ### Who qualifies
 
-**School.** For dual training a lower or middle school certificate is usually enough [GB0076]. The company decides if yours is good enough [GB0078]. School-based training usually asks for a middle certificate [GB0077]. For nursing, the law accepts a completed ten-year general schooling [GB0080], and the SSC comes after class 10. The state office for nursing has the last word. People who wanted to study now apply for the same places, says a man who knows this training (interviewed by the channel Mostafiz, May 2026) [GV0081], so an HSC or diploma helps.
+**School.** For dual training a lower or middle school certificate is usually enough [GB0076]. The company decides if yours is good enough [GB0078]. School-based training usually asks for a middle certificate [GB0077]. For nursing, the law accepts a completed ten-year general schooling [GB0080], and the SSC comes after class 10. The state office for nursing has the last word. A man the channel Mostafiz presents as experienced in this training told it (May 2026) that people who had wanted to study now apply for the same places; that is his view, and he gave no count [GV0081].
 
 **German.** The embassy's minimum is A2. For health and care jobs it is B1 [GB0081]. If your company wants more, you must prove that level [GB0082]. Outside health care, the company may write that it has tested your German itself [GB0083]. In practice plan for B1. The law asks for B1 unless the company or school has tested you, or you take a German course first [GB0084]. Your stay can include that course [GB0085].
 
@@ -613,7 +625,11 @@ The embassy won't find you a company [GB0079]. Do this:
 4. Send a short application in German: a one-page letter, a CV with a table, your school certificates with a translation, and your German certificate. Say that you live in Bangladesh, can start on the date given, and will need a visa.
 5. Keep trying in summer. At the end of September 2025, 54,000 places in Germany were still unfilled [GB0091].
 
-Expect many refusals. A Bangladeshi nursing trainee in Stuttgart (interviewed by the channel Asif Rahaman, April 2025) had a contract a week after passing B1 [GV0072]. Tanjil Hossen (his own channel, May 2026) sent close to 1,000 applications in four to five months, mostly for nursing, without success. He later found a building place [GV0078, GV0079].
+Three trainees on video said how they found their place:
+
+- A nursing trainee in Stuttgart had a contract a week after passing B1 (interviewed by the channel Asif Rahaman, April 2025) [GV0072].
+- Another nursing trainee there took three to four months or a little more after B1, partly because it was out of the hiring season [GW0001]. One of them said they got few replies at first, and replies came once each email had a proper subject, a body and the PDFs in order [GW0002].
+- Tanjil Hossen (his own channel, May 2026) sent close to 1,000 applications in four to five months in 2024, mostly for nursing, and was turned down [GV0078]. Most refusals said he needed B2, as care employers then asked, or had to be in Germany already [GW0004]. He later found a place in building work [FC0005].
 
 **Nobody may charge you for this.** German law lets an agent take money for a training place only from the employer [GB0094]. A contract in which you promise to pay the agent is void [GB0095]. For nursing there is a stricter ban (see "Nursing and care work").
 
@@ -663,7 +679,7 @@ The legal minimum pay is far below that line. For training that starts in 2027 i
 
 These are averages from union pay agreements. A company outside such an agreement may pay up to 20% less [GB0259]. A cook would then get about EUR 900 and need a blocked account too. Even on average pay a cook is only EUR 72 above the 2026 line. The line for 2027 was not out when we checked, so look it up before you sign.
 
-In a hotel or restaurant you may have to serve alcohol and meat that isn't halal, as a Bangladeshi hotel trainee did (Aim Genius, May 2025) [GV0089]. Ask in the interview.
+In a hotel or restaurant you may have to serve alcohol and meat that isn't halal, as a Bangladeshi hotel trainee did; he presents Aim Genius, a channel that sells German courses (May 2025) [GV0089]. Ask in the interview.
 
 ### What it costs and what you keep
 
@@ -687,7 +703,7 @@ These sums are ours. They leave out loan interest, trips home, and the year or m
 
 **A second job.** The permit allows up to 20 hours a week beside the training [GB0124]. But another law counts all your jobs together [GB0125], and the limit is 48 hours a week [GB0127]. After a training week of 38 to 40 hours, only 8 to 10 hours are left. At the lowest legal wage, EUR 14.60 an hour in 2027 [GE0036], eight hours a week bring about EUR 500 a month. Tell your company first [GB0128].
 
-With such a job Sajjadur Rahman, in his second year of training, takes home EUR 1,650 to 1,700 (December 2025) [GV0060]. He says he sent about Tk 21 lakh home in 22 months [GV0063]. Don't plan a loan on his word alone.
+With such a job Sajjadur Rahman, in his second year of training, takes home EUR 1,650 to 1,700 (December 2025) [GV0060]. He says he sent about Tk 21 lakh home in 22 months [GV0063]. That is one man's figure, with a mini-job on top of the training, and no other trainee on video gave a sum sent home [GV0060, GV0063].
 
 ### If it goes wrong
 
@@ -698,6 +714,17 @@ With such a job Sajjadur Rahman, in his second year of training, takes home EUR 
 - **You fail the final exam.** You can sit it twice more [GB0136]. In nursing you can repeat each failed part only once [GB0258].
 
 More than a third of foreign trainees in company trades see their contract end early [GB0261]. Trainees from Vietnam told German television of up to ten people in one room and missing pay, after their families had borrowed several thousand euros for agencies [GB0155, GB0156].
+
+### What people who went found
+
+Six Bangladeshi trainees told their own story on video: two nursing trainees in Stuttgart, Sajjadur Rahman, Tanjil Hossen in building work, a woman in shop training on a Baltic Sea island, and a man who finished hotel training [GV0072, GW0001, GV0059, GV0075, GV0090, GV0085]. The last two are tied to Aim Genius, a seller of German courses, which filmed them: the man sells its courses, and the woman learned German there to B1, worked for it as an assistant teacher, says she still works with it, and says it stood by her through the visa process [GV0085, FC0001, FC0002, FC0003].
+
+- **German took more than a year.** The two nursing trainees needed about 14 and about 16 months to pass B1 [GV0069, GV0070]. Tanjil began full-time German in 2023, failed two of the four B1 parts the first time, and landed in late 2025 [GW0008, GV0076, GW0009, FC0006].
+- **Finding the place.** Three of the six said how long it took: one week after B1, three to four months or a little more, and for Tanjil close to 1,000 refused applications in four to five months of 2024, then more refusals after he passed B2 parts that December, before a place in building work [GV0072, GW0001, GV0078, FC0004, FC0005].
+- **Money.** Three of the six said they locked no money in a blocked account [GV0135, GV0074]. Of the four who said where they live, two got a room from the company and two did not [GV0090, GW0010, GW0012, GV0057].
+- **How it stands.** All six were still in training or working when they filmed [GV0059, GV0072, GW0001, GV0075, GV0090, GV0085]. On 31 March 2026, 316 Bangladeshis were in paid training in Germany [GB0148], and in company trades in 2024, 38.2% of foreign trainees' contracts ended early, against 28.3% for Germans [GB0261].
+
+No one on video learned German and never found a place, quit the training or was sent home. The 38.2% counts contracts, not people who leave: about half of all trainees whose contract ends early sign a new training contract [GB0261, GB0269]. Only one of the six is a woman [GV0090].
 
 ### After you pass
 
@@ -767,9 +794,15 @@ The list comes from the WHO's list of countries short of health workers. A WHO b
 
 ### What the work is
 
-A nurse in Germany washes people and changes nappies, says Sajjadur Rahman, a Bangladeshi trainee in another job, who spent 15 hours in a care home to see it (September 2025) [GV0064]. Many patients have dementia and some hit out [GV0065]. Men wash women and women wash men, says a Bangladeshi hotel trainee (Aim Genius, May 2025) [GV0088]. Some leave the training because it isn't what they expected [GV0087].
+Sajjadur Rahman, a Bangladeshi trainee in another trade, spent about 15 hours in a care home to see the work (September 2025), and saw nurses wash people and change nappies [GV0064]; he says many patients have dementia and some hit out [GV0065]. A Bangladeshi hotel trainee who sells German courses says men also wash women patients, which he calls normal in the job (Aim Genius, May 2025) [GV0088]. He also says he knows many who left nursing training because it wasn't what they expected, but names none and gives no count [GV0087].
 
 **Pay.** In 2024 the middle pay for nurses was about EUR 4,330 a month before deductions in hospitals, and about EUR 4,150 in care for the old [GB0187, GB0188]. New nurses start lower. No home may pay a nurse less than EUR 21.03 an hour until June 2027, or a helper less than EUR 16.52 [GB0185, GB0186].
+
+### What people who went found
+
+Three Bangladeshis in nursing and care told their own story on video [GV0074, GV0094]. Two are nursing trainees in Stuttgart who went straight from Bangladesh with B1 German; their road is told with the other trainees' under "Vocational training (Ausbildung)" [GV0069, GV0070, GV0073, GV0074]. The third is a woman with law degrees from Bangladesh, married and living in Germany, who works as an assistant nurse (PatEva, March 2023) [GV0094]. In March 2026, 264 Bangladeshis worked in health care and 331 in care homes and social work [GF0033, GF0034].
+
+We found no video by a nurse trained in Bangladesh who works as a nurse in Germany, and none by someone who left nursing training.
 
 ### If you are already a nurse
 
@@ -803,7 +836,7 @@ All three start in the portal at digital.diplo.de/visa. The steps are in "Step 5
 1. **This week:** register with BMET and ask for the next online German course, Tk 3,000 to A2. If you live in Dhaka, ask the Mirpur centre for its next course to B1 too. Both are in "Learning German in Bangladesh".
 2. **Reach B1 and pass the Goethe exam.** B1 is the least the embassy takes for nursing [GB0081]. One exam try costs about Tk 19,000 [GV0052].
 3. **Get your papers ready while you learn.** You need your SSC and HSC certificates translated into German. The law asks for ten years of school [GB0080].
-4. **Apply from about B1,** a year before the start. Search arbeitsagentur.de/jobsuche for "Ausbildung Pflegefachfrau" or "Ausbildung Pflegefachmann" with the year. Also open the websites of hospitals and care homes and look for "Karriere", then "Ausbildung". Write to them, or to their nursing school, yourself. Sajjadur Rahman, a Bangladeshi trainee in another job (September 2025), says brokers who sell a "reference" send people to the same schools [GV0067].
+4. **Apply from about B1,** a year before the start. Search arbeitsagentur.de/jobsuche for "Ausbildung Pflegefachfrau" or "Ausbildung Pflegefachmann" with the year. Also open the websites of hospitals and care homes and look for "Karriere", then "Ausbildung". Write to them, or to their nursing school, yourself. Sajjadur Rahman, a Bangladeshi trainee in another trade (September 2025), heard from an Indian trainee and a phone call or two that brokers who sell a "reference" send people to nursing schools that take mostly foreign students, about 50 or more by his count, and that take applications directly [GV0067].
 5. **Ask each one three things:** the pay, a room, and the name of the nursing school.
 6. **Apply for the visa** as in "Step 4: Apply for the visa". You show the contract, the training plan, B1 and your school papers. With EUR 1,048 a month or more before deductions you need no blocked account [GB0103]. Public hospitals pay about EUR 1,490 [GB0123].
 
@@ -875,7 +908,7 @@ Do this before you look for a job. It can take minutes for a degree and months f
 4. Send it straight to the company, by email or on its website [GA0039].
 5. Stuck? Use the agency's live chat, Monday to Friday, 9 am to 3 pm German time, in English or German [GA0044]. Or call +49 30 1815 1111 [GA0045].
 
-How much German you need depends on the job [GA0012]. The job itself is hard to get, even in computing. A Bangladeshi who leads a computing team in Germany told the channel Mostafiz in September 2026 that he had hired nobody in four years, and knew graduates without work after 10 to 15 months [GV0108, GV0107]. That is his word alone, about people already living there.
+How much German you need depends on the job [GA0012].
 
 ### Step 3: Check the employer is real
 
@@ -1008,6 +1041,15 @@ After two years of insured work, the new job no longer needs the Federal Employm
 ### If you lose the job
 
 Tell the foreigners' office within two weeks [GA0021]. Then it must leave you at least six months on the permit to find a new job, but never past the date already on it [GA0018, GA0020]. See "If you lose your job" for benefit, insurance and the next steps.
+
+### What people who went found
+
+Two Bangladeshis in skilled work told their own story on video, and neither came straight from Bangladesh to a job:
+
+- A man who finished hotel training in Germany earns about EUR 2,400 to 2,800 a month before deductions in his first job (March 2026), and now sells German courses on the channel that filmed him (Aim Genius) [GV0085].
+- A Bangladeshi who leads a computing team got his own job before he had finished his master's thesis there, and has been with one company for five years [GW0005, GW0011]. He says he could then have had four or five offers in a month [GV0109]. He told the channel Mostafiz (September 2026) that his team has hired nobody in four years, and that he knows graduates still without work after 10 to 15 months [GV0108, GV0107]. That is one workplace, and he speaks of people already in Germany [GV0107].
+
+One nursing trainee in Stuttgart says he has seen many Bangladeshis who studied for a master's now in vocational training, because a master's no longer brings a job; he gave no count [GW0003]. The numbers are larger than the videos: in 2025, 287 Bangladeshis got a first permit for work in Germany and 215 changed from study to work [GF0012, GF0020], and 976 worked in information and communication in March 2026 [GF0032]. We found no video by someone who got a work visa in Dhaka for a job found from Bangladesh.
 
 ### The road to staying for good
 
@@ -1322,7 +1364,7 @@ Translate Bangla papers into German or English, and use one language for all of 
 1. Go to digital.diplo.de/chancenkarte. The embassy takes this application nowhere else [GB0052]. Make the account yourself, with your own email.
 2. Fill in the form and upload your papers.
 3. If your money is not ready, upload a page that says the blocked account and insurance will follow [GB0038, GB0037].
-4. Wait. The embassy says there is a waiting time but gives no figure [GB0039]. In October 2026 the man in Germany who runs Life360 Germany and sells German courses said it had grown from 12 months to 15 [GV0103]. A Bangladeshi electrical engineer who came in October 2025 waited nine months in all (interviewed by Life360 Germany, December 2025) [GV0095].
+4. Wait. The embassy says there is a waiting time but gives no figure [GB0039]. In October 2026 the man in Germany who runs Life360 Germany and sells German courses said it had grown from 12 months to 15 [GV0103]. A Bangladeshi electrical engineer who came in October 2025 waited nine months in all (interviewed in December 2025 by Life360 Germany, whose German course he bought) [GV0095], though the title of that video says 45 days [GW0006].
 5. The portal tells you if something is wrong or missing [GB0060]. After that you book the embassy appointment in the portal [GB0061].
 
 ### Step 3: Put the money in place
@@ -1368,7 +1410,7 @@ If the answer is no, read "If the visa is refused" under the skilled worker visa
 
 Nobody knows how many. The German government said in June 2025 that it has no count [GB0238]. It can see 767 people who moved from the card to a work permit by October 2025, and says the true number is much higher [GB0239, GB0240]. By November 2025 about 17,500 card visas had been given [GB0237].
 
-The stories you hear are mostly from those who did well. We found no video by anyone who came on this card, found no work and went home. The electrical engineer who came in October 2025 (interviewed by Life360 Germany, December 2025) says he started a job three days after landing, but not what job or pay [GV0100]. He also says nobody will hire you with no German at all [GV0101].
+We found one person on video who came on this card and told his own story: an electrical engineer who came in October 2025, interviewed by Life360 Germany, a channel that sells German courses, in December 2025 [GV0100]. He got the card nine months after applying [GV0095], and says he started a job three days after landing, but not what job or pay [GV0100]. In his view nobody gets work with no German at all [GV0101]. That is one success, filmed by the seller of the course he took [GV0100]. We found no video by anyone who came on this card, found no work and went home, and the only official figure is the 767 the government could see moving to a work permit by October 2025, which it says is probably far below the true number [GB0239, GB0240].
 
 > **Need to know**
 > - How many months does an Opportunity Card applicant wait in Dhaka now, from registering to the appointment?
@@ -1741,7 +1783,7 @@ Many South Asian students do this work.
 
 **When the middleman vanishes.** A phone shop in Berlin ran riders for Wolt. One Indian student was owed more than EUR 3,200 [GE0141]. Workers' groups count over 120 such riders [GE0142]. In June 2025 the Berlin labour court ruled for Wolt in such a case: the rider could not prove a contract with the company [GE0144]. A Berlin lawyer who has represented hundreds of riders says cases go well mainly when the app company itself is the employer [GE0150].
 
-**What it pays.** Rokon, a Bangladeshi master's student, filmed one evening in May 2026 (Rokon on the Road). He was out for four hours and was paid for three, at EUR 14.50 an hour [GV0027, GV0028]. He got EUR 5 in tips [GV0029]. That is about EUR 12 for each hour out. Don't believe the video by Mayajaal Tech All (July 2024) that promises EUR 1,000 or more a month in tips [GV0114]. The man in Germany who made it, who doesn't do the job, says many stop after a month or two because of cold and rain [GV0113].
+**What it pays.** Rokon, a Bangladeshi master's student, filmed one evening in May 2026 (Rokon on the Road). He was out for four hours and was paid for three, at EUR 14.50 an hour [GV0027, GV0028]. He got EUR 5 in tips [GV0029]. That is about EUR 12 for each hour out. He is the only rider on video who gave his own figures [GV0027]. A video by Mayajaal Tech All (July 2024) says riders get about EUR 1,000 to 1,500 a month in tips; the man in Germany who made it doesn't say he does the job himself [GV0114]. He also says, naming no one, that many stop after a month or two because of cold and rain [GV0113].
 
 **Can a student ride as his own boss?** The video by Mayajaal Tech All (July 2024) says you can work freely for yourself [GV0136]. The law says otherwise. A student permit allows jobs with an employer only [GE0237]. Self-employment needs separate permission from the immigration office [GE0242]. Without it the fine can reach EUR 5,000 [GE0239].
 
@@ -2237,7 +2279,7 @@ In a reception centre, food, a bed and clothes come as things, not money [GD0321
 
 **Germany does send people back.** It deported 31 people to Bangladesh in 2025 [GD0214] and 18 in the first half of 2026 [GD0215]. The government's list of its own charter flights in that half year shows none to Bangladesh [GD0216]. Other EU countries still fly groups home: 40 came from Greece on 10 December 2026 [GD0218]. BRAC counts more than 5,500 people returned from Europe under the 2017 agreement [GD0219]. It names Italy, Greece and Germany as the largest sources in recent years [GD0220].
 
-The story of a Dhaka shopkeeper, from a January 2021 film about returnees (Life in Europe): he sold his shop, went to Italy and then on to Germany to claim asylum. He was refused [GV0120]. One night at 2.15 the police took him to the airport and put him on a plane to Bangladesh [GV0121]. He landed with no money and was given Tk 3,500 and some food [GV0122]. He says the talk of earning Tk 1 to 1.5 lakh a month in Europe is false [GV0124].
+The story of a Dhaka shopkeeper, from a January 2021 film about returnees (Life in Europe): he sold his shop, went to Italy and then on to Germany to claim asylum. He was refused [GV0120]. One night at 2.15 the police took him to the airport and put him on a plane to Bangladesh [GV0121]. He landed with no money and was given Tk 3,500 and some food [GV0122]. He says talk of earning Tk 1 to 1.5 lakh a month in Europe is completely false [GV0124]. His is the only first-hand asylum story about Germany we found on video; it began in 2013 and was posted in January 2021, long before the rules of June 2026 [FC0007, GV0120].
 
 ### False stories
 

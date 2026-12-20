@@ -511,16 +511,16 @@ You can have only one application open until it is approved or rejected [OV0018]
 
 #### What borrowers say
 
-Three men who applied in 2026 tell it in two videos: one borrower on his own channel (Aslam pro 0.2, June 2026), and two on Visa Information (July 2026), one of them from Chandpur. They can't show how often each thing happens.
+Three men who applied for the loan in 2026 tell it on video: Aslam, on his own channel (Aslam pro 0.2, June 2026), and two men interviewed by the channel Visa Information (July 2026), one of them Mohammad Saiful Islam of Chandpur Sadar [PV0001, PV0007, PV0009]. Three cases can't show how often each thing happens.
 
-- **It can go well.** A borrower interviewed by the channel Visa Information (July 2026) brought two guarantors, three cheques from one of them, land papers, his contract, visa and ticket, and got the loan with no trouble [PV0009].
-- **The guarantor is the hard part.** A man from Chandpur (interviewed by the same channel) went to the branch on four days and saw that most people were stopped there, because nobody would sign cheques for them [PV0010].
-- **Who can be one.** Aslam, who got Tk 2 lakh in April 2026 (Aslam pro 0.2, June 2026), says a government job is not needed. A person with a private job will do, with a certificate from the employer, six months of bank statements and three cheque leaves [PV0001]. So will a shopkeeper with a trade licence and a bank account [PV0002]. He says first-time borrowers get Tk 2 lakh and no more [PV0003]; the bank's own limit is Tk 3 lakh [OV0011].
-- **The visit.** Within seven working days people from the bank come to your village to ask about you [PV0004].
-- **The time.** Aslam, who got his loan in April 2026, says it takes 12 to 13 working days from applying to the money [PV0006]. The Chandpur man was told he would be paid on the 15th, and his visa ran out on the 10th [PV0007]. Apply the day the smart card is ready, show the bank the last day of your visa, and don't promise the agency money that depends on this loan.
-- **A bribe.** The Chandpur man says he met a borrower who had paid Tk 35,000 to get the loan [PV0008]. This is his word alone. The real costs are under What it costs. If anyone asks for more, call 16238 [OV0017].
-- **What you should really pay.** For a loan of Tk 3 lakh the list under What it costs comes to about Tk 6,900: two fees of Tk 1,500 and VAT on them (we took 15%), Tk 2,700 for the risk cover, and stamps of Tk 160 for you and Tk 600 for two guarantors. A man who wanted to go to Saudi Arabia says he was asked for Tk 12,000 before the loan, and for three blank cheques from a government officer (News Flash 71, May 2025) [HM0024, HM0025]. He gave up. You pay the fees after the bank has said yes, and a private job or a shop is enough for the guarantor. Ask for a receipt for every taka.
-- **False papers.** An engineer who works at PKB showed ten files cancelled in one day, because an agency had prepared false bank statements for the guarantors (RIFAT OVI - Life Talks, October 2025) [HM0026]. Go to the branch yourself.
+- **It can go well.** The second man on Visa Information (July 2026) brought two guarantors, three cheques from one of them, land papers, his contract, visa and ticket, and says he got the loan with no trouble [PV0009].
+- **The guarantor is the hard part, in one man's eyes.** Saiful, the Chandpur man, went to the Chandpur branch four days running. He says every migrant he saw was handed a list of papers, most looked at it and left, and most of the many people he saw over those four days were stuck on the guarantor [SW0001, PV0010]. That is what he saw at one branch; he gave no count.
+- **Who can be one.** PKB's own list asks the first guarantor for proof of income or occupation, not for a government job (What to bring) [OV0008]. Aslam, who got Tk 2 lakh in April 2026 [SW0026], says the guarantor can have a government or a private job, with a certificate from the employer, six months of bank statements and three cheque leaves [PV0001], or be a shopkeeper with a trade licence and a bank account [PV0002]. He says first-time borrowers get Tk 2 lakh and no more [PV0003]; the bank's own limit is Tk 3 lakh [OV0011].
+- **The visit.** Aslam says that within seven working days a team from the bank goes to the borrower's village to ask about him [PV0004]. The bank's own page gives 7 working days from a complete application as its time limit for the service [OV0013].
+- **The time.** Aslam, who got his loan in April 2026, says it takes 12 to 13 working days from applying to the money [PV0006]. Saiful was told in 2026 he would be paid on the 15th, and his visa ran out on the 10th [PV0007]. The bank asks for the visa copy and the BMET card (not needed for a re-entry visa) with the application [OV0003], so tell the branch the day your visa ends. Don't promise the agency money that depends on this loan.
+- **A bribe.** Saiful says that on his fourth day at the branch he met a borrower who had got the loan by paying Tk 35,000 [PV0008]. He didn't say how he knew; it is his word alone. The real costs are under What it costs. If anyone asks for more, call 16238 [OV0017].
+- **What you should really pay.** For a loan of Tk 3 lakh the list under What it costs comes to about Tk 6,900: two fees of Tk 1,500 and VAT on them (we took 15%), Tk 2,700 for the risk cover, and stamps of Tk 160 for you and Tk 600 for two guarantors. A man who wanted Tk 3 lakh to go to Saudi Arabia told News Flash 71 in May 2025 that Tk 12,000 is cut before the loan money is paid, and that he was asked for the signature and three blank cheques of a government officer; he knew no such person and gave up [HM0024, HM0025]. On MyGov the fees are paid after the bank decides (Applying online on MyGov, item 4) [OV0020], and the bank's list asks the first guarantor for three signed cheque leaves, the account statement and proof of income or occupation, not for a government officer [OV0008]. Ask for a receipt for every taka.
+- **False papers.** Mohammad Rifatul Islam, an assistant engineer at PKB, showed on his channel ten loan files that the bank cancelled in one day in 2025 because the guarantors' bank statements were forged (RIFAT OVI - Life Talks, October 2025) [HM0026]. One of the borrowers told him that all ten had come through one agency, which had promised them the loan and prepared the papers [SW0003]. Go to the branch yourself.
 
 #### How the loan is decided and repaid
 
@@ -787,7 +787,7 @@ In 2024 admission closed on 30 March and classes began in April [GV0064]. Contac
 
 ## When it goes badly wrong: the first hour, the first day, the first week
 
-This is for the worker, and for the family at home. It comes from official pages, studies, news reports and 38 videos; in about 20 of the videos the people themselves, or their families, say what happened. They show what can happen and what helped. They can't show how often. Where a step has no source number, it is our own advice.
+This is for the worker, and for the family at home. It comes from official pages, studies, news reports and videos. The people on video are workers and families a TV channel filmed after something went wrong, workers who film themselves, and counsellors, agents and others who explain a step; each case shows what can happen and what helped, not how often. Where a step has no source number, it is our own advice.
 
 ### Numbers for the first hour, by country
 
@@ -810,9 +810,9 @@ Other countries: see Contacts in each country's doc.
 
 When a man disappears, is arrested or dies, every office asks the family for the same things. Send these home today:
 
-- a photo of your passport, with the page stamped when you last left, your visa and your residence card (iqama, RP, Civil ID, PLKS), and of your BMET card [TR0078, TR0005];
+- a photo of your passport, with the page stamped when you last left, your visa and your residence card (iqama, RP, Civil ID, PLKS), and of your BMET card: the myGov form for bringing home a jailed worker asks for these [TR0005];
 - the name, address and phone number of your employer [OV0089];
-- the phone numbers of your manager and of two or three men in your room [TR0078].
+- the phone numbers of your manager and of two or three men in your room. Elias, a travel agent in Saudi Arabia who runs Elias Travels and the channel Voice of Elias, gives this advice and the iqama photo in a September 2025 video [TR0078].
 
 In RMMRU's study of 100 families of women who died abroad, the news came most often from neighbours and co-workers. Only 12 families heard it from the embassy, the police or the Welfare Board [TR0027].
 
@@ -828,30 +828,31 @@ In RMMRU's study of 100 families of women who died abroad, the news came most of
 
 1. Tell the company in writing the same day, for example by WhatsApp, and keep the message [TR0130]. In Saudi Arabia a company worker must do it within seven days of the injury, of its getting worse, or of an illness from the work being found. Late? Tell them anyway: the page speaks only of losing the daily allowance [TR0155]. In the UAE the employer must report it to the labour ministry within 48 hours [TR0147].
 2. Photograph every hospital paper [TR0129].
-3. Don't sign a paper you can't read [TR0129]. (These first three come from a December 2026 video by the channel Hashi ar Probash, which tells its advice as a story.)
-4. Ask whether the company has reported it. If it hasn't, report it yourself [TR0091]; in Saudi Arabia, to GOSI on 199044, free there [TR0139]. GOSI covers household workers only if its board decides so [TR0143]. Where, and what you are owed: "Injured or ill" in the Saudi Arabia doc; "If you are injured or fall ill" in the Malaysia, Qatar and Oman docs; "If you are injured or fall ill at work" in the United Arab Emirates doc; "If you are injured at work" in the Kuwait and Singapore docs.
+3. Don't sign a paper you can't read [TR0129]. (These first three are the advice of a December 2026 video by the channel Hashi ar Probash, told through the story of a worker called Jasim; the presenter says he is not an agent.)
+4. Ask whether the company has reported it: in Saudi Arabia GOSI says the employer reports an injury within three days of being told [ZP0001]. If it hasn't, call GOSI on 199044 (free) and ask what to do [TR0139]. In Singapore, a Bangladeshi who makes videos for workers there (channel Omar Faruque Shipon) says to report it to the Ministry of Manpower yourself or through an NGO (June 2022) [TR0091]. GOSI covers household workers only if its board decides so [TR0143]. Where, and what you are owed: "Injured or ill" in the Saudi Arabia doc; "If you are injured or fall ill" in the Malaysia, Qatar and Oman docs; "If you are injured or fall ill at work" in the United Arab Emirates doc; "If you are injured at work" in the Kuwait and Singapore docs.
 5. Tell the embassy's labour wing.
 
 **The first week**
 
-1. Try not to go home while the claim is open. In Singapore, a Bangladeshi who makes videos for workers says: if the company takes you to the airport, tell the immigration police there that you have a claim (Omar Faruque Shipon, June 2022) [TR0092]. Don't do this elsewhere if your papers have ended: you could be held.
+1. Try not to go home while the claim is open. In Singapore, Shipon says: if the company takes you to the airport, tell the immigration police there that you have a claim (June 2022) [TR0092]. Don't do this elsewhere if your papers have ended: you could be held.
 2. If he must come home sick, he or the family applies to the Welfare Board with the BMET card or membership and a passport copy, and the embassy arranges it (see "What help is there if I'm injured or fall ill abroad?" in the Frequently asked questions about going abroad doc).
 3. At home he can get up to Tk 2 lakh for treatment, if he left with clearance or membership and applies within one year [OV0090].
 
 **What happened to others**
 
-- A man paralysed on the road in Oman lay five months in hospital there. The embassy and Biman didn't answer; he came home in January 2019 after a Jamuna TV report and with a community leader's help [TR0094].
-- A man hurt in his second job in Singapore told TWC2, a migrant workers' group there, that he had no pay and was paying the doctor himself (June 2016) [TR0093].
-- A cleaner in Oman felt ill but couldn't pay for the tests there. At home both kidneys were found about 90% damaged, and half a year's treatment cost Tk 6 to 7 lakh (DBC News, February 2026) [TR0095].
+- Belal Hossain, paralysed in a road accident in Oman, lay five months in hospital there. Jamuna TV reported that the embassy and Biman had been asked many times and didn't answer; he came home in January 2019 after its report, with the help of a community leader, the engineer Shamsul Haque [TR0094].
+- Islam Mahbub, hurt three and a half months into his second job in Singapore, told TWC2, a migrant workers' group there, that he had no pay and was paying the doctor himself (June 2016) [TR0093].
+- Abdul Goni, a cleaner in Oman since January 2017, felt ill at work but couldn't pay for the tests there. He came home on leave in July 2025; both kidneys were found about 90% damaged, and by February 2026 treatment had cost Tk 6 to 7 lakh (DBC News) [SW0005, TR0095].
 
 > **Need to know**
 > - Who was paid for a work injury in the Gulf, how much, and how long did it take? We found no Bangladeshi worker who tells it.
+> - In Saudi Arabia, can a worker report his own injury to GOSI if the employer doesn't [ZP0001, TR0139]?
 
 ### If the police hold him
 
 **The first hour (the worker)**
 
-1. If they let you use the phone, send one message home or to a friend; don't hide it or resist. Say where you are held, which police, your passport number, and where the passport is. A Bangladeshi student held in a raid in Kuala Lumpur in August 2016 did this from the truck, with his room number (Probas TV, May 2020) [TR0071]. A worker stopped on his bicycle in Jeddah, whose employer had reported him absent, had his phone at the police station for some hours; at the centre it was kept for him, for SR 50, and money over SR 500 was held and given back (Kawsar Official, December 2025) [TR0176, TR0113, TR0175].
+1. If they let you use the phone, send one message home or to a friend; don't hide it or resist. Say where you are held, which police, your passport number, and where the passport is. A Bangladeshi student held in a raid in Kuala Lumpur in August 2016 did this from the truck, with his room number (Probas TV, May 2020) [TR0071]. Kawsar, a worker stopped on his bicycle in Jeddah whose employer had reported him absent, got his phone back at the police station for the seven or eight hours there; at the centre, he says, the phone is kept for SR 50 from your pocket and money over SR 500 is handed in and given back later; his own 150 or 200 riyals were not taken (his own channel, Kawsar official, December 2025) [TR0176, TR0113, TR0175, SW0018].
 2. Say that you are Bangladeshi and ask them to tell your embassy. Under the Vienna Convention the police must then tell it without delay, and its officers may visit you and arrange a lawyer [TR0024, TR0025]. Whether a country keeps to this is another matter (see "If you or a relative is arrested" in the Saudi Arabia doc).
 3. Don't sign what you can't read; ask for someone who speaks Bangla.
 
@@ -866,18 +867,18 @@ In RMMRU's study of 100 families of women who died abroad, the news came most of
 1. Apply on myGov (mygov.bd) with [the application to bring home a worker held in jail abroad](https://www.mygov.bd/services/info?id=BDGS-1638246543) [TR0004]. It is free and the time given is 20 working days [TR0045]. It asks for a copy of his passport, visa or residence card, with the arrival or departure stamp, and his BMET clearance or Welfare Board membership [TR0005].
 2. Write to the Ministry of Expatriates' Welfare on the same day (aswelfare@probashi.gov.bd). It also brings workers home, free, acts within 7 working days, and doesn't ask for clearance: send proof that he is a migrant worker, his workplace and home address there, the agency's name and address, the employer's mobile number [OV0089].
 3. If there is a court case, also apply for [legal help abroad](https://www.mygov.bd/services/info?id=BDGS-1638179893): free, 20 working days; it asks for BMET clearance or Board membership [TR0007].
-4. Get the ticket money ready. In Malaysia it is often the last thing missing: a worker filmed at Dhaka airport in October 2025 had finished 26 days in prison and was held 50 days more by Immigration, until his own people paid RM1,200 for the ticket (Channel Satkahon) [TR0067, TR0068].
-5. Don't pay anyone who says he can get him on a flight. In a Saudi centre guards asked the men for money to fly; the older prisoners said there was nothing to fear, everyone would fly, and he flew (Sazzad Daily Life, August 2023) [TR0077].
+4. Get the ticket money ready. For one man filmed at Dhaka airport in October 2025 (Channel Satkahon), it was the last thing missing in Malaysia: sentenced to four months, he paid a fine of 10,000 instead, was held 50 days by Immigration after 26 days in prison, and was put on a flight only after his own people sent the ticket money and 1,200 was paid at Immigration (he said "taka" for both sums, which may mean ringgit, and didn't say whether the 1,200 was the ticket) [SW0007, TR0067, TR0068].
+5. Don't pay anyone who says he can get him on a flight. A worker who gave himself up in Dammam (his own channel, Sazzad Daily Life, August 2023) says that on the day of the flight police came asking the men for 150, saying those without it would not fly, and then sent a Bangladeshi round two or three times asking for 50, 20 or 15 (he didn't say riyals or taka); the older prisoners told them there was nothing to fear, this was how the police took money and everyone would fly, and he flew [SW0015, TR0077, SW0008].
 
 **How long it took others**
 
-- *Saudi Arabia, no valid papers, no case:* with the passport in hand, the worker in Jeddah was called on the fourth day. A worker who gave himself up in Dammam says 10 to 15 days. Without a passport it took longer [TR0112, TR0074]. In Jeddah a photocopy wasn't accepted; a man without a passport gives fingerprints [TR0174].
-- *Saudi Arabia, with a case or a debt to the employer:* men were still there after six or seven months [TR0075].
-- *Malaysia:* 76 days for the man above. He said the mission came once in six or seven months, while those of India, Pakistan and Nepal came every 15 days [TR0069]. The High Commission says it visits the prisons and camps regularly (see "After arrest" in the Malaysia doc).
+- *Saudi Arabia, no valid papers, no case:* Kawsar, with his passport in hand, was called on the fourth day in Jeddah (2025) [TR0112]. The man who gave himself up in Dammam (2023) puts it at 10 to 15 days with a passport, and perhaps 15 or 16 without [TR0074, SW0004]. In Jeddah, Kawsar says, a photocopy isn't accepted; a man without a passport gives fingerprints [TR0174].
+- *Saudi Arabia, with a case or a debt to the employer:* in the Dammam centre the same man met men already sentenced after the kafil had brought a case or a fine of SR 30,000 to 40,000 against them; they had been there six or seven months, and he thought they might wait six months to a year more [TR0075, SW0016, SW0017].
+- *Malaysia:* 76 days for the man above. In his words, the mission came once in six or seven months, while those of India, Pakistan and Nepal came every 15 days [TR0069]. The High Commission says it visits the prisons and camps regularly (see "After arrest" in the Malaysia doc).
 
-**If something was found in his bag.** In 2021 a worker from Barishal was held at Jeddah airport with yaba (Banglavision's film, on BD Probasi, October 2021). His wife first heard from him on the 21st day [TR0062]. She went to the Airport Armed Police in Dhaka a month after the flight. The camera pictures were still there, and they arrested the cleaners' supervisor who had pushed the packet into his bag; he admitted it [TR0133, TR0064]. A Saudi court still gave the worker 20 years, and the consulate said it was appealing [TR0065]. We couldn't find how it ended. So if this happens, go to the Airport Armed Police at the airport at once. And never carry a packet: their officer says that if anyone forces one on you, come to their office and you won't miss your flight [TR0066].
+**If something was found in his bag.** In March 2021 Abul Bashar, a worker from Barishal going back from leave, was held at Jeddah airport with yaba in his bag (Banglavision's film, reposted on BD Probasi, October 2021). His wife, Rabeya, first heard from him on the 21st day [TR0062]. She went to the Airport Armed Police in Dhaka on 13 April 2021, a month after the flight. The camera pictures were still there, and they arrested the cleaners' supervisor who had pushed the packet into his bag; he admitted it [TR0133, TR0064]. So if this happens, go to the Airport Armed Police at the airport at once. A Saudi court still gave the worker 20 years in September 2021, and the consulate said it was appealing [TR0065]. We couldn't find how it ended. The Airport Armed Police officer in the film says that if anyone forces a packet on you, come to their office and you won't miss your flight [TR0066].
 
-**At Dhaka airport.** The welfare desk gives food and water to people back from jail [OV0060]. BRAC gives food and the fare home: the 34 men who came from Malaysia that day in October 2025 each got it [TR0070]. Its centre is opposite the airport: 402 Ashkona, 01700797182 [TR0125].
+**At Dhaka airport.** The welfare desk gives food and water to people back from jail [OV0060]. On the day in October 2025 when 34 men came back from Malaysian jails (the reporter said 31), a BRAC officer told Channel Satkahon that its migration programme gave each of them the fare home and food on the spot, and would work on their resettlement through BRAC's district offices [TR0070, SW0019]. Its centre is opposite the airport: 402 Ashkona, 01700797182 [TR0125].
 
 > **Need to know**
 > - How long does the airport keep its camera pictures?
@@ -890,21 +891,21 @@ In RMMRU's study of 100 families of women who died abroad, the news came most of
 
 ### If his papers have ended
 
-1. Claim unpaid wages before you leave or give yourself up, and find out whether the employer has a case against you. With a case you can be held for months [TR0075].
+1. Claim unpaid wages before you leave or give yourself up, and find out whether the employer has a case against you. The man who gave himself up in Dammam met men held six or seven months over a kafil's case (How long it took others) [TR0075].
 2. Read "Going home without valid papers" in your country's doc. It says which office, which paper (the outpass or travel permit), what it costs and what ban follows.
-3. Take the real passport if you have it: it makes the wait shorter in Saudi Arabia, say the two men above [TR0112, TR0074]. Expect to lose your bags. One man says they were thrown away in Dammam; another was let keep only his passport, phone and money [TR0076, TR0114].
-4. Look for an open amnesty on the embassy's own page. A man from Sirajganj who had escaped a scam centre in Cambodia found one on Facebook, applied through the embassy in Bangkok, was approved after 24 days and paid his own ticket (June 2026; Probash24) [TR0084]. Buy a ticket that can be refunded: that is what the embassy told people there [TR0043].
+3. Take the real passport if you have it: Kawsar was called on the fourth day with his, and the man in Dammam says it takes a few days less with one [TR0112, TR0074, SW0004]. Bags may not go with you: the man in Dammam says bags were thrown away there (2023), and Kawsar was let keep only his passport, phone and money, not his bag or wallet (Jeddah, 2025) [TR0076, TR0114].
+4. Look for an open amnesty on the embassy's own page. Tofayel Ahmed of Sirajganj, who had paid Tk 7.7 lakh for a data-entry job in Cambodia and been sold to a scam centre, escaped over its wall of about 11 feet one night when the power was out, and learned on Facebook that the overstay fine was being waived through the embassy in Bangkok. He applied, was approved after 24 days, and landed on 14 June, a date he gives without the year, on a ticket paid with money from home (Probash24, December 2026) [SW0020, TR0083, TR0084]. Buy a ticket that can be refunded: that is what the embassy told people there [TR0043].
 5. Don't pay a broker for a place on the list. Another man in Cambodia paid USD 435 for his return and was still there in December 2026 [TR0044].
 
 ### If there is no word from him
 
-A man can go silent because he is held, because he is in hospital, or because he has stopped calling [TR0079]. It can last: the wife from Barishal above waited 21 days for the first call, and a family in Noakhali 12 (Protidiner Bangladesh, February 2025) [TR0062, TR0119].
+In Saudi Arabia, says Elias, the travel agent above, a man can go silent because he is held, because he is in hospital or dead, or because he has stopped calling [SW0013, SW0014]. It can last: the wife from Barishal above waited 21 days for the first call (2021), and a family in Noakhali 12 days in January 2025 (Protidiner Bangladesh) [TR0062, TR0119].
 
 **The first day**
 
 1. Call his roommates and his manager, then the embassy's labour wing and 16135.
 2. If he had left his employer, or his papers had ended, call the embassy before anyone goes to the police there. A check of his number at a police station can lead the police to him.
-3. Otherwise, ask a friend whose own papers are valid to go to the police station for the area where he lived, with a photo of his residence card, and open a missing-person file [TR0177]. In Saudi Arabia the police can look up the iqama number, and it shows whether he is held, in hospital or dead [TR0079].
+3. Otherwise, someone goes to the police station for the area where he lived, with a photo of his residence card, and opens a missing-person file. That is Elias's advice for Saudi Arabia: best a close relative such as a father, brother or uncle, and anyone if there is none [TR0177, SW0012]. He says the police there can look up the iqama number and see whether he is held, in hospital or dead [TR0079]. Whoever goes should have valid papers himself.
 
 **The first week**
 
@@ -912,25 +913,25 @@ A man can go silent because he is held, because he is in hospital, or because he
 2. Apply to the Welfare Board or at the district manpower office (DEMO), in writing, with the date of the last call.
 3. Ask the Red Crescent to trace him. It takes a Tracing Request at any of its 68 units, works with the Red Cross in other countries, and also works for people in detention [TR0011, TR0012]. Headquarters: 684-686 Red Crescent Sarak, Bara Maghbazar, Dhaka; 02 48310188, or 16226 toll-free from 9 am to 5 pm [TR0013].
 
-**What didn't work alone.** The wife from Barishal filed a GD and applied to the Welfare Board; neither found her husband [TR0063]. The father from Pabna, whose son went missing in Malaysia, applied to BMET three times, to two ministries and to a court. After four years nobody had found him [TR0080]. So try every road in the first week, and don't wait for one office's answer.
+**What didn't work alone.** The wife from Barishal filed a GD at the airport police station in 2021 and applied to the Welfare Board; neither found her husband [TR0063]. The father from Pabna, whose son went missing in Malaysia, applied to BMET three times, to two ministries and to a court; four years on, in October 2023, nobody had found him [TR0080].
 
-**The other way round.** In January 2023 an old man landed from Saudi Arabia not knowing his own address. BRAC, the police and the newspapers found his children in Chattogram within days; they hadn't heard from him for 25 years (Sheikh Jahiduzzaman's channel) [TR0082].
+**The other way round.** In January 2023 Abul Kashem, an old man, landed from Saudi Arabia not knowing his own address. The airport police sent him to BRAC's migration centre; BRAC, the police and the newspapers found his children in Halishahar, Chattogram, within days. They hadn't heard from him for 25 years (Sheikh Jahiduzzaman's channel) [TR0082].
 
 ### If he is in a scam compound
 
 1. Keep it secret from the people holding him that you are asking for help.
 2. Call the embassy that covers the country, and BRAC's migration centre, 01700797182 [TR0125]. The numbers, and how others got out of Cambodia and Myanmar, are under "Cambodia, Myanmar and Laos: scam compounds" in the Illegal routes doc.
 3. Report it to CID's human trafficking unit: 01320-017060, day and night, also on WhatsApp, where you can send a location; from abroad +880 1320-017060. Or online at [thb.cid.gov.bd](https://thb.cid.gov.bd/), where your name is kept secret and you get a code to follow the case [TR0014, TR0015].
-4. Keep the job offer, the chats, the receipts and the account numbers. A man back from Cambodia in September 2026 had kept the screenshots of the promise as proof. Some of the 38 men who landed that day were preparing a case (Jamuna TV) [TR0123].
-5. If you are told to sign a stamp paper before he gets a ticket, photograph it, and tell CID and BRAC the same day. His life comes before the paper. A family in Shailkupa, Jhenaidah, says that Royel Sheikh, a broker from Khudro Royna who lives in Cambodia, asked for a signed stamp paper and said the ticket would follow. They signed. Their son, already very ill, died in Cambodia on 1 January 2026 (Eagle TV, January 2026) [TR0085, TR0126].
+4. Keep the job offer, the chats, the receipts and the account numbers. A man back from Cambodia in September 2026 had kept the screenshots of the promise as proof; Jamuna TV reported that some of the 38 who landed that day were preparing a case [TR0123].
+5. If you are told to sign a stamp paper before he gets a ticket, photograph it, and tell CID and BRAC the same day. His life comes before the paper. The mother of Sohag Molla, 20, of Shailkupa, Jhenaidah, says that Royel Sheikh of Khudro Royna, a broker who has lived in Cambodia for some years and had taken him there, asked for a signed stamp paper and said the ticket would follow. They signed. Sohag, ill after a beating, died in Cambodia on 1 January 2026 (Eagle TV, January 2026) [TR0085, TR0126].
 
-**Once he is out.** He is usually without papers and can be arrested. Seven Bangladeshis arrested in Cambodia in August 2026 were given two years, says a man who came home (Jamuna TV, September 2026) [TR0122]. In the immigration centre there phones aren't allowed, so silence doesn't mean the worst [TR0042]. Ask the embassy in Bangkok whether his name is on its list.
+**Once he is out.** He may have no papers and can be arrested. Seven Bangladeshis arrested in Cambodia on 5 August 2026 were given two years each, says a man who came home (Jamuna TV, September 2026) [TR0122]. In the immigration centre there phones aren't allowed, so silence doesn't mean the worst [TR0042]. Ask the embassy in Bangkok whether his name is on its list.
 
 ### If someone is held for ransom
 
 **The first hour**
 
-1. Write down everything: the number that called, the time, the voice, the account numbers. Save the voice messages and videos. The people who held a Noakhali man in Libya spoke Bangla and gave six or seven Bangladeshi bank accounts [TR0120]. That is what the police can follow.
+1. Write down everything: the number that called, the time, the voice, the account numbers. Save the voice messages and videos. The people who held Abdur Rob of Kabirhat, Noakhali, in Libya in January 2025 spoke Bangla and gave his family six or seven Bangladeshi account numbers, a man from his area told Protidiner Bangladesh [TR0120]. That is what the police can follow.
 2. Call CID's human trafficking unit: 01320-017060, day and night, also on WhatsApp, where you can send a location [TR0014]. Don't tell the callers.
 3. If anyone threatens you at home, call 999, free, day and night [TR0149].
 4. Don't delete anything, and don't put his video or name on Facebook while he is held.
@@ -943,9 +944,9 @@ A man can go silent because he is held, because he is in hospital, or because he
 
 **Nobody can promise you that paying frees him, or that not paying is safe.** What happened to families who were asked:
 
-- A family from Shibchar, Madaripur, paid Tk 42 lakh, part by part. Then Tk 26 lakh more was asked. A relative says they were still collecting it when a neighbour phoned to say that he had been beaten to death (Bangladesh Pratidin, August 2026). The family names the brokers as Sagar and Kamrul of Banshkandi [TR0090, TR0167, TR0168, TR0127].
-- A family from Moheshpur, Jhenaidah, sold its house and land and paid Tk 32 lakh. The son came home after nine and a half months, starved and beaten. His father filed a case against the broker, Mojam of Bauli (Samakal, July 2025) [TR0103, TR0128].
-- A man who landed from Libya in March 2025 says his brother and sister borrowed, and about Tk 38 lakh was paid in three parts. After he was freed he went to the embassy, filled in the free form and flew home four months later (ATN Bangla News) [TR0170, TR0169, TR0089]. Two more men on that flight say they were freed after money was paid, about Tk 8 lakh and Tk 16 lakh [TR0172, TR0171].
+- The family of Iqbal Madbar of Shibchar, Madaripur, who had set out for Italy and was held in Libya, paid Tk 42 lakh, part by part. Then Tk 26 lakh more was asked. A relative says they were still collecting it when a neighbour phoned to say that he had been beaten to death (Bangladesh Pratidin, August 2026). The family names the brokers as Sagar and Kamrul of Banshkandi [TR0090, TR0167, TR0168, TR0127].
+- The family of Motiar Rahman Sagar, 23, of Moheshpur, Jhenaidah, who left for Italy through a local broker in October 2023 and was sold to kidnappers in Libya, sold its house and land and paid Tk 32 lakh. He came home on 9 July 2025, starved and beaten; Samakal says he had fought for his life for nine and a half months. His father filed a case against the broker, Mojam of Bauli (Samakal, July 2025) [TR0103, TR0128].
+- A man who landed from Libya in March 2025 says his brother and sister borrowed, and about Tk 38 lakh was paid to the kidnappers in three parts. After he was freed he went to the embassy, filled in the free form and flew home four months later (ATN Bangla News) [TR0170, TR0169, TR0089]. Another man on that flight says he was got out of a detention centre for about Tk 16 lakh and came home through IOM [TR0171]. A third says a police station sold him to kidnappers and he was freed for about Tk 8 lakh with the interest, Tk 12 lakh in all with the journey [TR0172, SW0006].
 - Two other men were handed to the Libyan police after their families had paid Tk 21.8 lakh and Tk 16 lakh, and were held 45 days more (2025) [TR0150, TR0151].
 - A wife says her husband was killed because the family could not pay Tk 10 lakh (Prothom Alo, October 2026) [TR0152].
 
@@ -953,7 +954,7 @@ We can't tell you what to do about the money. Call CID, the embassy and BRAC on 
 
 **What helped**
 
-- A man from Madaripur whose brother was in Libya's Tajoura jail went himself to BRAC's centre at Dhaka airport, although the broker told him to ask less if he didn't want his brother hurt. He thanks BRAC and the embassy in Libya. The family had already paid the broker Tk 18 lakh. The brother came home on the flight of March 2025 (ATN Bangla News) [TR0086, TR0087, TR0173].
+- A man from Madaripur whose brother was in Libya's Tajoura jail went himself to BRAC's centre at Dhaka airport, although the broker had told him not to ask questions if he didn't want his brother harmed. He thanks BRAC and the embassy in Libya. The family had paid the broker Tk 18 lakh for the journey to Italy. The brother came home on the flight of March 2025 (ATN Bangla News) [TR0086, TR0087, TR0173].
 - Another family was asked for Tk 10 lakh to put their man on a plane. He came on the free government flight [TR0088].
 
 How police traced money and freed people from Bangladesh: "Where to get help" under "Libya to Italy by boat" in the Illegal routes doc, and "Legal help at home" in the Saudi Arabia doc.
@@ -970,7 +971,7 @@ How police traced money and freed people from Bangladesh: "Where to get help" un
 **The first week**
 
 - Find out what weighs most: the debt, no work, no pay, a visa that ended. Some of these have a way out: start with "If you aren't paid" and "Going home without valid papers" in his country's doc.
-- Two counsellors on the channel Healing Heart, who sell this service, talk with people in Malaysia and the Middle East by WhatsApp and imo (August 2026) [TR0097]. They say that telling one close person already helps, and that many stay silent because they fear shame or a mark on their papers [TR0099, TR0098]. BRAC's Prottasha project gives counselling to people who have come home [OV0118].
+- The counselling unit Healing Heart, whose counsellors offer sessions in Bangla, says people in Malaysia and the Middle East take them by WhatsApp or imo video call (August 2026) [TR0097]. In the view of its director on that video, telling one close person already helps; she says some of their clients hesitate when psychiatric medicine is mentioned, because they fear a mark on their papers [TR0099, SW0021, TR0098]. BRAC's Prottasha project gives counselling to people who have come home [OV0118].
 
 > **Need to know**
 > - What helped a worker who had reached this point? We found no man or woman who tells it.
@@ -979,7 +980,7 @@ How police traced money and freed people from Bangladesh: "Where to get help" un
 ### The debt that stays
 
 - **A PKB migration loan** is written off if the borrower dies (see The loan risk cover).
-- **Other loans stay.** The wife of a man killed on the road in Iraq in May 2026 said that all of his Tk 8 lakh loan was still owed. He had worked without papers (DBC News, June 2026) [TR0096]. One family told Human Rights Watch that the body cost over Tk 5 lakh and Tk 3.35 lakh came from the government: "We had more debt than compensation" [TR0040].
+- **Other loans stay.** The wife of a man from Madarganj, Jamalpur, killed on the road in Iraq on 25 May 2026, said that all of the Tk 8 lakh he borrowed to go was still owed. He had worked without papers (DBC News, June 2026) [TR0096]. One family told Human Rights Watch that the body cost over Tk 5 lakh and Tk 3.35 lakh came from the government: "We had more debt than compensation" [TR0040].
 - **So claim everything, in this order:** the Tk 35,000 at the airport, the Tk 3 lakh, the Tk 10 lakh insurance if he left with clearance since 2023, then his wages and compensation abroad (see If a worker dies abroad). Don't promise a lender a date: the last one can take years [TR0037, TR0038].
 
 > **Need to know**
@@ -1002,7 +1003,7 @@ Where a step in this part has no source number, it is our own advice.
 
 1. Call the embassy's labour wing (see Numbers for the first hour, by country) and 16135.
 2. Decide in the family: home, or burial there. Take the time you need. Nine Bangladeshi families told Human Rights Watch that the employer in Saudi Arabia offered money to bury the body there. Eight refused, and six paid for the journey themselves. One employer offered compensation only if the body was buried there [TR0039, TR0164, TR0165].
-3. Apply to the Welfare Board to bring him home: on [myGov](https://www.mygov.bd/services/info?id=BDGS-1638167134), at the Board, or at the district manpower office [TR0049]. It is free. The Jeddah consulate took the family's paper by WhatsApp in 2023, once a chairman, a councillor or a head teacher had signed and stamped it [TR0115]. The Board sends it to the embassy in 3 to 5 working days, and the embassy's wing takes about 30 [TR0008]. For burial there, the family applies to the Board too, and it tells the embassy [TR0003].
+3. Apply to the Welfare Board to bring him home: on [myGov](https://www.mygov.bd/services/info?id=BDGS-1638167134), at the Board, or at the district manpower office [TR0049]. It is free. A Bangladeshi in Jeddah who sends bodies home for pay said in June 2023 that the consulate there accepted the family's paper by WhatsApp, once a chairman, a councillor or a head teacher had signed and stamped it [TR0115]. The Board sends it to the embassy in 3 to 5 working days, and the embassy's wing takes about 30 [TR0008]. For burial there, the family applies to the Board too, and it tells the embassy [TR0003].
 4. Ask the employer to pay. Saudi law puts the cost on him, unless the family agrees to burial there [TR0140]. In Kuwait the embassy pays if there is no employer [TR0146]. Other countries: see "If a worker dies" in the country's doc. The officer of the Board's airport desk said in April 2024 (Channel Satkahon) that the company or kafil must send the body at its own cost; if it doesn't, the Board arranges it free for a worker who left with clearance [TR0049].
 
 **The first week**
@@ -1014,7 +1015,10 @@ Where a step in this part has no source number, it is our own advice.
 
 **Three dates.** The Tk 35,000: within three months of the body's arrival [OV0077]. The Tk 3 lakh, if he was buried abroad: within one year of the death [OV0082]. For a worker who came home sick or hurt, up to Tk 2 lakh: within one year of his return [OV0090].
 
-**What it costs if nobody pays.** A Bangladeshi who sends bodies home from Jeddah for pay gave his price in June 2023 (Channel Satkahon): from SR 4,500 with the ticket, about SR 1,000 more if the iqama had ended, besides SR 5,000 paid into the health ministry's account [TR0116, TR0117]. He said nobody has to fly with the body [TR0118]. One family told Human Rights Watch that it paid over Tk 5 lakh, with loans [TR0040]. Before you borrow, ask the Board and the ministry: they bring home bodies of workers without papers too (The Welfare Board's steps, item 1).
+**What it costs if nobody pays.** The same man, who sells this service, gave his own price in June 2023 (Channel Satkahon): at least SR 4,500 with the ticket, about SR 1,000 more if the iqama had ended, and he said SR 5,000 must also be paid into the health ministry's account in either case [SW0022, TR0116, TR0117]. That is one seller's price in Jeddah in 2023, not a set fee. Two official pages give the same SR 5,000: India's embassy in Riyadh says the fee for embalming and coffin is SR 5,000, plus SR 1,000 to 1,600 depending on the city, paid to the Saudi hospital by the sponsor [ZR0001], and Pakistan's consulate in Jeddah calls it a government embalming fee paid into a designated bank, with the receipt shown at the hospital [ZR0003]. India's embassy adds that by law the sponsor bears the cost of burial or of sending the body home, unless GOSI insurance covers it [ZR0002]. Pakistan's consulate says burial in Saudi Arabia is free [ZR0003]. He said nobody has to fly with the body; a sticker on the box carries the receiver's name and phone number [TR0118]. One family told Human Rights Watch that it paid over Tk 5 lakh, with loans [TR0040]. Before you borrow, ask the Board and the ministry: they bring home bodies of workers without papers too (The Welfare Board's steps, item 1).
+
+> **Need to know**
+> - When the sponsor refuses or can't be found, who pays the SR 5,000 embalming fee for a Bangladeshi worker's body: the Bangladesh embassy, the Welfare Board or the family [ZR0001, ZR0002]?
 
 ### The Welfare Board's steps
 
@@ -1041,7 +1045,7 @@ The airline, not the welfare desk, tells the family which flight the body is on.
 2. **Go to the cargo building, not the terminal.** By day bodies came out at gate 7, by night at gate 8 beside it, where an ambulance can wait (filmed in 2022 and 2023) [TR0057, TR0104]. In October 2026 the ministry used gate 8 for one body (see "If a worker dies in Saudi Arabia" in the Saudi Arabia doc). At gate 8 you leave your original NID and get a visitor's card [TR0101].
 3. **Do the papers in Biman's cargo room,** whatever the airline. Staff give you the form and walk with you for the signatures [TR0058]. You get his passport, the embassy's letter (NOC) and the other papers; keep them all.
 4. **Take the cheque.** The welfare desk is just inside gate 7's main door [TR0060].
-5. **Don't pay a bribe.** Kazi Shafiqul Islam Bijoy of SA Media, who filmed it in 2023, says nobody asks for one there [TR0059].
+5. **Don't pay a bribe.** Kazi Shafiqul Islam Bijoy of the channel SA Media, who filmed the handover in 2023, says you won't have to pay a single taka in bribes at the place where bodies are handed over [TR0059].
 
 **How long.** In RMMRU's study of 100 families of women, half of those whose body came in the morning needed the whole day [TR0028]. In its later study 80% of families had trouble with the papers [TR0036].
 
@@ -1058,7 +1062,7 @@ The airline, not the welfare desk, tells the family which flight the body is on.
 1. **Ask for it; it doesn't come by itself.** The family writes to the Board's director general, through the district manpower office (see Government offices and training centres near you), with the country, the company or kafil and the sum [TR0054]. If the papers with the body name a sum, that too must be applied for: one such paper said SR 44,145 [TR0056].
 2. **Give the power of attorney to the embassy.** The desk's officer warned that when a family gives it to a relative or friend abroad, the money is often not seen again [TR0055]. Private law firms abroad work faster but keep a large part, and some have cheated families, RMMRU found [TR0048].
 3. **No mistakes in it.** For the Gulf it is written in Arabic by a translator registered with BMET [TR0034]. The Board's legal cell helps [OV0095].
-4. **Be ready to wait, and keep asking.** The Tk 3 lakh: the Board's letter comes within about two months, then your papers go in and wait for its next meeting [TR0053]. Money from abroad takes far longer. A Magura family got Tk 65.7 lakh in 2018, seven years after the accident (Durbin, August 2018) [TR0061]. Human Rights Watch tells of a widow who waited 10 years for what Saudi Arabia owed, and of a Nepali family that waited almost 15 [TR0037, TR0038].
+4. **Be ready to wait, and keep asking.** The Tk 3 lakh: the airport desk's officer said in April 2024 that the Board's letter comes within about two months, then your papers go in and wait for its next board meeting [TR0053]. Money from abroad can take far longer. The parents of Marjan, a car-workshop worker from Magura killed in an accident in Saudi Arabia in November 2011, were handed Tk 65.7 lakh in compensation in August 2018 (Durbin) [TR0061]. Human Rights Watch tells of a widow who waited 10 years for what Saudi Arabia owed, and of a Nepali family that waited almost 15 [TR0037, TR0038].
 
 **How many get it.** Of the 100 women's families, 70 got the Tk 3 lakh and 16 got anything from the employer [TR0031, TR0030].
 
@@ -1120,14 +1124,14 @@ Past rounds: the 2025 round closed on 25 November 2025, and its final lists of w
 
 ### Allowance for a migrant's disabled child
 
-The Welfare Board pays Tk 2,000 a month for seven years, as one payment of Tk 24,000 a year [PV0021]. In the 2024 round it was Tk 1,000 a month for five years [GV0038]. The child's parent must have taken BMET emigration clearance or Board membership, or be a worker who died and whose family got the Board's grant [GV0037]. At most two children of one worker can get it [PV0013]. A parent or guardian applies, separately for each child [GV0037, GV0039]. Bring [GV0051, GV0052]:
+The Welfare Board pays Tk 2,000 a month for seven years, as one payment of Tk 24,000 a year [PV0021]. In the 2024 round it was Tk 1,000 a month for five years [GV0038]. The child's parent must have taken BMET emigration clearance or Board membership, or be a worker who died and whose family got the Board's grant [GV0037]. At most two children of one worker can get it, says a March 2026 video by the channel Neel Official reading out the Board's notice of 8 March 2026 [PV0013]. A parent or guardian applies, separately for each child [GV0037, GV0039]. Bring [GV0051, GV0052]:
 - photocopies of the parents' passports, including the page with the BMET emigration clearance;
 - if the worker died abroad, an NOC (no-objection certificate) from the Bangladesh embassy;
 - the child's photos: two attested passport-size photos on paper, one for an online application;
 - an attested photocopy of the child's Subarna Nagorik card (the disability identity card from the upazila social services office);
 - a bank statement, with routing number, of the parent or guardian who will receive the cheque.
 
-**When.** The Board advertises in the national newspapers early each year [PV0022]. The 2026 round took online applications from 15 February to 31 March 2026, for an allowance counted from 1 January 2026 [PV0011, PV0012]. Those already getting it from the 2021 to 2025 rounds didn't have to apply again [PV0014].
+**When.** The Board advertises in the national newspapers early each year [PV0022]. By the same video, the 2026 round took online applications from 15 February to 31 March 2026, for an allowance counted from 1 January 2026, and those already getting it from the 2021 to 2025 rounds didn't have to apply again [PV0011, PV0012, PV0014].
 
 To apply, either [GV0040, GV0053, GV0054]:
 1. apply online [PV0023]: open portal.wewb.gov.bd, register, log in, and under "অনলাইন আবেদন" (Online application) choose "প্রতিবন্ধী ভাতা" (Disability allowance) [PV0015]; or
@@ -1137,39 +1141,54 @@ The list of children selected for the 2025 allowance, 228 names, was published o
 
 > **Need to know**
 > - On what date does the 2027 round open [PV0022]?
+> - Does the Board's own notice of 8 March 2026 limit the allowance to two children of one worker, and spare earlier recipients a new application [PV0013, PV0014]?
 > - Do children chosen before 2026 now get Tk 2,000 a month too?
 
-- **The signs at home:** the money gets smaller or comes late, there is always a new reason, and he won't talk.
-- **What he says himself:** while he lived with his brothers he couldn't play. Alone in a room it began [HM0018]. So ask someone he respects to live with him, or to eat with him every day.
-- **The agents call him back.** When he stops, they write "how are you" [HM0019]. Block every one of them and delete the apps [HM0021].
-- **It is also a crime.** In Bangladesh online betting carries up to seven years in prison, a fine of up to Tk 5 crore, or both, since 1 July 2026 (Gambling Prevention Act 2026, sections 6 and 17) [HM0030, HM0031]. Moving the money through a bank, bKash or hundi falls under the money-laundering law [HM0032]. So never lend him your bKash account, your SIM or your NID for it.
-- **Let the pay go out on pay day,** before the evening. A fixed sum home, and the rest into a monthly savings plan or a fixed deposit at his bank in Bangladesh, by standing order if the bank offers it. He can still break it, but not from his phone in a minute. Ask the bank how long breaking it takes.
-- **Don't send money to pay his betting debt** before the phone is clean. Don't shame him either: he hides more.
-- If he says that he can't go on: If someone says he can't go on, in this guide.
-A car mechanic in Saudi Arabia on about SR 2,700 a month lost about Tk 12 lakh in four years, betting on cricket on his phone (Prince Farhad, September 2025) [HM0016]. He no longer sends money, and he doesn't pick up when the family calls [HM0017]. He married by phone a year ago and can't go home to his wife [HM0020]. He isn't a bad man. He made the umrah pilgrimage and stopped. Within two weeks he was pulled back [HM0029].
-### If he is losing his pay to betting
-> **Need to know**
-> - What is the penalty for online betting in Saudi Arabia and the other Gulf countries, in the words of the law? Gambling is forbidden in Saudi Arabia, but we found no text of the law with the penalty.
-> - Does the Bangladesh law reach a man who bets from Saudi Arabia?
-> - What do children say themselves, ten years later, about a father who was away? We found no one who tells it on video except in songs.
-> - Who helps old parents when all the sons are abroad?
-**If someone threatens you with a picture or a film,** stop paying. It happened to the woman above [HM0008]. Each payment buys only the next demand. Keep the messages, the number and the account he wants the money on, and tell one person you trust. A woman can call the **Police Cyber Support for Women, 01320000888**, or write to cybersupport.women@police.gov.bd [HM0033]. A man goes to the police station or calls 999.
-**When a couple builds something together,** it goes better. In Ghatail, Tangail, a man working in Singapore left two cows with his wife in 2019. She kept them, he helped by phone, and now it is their farm (Shakti Foundation, May 2025) [HM0023] (Coming home guide, Running a business while you are still abroad).
-**For his parents and hers:** the same electrician thanks his wife. She has looked after his parents all these years [HM0013]. Tell her so, in front of others. She has work enough. She doesn't need to be watched as well.
+### Living apart: what it does, and what helps
+
+RMMRU, a migration research group, talked with 831 wives of men abroad between 2014 and 2018. About 70% told of the pain of living without him [HM0001]. Two in three carried too much work alone. One in three was under strain, and heard from people around her that she had an easy life on her husband's money [HM0002]. Four in ten said that in-laws and neighbours watched and judged them [HM0003]. About 15 of every 100 children could not cope with the parent's absence [HM0004]. So if it is hard in your house, it isn't because you are weak, and it isn't only your house.
+
+**What people tell**
+
+- **"He only gives money."** A woman married at 15, whose husband left for France six months after the wedding, told the talk show of RJ Nirob (July 2026; such shows like a strong story): for four or five years he sent more than Tk 1 lakh a month and didn't come once, though she asked him to. "I am a person too," she says [HM0006, HM0007]. She let another man into her life; he filmed her in secret and asked for Tk 50 lakh, and she lost her marriage, and her parents turned her out [HM0008].
+- **Nobody tells him.** An electrician from Pabna who went to Saudi Arabia at the end of 2002 came home four years later and learned that his parents and his sister had gone hungry for days while he was away, and that nobody had looked in on them (Kebria RJ, January 2026) [HM0011, SW0011]. Later they hid his father's accident until the old man was out of hospital [HM0012].
+- **The lender comes to her door.** A woman in Tangail brings up two children on money that comes now and then, with a loan of Tk 3 lakh that he took to go and that she can't pay [HM0005].
+- **The sons grow up without him.** Alim, who spent eight years abroad, working in Malaysia, and whose marriage broke, says that his two sons don't speak to him (RJ Nirob, October 2026) [SW0002, SW0023, HM0010].
+
+**What to agree before he goes**
+
 1. **When you will see each other.** A date for the first visit, not "when there is money". Put the ticket into the sum.
-2. **A time to talk, every day, also when there is nothing to say.** Some men only text "I am well" for two or three weeks, a counselling psychologist says. He asks for five or ten minutes of voice a day. Some, he says, have to come home with an illness of the mind that could have been treated where they were (Raju Akon, July 2024; he sells counselling online) [HM0014, HM0015].
+2. **A time to talk, every day, also when there is nothing to say.** Raju Akon, a counselling psychologist, says on his channel (July 2024) that some men go two or three weeks without talking to home and only text "I am well"; he advises five or ten minutes of voice or video a day. In his view some have to come home with an illness of the mind that could have been treated where they were [HM0014, HM0015].
 3. **No hiding.** If there is no rice, no work, an illness or a man at the gate, say it the same day. Both sides.
 4. **The child hears him too.** He asks about the school himself. He says no himself, so that she isn't always the one.
 5. **Who decides what,** and how much comes each month (Money guide, Who holds the money at home).
 6. **What people say isn't proof.** If someone tells you a story about your wife or your husband, ask her or him first, not the village.
-**What to agree before he goes**
-- **"He only gives money."** A woman whose husband went to Europe soon after the wedding told a talk show: for about five years he sent money every month and didn't come once, though she asked him to. "I am a person too," she says (RJ Nirob, July 2026; such shows like a strong story) [HM0006, HM0007]. She let another man into her life, and lost everything.
-- **Nobody tells him.** An electrician from Pabna came home after four years in Saudi Arabia and learned that his parents and his sister had gone hungry while he was away. They had hidden it from him [HM0011]. Later they hid his father's accident until the old man was out of hospital [HM0012].
-- **The lender comes to her door.** A woman in Tangail brings up two children on money that comes now and then, with a loan of Tk 3 lakh that he took to go and that she can't pay [HM0005].
-- **The sons grow up without him.** A man whose marriage broke while he was in Malaysia says that his two sons don't speak to him (RJ Nirob, October 2026) [HM0010].
-**What people tell**
-RMMRU, a migration research group, talked with 831 wives of men abroad between 2014 and 2018. About 70% told of the pain of living without him [HM0001]. Two in three carried too much work alone. One in three was under strain, and heard from people around her that she had an easy life on her husband's money [HM0002]. Four in ten said that in-laws and neighbours watched and judged them [HM0003]. About 15 of every 100 children could not cope with the parent's absence [HM0004]. So if it is hard in your house, it isn't because you are weak, and it isn't only your house.
-### Living apart: what it does, and what helps
+
+**For his parents and hers:** the same electrician thanks his wife. She has looked after his parents all these years [HM0013]. Tell her so, in front of others. She has work enough. She doesn't need to be watched as well.
+
+**When a couple builds something together.** In Ghatail, Tangail, Sumon, working in Singapore, bought two cows in 2019, added a third and left them with his wife, Sumi, when he went back. She kept them, he helped from there, later he left his job abroad and came home to join her, and by 2025 it was their farm, grown further with capital from Shakti Foundation, the NGO whose channel filmed them (May 2025) [HM0023, SW0024, SW0025, SW0010] (Coming home guide, Running a business while you are still abroad).
+
+**If someone threatens you with a picture or a film,** stop paying. It happened to the woman above [HM0008]. Each payment buys only the next demand. Keep the messages, the number and the account he wants the money on, and tell one person you trust. A woman can call the **Police Cyber Support for Women, 01320000888**, or write to cybersupport.women@police.gov.bd [HM0033]. A man goes to the police station or calls 999.
+
+> **Need to know**
+> - What do children say themselves, ten years later, about a father who was away? We found no one who tells it on video except in songs.
+> - Who helps old parents when all the sons are abroad?
+
+### If he is losing his pay to betting
+
+A car mechanic in Saudi Arabia, earning about SR 2,700 a month with extra work, told the anti-betting helpline channel Prince Farhad in September 2025 that he had lost about Tk 12 lakh in four years betting on cricket on his phone [HM0016]. He no longer sent the family its Tk 10,000 a month, and didn't pick up when they called [SW0009, HM0017]. He had married by phone about a year before and couldn't go home to his wife because of the betting [HM0020]. After the umrah pilgrimage he stopped, and began again 10 to 15 days later [HM0029].
+
+- **The signs at home:** the money gets smaller or comes late, there is always a new reason, and he won't talk.
+- **What he says himself:** while he lived with his brothers he couldn't play; when he moved two hours away, on his own, it began, and with someone near he could leave it [HM0018]. So ask someone he respects to live with him, or to eat with him every day.
+- **The agents call him back.** When he stops, they write "how are you", he says [HM0019]. The helpline's advice to him: block every agent and delete the apps [HM0021].
+- **It is also a crime.** In Bangladesh online betting carries up to seven years in prison, a fine of up to Tk 5 crore, or both, since 1 July 2026 (Gambling Prevention Act 2026, sections 6 and 17) [HM0030, HM0031]. Moving the money through a bank, bKash or hundi falls under the money-laundering law [HM0032]. So never lend him your bKash account, your SIM or your NID for it.
+- **Let the pay go out on pay day,** before the evening. A fixed sum home, and the rest into a monthly savings plan or a fixed deposit at his bank in Bangladesh, by standing order if the bank offers it. He can still break it, but not from his phone in a minute. Ask the bank how long breaking it takes.
+- **Don't send money to pay his betting debt** before the phone is clean. Don't shame him either: he hides more.
+- If he says that he can't go on: If someone says he can't go on, in this guide.
+
+> **Need to know**
+> - What is the penalty for online betting in Saudi Arabia and the other Gulf countries, in the words of the law? Gambling is forbidden in Saudi Arabia, but we found no text of the law with the penalty.
+> - Does the Bangladesh law reach a man who bets from Saudi Arabia?
 
 ### If a husband is violent at home
 

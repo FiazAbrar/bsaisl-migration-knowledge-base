@@ -1,0 +1,5 @@
+count_id	doc	phrase
+jp-own	countries/japan/doc.md	We counted {n} people who told their own story of life in Japan
+jp-students	countries/japan/doc.md	of life in Japan: {n} who came as students
+jp-students-pay	countries/japan/doc.md	Only {n} of the 6 gave his own pay
+jp-students-pay	countries/japan/doc.md	only {n} of the 6 students on video gave his own pay
