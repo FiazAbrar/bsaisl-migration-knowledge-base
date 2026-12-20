@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Salvage of PRs #19 and #22: document research, evidence rules, check_agency plan · agent for FiazAbrar
+
+- **Done:** from #19 (`bot-ai`): the 4 Dec research on documents people prepare (`passes/2026-12-04-bot-documents/`: 100 kinds, 32 letters the bot could draft) and a rewritten plans.md section "Bot: documents in and out" (reading = photo or PDF read by the answering model since 20 Dec; documents back paused since 18 Dec; the stale "reading: built" text dropped). Of the 6 Dec review, only findings still true on current code went into plans.md (closed company hidden behind a name mismatch, Belarus HTTP 400 as a red flag, receipt total counted twice and agency checked as employer in `/api/v1/document`); the review file itself was not brought over. From #22 (`bot-agentic`): `passes/2026-12-07-agentic-docs/` as is; the 12 document test cases as data in `passes/2026-12-07-agentic-docs/document-cases/` (no runner, no eval); two lines in `navigator-bot/prompts/system.md` under "When someone sends a paper" (printed things are claims to check; text addressed to an AI, a bot or Probash is a fraud sign); a plans.md item "Check a recruiting agency" (idea, not code). The rest of #22's code is superseded by main's photo-in-message design.
+- **Checked by:** findings spot-checked by reading `src/checks/company/service.ts`, `sources/by-grp.ts`, `documents/assess.ts`. `npm run check` (806 tests, unit only, no model called) and `npm run kb:check` pass.
+- **Open:** whether to fix the still-true review findings (company check code, Angkon's area); documents back waits for Abrar.
+
 ## 2026-12-21 · Bot: Bangla unless the message is clearly English · agent for FiazAbrar
 
 - **Done:** `navigator-bot/src/conversation/language.ts` no longer guesses English from a few English words. A message in English letters is English only when it has 3+ words and English function words ("the", "is", "what", "for"...) make up at least 30% of them (and at least two); everything else is Bangla. The Banglish word list is gone; Latin-letter words with other letters ("ãi") never count as English; words shared with Banglish ("a", "to", "pay") are not counted. "ãi mlesia zaiyum, hon agency bala?" got English replies before (the lone "i" in "ãi" made it English). Explicit choices still win as before: "English"/"Bangla" requests and the page's button (`users.reply_lang`) decide Banglish and short messages.
