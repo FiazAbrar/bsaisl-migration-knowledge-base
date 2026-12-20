@@ -12,7 +12,7 @@
  *   document (src/checks/documents/assess.ts) that differs completely is still a red flag there.
  * - By name only: "found" needs exactly one exact match among all the register's results. A near spelling,
  *   several matches, or results cut off after the first page → "couldn't confirm", asking for the number.
- * - Closed or distressed → red flag. A valid number not in the register → red flag. A name not found →
+ * - Closed or distressed → red flag, checked before the name: a name mismatch never hides it. A valid number not in the register → red flag. A name not found →
  *   only "couldn't confirm" (trading names, sole traders, spelling).
  * - A source that fails makes the answer "couldn't check", never "not found". Failures aren't cached.
  */
@@ -199,20 +199,16 @@ export class VerifyService {
     const match = results.find((r) => r.outcome === "match");
     if (match) {
       const chosen = match.candidates[0] as Candidate;
+      // A closed or failing company is always said, whatever the name match: whoever's name is on the
+      // letter, a number that leads to a closed company is a warning the person must see.
+      if (chosen.record.status === "closed") return out("red_flag", "closed", chosen);
+      if (chosen.record.status === "distressed") return out("red_flag", "distressed", chosen);
       if (match.searchedBy === "number" && match.nameCheck) {
         if (match.nameCheck === "none") return out("cannot_confirm", "number_name_mismatch", chosen);
         if (match.nameCheck === "possible") return out("cannot_confirm", "name_differs", chosen);
       }
-      switch (chosen.record.status) {
-        case "closed":
-          return out("red_flag", "closed", chosen);
-        case "distressed":
-          return out("red_flag", "distressed", chosen);
-        case "unknown":
-          return out("cannot_confirm", "status_unknown", chosen);
-        default:
-          return out("found_active", "active", chosen);
-      }
+      if (chosen.record.status === "unknown") return out("cannot_confirm", "status_unknown", chosen);
+      return out("found_active", "active", chosen);
     }
     // Without a match, any failed source means we can't say more.
     if (results.some((r) => r.outcome === "unavailable")) return out("cannot_check", "source_unavailable");

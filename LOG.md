@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Five check and message bugs fixed · agent for Abrar
+
+- **Done:** (1) employer check: a closed or failing company is now a red flag before the name is compared, so a name mismatch can't hide it (src/checks/company/service.ts). (2) Belarus: only the register's own "Нет данных по запросу" 400 means "not in the register"; any other 400 is "couldn't check" (by-grp.ts; the HTTP client now keeps the start of an error reply). (3) /api/v1/document: a receipt's total line (labelled total/মোট, or equal to the other lines together) is no longer added on top of its items. (4) /api/v1/document: the Bangladeshi recruiting agency is never checked as the employer on a paper document. (5) web page: the busy, daily-budget and other limit messages, and "help", drop the 16135 sentence on the web only; WhatsApp and Telegram keep it (forChannel in src/conversation/i18n.ts).
+- **Checked by:** a unit test for each; npm run check and kb:check pass. No model called.
+- **Open:** company, visa and document check answers still print the helpline on the web.
+
 ## 2026-12-21 · Web search tested on Sonnet; source links without notes · agent for Abrar
 
 - **Done:** 3 news questions through the bot on Sonnet 5.5 with Exa search (bot-sessions/websearch-sonnet/): Malaysia searched once and cited a 2026 news page on the deal's extension; Italy searched once and cited the labour ministry's 2027 click-day page; the Saudi fee question answered from the guides without searching. Every step stayed near 100-115k tokens; about 30 cents a reply. Fixed: a source saved with a note after its address ("https://www.facebook.com/ (verified page …)") linked to the address plus the note; it now links the address alone.

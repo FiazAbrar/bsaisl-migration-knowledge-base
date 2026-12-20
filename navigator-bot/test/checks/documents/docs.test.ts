@@ -6,7 +6,7 @@ import { hashKey, registerVerifyApi } from "../../../src/checks/api/company-api.
 import { CATALOG as REAL_CATALOG } from "../../../src/checks/company/catalog.ts";
 import type { CountryCatalogEntry } from "../../../src/checks/company/catalog-types.ts";
 import { createVerifier } from "../../../src/checks/company/index.ts";
-import { assess, hostOf, isOfficialHost } from "../../../src/checks/documents/assess.ts";
+import { assess, hostOf, isOfficialHost, takaAskedFor } from "../../../src/checks/documents/assess.ts";
 import type { IncomingFile } from "../../../src/checks/documents/flow.ts";
 import {
   clampReading,
@@ -152,6 +152,30 @@ describe("document checks (assess)", () => {
     expect(a.message).toContain("16135");
   });
 
+  it("a job offer naming only the Bangladeshi recruiting agency doesn't check the agency as the employer", async () => {
+    const calls: string[] = [];
+    const service = createVerifier({
+      fetchFn: async (input) => {
+        calls.push(String(input));
+        return new Response(dbs, { headers: { "Content-Type": "application/json" } });
+      },
+    });
+    const agency = company({
+      name: "Bonanza Overseas",
+      number: "RL-0579",
+      city: "Dhaka",
+      role: "recruiting_agency",
+    });
+    const a = await assess(reading({ kind: "job_offer", companies: [agency] }), { ...opts(), service });
+    expect(calls).toEqual([]);
+    expect(a.registry).toBeUndefined();
+    expect(ids(a)).toMatchObject({ employer_details: "warning" });
+    // With the employer also named, the employer is the one checked, whatever the order.
+    const both = await assess(reading({ kind: "job_offer", companies: [agency, company()] }), opts());
+    expect(both.registry?.verdict).toBe("found_active");
+    expect(both.message).toContain("DBS BANK LTD.");
+  });
+
   it("a real number printed with a completely different name is a red flag on a document", async () => {
     const a = await assess(
       reading({ companies: [company({ name: "Golden Crescent Development Pte Ltd" })] }),
@@ -252,6 +276,27 @@ describe("document checks (assess)", () => {
         expect(ids(a)).toMatchObject({ payment: "warning" });
         expect(ids(a)).not.toHaveProperty("fee_over_cap");
       }
+    });
+
+    it("a receipt's total line isn't counted again on top of its items", async () => {
+      const line = (amount: number, purpose: string) => ({
+        amount,
+        currency: "BDT",
+        purpose,
+        payTo: "company_account" as const,
+      });
+      const items = [line(100000, "visa fee"), line(40000, "medical"), line(10000, "training")];
+      expect(takaAskedFor([...items, line(150000, "Total")])).toBe(150000);
+      expect(takaAskedFor([...items, line(150000, "")])).toBe(150000);
+      expect(takaAskedFor([...items, line(150000, "মোট")])).toBe(150000);
+      expect(takaAskedFor(items)).toBe(150000);
+      // 1,50,000 is under the 1,65,000 cap: counted twice (3,00,000) it would be a false red flag.
+      const a = await assess(
+        reading({ country: "sa", kind: "receipt", payments: [...items, line(150000, "Total")] }),
+        ruled(),
+      );
+      expect(ids(a)).not.toHaveProperty("fee_over_cap");
+      expect(ids(a)).toMatchObject({ payment: "warning" });
     });
 
     it("house workers: 10 hours is allowed, 12 is a red flag", async () => {
