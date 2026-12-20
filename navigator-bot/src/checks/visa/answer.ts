@@ -6,6 +6,7 @@
  * and says what the check does not prove. It never says "safe" or "the job is real".
  */
 
+import { bnIn, bnOf } from "../bangla.ts";
 import { COMMON_FALLBACK } from "./catalog.ts";
 import type { VisaCatalogEntry, VisaOfficialCheck } from "./catalog-types.ts";
 import { STATUS_MEANING } from "./sources/my-imms.ts";
@@ -82,9 +83,9 @@ const T = {
     notReady: (country: string) =>
       `${country}: স্বয়ংক্রিয় যাচাই তৈরি হয়েছে, কিন্তু এখনো চালু হয়নি। একই সরকারি পেজে নিজে যাচাই করুন:`,
     fallback: (country: string) =>
-      `${country}-এ কর্মী ব্যবহার করতে পারেন এমন কোনো সরকারি অনলাইন ভিসা যাচাই নেই। এর বদলে যা করতে পারেন:`,
+      `${bnIn(country)} কর্মী ব্যবহার করতে পারেন এমন কোনো সরকারি অনলাইন ভিসা যাচাই নেই। এর বদলে যা করতে পারেন:`,
     notResearched: (country: string) =>
-      `${country}-এর ভিসা যাচাইয়ের কোনো সরকারি অনলাইন ব্যবস্থা আমরা এখনো পাইনি। এর বদলে যা করতে পারেন:`,
+      `${bnOf(country)} ভিসা যাচাইয়ের কোনো সরকারি অনলাইন ব্যবস্থা আমরা এখনো পাইনি। এর বদলে যা করতে পারেন:`,
     afterArrival: "দেশে পৌঁছানোর পর:",
     need: "যা লাগবে:",
     good: "ঠিক থাকলে যা দেখবেন:",

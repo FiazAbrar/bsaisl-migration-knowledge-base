@@ -8,7 +8,7 @@
  */
 import type { CheckResult, Lang, RegistryRecord, SourceManifest } from "./types.ts";
 
-const HELP: Record<Lang, string> = {
+export const HELP: Record<Lang, string> = {
   en: "Probashi helpline 16135 (free from Bangladesh) or +880 9610102030 from abroad",
   bn: "প্রবাসী হেল্পলাইন 16135 (বাংলাদেশ থেকে বিনামূল্যে), বিদেশ থেকে +880 9610102030",
 };

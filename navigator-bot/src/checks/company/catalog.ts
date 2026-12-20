@@ -16,7 +16,7 @@ const SECOND_CHECK: Text = {
 };
 
 /** The BMET permission letter: names the employer and city, never a registration number. */
-const BMET_LETTER: Text = {
+export const BMET_LETTER: Text = {
   en: "Ask the agency to show you BMET's permission letter for your job. The employer's name and city on it should be the same as on your visa and contract.",
   bn: "আপনার চাকরির জন্য BMET-এর নিয়োগানুমতি পত্রটি এজেন্সির কাছে দেখতে চান। সেখানে নিয়োগকর্তার নাম ও শহর আপনার ভিসা ও চুক্তিপত্রের সাথে একই হওয়া উচিত।",
 };

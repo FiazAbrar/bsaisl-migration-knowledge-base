@@ -15,6 +15,7 @@
 
 import type { Guard } from "../../guard/guard.ts";
 import type { Channel, MemoryStore, UserRecord } from "../../memory/store.ts";
+import { bnOf } from "../bangla.ts";
 import type { CountryCatalogEntry } from "../company/catalog-types.ts";
 import {
   type CountryInfo,
@@ -209,7 +210,7 @@ const T = {
     askNameOnly: (country: string) =>
       `${country}: কোম্পানির নাম পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে।`,
     numberOnly: (country: string, labels: string) =>
-      `${country}-এর কোম্পানি শুধু ${labels} দিয়ে যাচাই করা যায়। এজেন্সি বা নিয়োগকর্তার কাছ থেকে নম্বরটি নিন, তারপর আবার **কোম্পানি যাচাই** লিখুন।`,
+      `${bnOf(country)} কোম্পানি শুধু ${labels} দিয়ে যাচাই করা যায়। এজেন্সি বা নিয়োগকর্তার কাছ থেকে নম্বরটি নিন, তারপর আবার **কোম্পানি যাচাই** লিখুন।`,
     askName: (canSkip: boolean) =>
       "এবার কোম্পানির নাম পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে।" +
       (canSkip ? "\n(শুধু নম্বর যাচাই করতে **বাদ** লিখুন।)" : ""),
