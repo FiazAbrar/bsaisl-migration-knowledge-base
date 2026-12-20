@@ -41,7 +41,9 @@ export function stepInputTokens(usage: {
 }): number {
   const d = usage.inputTokenDetails ?? {};
   const parts = (d.noCacheTokens ?? 0) + (d.cacheReadTokens ?? 0) + (d.cacheWriteTokens ?? 0);
-  return Math.max(usage.inputTokens ?? 0, parts);
+  // Through OpenRouter, inputTokens counts cache writes twice: a first step that wrote 69,487 tokens reported 138,978,
+  // and the guard stopped an answer that was well under 100k (local test, 20 Dec 2026). The parts are what is billed.
+  return parts > 0 ? parts : (usage.inputTokens ?? 0);
 }
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =

@@ -174,6 +174,13 @@ describe("the step-size guard", () => {
       }),
     ).toBe(90_500);
     expect(stepInputTokens({ inputTokens: 1_000 })).toBe(1_000);
+    // OpenRouter's total counted the cache write twice (20 Dec 2026): the parts are what is billed.
+    expect(
+      stepInputTokens({
+        inputTokens: 138_978,
+        inputTokenDetails: { noCacheTokens: 4, cacheWriteTokens: 69_487 },
+      }),
+    ).toBe(69_491);
   });
 
   it("allows no more tools after a step over the guard, so the model writes now", async () => {
