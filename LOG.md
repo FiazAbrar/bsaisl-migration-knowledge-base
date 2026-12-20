@@ -20,7 +20,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ## 2026-12-20 · Web page: no new-chat button · agent for Abrar
 
-- **Done:** removed the "+" (new chat) button from the page's top bar: one browser keeps one thread. "Delete my data" still clears it.
+- **Done:** removed the "+" (new chat) button from the page's top bar: one browser keeps one thread. "Delete my data" still clears it. Also dropped the bare "check with BMET" advice: the line under the home box (only the date stays) and the photo warning about unusual promises.
 - **Checked by:** npm run check; web build.
 - **Open:** none.
 
