@@ -71,6 +71,8 @@ const schema = z.object({
   KB_ACCEPT_COMMIT: optionalText,
 
   DATABASE_URL: optionalText,
+  /** Password for the admin dashboard at /admin (src/admin/routes.ts); off when unset. At least 16 characters. */
+  ADMIN_TOKEN: optionalText,
 
   OPENROUTER_API_KEY: optionalText,
   // Tokens the answering model may think for before it answers; 0 (the default) is no thinking.
@@ -144,6 +146,7 @@ export interface Config {
     acceptCommit: string | undefined;
   };
   databaseUrl: string | undefined;
+  adminToken: string | undefined;
   ai: {
     apiKey: string | undefined;
     model: string;
@@ -255,6 +258,7 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
       acceptCommit: e.KB_ACCEPT_COMMIT,
     },
     databaseUrl: e.DATABASE_URL,
+    adminToken: e.ADMIN_TOKEN,
     ai: {
       apiKey: e.OPENROUTER_API_KEY,
       model: MODELS.answer,
