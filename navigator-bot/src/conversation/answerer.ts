@@ -50,6 +50,13 @@ export interface AnswerTrace {
   retried: boolean;
   /** Numbers still not found in the guide text after the retry. */
   unsupported: string[];
+  /**
+   * Every time the first draft was written again or edited, with why ("no-road", "numbers", "edit: Take out prices…"):
+   * each is a model call the person waited for. Empty when the first draft was sent.
+   */
+  redone: string[];
+  /** Who the reply was for, as the bot took it ("starting", "asking", or the model's own label). */
+  theyAre?: string;
 }
 
 export interface Answerer {

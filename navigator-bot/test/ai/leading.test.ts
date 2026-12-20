@@ -3,6 +3,7 @@ import {
   answersUs,
   asksForIt,
   chargeLeftOut,
+  checkedAfter,
   editRequest,
   hasTheList,
   keepsTheList,
@@ -11,6 +12,7 @@ import {
   oneQuestion,
   registeringLeftOut,
   roadShown,
+  showsRoad,
   wantsAll,
   wantsToGo,
   womenTold,
@@ -51,6 +53,32 @@ describe("a reply to someone who is starting", () => {
     expect(roadShown([turn("user", ROAD)])).toBe(false);
     expect(roadShown([turn("bot", ROAD)])).toBe(true);
     expect(roadShown([turn("bot", "কোন দেশে যেতে চান?")])).toBe(false);
+  });
+
+  // 20 Dec 2026: an English reply never counted as showing the way, so it was always asked for again.
+  it("sees the way in an English reply too", () => {
+    const en =
+      "First your name goes on OEP. Then a job, the medical and the visa, then BMET clearance and your flight.";
+    expect(showsRoad(en)).toBe(true);
+    expect(roadShown([turn("bot", en)])).toBe(true);
+    expect(showsRoad("You need a police clearance and a passport.")).toBe(false);
+  });
+
+  // The first reply is told to say the clearance waits for an offer; saying so used to cost an edit every time.
+  it("leaves a police clearance that waits for an offer alone", () => {
+    const waits = "পাসপোর্ট এখনই শুরু করতে পারেন; পুলিশ ক্লিয়ারেন্স চাকরির প্রস্তাব পেলে, কারণ তা কয়েক মাসই চলে।";
+    expect(notAskedFor(waits, "saudi jaite chai", false)).toEqual([]);
+  });
+
+  it("tells the model before it writes what code will check after", () => {
+    const first = checkedAfter("first");
+    expect(first).toContain("BMET clearance and the flight");
+    expect(first).toContain('At most one "?"');
+    expect(first).toContain("At most 110 words");
+    expect(checkedAfter("next")).toContain("how_to_register");
+    expect(checkedAfter("next")).not.toContain("the flight");
+    expect(checkedAfter("asked")).toContain("white background");
+    expect(checkedAfter("asked", true)).toContain("No list in this reply");
   });
 
   it("gives the editor the reply, their words and the changes, and nothing to add", () => {
@@ -107,6 +135,12 @@ describe("a reply to someone who is starting", () => {
     expect(asksForIt("visa r kagoj asol kina kivabe bujhbo?", shown)).toBe(false);
     expect(asksForIt("ami building dhalai er kaj kori", shown)).toBe(false);
     expect(asksForIt("ek dalal 5 lakh chay, dibo?", shown)).toBe(false);
+    // 20 Dec 2026: naming the costs made "everything at once" someone starting out.
+    expect(asksForIt("shob eksathe bolen, khoroch shoho", shown)).toBe(true);
+    expect(wantsAll("shob eksathe bolen, khoroch shoho")).toBe(true);
+    expect(asksForIt("koto khoroch hobe?", shown)).toBe(false);
+    const numbered = "কাগজের তালিকা:\n1. NID\n2. পাসপোর্ট\n3. সনদ\n4. চুক্তি\n5. মেডিকেল\n\nপাসপোর্ট আগে।";
+    expect(hasTheList("shob eksathe bolen, khoroch shoho", [turn("bot", numbered)])).toBe(true);
   });
 
   it("leads someone who has only heard that the money is good", () => {

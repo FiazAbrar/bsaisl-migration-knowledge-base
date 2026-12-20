@@ -356,7 +356,9 @@ export class AiAnswerer implements Answerer {
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
     /** Asks for the reply once more, with a note on what was wrong; if that fails, the draft stands. */
     let read = first.read;
-    const again = async (note: string, mustRead = false) => {
+    const redone: string[] = [];
+    const again = async (why: string, note: string, mustRead = false) => {
+      redone.push(why);
       input.live?.step("checking");
       // What it looked up stays in front of it, so the second try is one step, not the whole search once more.
       const next = await this.generate(
@@ -377,18 +379,18 @@ export class AiAnswerer implements Answerer {
     // A reply that stopped at the output cap ends mid-sentence: ask once for a shorter one.
     if (first.cutOff) {
       logger.warn("The answer was cut off at the length limit; asking again");
-      await again(CUT_OFF);
+      await again("cut-off", CUT_OFF);
     }
     // A price, a pay or any other figure, in the question or the reply, is something to look up: a reply written
     // without opening a guide came from the short country summaries alone, and said nothing new.
     if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
       logger.warn("The answer used figures but looked nothing up; asking again");
       // Asked again without being made to, it wrote from the summaries once more (manual test, 18 Dec 2026).
-      await again(NOTHING_OPENED, true);
+      await again("nothing-opened", NOTHING_OPENED, true);
     }
     if (session.theyAre === "starting" && !session.roadShown && session.ids.length > 0 && !showsRoad(text)) {
       logger.info("A first reply left out the way; asking again");
-      await again(NO_ROAD);
+      await again("no-road", NO_ROAD);
     }
     // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
     // didn't open was taken for an invented figure, which cost a whole second try.
@@ -416,6 +418,15 @@ export class AiAnswerer implements Answerer {
         "Answer failed a check; asking again",
       );
       await again(
+        [
+          unsupported.length > 0 && "numbers",
+          links.length > 0 && "links",
+          turned.length > 0 && "ratio",
+          nobody && "nobody",
+          wrongScript && "script",
+        ]
+          .filter(Boolean)
+          .join("+"),
         [
           unsupported.length > 0 &&
             `A first draft used numbers that are in nothing it read: ${unsupported.join(", ")}. Open the ` +
@@ -456,6 +467,8 @@ export class AiAnswerer implements Answerer {
       if (changes.length > 0) {
         logger.info({ changes: changes.length }, "Editing a reply to someone finding their way");
         input.live?.step("checking");
+        // With the sentences a change quotes, so a log shows what the first draft said.
+        redone.push(...changes.map((c) => `edit: ${c.slice(0, 400)}`));
         const edited = await this.edit(editRequest(text, input.text, changes)).catch(() => undefined);
         // An edit that brings in a number the guides don't have, or loses a paper from the list, is not used.
         if (
@@ -472,6 +485,8 @@ export class AiAnswerer implements Answerer {
         }
       }
     }
+    // One line for every answer, so a log shows how often a first draft stood, by who it was for.
+    logger.info({ theyAre: session.theyAre, redone }, "Reply checked");
     const withVideoLink = withVideo(text, session.people ?? [], input.lang);
     return {
       text: withoutGarbledSympathy(
@@ -484,6 +499,8 @@ export class AiAnswerer implements Answerer {
         rawText: text,
         retried,
         unsupported,
+        redone,
+        ...(session.theyAre ? { theyAre: session.theyAre } : {}),
         ...usage,
       },
     };

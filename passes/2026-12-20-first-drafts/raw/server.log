@@ -1,0 +1,44 @@
+{"level":40,"time":"2026-12-20T11:48:45.151Z","service":"navigator-bot","msg":"The web chat is on without a bot check: set TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY before going public"}
+{"level":30,"time":"2026-12-20T11:48:53.209Z","service":"navigator-bot","guides":34,"sections":4163,"msg":"Guides loaded"}
+{"level":30,"time":"2026-12-20T11:48:53.211Z","service":"navigator-bot","component":"chat","args":[],"msg":"Initializing chat instance..."}
+{"level":30,"time":"2026-12-20T11:48:53.212Z","service":"navigator-bot","component":"chat","args":[{"adapters":["web"]}],"msg":"Chat instance initialized"}
+{"level":30,"time":"2026-12-20T11:48:53.243Z","service":"navigator-bot","port":8011,"channels":["web"],"database":"pglite","msg":"Navigator bot is listening"}
+{"level":30,"time":"2026-12-20T11:49:29.529Z","service":"navigator-bot","steps":2,"inputTokens":243549,"cacheReadTokens":114195,"cacheWriteTokens":129348,"outputTokens":3741,"costUsd":0.138564,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:49:29.552Z","service":"navigator-bot","changes":3,"msg":"Editing a reply to someone finding their way"}
+{"level":30,"time":"2026-12-20T11:49:43.697Z","service":"navigator-bot","theyAre":"starting","redone":["edit: Say these without any date, year, news, video or","edit: These sound like orders from a teacher: করুন, রা","edit: Make the whole reply shorter, at most 120 words "],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:49:43.708Z","service":"navigator-bot","totalMs":34033,"shown":0,"final":710,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:50:05.800Z","service":"navigator-bot","steps":2,"inputTokens":243729,"cacheReadTokens":229191,"cacheWriteTokens":14532,"outputTokens":1877,"costUsd":0.02523755,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:50:05.810Z","service":"navigator-bot","theyAre":"starting","redone":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:50:05.813Z","service":"navigator-bot","totalMs":12066,"shown":0,"final":756,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:50:30.812Z","service":"navigator-bot","steps":2,"inputTokens":239749,"cacheReadTokens":228290,"cacheWriteTokens":11453,"outputTokens":2665,"costUsd":0.025238125,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:50:30.823Z","service":"navigator-bot","changes":1,"msg":"Editing a reply to someone finding their way"}
+{"level":30,"time":"2026-12-20T11:50:34.101Z","service":"navigator-bot","theyAre":"starting","redone":["edit: Say these without any date, year, news, video or"],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:50:34.106Z","service":"navigator-bot","totalMs":18040,"shown":0,"final":774,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:50:56.789Z","service":"navigator-bot","steps":2,"inputTokens":239716,"cacheReadTokens":229219,"cacheWriteTokens":10491,"outputTokens":2185,"costUsd":0.023483325,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:50:56.802Z","service":"navigator-bot","changes":4,"msg":"Editing a reply to someone finding their way"}
+{"level":30,"time":"2026-12-20T11:51:23.617Z","service":"navigator-bot","theyAre":"starting","redone":["edit: Say these without any date, year, news, video or","edit: Take out the remark that the guide has nothing o","edit: Add this in one or two short sentences before th","edit: Explain how to register on OEP in three or four "],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:51:23.621Z","service":"navigator-bot","totalMs":39499,"shown":0,"final":1170,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:51:45.263Z","service":"navigator-bot","steps":2,"inputTokens":239222,"cacheReadTokens":227939,"cacheWriteTokens":11277,"outputTokens":1951,"costUsd":0.023325574999999998,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:51:45.273Z","service":"navigator-bot","changes":2,"msg":"Editing a reply to someone finding their way"}
+{"level":30,"time":"2026-12-20T11:51:55.734Z","service":"navigator-bot","theyAre":"starting","redone":["edit: Say these without any date, year, news, video or","edit: Make the whole reply shorter, at most 120 words "],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:51:55.738Z","service":"navigator-bot","totalMs":21900,"shown":0,"final":725,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:52:15.679Z","service":"navigator-bot","steps":2,"inputTokens":244226,"cacheReadTokens":228747,"cacheWriteTokens":15473,"outputTokens":1642,"costUsd":0.025215974999999998,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:52:15.691Z","service":"navigator-bot","theyAre":"starting","redone":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:52:15.694Z","service":"navigator-bot","totalMs":9938,"shown":0,"final":838,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:52:50.631Z","service":"navigator-bot","steps":2,"inputTokens":239894,"cacheReadTokens":228281,"cacheWriteTokens":11607,"outputTokens":4761,"costUsd":0.030573925,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:52:50.641Z","service":"navigator-bot","theyAre":"asking","redone":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:52:50.646Z","service":"navigator-bot","totalMs":24468,"shown":0,"final":1538,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:53:20.936Z","service":"navigator-bot","steps":2,"inputTokens":243510,"cacheReadTokens":230169,"cacheWriteTokens":13335,"outputTokens":3863,"costUsd":0.029503325000000004,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:53:20.950Z","service":"navigator-bot","changes":5,"msg":"Editing a reply to someone finding their way"}
+{"level":30,"time":"2026-12-20T11:53:36.064Z","service":"navigator-bot","theyAre":"starting","redone":["edit: Take out the remark that the guide has nothing o","edit: Write the bullets and numbers as two or three sh","edit: Registering on OEP has a government fee, so neve","edit: Make the whole reply shorter, at most 120 words ","edit: Explain how to register on OEP in three or four "],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:53:36.070Z","service":"navigator-bot","totalMs":35405,"shown":0,"final":869,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:54:06.990Z","service":"navigator-bot","steps":2,"inputTokens":240352,"cacheReadTokens":228288,"cacheWriteTokens":12058,"outputTokens":3833,"costUsd":0.028536150000000003,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:54:07.003Z","service":"navigator-bot","changes":3,"msg":"Editing a reply to someone finding their way"}
+{"level":30,"time":"2026-12-20T11:54:27.138Z","service":"navigator-bot","theyAre":"starting","redone":["edit: Say these without any date, year, news, video or","edit: These sound like orders from a teacher: যান, রাখ","edit: Make the whole reply shorter, at most 120 words "],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:54:27.141Z","service":"navigator-bot","totalMs":40850,"shown":0,"final":593,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T11:54:50.519Z","service":"navigator-bot","steps":2,"inputTokens":242985,"cacheReadTokens":228278,"cacheWriteTokens":14701,"outputTokens":2458,"costUsd":0.026750025,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:54:50.519Z","service":"navigator-bot","msg":"A first reply left out the way; asking again"}
+{"level":30,"time":"2026-12-20T11:55:02.756Z","service":"navigator-bot","steps":1,"inputTokens":128971,"cacheReadTokens":114095,"cacheWriteTokens":14874,"outputTokens":2486,"costUsd":0.021217,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T11:55:02.768Z","service":"navigator-bot","changes":1,"msg":"Editing a reply to someone finding their way"}
+{"level":30,"time":"2026-12-20T11:55:07.760Z","service":"navigator-bot","theyAre":"starting","redone":["no-road","edit: Say these without any date, year, news, video or"],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T11:55:07.764Z","service":"navigator-bot","totalMs":30399,"shown":0,"final":808,"replaced":false,"msg":"Live web reply"}

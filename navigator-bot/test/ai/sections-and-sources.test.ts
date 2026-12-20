@@ -94,6 +94,19 @@ describe("opening a short lead-in section", () => {
     expect(reminder).toContain("wages unpaid, someone who doesn't answer the phone, money lost, a job gone");
     expect(reminder).toContain("If your last reply already gave this sum and nothing in it has changed");
     expect(reminder).toContain("A total with a list under it already has every fee in that list in it");
+    expect(reminder).not.toContain("Before you send, hold your draft");
+  });
+
+  it("ends the reminder for someone starting out with what code checks afterwards", async () => {
+    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    const read = guideTools(kb, session).read_sections;
+    const out = (await read.execute?.(
+      { they_are: "starting", case_words: [], section_ids: [idOf("oman", "Work visa")] },
+      { toolCallId: "t", messages: [], context: {} as never },
+    )) as { before_you_write?: string }[];
+    const reminder = out.at(-1)?.before_you_write ?? "";
+    expect(reminder).toContain("Before you send, hold your draft");
+    expect(reminder).toContain("It names BMET clearance and the flight");
   });
 });
 

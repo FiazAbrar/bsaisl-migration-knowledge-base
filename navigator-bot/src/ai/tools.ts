@@ -9,6 +9,7 @@ import { z } from "zod";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { PersonNote } from "../kb/people.ts";
 import { type CaseLine, casesLike, jobRules, womenRule } from "./cases.ts";
+import { checkedAfter } from "./leading.ts";
 import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
 import { costsOf, howToRegister, papersFor } from "./papers.ts";
@@ -677,9 +678,9 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
           {
             before_you_write:
               (starting
-                ? guideThem(session.roadShown ?? false, session.aboutJob?.[0])
+                ? `${guideThem(session.roadShown ?? false, session.aboutJob?.[0])}\n\n${checkedAfter(session.roadShown ? "next" : "first")}`
                 : asked
-                  ? askedFor(session.hasTheList ?? false)
+                  ? `${askedFor(session.hasTheList ?? false)}\n\n${checkedAfter("asked", session.hasTheList ?? false)}`
                   : BEFORE_YOU_WRITE) + alreadyAsked(session.askedBefore ?? []),
           },
           // Last, because what comes last is followed best. Not for someone finding their way, who asked for the way

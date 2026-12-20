@@ -5,9 +5,15 @@
  */
 import type { Turn } from "../memory/store.ts";
 
-/** It goes through the whole way, to the clearance and the flight. */
+/**
+ * It goes through the whole way, to the clearance and the flight. In English too: without it every English reply to
+ * someone starting out was asked for again, and no later reply knew the way had been shown (20 Dec 2026).
+ */
 export function showsRoad(text: string): boolean {
-  return /ক্লিয়ারেন্স|ক্লিয়ারেন্স|ছাড়পত্র|ছাড়পত্র/u.test(text) && /ফ্লাইট|বিমান|উড়|উড়/u.test(text);
+  return (
+    /ক্লিয়ারেন্স|ক্লিয়ারেন্স|ছাড়পত্র|ছাড়পত্র|\bclearance\b/iu.test(text) &&
+    /ফ্লাইট|বিমান|উড়|উড়|\b(?:flight|fly|plane)\b/iu.test(text)
+  );
 }
 
 /** The way to the plane has been laid out in an earlier reply. */
@@ -66,8 +72,11 @@ const ALL_OF_IT =
  */
 export function asksForIt(message: string, turns: readonly Turn[]): boolean {
   if (PAPERS.test(message)) return !IS_IT_REAL.test(message);
-  if (!roadShown(turns) || ASKS_MONEY.test(message) || HAS_MORE.test(message)) return false;
-  return ALL_OF_IT.test(message) || (ASKS.test(message) && !WHAT_NEXT.test(message));
+  if (!roadShown(turns) || HAS_MORE.test(message)) return false;
+  // "Everything at once, with the costs" names money and is still a request for everything: taken for someone
+  // starting out, it got "first register on OEP" and no agency charge (test of 20 Dec 2026).
+  if (ALL_OF_IT.test(message)) return true;
+  return !ASKS_MONEY.test(message) && ASKS.test(message) && !WHAT_NEXT.test(message);
 }
 
 /** They were shown the steps, and this answers the question at the end of them ("I work in a shop in Cumilla"). */
@@ -98,7 +107,8 @@ export function womenTold(turns: readonly Turn[]): boolean {
 
 const body = (reply: string) => reply.split(/^[ \t]*\**[ \t]*(?:সূত্র|Source)/mu)[0] ?? reply;
 const wordsIn = (text: string) => text.trim().split(/\s+/).length;
-const bullets = (text: string) => (text.match(/^\s*[-•*]\s/gm) ?? []).length;
+/** Lines of a list. Numbered ones too: a "•" list is numbered before it is sent and saved (numberedBullets). */
+const bullets = (text: string) => (text.match(/^\s*(?:[-•*]|\d+\.)\s/gm) ?? []).length;
 
 /** "করুন … লিখুন … দিন" in a row reads like a teacher. "15 দিন" is fifteen days; a warning about money may be firm. */
 const ORDER =
@@ -220,7 +230,8 @@ export function notAskedFor(
       "Take out the sentences that say something in an earlier reply was wrong: it came from the guide. Put nothing in their place.",
     );
   // A clearance is good for months only, so it waits for an offer; the passport is what to start on.
-  if (!shown && /পুলিশ ক্লিয়ারেন্স|পুলিশ ক্লিয়ারেন্স/u.test(text))
+  // The first reply is told to say it waits for an offer: said that way, there is nothing to change.
+  if (!shown && POLICE.test(text) && !OFFER.test(text))
     out.push(
       "If it tells them to get or start a police clearance or a medical now, change that: the passport is the one to start on now. The police clearance and the medical come once they have a real job offer, because they stay valid only for a few months.",
     );
@@ -254,4 +265,51 @@ export const EDITOR = `You edit one WhatsApp reply, in Bangla or in English (kee
 /** The message that goes to the editor. */
 export function editRequest(reply: string, question: string, changes: readonly string[]): string {
   return `Their message:\n${question}\n\nThe reply:\n${reply}\n\nChanges:\n${changes.map((c) => `- ${c}`).join("\n")}`;
+}
+
+const SAME_FOR_ALL = [
+  'At most one "?" in the whole reply, about one thing, with no "আর", "এবং", "নাকি কেউ" or "and" joining a second question to it.',
+  'At most one sentence gives an order (করুন, দিন, নিন, যান, দেখুন, রাখুন, লিখুন, খুলুন, পাঠান, আনুন); every other one offers: "করে নিতে পারেন", "লাগবে", "করলে হবে", "পাওয়া যায়".',
+  'Registering on OEP is never called free ("বিনা খরচে", "ফ্রি"): its fee is all they pay, and to nobody else.',
+];
+
+const NOT_THEIR_QUESTION = [
+  'Unless they asked about money: no year, no "news report", "খবর", "ভিডিও", "YouTube" or "তথ্য অনুযায়ী" (a date on which a fee changes may stay with that fee); and no amount in lakh, no taka amount of 10,000 or more, no amount in foreign money.',
+  "No line begins with a bullet or a number: paragraphs only.",
+  'Nothing says an earlier reply was wrong ("ভুল ছিল", "ভুল বলেছি"), and nothing says the guide has no part on their job.',
+];
+
+/**
+ * What code looks for in a finished reply to someone finding their way (the checks in this file), said to the model
+ * before it writes. Until 20 Dec 2026 the model heard of these only when a draft failed one: 9 of 10 such replies were
+ * edited by a second call, and 3 of 41 written again, while the person waited. Keep each line next to its check.
+ */
+export function checkedAfter(kind: "first" | "next" | "asked", hasTheList = false): string {
+  const lines =
+    kind === "asked"
+      ? [
+          ...SAME_FOR_ALL,
+          "Where the police clearance is named, the same sentence says it is applied for after a real job offer (চাকরির প্রস্তাব পেলে), never early or first.",
+          'If "what_it_costs" above gives the agency\'s charge, the reply has it, in lakh.',
+          hasTheList
+            ? "No list in this reply (fewer than 5 list lines), and at most 170 words."
+            : "A full list of papers has a line for photos on a white background, if the text above asks for them. At most 200 words; no line of the list is dropped to get there.",
+        ]
+      : kind === "first"
+        ? [
+            "It names BMET clearance and the flight: the way is told to its end.",
+            ...NOT_THEIR_QUESTION,
+            "If the police clearance is named, the same sentence says it comes after a real job offer (চাকরির প্রস্তাব পেলে).",
+            "No age limit unless they gave their age, and no rule about women unless they said who they are.",
+            ...SAME_FOR_ALL,
+            "At most 110 words.",
+          ]
+        : [
+            ...NOT_THEIR_QUESTION,
+            'If "how_to_register" is above and they haven\'t said they are registered, the reply gives its web address in full.',
+            'If "rule_for_women" is above and no earlier reply told them, the reply has it.',
+            ...SAME_FOR_ALL,
+            "At most 130 words.",
+          ];
+  return `Before you send, hold your draft against this list, line by line, and rewrite whatever fails. Code checks every line after you write; a reply that fails one is written again or edited by someone who hasn't read the guides, while the person waits:\n${lines.map((l) => `- ${l}`).join("\n")}`;
 }

@@ -354,6 +354,7 @@ describe("AiAnswerer", () => {
     expect(answer.trace?.sections).toEqual([`${section?.slug} > ${section?.path}`]);
     expect(answer.trace?.steps).toBe(2);
     expect(answer.trace?.retried).toBe(false);
+    expect(answer.trace?.redone).toEqual([]);
   });
 
   it("asks again when the answer has a number the guides don't contain", async () => {
@@ -382,6 +383,7 @@ describe("AiAnswerer", () => {
       "tool",
     ]);
     expect(answer.trace?.retried).toBe(true);
+    expect(answer.trace?.redone).toEqual(["numbers"]);
     expect(answer.trace?.unsupported).toEqual([]);
   });
 
