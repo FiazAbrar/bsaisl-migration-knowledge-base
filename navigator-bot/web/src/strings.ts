@@ -38,9 +38,9 @@ const STRINGS = {
     you: "You",
     bot: "Probash",
     typing: "Probash is writing a reply",
-    welcomeTitle: "Know first, then pay.",
+    welcomeTitle: "What do you want to know about working abroad?",
     welcome:
-      "Ask anything about work visas, costs and agencies abroad. An AI assistant answers from researched, sourced guides. It's free.",
+      "Visas, costs, agencies, problems abroad, money home, coming back. An AI assistant answers from guides with their sources. It's free.",
     noteDate: "Guides updated {date}",
     noteTitle: "Rules and fees can change, and I can get things wrong.",
     note: "Before you pay or sign anything, check the important steps with BMET.",
@@ -170,9 +170,9 @@ const STRINGS = {
     you: "আপনি",
     bot: "প্রবাস",
     typing: "প্রবাস উত্তর লিখছে",
-    welcomeTitle: "আগে জানুন, তারপর টাকা দিন।",
+    welcomeTitle: "বিদেশে কাজ নিয়ে কী জানতে চান?",
     welcome:
-      "বিদেশে কাজের ভিসা, খরচ আর এজেন্সি নিয়ে যা জানতে চান, জিজ্ঞাসা করুন। একটি এআই সহকারী গবেষণা করা, উৎসসহ গাইড থেকে উত্তর দেয়। কোনো টাকা লাগবে না।",
+      "ভিসা, খরচ, এজেন্সি, বিদেশে সমস্যা, দেশে টাকা পাঠানো, ফিরে আসা। একটি এআই সহকারী উৎসসহ গাইড থেকে উত্তর দেয়। কোনো টাকা লাগে না।",
     noteDate: "গাইড হালনাগাদ {date}",
     noteTitle: "নিয়ম ও খরচ বদলাতে পারে, আর আমারও ভুল হতে পারে।",
     note: "টাকা দেওয়া বা কিছুতে সই করার আগে গুরুত্বপূর্ণ ধাপগুলো বিএমইটিতে যাচাই করে নিন।",
