@@ -33,6 +33,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Merged with main (PR 70, the web redesign and "a photo or PDF is part of the message"):** main's file handling kept, pointed at the new folders; the check hand-over moved into main's `answerWithAi`. 771 tests pass after the merge.
 - **Open:** whether OpenRouter still bills a news search cut off part way isn't known.
 
+## 2026-12-20 · Reverted #72 (video dashboard data) · agent for Abrar
+
+- **Done:** #72 was merged by mistake; this takes its dashboard data and work-log entry back out of main. The dashboard page on claude.ai is unchanged.
+- **Checked by:** git diff against the commit before #72.
+- **Open:** none.
+
 ## 2026-12-20 · Source chips for knowledge-base facts and videos, one mechanism with the news · agent for Abrar
 
 - **Done:** the model now puts the reference it already sees after a guide sentence (`⟨src saudi-arabia/A0001⟩`), a note id (`[PN0123]`) or a news id (`[NW1]`) at the end of the sentence, before its full stop. New `navigator-bot/src/ai/cited.ts` resolves each against the loaded guides (facts.csv + sources.csv: publisher, title, page date, official or not, the fact's quote if short), the notes shown for the reply, or the news lines given; unknown refs are dropped silently and anything raw left over is scrubbed. Sources are numbered by first use, one number per page or video minute; several refs after a sentence are one group. Web: "[1]" in the text and a "📚 সূত্র:" list the page turns into chips and cards (publisher; teal when every source is official; card with title, «quote», date, link, a YouTube source at its minute); restored history shows them too. WhatsApp/Telegram: "[n]" and a plain "সূত্র:" / "Sources:" block, "[n] Publisher (সরকারি), date · link", at most 4 sources (later numbers dropped). The "🎥 নিজে শুনুন" video line is gone (`video-line.ts` removed): a story's video is a chip like any source. The model no longer writes a source line; code still writes the old internal line from the cited facts' sections and keeps it only in the saved reply, because the prompt's "last reply drew on", the Oman-status repeat guard, the news country and the 👍/👎 choice read it. Prompt, people_like_you and news instructions updated; the live gate waits for a mark written after a full stop.
