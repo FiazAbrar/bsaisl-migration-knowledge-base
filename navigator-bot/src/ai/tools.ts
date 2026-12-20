@@ -10,6 +10,7 @@ import { z } from "zod";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { PersonNote } from "../kb/people.ts";
 import { readTranscript } from "../kb/transcripts.ts";
+import { logger } from "../ops/logger.ts";
 import { type CaseLine, casesLike, jobRules, womenRule } from "./cases.ts";
 import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
@@ -479,6 +480,7 @@ function transcriptTool(kb: KnowledgeBase, session: ToolSession) {
       const note = kb.people.find((n) => n.id === note_id);
       if (!note) return { error: "No note with that id. Use an id people_like_you gave you." };
       session.sections.push(`transcript: ${note_id}`);
+      logger.info({ note_id }, "read_transcript");
       const passage = await readTranscript(kb.meta.kbDir, note.video, note.second, note.quote);
       if (!passage || passage.lines.length === 0)
         return { error: "No transcript for that video. Use the note alone." };
