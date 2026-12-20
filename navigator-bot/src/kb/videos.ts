@@ -8,6 +8,24 @@ import { readRows } from "./csv.ts";
 
 export const VIDEOS_FILE = "global/videos.csv";
 
+async function videoRows(kbDir: string): Promise<Record<string, string | undefined>[]> {
+  let csv: string;
+  try {
+    csv = await readFile(path.join(kbDir, VIDEOS_FILE), "utf-8");
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw err;
+  }
+  return readRows(csv);
+}
+
+/** Each video's title, by YouTube id: what a source's card shows for a note of what someone said (cited.ts). */
+export async function loadVideoTitles(kbDir: string): Promise<Map<string, string>> {
+  return new Map(
+    (await videoRows(kbDir)).flatMap((r) => (r.id && r.title ? [[r.id, r.title] as const] : [])),
+  );
+}
+
 /** worker, returned, student, news, presenter, seller... by YouTube id; empty when nobody noted it. */
 export async function loadVideos(kbDir: string): Promise<Map<string, string>> {
   let csv: string;

@@ -81,8 +81,9 @@ No keyword search. The model reads the guides the way a person uses a book: cont
 2. The model picks sections by their headings and opens them with `read_sections`, up to 10 a call, from any
    mix of guides (a section is at most 900 words).
 3. If what it read points elsewhere or doesn't answer the question, it opens more.
-4. It answers only from what it opened. The number check (`src/ai/numbers.ts`) then makes sure every amount,
-   phone number and year in the answer appears in that text, or is a sum of numbers shown in the answer; if not, the model is asked once to fix it.
+4. It answers only from what it opened. Code (`src/ai/numbers.ts`) then takes out any phone number (with its
+   sentence) or web address found in nothing it read or the person wrote, with no model call. Amounts and years not
+   found there, and not a sum of numbers shown in the answer, are only logged (the trace's `unsupported`).
 
 A typical answer takes 3 steps (open sections, sometimes open more, write). Each step sends the whole
 conversation again, about 20k tokens, so one answer reads about 60k input tokens in all.

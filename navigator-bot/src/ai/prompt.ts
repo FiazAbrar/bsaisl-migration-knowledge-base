@@ -11,7 +11,8 @@ import { profileCard } from "../conversation/context.ts";
 import { countriesIn, DISPLAY } from "../kb/countries.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import { withoutRefs } from "../kb/parse.ts";
-import { NEWS_LIST_LINE } from "./news-line.ts";
+import { SOURCE_LIST_LINE, withoutSourceList } from "./cited.ts";
+import { SOURCE_LINE } from "./source-line.ts";
 import { contentsList, topLevelContents } from "./tools.ts";
 
 let template: string | undefined;
@@ -125,9 +126,9 @@ const FIGURE = new RegExp(
  * an offer's price, pay and months to repay came back almost word for word in the follow-up (18 Dec 2026).
  */
 export function figuresIn(reply: string): string[] {
-  const body = reply
+  const body = withoutSourceList(reply)
     .split("\n")
-    .filter((line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:/u.test(line))
+    .filter((line) => !SOURCE_LINE.test(line))
     .join("\n");
   const found = [...body.matchAll(FIGURE)].map((m) => m[0].replace(/\s+/g, " ").trim());
   return [...new Set(found)].slice(0, 12);
@@ -178,11 +179,9 @@ export function whereWeAre(context: ConversationContext, message = ""): string[]
 export function questionsAsked(context: ConversationContext): string[] {
   const out: string[] = [];
   for (const turn of context.turns.filter((t) => t.role === "bot").slice(-4)) {
-    const body = turn.text
+    const body = withoutSourceList(turn.text)
       .split("\n")
-      .filter(
-        (line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:|^\s*🎥/u.test(line) && !NEWS_LIST_LINE.test(line),
-      )
+      .filter((line) => !SOURCE_LINE.test(line) && !/^\s*🎥/u.test(line) && !SOURCE_LIST_LINE.test(line))
       .join(" ");
     const question = body
       .split(/(?<=[.!?।])\s+/u)
@@ -198,7 +197,7 @@ export function questionsAsked(context: ConversationContext): string[] {
 
 /** The source line at the bottom of a reply: guides joined by " | ", each "BRAC … guide › section; section". */
 function sourceOf(reply: string): string | undefined {
-  return reply.match(/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:?\**[ \t]*(.+)$/mu)?.[1]?.trim();
+  return SOURCE_LINE.exec(reply)?.[1]?.trim();
 }
 
 /** Every country guide answers "can I go now?" under these headings (KB-STRUCTURE.md, CLAUDE.md's Background). */

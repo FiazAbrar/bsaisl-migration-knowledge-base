@@ -46,7 +46,9 @@ describe("news sources under a reply", () => {
       text: "The Business Standard, 3 November 2026",
       href: url,
     });
-    expect(namedLink("[x](http://insecure.example)")).toBeNull();
+    // An old official page may be http: read, but the page opens only https (main.ts safeLink).
+    expect(namedLink("[x](http://old.example)")).toEqual({ text: "x", href: "http://old.example" });
+    expect(namedLink("[x](ftp://old.example)")).toBeNull();
   });
 
   it("knows which page each number in the text opens", () => {
@@ -64,6 +66,34 @@ describe("news sources under a reply", () => {
     expect(plainReply(`**Note:** ${reply}`)).toBe(
       `Note: Talks are on [1].\n\n📰 News sources:\n[1] The Business Standard, 3 November 2026: ${url}`,
     );
+  });
+});
+
+describe("guide and video sources under a reply", () => {
+  const reply = [
+    "Visas are suspended [1]. A driver says pay comes late [2].",
+    "",
+    "📚 Sources:",
+    '[1] ✓ [MOL, 1 January 2026](https://mol.gov.om/a "Ministerial decision 1/2026 «new work visas are suspended»")',
+    '[2] [Probashi Kotha, 3 July 2025](https://youtu.be/abcdefghijk?t=95 "My first year «salary comes late»")',
+  ].join("\n");
+
+  it("reads the official mark, the title, the quote and whether it is a video", () => {
+    const notes = footnotes(reply);
+    expect(notes.get("1")).toEqual({
+      text: "MOL, 1 January 2026",
+      href: "https://mol.gov.om/a",
+      title: "Ministerial decision 1/2026",
+      quote: "new work visas are suspended",
+      official: true,
+    });
+    expect(notes.get("2")).toMatchObject({ video: true, quote: "salary comes late", title: "My first year" });
+    expect(notes.get("2")?.official).toBeUndefined();
+  });
+
+  it("hides the list on the page and copies it written out", () => {
+    expect(withoutSourceList(reply)).toBe("Visas are suspended [1]. A driver says pay comes late [2].");
+    expect(plainReply(reply)).toContain("[1] MOL, 1 January 2026: https://mol.gov.om/a");
   });
 });
 

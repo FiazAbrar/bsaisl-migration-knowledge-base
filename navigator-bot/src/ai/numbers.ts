@@ -1,8 +1,11 @@
 /**
- * The number check (prompts/README.md, code-side safeguard 1): every amount, phone number, date or year in
- * an answer must appear in the guide text the AI read for that question, or follow from numbers shown in
- * the answer (a sum). A wrong fee can cost someone a
- * year's income, so an answer that fails is regenerated once with the offending numbers named.
+ * The number and link checks (prompts/README.md, code-side safeguard 1), all in code, with no model call:
+ * - Phone numbers and web addresses are a hard rule. One that appears in nothing the bot read or the person wrote is
+ *   taken out of the reply (a phone number with its whole sentence, an address on its own).
+ * - Amounts, dates and years are only watched: those found in nothing read, and following from no sum of the reply's
+ *   other numbers, are logged and kept in the answer's trace. Asking the model again for them was dropped on 20 Dec
+ *   2026: of 61 logged replies it fired 5 times, each retry cost about 7 times as much and took 3 times as long, and
+ *   it fixed only 2; in the others the check itself was wrong.
  */
 
 import { withoutRefs } from "../kb/parse.ts";
@@ -67,11 +70,6 @@ function amounts(text: string): Amount[] {
     if (Number.isFinite(value) && value > 0) out.push({ digits: raw.replace(/\D/g, ""), value });
   }
   return out;
-}
-
-/** Does this text name a sum of money or another figure worth looking up ("4 lakh", "১ হাজার বেসিক", "110")? */
-export function hasAmount(text: string): boolean {
-  return amounts(text).some((a) => a.value >= 100);
 }
 
 /** Is `n` the sum, difference, product or quotient of two of these numbers, give or take 1% for rounding? */
@@ -156,23 +154,6 @@ function unsupportedLargeNumbers(answer: string, sources: readonly string[]): st
   }
 }
 
-/**
- * Ratios turned over: the source says "17 of every 100" and the answer "17 জনে 1 জন" (1 in 17). Returns the source's
- * number for each.
- */
-export function turnedRatios(answer: string, sources: readonly string[]): string[] {
-  const known = sources.join("\n");
-  return [
-    ...asciiDigits(answer).matchAll(/(\d+)\s*জনে(?:র মধ্যে)?\s*(?:প্রায়\s*)?(?:1|এক)\s*জন|\b1 in (\d+)\b/g),
-  ]
-    .map((m) => m[1] ?? m[2] ?? "")
-    .filter(
-      (n) =>
-        new RegExp(`\\b${n}(?:%| per ?cent| (?:in|of|out of)(?: every)? 100\\b)`).test(known) &&
-        !new RegExp(`\\b(?:1|one) (?:in|of|out of)(?: every)? ${n}\\b`, "i").test(known),
-    );
-}
-
 /** Web addresses, with or without https: "ksavisa.sa/track-application", not the Bangla ending stuck to it. */
 const ADDRESS = /(?:https?:\/\/)?(?:www\.)?((?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[\w\-./?=&%#~:+]*)?)/gi;
 
@@ -187,9 +168,92 @@ export function unsupportedLinks(answer: string, sources: readonly string[]): st
   return [...out];
 }
 
-/** The answer without the addresses that failed the check twice. */
+/** The answer without these addresses. */
 export function withoutLinks(answer: string, links: readonly string[]): string {
   return answer.replace(ADDRESS, (all, address: string) =>
     links.includes(address.toLowerCase().replace(/[-./?=&#:]+$/, "")) ? "" : all,
   );
+}
+
+/** Words that put a short number next to them as a phone number: a hotline such as 16135 or 999. */
+const PHONE_WORD =
+  /(?<![\p{L}\p{M}])(?:hotline|helpline|call|dial|phone|হটলাইন|হেল্পলাইন|ফোন|কল)(?![\p{L}\p{M}])[^\d\n]{0,15}?(?<![\d,.+])(\d{3,5})(?![\d%]|[,.]\d|[ \u00a0\-–]\d|\s*(?:টাকা|taka|tk|লাখ|lakh|হাজার|thousand|দিন|days?|মাস|months?|বছর|years?))/giu;
+
+/**
+ * The phone numbers in a text, as digits: a number that starts with + or 0 and has 7 or more digits
+ * ("+880 9610102030", "01711-123456"), or one of 3 to 5 digits just after "hotline", "call", "ফোন" and the like.
+ */
+export function phoneNumbers(text: string): string[] {
+  const t = asciiDigits(text);
+  const out = new Set<string>();
+  for (const [raw] of t.matchAll(NUMBER)) {
+    const digits = raw.replace(/\D/g, "");
+    if (PHONE_LIKE.test(raw) && digits.length >= 7) out.add(digits);
+  }
+  for (const m of t.matchAll(PHONE_WORD)) {
+    const n = m[1] ?? "";
+    if (!/^(?:19|20)\d{2}$/.test(n)) out.add(n);
+  }
+  return [...out];
+}
+
+/** The same number written another way: with the country code 880 or with the leading 0. */
+const variants = (d: string) => [d, d.replace(/^880/, "0"), d.replace(/^0/, "880"), d.replace(/^00880/, "0")];
+
+/** The phone numbers in a text that nothing in `sources` holds, as written or with other spaces and dashes. */
+export function unsupportedPhones(text: string, sources: readonly string[]): string[] {
+  const phones = phoneNumbers(withoutRefs(text));
+  if (phones.length === 0) return [];
+  const read = asciiDigits(sources.map(withoutRefs).join("\n"));
+  const runs = new Set(read.match(/\d+/g) ?? []);
+  const joined = read.replace(/(?<=\d)[ \u00a0\-–().]+(?=\d)/g, "");
+  return phones.filter(
+    (p) =>
+      !ALWAYS_ALLOWED.has(p) && !variants(p).some((v) => (v.length >= 7 ? joined.includes(v) : runs.has(v))),
+  );
+}
+
+/** A text cut into sentences, each with the spaces after it: after a line break, or "।", "?", "!" or "." and a space. */
+function sentences(text: string): string[] {
+  const out: string[] = [];
+  let start = 0;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i] ?? "";
+    const next = text[i + 1];
+    if (ch !== "\n" && !("।?!.".includes(ch) && (next === undefined || /\s/u.test(next)))) continue;
+    let end = i + 1;
+    while (text[end] === " " || text[end] === "\t") end++;
+    out.push(text.slice(start, end));
+    start = end;
+    i = end - 1;
+  }
+  if (start < text.length) out.push(text.slice(start));
+  return out;
+}
+
+/**
+ * The reply without the phone numbers and web addresses that nothing read or written holds. A phone number goes with
+ * its sentence, so what is left still reads ("Call  for help" would not); its line break stays. Works on a reply cut
+ * after any finished sentence as on the whole one, so the web page can show a sentence only after this (live-gate.ts).
+ */
+export function withoutUnconfirmed(
+  text: string,
+  sources: readonly string[],
+  checkPhones = true,
+): { text: string; phones: string[]; links: string[] } {
+  const phones: string[] = [];
+  const kept = sentences(text)
+    .map((sentence) => {
+      const bad = checkPhones ? unsupportedPhones(sentence, sources) : [];
+      if (bad.length === 0) return sentence;
+      phones.push(...bad);
+      return sentence.endsWith("\n") ? "\n" : "";
+    })
+    .join("");
+  const links = unsupportedLinks(kept, sources);
+  return {
+    text: links.length > 0 ? withoutLinks(kept, links) : kept,
+    phones: [...new Set(phones)],
+    links,
+  };
 }

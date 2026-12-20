@@ -14,7 +14,7 @@ import { readRows } from "./csv.ts";
 import { discover, type GuideKind } from "./discover.ts";
 import { countedText, type FactKinds, parseDoc } from "./parse.ts";
 import { loadPeople, PEOPLE_FILE, type PersonNote } from "./people.ts";
-import { loadVideos, VIDEOS_FILE, videoId } from "./videos.ts";
+import { loadVideos, loadVideoTitles, VIDEOS_FILE, videoId } from "./videos.ts";
 
 const run = promisify(execFile);
 
@@ -114,6 +114,8 @@ export class KnowledgeBase {
     let people: PersonNote[] = [];
     try {
       people = await loadPeople(kbDir);
+      const titles = await loadVideoTitles(kbDir).catch(() => new Map<string, string>());
+      people = people.map((n) => ({ ...n, title: titles.get(n.video) ?? "" }));
     } catch (err) {
       warnings.push(`${PEOPLE_FILE} unreadable (${(err as Error).name}); nobody's own words`);
     }

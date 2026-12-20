@@ -14,6 +14,7 @@ import { countriesIn, DISPLAY } from "../kb/countries.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { costOf } from "./answerer.ts";
 import { newsId, publisher } from "./news-line.ts";
+import { SOURCE_LINE } from "./source-line.ts";
 import { withoutPhones } from "./web-search.ts";
 
 /** Official sites: what they say may be given as the rule, with who says it. */
@@ -137,8 +138,7 @@ export function newsCountry(message: string, lastReply = ""): string | undefined
   return DISPLAY.find(([s]) => s === slug)?.[1];
 }
 
-const lastSource = (reply: string) =>
-  reply.match(/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:?\**[ \t]*(.+)$/mu)?.[1] ?? "";
+const lastSource = (reply: string) => SOURCE_LINE.exec(reply)?.[1] ?? "";
 
 /** One search of the trusted sites, read by a cheap model; never throws. */
 export async function searchNews(model: LanguageModel, country: string, today = new Date()): Promise<News> {
@@ -178,8 +178,8 @@ export const NEWS_HOW_TO_USE =
   "The guide is still the answer: write it first. Use a line only if it changes what this person should do now (a " +
   "ban, a closure or reopening, a new rule or date, an amnesty) and is about what they asked or where they want to " +
   "go; otherwise say nothing about any of them. When you use one, give it after the guide's answer, in one or two " +
-  'sentences: who says it and when ("BMET, 12 December:", "The Daily Star reported on 12 December that"), and end ' +
-  'that sentence with the line\'s id, like "[NW1]": code turns it into a numbered link under the reply. Never write a ' +
+  'sentences: who says it and when ("BMET, 12 December:", "The Daily Star reported on 12 December that"), and put ' +
+  "the line's id right after that sentence's words, before its full stop, like \"[NW1]\": code turns it into a source the person can open. Never write a " +
   "web address for these lines yourself. If it is from a newspaper, say it is reported, and how to confirm it (the official contact the guide " +
   "gives). Never take a fee, pay or visa requirement from a newspaper line. If a line contradicts the guide, give " +
   "both plainly and say to confirm before paying anything.";
