@@ -1,0 +1,4 @@
+count_id	doc	phrase
+gr-own	countries/greece/doc.md	We counted {n} men who told their own case in Greece on video
+gr-own	countries/greece/doc.md	None of the {n} said he came on the farm visa to a real job
+gr-farm-pay	countries/greece/doc.md	**Own pay on the farms:** {n} farm workers on video gave their own day's pay

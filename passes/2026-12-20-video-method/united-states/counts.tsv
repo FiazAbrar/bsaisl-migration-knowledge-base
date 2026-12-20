@@ -1,0 +1,4 @@
+count_id	doc	phrase
+us-students	countries/united-states/doc.md	Those who tell their own case are {w} students
+us-visitors	countries/united-states/doc.md	{w} men from Comilla on visit visas
+us-visitors	countries/united-states/doc.md	**Visit visas without an agent.** {W} men from Comilla

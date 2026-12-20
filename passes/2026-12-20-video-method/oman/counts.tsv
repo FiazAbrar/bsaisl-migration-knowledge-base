@@ -1,0 +1,9 @@
+count_id	doc	phrase
+om-told	countries/oman/doc.md	We counted {n} people who told their own story of work in Oman on video
+om-told	countries/oman/doc.md	Of the {n} who told their own story, only
+om-steady	countries/oman/doc.md	**In steady work when they spoke ({n}):**
+om-steady	countries/oman/doc.md	The {n} in steady work all worked for the place
+om-left	countries/oman/doc.md	**Had left Oman when they spoke ({n}):**
+om-left	countries/oman/doc.md	Of the {n} who had left, the young man
+om-pay	countries/oman/doc.md	**Pay, with the hours.** {n} of the 8 gave their own pay
+om-cost	countries/oman/doc.md	only {n} said what it cost to go

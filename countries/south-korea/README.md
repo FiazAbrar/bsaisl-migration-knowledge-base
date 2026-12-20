@@ -541,25 +541,26 @@ The top problems are being stuck with an employer you cannot leave, injury, unpa
 
 ### 2.7 What people who went say
 
-This comes from 19 videos, 2020 to 2026: about a dozen people in Korea, one who came home, and some who passed every test and were never called. It can't show how often things happen.
+This part rests on Bangladeshis on YouTube, 2022 to 2026: 6 workers in Korea who spoke of their own work, 2 people on the roster who told their own wait, and others who gave their view or what they had heard. People who film themselves are mostly still there, and people on TV news mostly came to protest, so they are not a sample: they show what can happen, not how often.
 
 **Passing is not going**
 
-Up to three people are kept on the roster for each place, so about two in three are likely to be dropped after two years <sup>[8](#o8)</sup>. In May 2026 protesters said on Maasranga TV that 23,000 people were chosen in three years, about 6,000 went and 13,000 were dropped <sup>[N29](#n29), [0:26](https://www.youtube.com/watch?v=YBvttiqcMOY&t=26s), [0:34](https://www.youtube.com/watch?v=YBvttiqcMOY&t=34s)</sup>. If you are dropped, you must pass the tests again <sup>[3](#o3)</sup>.
+Up to three people are kept on the roster for each place, so about two in three are likely to be dropped after two years <sup>[8](#o8)</sup>. In May 2026 protesters said on Maasranga TV that 23,000 people were chosen in three years, about 6,000 went and 13,000 were dropped <sup>[N29](#n29), [0:26](https://www.youtube.com/watch?v=YBvttiqcMOY&t=26s), [0:34](https://www.youtube.com/watch?v=YBvttiqcMOY&t=34s)</sup>. One of them said his file never went to a single company, and he would have had no complaint had it gone and been rejected <sup>[N29](#n29), [1:18](https://www.youtube.com/watch?v=YBvttiqcMOY&t=78s)</sup>. If you are dropped, you must pass the tests again <sup>[3](#o3)</sup>.
 
 **What it really costs**
 
-- *The wait.* The test cost a student on the roster over Tk 1 lakh and two years of university, he told The Daily Inqilab in April 2025 <sup>[N30](#n30), [2:44](https://www.youtube.com/watch?v=iZPlRBLGKGM&t=164s), [2:30](https://www.youtube.com/watch?v=iZPlRBLGKGM&t=150s)</sup>. Others left jobs or businesses, said another man on the roster <sup>[N30](#n30), [3:30](https://www.youtube.com/watch?v=iZPlRBLGKGM&t=210s)</sup>.
+- *The wait.* A university student who passed the tests in 2022 and was still on the roster in April 2025 told The Daily Inqilab the test had cost him over Tk 1 lakh in 2022, with living away from home, and two years of university <sup>[N30](#n30), [2:44](https://www.youtube.com/watch?v=iZPlRBLGKGM&t=164s), [2:30](https://www.youtube.com/watch?v=iZPlRBLGKGM&t=150s)</sup>. Many on the roster had left jobs or businesses, or come back from working abroad, said the same student <sup>[N30](#n30), [3:30](https://www.youtube.com/watch?v=iZPlRBLGKGM&t=210s)</sup>.
 - *If you are called.* Without the air ticket you need about Tk 1.87 lakh: BOESL's charges of about Tk 41,000 <sup>[7 (2022)](#o7), [29](#o29), [38](#o38)</sup>, a deposit last reported at Tk 1 lakh <sup>[N1 (2024)](#n1)</sup>, and KRW 500,000 (about Tk 46,000) of return insurance in your first three months <sup>[39](#o39)</sup>. The deposit and the insurance are refundable <sup>[N2](#n2), [39](#o39)</sup>. Ask BOESL in writing when you would lose the deposit, and whether a legal change of firm counts.
 
 The advice of Rakib, a Bangladeshi worker in a plastics factory there (Rakib RAZIB, August 2026): learn Korean beside your job or studies, and leave them only when you are really going <sup>[N31](#n31), [11:01](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=661s)</sup>.
 
 **What people find there**
 
-- **You don't know which firm you will get** <sup>[N32 (2022)](#n32), [4:38](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=278s)</sup>. In November 2022 Reza, a Bangladeshi factory worker there (Reza's Notebook), said 90% of firms are busy, and also that many have no overtime <sup>[N32 (2022)](#n32), [5:33](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=333s), [2:12](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=132s)</sup>.
+- **You don't choose the firm.** Whom to hire is the employer's decision alone <sup>[3](#o3)</sup>. "Nobody knows which company they will land in," said Reza, a Bangladeshi machine operator in a Korean factory (Reza's Notebook, November 2022) <sup>[N32 (2022)](#n32), [4:38](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=278s)</sup>. He also said 90% of firms are busy, and that many have no overtime and pay only the basic <sup>[N32 (2022)](#n32), [5:33](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=333s), [2:12](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=132s)</sup>.
 - **The room may not be free.** The firm of Rakib, the plastics-factory worker, gives a free room (August 2026) <sup>[N31](#n31), [3:51](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=231s)</sup>. Your contract says what you will be charged (see [Step 9: The Standard Labour Contract: read it before you agree](#step-9-the-standard-labour-contract-read-it-before-you-agree)).
-- **The work is heavy.** M A Bashar, a Bangladeshi welder 14 years in Korea, split his eyeball <sup>[N33 (2023)](#n33), [6:32](https://www.youtube.com/watch?v=d2G1om30Bt8&t=392s)</sup>. He said on his channel in February 2023 that very few who come had worked in a factory <sup>[N33 (2023)](#n33), [0:59](https://www.youtube.com/watch?v=d2G1om30Bt8&t=59s)</sup>. He also hears of meal bills, crowded rooms and bosses who shout <sup>[N34 (2022)](#n34), [0:00](https://www.youtube.com/watch?v=Q41C4Qbhbo4&t=0s), [N33 (2023)](#n33), [2:35](https://www.youtube.com/watch?v=d2G1om30Bt8&t=155s)</sup>, and calls most of it excuses. The law doesn't (see [Your rights at work](#your-rights-at-work)).
-- **Fishing is cold.** Most Bangladeshis who went for it left, said Sufian, a Bangladeshi worker there who does not fish himself (This Is Sufian, February 2024) <sup>[N35 (2024)](#n35), [8:49](https://www.youtube.com/watch?v=lldJ0IUrkMA&t=529s)</sup>.
+- **The work can be heavy.** M A Bashar left a job as a police sub-inspector to go to Korea, and said in February 2023 that he had welded for 14 years <sup>[N33 (2023)](#n33), [7:14](https://www.youtube.com/watch?v=d2G1om30Bt8&t=434s), [9:15](https://www.youtube.com/watch?v=d2G1om30Bt8&t=555s)</sup>. In that February 2023 speech he said he welds, lays tiles and bricks and does the electrical repairs at his company for 70,000 won a day, that his eyeball once split and was joined by laser, and that he has nine stitches in and around the eye <sup>[N33 (2023)](#n33), [6:19](https://www.youtube.com/watch?v=d2G1om30Bt8&t=379s), [6:32](https://www.youtube.com/watch?v=d2G1om30Bt8&t=392s), [6:26](https://www.youtube.com/watch?v=d2G1om30Bt8&t=386s)</sup>. He said very few Bangladeshis who come had done factory work before <sup>[N33 (2023)](#n33), [0:59](https://www.youtube.com/watch?v=d2G1om30Bt8&t=59s)</sup>. Reza says each machine task is shown once and learnt in 10 to 15 minutes at most, and that experience brings little advantage, though someone who can already weld finds welding work there easy <sup>[N32 (2022)](#n32), [4:01](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=241s), [3:48](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=228s), [4:15](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=255s)</sup>.
+- **What new workers complain of.** M A Bashar, who says he gets at least 500 messages a day on one of his channels, hears of three to a room, mess bills and heavy deductions, and owners who swear and don't pay properly (August 2022 and February 2023) <sup>[N33 (2023)](#n33), [2:21](https://www.youtube.com/watch?v=d2G1om30Bt8&t=141s), [N34 (2022)](#n34), [0:00](https://www.youtube.com/watch?v=Q41C4Qbhbo4&t=0s), [2:35](https://www.youtube.com/watch?v=d2G1om30Bt8&t=155s)</sup>. He calls most of it excuses. The law doesn't (see [Your rights at work](#your-rights-at-work)).
+- **Fishing is cold.** Most Bangladeshis who came for it in earlier years left the work, said Sufian, a Bangladeshi worker there who does not fish himself and didn't say how he knew (This Is Sufian, February 2024) <sup>[N35 (2024)](#n35), [8:49](https://www.youtube.com/watch?v=lldJ0IUrkMA&t=529s)</sup>. We found no one on video who works on a Korean fishing boat or fish farm.
 
 **"Farm visa"**
 
@@ -567,28 +568,41 @@ Korea gave Bangladeshis no farm visas under EPS in 2025 <sup>[9](#o9)</sup>. The
 
 **Pay, hours and what is left**
 
-The legal minimum is about Tk 2 lakh a month in 2026 <sup>[15](#o15)</sup>. Overtime makes the difference: Rakib, the plastics-factory worker (August 2026), who does 1.5 to 2 hours of it a day, five days a week, says people get Tk 2.5 to 3 lakh <sup>[N31](#n31), [8:28](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=508s), [9:51](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=591s)</sup>. Each sum below counts KRW 489,000 (Tk 45,000) for food and living <sup>[N36](#n36), [1:43](https://www.youtube.com/watch?v=DY_21GzBfrk&t=103s)</sup>, and 6% for tax and insurance, which is our guess.
+The legal minimum is about Tk 2 lakh a month in 2026 <sup>[15](#o15)</sup>. Reza (November 2022) and Rakib (August 2026) each say the basic is the same for everyone and the difference is overtime <sup>[N32 (2022)](#n32), [5:01](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=301s), [N31](#n31), [8:05](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=485s)</sup>. Rakib's firm works five days a week with 1.5 to 2 hours of overtime a day; he gave no pay of his own, but says pay with overtime is Tk 2.5 to 3 lakh, and up to Tk 3.5 lakh for many <sup>[N31](#n31), [8:28](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=508s), [10:00](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=600s), [9:51](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=591s)</sup>.
 
-- *Better than average:* two hours of overtime a day and a free room. Pay is KRW 2,830,000 <sup>[15](#o15)</sup>, and about Tk 2 lakh is left. That counts KRW 673,000 of overtime; a 2024 survey's average was 425,000 <sup>[31](#o31)</sup>.
-- *Goes badly:* no overtime, and 15% taken for the room, the most allowed for housing alone <sup>[32 (2022)](#o32)</sup>. Pay is KRW 2,157,000 <sup>[15](#o15)</sup>, and about Tk 1.12 lakh is left. The Tk 1.87 lakh then takes nearly two months to save.
+Of the 6 workers on video, two gave their own pay:
+
+- **M A Bashar:** 70,000 won a day for all the building and repair work at his company (February 2023) <sup>[N33 (2023)](#n33), [6:19](https://www.youtube.com/watch?v=d2G1om30Bt8&t=379s)</sup>.
+- **The man on Hello Korea Life,** more than ten years in Korea in a full-time company job, so not a newcomer, visa not stated: about Tk 2.5 lakh a month left after tax and insurance, or Tk 2.8 to 2.9 lakh with overtime; he and his wife spend about Tk 1.2 to 1.3 lakh a month before shopping, Tk 50,000 of it on rent, electricity and gas; with shopping he first put it at about Tk 2 lakh, then at Tk 1.5 to 1.8 lakh with shopping and weekend outings (January 2026) <sup>[N36](#n36), [5:29](https://www.youtube.com/watch?v=IR4914wWQJs&t=329s), [0:15](https://www.youtube.com/watch?v=IR4914wWQJs&t=15s), [2:47](https://www.youtube.com/watch?v=IR4914wWQJs&t=167s), [3:08](https://www.youtube.com/watch?v=IR4914wWQJs&t=188s), [4:03](https://www.youtube.com/watch?v=IR4914wWQJs&t=243s), [4:23](https://www.youtube.com/watch?v=IR4914wWQJs&t=263s), [4:37](https://www.youtube.com/watch?v=IR4914wWQJs&t=277s), [5:08](https://www.youtube.com/watch?v=IR4914wWQJs&t=308s)</sup>.
+
+**The figures to weigh**
+
+- **Pay:** the 2026 minimum is KRW 10,320 an hour, KRW 2,156,880 a month on 209 hours <sup>[15](#o15)</sup>. In a 2024 survey of manufacturers, foreign workers' overtime averaged KRW 425,000 a month <sup>[31](#o31)</sup>.
+- **Room:** an employer who gives housing only may take at most 15% of the monthly ordinary wage (8% for a temporary structure), or 20% with meals (13%) <sup>[32 (2022)](#o32)</sup>. 15% of the minimum is about KRW 324,000.
+- **Living:** at least Tk 40,000 to 45,000 a month, in the view of Arju, a Bangladeshi in Korea who runs the channel Arju With South korea (December 2025) <sup>[N37](#n37), [1:43](https://www.youtube.com/watch?v=DY_21GzBfrk&t=103s)</sup>.
+- **Tax and insurance:** you pay half of the health insurance premium, taken from your wage <sup>[40](#o40), [41](#o41)</sup>.
+- **Before you fly:** about Tk 1.87 lakh without the air ticket, of which the deposit and the return insurance are refundable <sup>[7 (2022)](#o7), [29](#o29), [38](#o38), [N1 (2024)](#n1), [39](#o39), [N2](#n2)</sup>.
+
+> **Need to know**
+> - How much is taken in all from an E-9 worker's minimum monthly pay in 2026 for income tax, health insurance and employment insurance?
 
 **What decides whether it goes well**
 
-Two things matter most, and you control neither: whether an employer picks you, and whether that firm has overtime and a free room. The first rests on official numbers, the second on a few workers and the pay rules. What you can do is keep earning while you wait, and get used to heavy work before you go.
+Two things matter most, and you control neither: whether an employer picks you, and whether that firm has overtime and a free room <sup>[3](#o3), [8](#o8), [N32 (2022)](#n32), [5:01](https://www.youtube.com/watch?v=8GOiGPjSVIM&t=301s), [N31](#n31), [8:05](https://www.youtube.com/watch?v=UtC3BJuCQPI&t=485s)</sup>. Sufian advises getting used to hard physical work before you go (This Is Sufian, February 2024) <sup>[N35 (2024)](#n35), [10:00](https://www.youtube.com/watch?v=lldJ0IUrkMA&t=600s)</sup>.
 
 **Before you pay anyone**
 
 - *"I can get you picked."* Nobody can (see [Step 8: Wait for an employer, and how employers choose](#step-8-wait-for-an-employer-and-how-employers-choose)).
 - *"Your job has come. Pay or lose it."* A protester said on Maasranga TV (May 2026) that people were phoned and told to pay Tk 10 lakh, without proof <sup>[N29](#n29), [1:10](https://www.youtube.com/watch?v=YBvttiqcMOY&t=70s)</sup>. Check your own status on eps.go.kr <sup>[3](#o3)</sup>. BOESL takes only bank pay orders, never cash <sup>[6](#o6)</sup>.
-- *"Go on a visit visa, and we will make papers there."* You can't change to a work visa that way (see [Visit to work: not allowed](#visit-to-work-not-allowed)).
-- *"Study, work and send money home."* Students who keep the rules earn Tk 1 to 1.5 lakh a month before costs, said Tanvir, a Bangladeshi student over three years there (Tanvir in Korea, May 2026) <sup>[N37](#n37), [5:33](https://www.youtube.com/watch?v=Ymp5o6x9BvA&t=333s)</sup>. Finding a job can take a year <sup>[N37](#n37), [6:02](https://www.youtube.com/watch?v=Ymp5o6x9BvA&t=362s)</sup> (see [Part-time work](#part-time-work)).
+- *"Go on a visit visa, and we will make papers there."* The presenter of the YouTube channel Nazmul The Great told viewers in April 2026 to go on a 90-day tourist visa and find a sponsor to switch to a work permit, offered, as a seller, to try to find them a job or sponsor through his followers there, and promoted the travel agency Travel Nest BD for the tourist-visa papers, pointing viewers to its details in his title, pinned comment and description <sup>[N38](#n38)</sup>. You can't change to a work visa that way (see [Visit to work: not allowed](#visit-to-work-not-allowed)).
+- *"Study, work and send money home."* Tanvir, a Bangladeshi student over three years there (Tanvir in Korea, May 2026), puts what students who keep the rules earn at Tk 1 to 1.5 lakh a month before costs <sup>[N39](#n39), [5:33](https://www.youtube.com/watch?v=Ymp5o6x9BvA&t=333s)</sup>, and says the first six months to a year are hard for finding a job <sup>[N39](#n39), [6:02](https://www.youtube.com/watch?v=Ymp5o6x9BvA&t=362s)</sup> (see [Part-time work](#part-time-work)).
 
 **If you are already there**
 
-- **Don't take a Sunday job elsewhere,** even if your boss suggests it, as a boss did to two Bangladeshi factory workers (Days in South Korea, September 2023) <sup>[N38 (2023)](#n38), [10:24](https://www.youtube.com/watch?v=bS83dC3ou9o&t=624s)</sup>. It can end your visa (see [Working for another employer](#working-for-another-employer)).
-- **Don't just stop going to work.** After 5 days away without permission your employer must report you <sup>[40 (2023)](#o40), [11](#o11)</sup>. You can lose your papers and face removal, up to 3 years in prison or a KRW 30 million fine <sup>[16](#o16)</sup>. If you are in danger, get to a safe place first. Then call 1577-0071 <sup>[13](#o13)</sup>. Unpaid wages or unfair treatment can be legal reasons to move <sup>[17](#o17)</sup> (see [How many changes](#how-many-changes-and-for-what-reasons), and for what reasons).
+- **Don't take a Sunday job elsewhere,** even if your boss suggests it <sup>[11](#o11), [42 (2023)](#o42)</sup>. The boss of Mohammad Piyas Hossain and Mohammad Khairul Islam, Bangladeshi factory workers, offered them three hours of farm work on a Sunday for KRW 50,000, which they filmed for Days in South Korea and posted on 1 September 2023 <sup>[N40 (2023)](#n40), [10:24](https://www.youtube.com/watch?v=bS83dC3ou9o&t=624s), [0:02](https://www.youtube.com/watch?v=bS83dC3ou9o&t=2s), [0:05](https://www.youtube.com/watch?v=bS83dC3ou9o&t=5s), [4:34](https://www.youtube.com/watch?v=bS83dC3ou9o&t=274s)</sup>. It can end your visa (see [Working for another employer](#working-for-another-employer)).
+- **Don't just stop going to work.** After 5 days away without permission your employer must report you <sup>[42 (2023)](#o42), [11](#o11)</sup>. You can lose your papers and face removal, up to 3 years in prison or a KRW 30 million fine <sup>[16](#o16)</sup>. If you are in danger, get to a safe place first. Then call 1577-0071 <sup>[13](#o13)</sup>. Unpaid wages or unfair treatment can be legal reasons to move <sup>[17](#o17)</sup> (see [How many changes](#how-many-changes-and-for-what-reasons), and for what reasons).
 - **Not paid, or hurt?** See If you aren't paid and If you are injured at work.
-- **Save for going home.** Some overstay because they saved too little <sup>[N39 (2024)](#n39), [0:55](https://www.youtube.com/watch?v=sLWmIvPyyJU&t=55s)</sup>.
+- **Going home with little.** A Bangladeshi in Korea told Somoy TV in October 2024 that some overstay at the end because they have not saved what they hoped, or lose heart about what they would do at home <sup>[N41 (2024)](#n41), [0:55](https://www.youtube.com/watch?v=sLWmIvPyyJU&t=55s)</sup>.
 
 > **Need to know**
 > - What does a Korean course for the test cost in 2026?
@@ -598,10 +612,10 @@ Two things matter most, and you control neither: whether an employer picks you, 
 
 ## 3 Visas not open to Bangladeshis
 
-- **Visa-free entry and K-ETA:** K-ETA (Korea Electronic Travel Authorization, an online pre-travel approval) is only for nationals of visa-free countries, and Bangladesh is not on Korea's visa-waiver list or the K-ETA list, so a Bangladeshi passport holder needs a visa for every visit <sup>[41](#o41), [42](#o42), [43 (2024)](#o43)</sup>. Without a K-ETA or a visa an airline will not board you <sup>[43 (2024)](#o43)</sup>. A website selling a Bangladeshi a K-ETA is a scam: fake K-ETA sites charge over USD 100, against a real fee of KRW 10,000 <sup>[43 (2024)](#o43)</sup>.
-- **Visa-free transit (B-2):** foreigners holding a valid US, Canadian, Australian, New Zealand or one of 32 European visas can normally enter Korea in transit for up to 30 days without a Korean visa, but Bangladesh is one of 23 nationalities excluded, so Bangladeshis need a visa even with a US or Canadian visa or permanent residence (see [Transit](#transit)) <sup>[44](#o44)</sup>.
-- **Jeju visa-free entry and the Incheon transit tour:** the Incheon airport transit-tour entry (up to 3 days) excludes the 23 nationalities not granted visa-free entry to Jeju <sup>[44](#o44)</sup>.
-- **Working Holiday (H-1):** Korea has working-holiday agreements with 30 countries and regions (from Andorra to the USA), and Bangladesh is not one of them <sup>[45](#o45)</sup>. Applicants must also be 18 to 30 and apply from their own country <sup>[45](#o45)</sup>.
+- **Visa-free entry and K-ETA:** K-ETA (Korea Electronic Travel Authorization, an online pre-travel approval) is only for nationals of visa-free countries, and Bangladesh is not on Korea's visa-waiver list or the K-ETA list, so a Bangladeshi passport holder needs a visa for every visit <sup>[43](#o43), [44](#o44), [45 (2024)](#o45)</sup>. Without a K-ETA or a visa an airline will not board you <sup>[45 (2024)](#o45)</sup>. A website selling a Bangladeshi a K-ETA is a scam: fake K-ETA sites charge over USD 100, against a real fee of KRW 10,000 <sup>[45 (2024)](#o45)</sup>.
+- **Visa-free transit (B-2):** foreigners holding a valid US, Canadian, Australian, New Zealand or one of 32 European visas can normally enter Korea in transit for up to 30 days without a Korean visa, but Bangladesh is one of 23 nationalities excluded, so Bangladeshis need a visa even with a US or Canadian visa or permanent residence (see [Transit](#transit)) <sup>[46](#o46)</sup>.
+- **Jeju visa-free entry and the Incheon transit tour:** the Incheon airport transit-tour entry (up to 3 days) excludes the 23 nationalities not granted visa-free entry to Jeju <sup>[46](#o46)</sup>.
+- **Working Holiday (H-1):** Korea has working-holiday agreements with 30 countries and regions (from Andorra to the USA), and Bangladesh is not one of them <sup>[47](#o47)</sup>. Applicants must also be 18 to 30 and apply from their own country <sup>[47](#o47)</sup>.
 - **Seasonal farm work (C-4) sold in Dhaka:** the Korean Embassy in Dhaka said in December 2023 that it had never issued an agricultural (C-4-1-4) visa in Bangladesh, and that "visa issuance certificates" for it sold by agencies were fake (for the real route, see [E-8 seasonal agricultural work](#e-8-seasonal-agricultural-work)) <sup>[28 (2023)](#o28)</sup>.
 
 > **Need to know**
@@ -611,9 +625,9 @@ Two things matter most, and you control neither: whether an employer picks you, 
 
 ## 4 Work visa: EPS (E-9 non-professional employment)
 
-The Employment Permit System (EPS) is Korea's government-to-government scheme for hiring foreign workers into small and medium factories, construction, farming, fishing and some services when Korean employers cannot find Korean staff; the worker enters on an E-9 ("non-professional employment") visa <sup>[46](#o46), [47](#o47), [48](#o48)</sup>. Bangladesh is one of the 17 EPS sending countries and has sent workers under its 2007 MoU (memorandum of understanding) since 2008, 38,018 of them by August 2026 <sup>[48](#o48), [N40](#n40)</sup>. Under the MoU only BOESL (Bangladesh Overseas Employment and Services Ltd, the only government organisation under the Ministry of Expatriates' Welfare that sends workers abroad) may send workers to Korea under EPS: no private recruiting agency, language school or middleman has any part in it <sup>[3](#o3)</sup>. On the Korean side the process is run by HRD Korea (Human Resources Development Service of Korea), which sets the Korean test and keeps the job roster, through its EPS Center in Dhaka <sup>[8](#o8), [49](#o49)</sup>.
+The Employment Permit System (EPS) is Korea's government-to-government scheme for hiring foreign workers into small and medium factories, construction, farming, fishing and some services when Korean employers cannot find Korean staff; the worker enters on an E-9 ("non-professional employment") visa <sup>[48](#o48), [49](#o49), [50](#o50)</sup>. Bangladesh is one of the 17 EPS sending countries and has sent workers under its 2007 MoU (memorandum of understanding) since 2008, 38,018 of them by August 2026 <sup>[50](#o50), [N42](#n42)</sup>. Under the MoU only BOESL (Bangladesh Overseas Employment and Services Ltd, the only government organisation under the Ministry of Expatriates' Welfare that sends workers abroad) may send workers to Korea under EPS: no private recruiting agency, language school or middleman has any part in it <sup>[3](#o3)</sup>. On the Korean side the process is run by HRD Korea (Human Resources Development Service of Korea), which sets the Korean test and keeps the job roster, through its EPS Center in Dhaka <sup>[8](#o8), [51](#o51)</sup>.
 
-The route has five filters, and each one drops people: a Korean language test (the EPS-TOPIK), a skills and competency test, a medical, a two-year wait on the "job roster" for a Korean employer to pick you, and the visa <sup>[3](#o3), [46](#o46)</sup>. Passing does not guarantee a job: over five years Korea allotted Bangladesh quotas for 39,255 workers, employers sent job orders for 17,247 and BOESL sent 14,829 <sup>[3](#o3), [N5](#n5)</sup>. The whole selection, from registering for the test to getting on the roster, usually takes 10 to 12 months or more <sup>[3](#o3)</sup>.
+The route has five filters, and each one drops people: a Korean language test (the EPS-TOPIK), a skills and competency test, a medical, a two-year wait on the "job roster" for a Korean employer to pick you, and the visa <sup>[3](#o3), [48](#o48)</sup>. Passing does not guarantee a job: over five years Korea allotted Bangladesh quotas for 39,255 workers, employers sent job orders for 17,247 and BOESL sent 14,829 <sup>[3](#o3), [N5](#n5)</sup>. The whole selection, from registering for the test to getting on the roster, usually takes 10 to 12 months or more <sup>[3](#o3)</sup>.
 
 <a id="who-pays-what"></a>
 
@@ -625,12 +639,12 @@ The route has five filters, and each one drops people: a Korean language test (t
 
 - **EPS-TOPIK registration:** Tk 4,000 (HRD Korea's US$28 test fee, about Tk 3,500, which covers the Korean test and the skills test, plus BOESL's Tk 500 online registration fee) and a Tk 46 bKash charge, paid through the bKash app; it is not refunded <sup>[3](#o3)</sup>. HRD Korea in turn pays the sending agency US$8 per candidate for test logistics <sup>[3](#o3)</sup>.
 - **BOESL's charges after you are selected:** BOESL's cost table for South Korea EPS lists a service charge of Tk 22,560, VAT Tk 3,384, welfare fee Tk 3,500, pre-exit processing and training (PEPT) fee Tk 2,000, insurance Tk 490, smart card Tk 250, immigration clearance Tk 800, endorsement or visa processing fee Tk 5,400 and data entry Tk 200: Tk 38,584 in all, though the table's total column says US$240 <sup>[7 (2022)](#o7)</sup>. In 2022 a BOESL deputy general manager put the total at Tk 33,524 <sup>[N3 (2022)](#n3)</sup>.
-- **BMET's fees within that, from 1 October 2026:** the Wage Earners' Welfare Board welfare fee is Tk 5,500, up from Tk 3,500 <sup>[29](#o29)</sup>; the migrant worker insurance premium has been Tk 1,000 since 12 March 2023 <sup>[38](#o38)</sup>; BMET's charter sets the immigration clearance fee at Tk 250 per worker, and source income tax on group visas at Tk 800 for unskilled and Tk 1,200 for skilled workers <sup>[50](#o50)</sup>.
+- **BMET's fees within that, from 1 October 2026:** the Wage Earners' Welfare Board welfare fee is Tk 5,500, up from Tk 3,500 <sup>[29](#o29)</sup>; the migrant worker insurance premium has been Tk 1,000 since 12 March 2023 <sup>[38](#o38)</sup>; BMET's charter sets the immigration clearance fee at Tk 250 per worker, and source income tax on group visas at Tk 800 for unskilled and Tk 1,200 for skilled workers <sup>[52](#o52)</sup>.
 - **Refundable deposit to BOESL:** Tk 1 lakh in 2024, held so that you keep your contract and come home on time <sup>[N1 (2024)](#n1), [N2](#n2)</sup>.
 - **Air tickets both ways:** paid by the worker <sup>[N3 (2022)](#n3)</sup>.
 - **In Korea, return cost insurance:** KRW 500,000 for Bangladeshis, paid within 3 months of arrival, and paid back to you when you leave ([Step 12, item 4: The four insurances](#step-12-arrival-employment-training-and-the-four-insurances-item-4)) <sup>[39](#o39), [33](#o33)</sup>.
 - **In Korea, casualty insurance:** a one-off KRW 15,600 for the contract period ([Step 12, item 4: The four insurances](#step-12-arrival-employment-training-and-the-four-insurances-item-4)) <sup>[33](#o33)</sup>.
-- **Passport and police clearance:** your own cost ([Step 2: Get your passport and register on OEP](#step-2-get-your-passport-and-register-on-oep) and [Step 7: Medical, job application and the roster](#step-7-medical-job-application-and-the-roster)) <sup>[5](#o5), [51](#o51)</sup>.
+- **Passport and police clearance:** your own cost ([Step 2: Get your passport and register on OEP](#step-2-get-your-passport-and-register-on-oep) and [Step 7: Medical, job application and the roster](#step-7-medical-job-application-and-the-roster)) <sup>[5](#o5), [53](#o53)</sup>.
 
 > **Need to know**
 > - What does BOESL collect from a selected EPS worker in 2026, in total and by pay order? Its table row is marked "Need Approval by Board", gives a US$240 total against Tk 38,584 of itemised charges, and still shows the old Tk 3,500 welfare fee and Tk 490 insurance <sup>[7 (2022)](#o7), [29](#o29), [38](#o38)</sup>.
@@ -640,7 +654,7 @@ The route has five filters, and each one drops people: a Korean language test (t
 
 #### 4.1.2 What the employer pays
 
-- **Employment training in Korea:** KRW 234,000 for manufacturing and services, 260,000 for farming and livestock, 258,000 for fishing and 280,000 for construction <sup>[46](#o46)</sup>.
+- **Employment training in Korea:** KRW 234,000 for manufacturing and services, 260,000 for farming and livestock, 258,000 for fishing and 280,000 for construction <sup>[48](#o48)</sup>.
 - **Departure guarantee insurance:** 8.3% of your monthly ordinary wage every month, which becomes your severance pay ([Step 12, item 4: The four insurances](#step-12-arrival-employment-training-and-the-four-insurances-item-4)) <sup>[39](#o39)</sup>.
 - **Wage guarantee insurance:** KRW 16,000 a year per worker, which pays you if wages go unpaid <sup>[39](#o39)</sup>.
 - **Korean social insurance:** employment insurance, industrial accident insurance and health insurance <sup>[39](#o39)</sup>. The national pension normally leaves Bangladeshis out <sup>[34](#o34)</sup>.
@@ -655,7 +669,7 @@ BOESL takes no service charge or fee until you are finally selected and have pas
 
 ### 4.2 Step 1: Check you qualify
 
-You can register only if all of these are true <sup>[3](#o3), [52](#o52)</sup>:
+You can register only if all of these are true <sup>[3](#o3), [54](#o54)</sup>:
 - you are 18 to 39 years old (new applicants in the 2026 round had to be born 15 July 1986 to 14 July 2008) <sup>[3](#o3)</sup>;
 - you have passed the SSC (Secondary School Certificate) or equivalent;
 - you can read, write and understand basic Korean;
@@ -666,7 +680,7 @@ You can register only if all of these are true <sup>[3](#o3), [52](#o52)</sup>:
 - you have never stayed in Korea illegally or been deported from Korea, and are not barred from leaving Bangladesh;
 - you have not stayed in Korea more than 5 years in total on E-9 or E-10 visas.
 
-Bangladeshis go mainly into manufacturing: food, paper, plastics, electrical and electronics, wood, metal, machinery, textiles and garments <sup>[N3 (2022)](#n3)</sup>. The 2026 test round was for manufacturing only: 20,000 candidates could sit the Korean test, to put 2,000 on the roster <sup>[3](#o3)</sup>. Korea also lists Bangladesh as a sending country for E-9 construction and E-9 fishing <sup>[48](#o48)</sup>.
+Bangladeshis go mainly into manufacturing: food, paper, plastics, electrical and electronics, wood, metal, machinery, textiles and garments <sup>[N3 (2022)](#n3)</sup>. The 2026 test round was for manufacturing only: 20,000 candidates could sit the Korean test, to put 2,000 on the roster <sup>[3](#o3)</sup>. Korea also lists Bangladesh as a sending country for E-9 construction and E-9 fishing <sup>[50](#o50)</sup>.
 
 **How big the chance is.** Korea's whole E-9 quota for 2026 is 80,000 across all 17 countries <sup>[20](#o20)</sup>. Bangladesh gets about 4,000 places in an average year and got 8,000 in 2026 <sup>[8](#o8)</sup>. Korea shares the quota among countries each year on how each country's sending agency performs, how many of its workers stay in their jobs and how many stay illegally <sup>[3](#o3)</sup>. In 2024 Bangladesh sent 2,779 workers against a quota of 11,700, and in 2025 only 1,244 by September against 10,300 <sup>[N5](#n5)</sup>. BMET cleared 1,901 workers for South Korea in 2025 <sup>[26](#o26)</sup>.
 
@@ -674,16 +688,16 @@ Bangladeshis go mainly into manufacturing: food, paper, plastics, electrical and
 
 ### 4.3 Step 2: Get your passport and register on OEP
 
-1. <a id="step-2-get-your-passport-and-register-on-oep-item-1"></a>**Passport.** Your passport must be valid well beyond the test: the 2026 notice required validity to at least 16 July 2026, and the job application later needs at least 395 days' validity left ([Step 7: Medical, job application and the roster](#step-7-medical-job-application-and-the-roster)) <sup>[3](#o3), [53](#o53)</sup>. Apply online for an e-passport exactly as on your NID; applicants over 20 must use the NID <sup>[54](#o54)</sup>. A 48-page e-passport for 10 years costs Tk 5,750 (regular), Tk 8,050 (express) or Tk 10,350 (super express), and for 5 years Tk 4,025, Tk 6,325 or Tk 8,625, VAT included; pay online through A-Challan, DGePay or ShurjoPay or at a bank <sup>[5](#o5)</sup>. Bring the original NID to the passport office for your present address; delivery after biometrics takes up to 15 working days (regular), 7 (express) or 2 (super express) <sup>[54](#o54), [5](#o5)</sup>.
+1. <a id="step-2-get-your-passport-and-register-on-oep-item-1"></a>**Passport.** Your passport must be valid well beyond the test: the 2026 notice required validity to at least 16 July 2026, and the job application later needs at least 395 days' validity left ([Step 7: Medical, job application and the roster](#step-7-medical-job-application-and-the-roster)) <sup>[3](#o3), [55](#o55)</sup>. Apply online for an e-passport exactly as on your NID; applicants over 20 must use the NID <sup>[56](#o56)</sup>. A 48-page e-passport for 10 years costs Tk 5,750 (regular), Tk 8,050 (express) or Tk 10,350 (super express), and for 5 years Tk 4,025, Tk 6,325 or Tk 8,625, VAT included; pay online through A-Challan, DGePay or ShurjoPay or at a bank <sup>[5](#o5)</sup>. Bring the original NID to the passport office for your present address; delivery after biometrics takes up to 15 working days (regular), 7 (express) or 2 (super express) <sup>[56](#o56), [5](#o5)</sup>.
 
    **Use the same passport throughout.** You must bring the passport you registered with to the test; if the name or date of birth you registered differs from the passport, you cannot enter Korea even after passing <sup>[3](#o3)</sup>.
 
 2. <a id="step-2-get-your-passport-and-register-on-oep-item-2"></a>**OEP registration.** OEP (the Overseas Employment Platform, BMET's online system; BMET is the Bureau of Manpower, Employment and Training) is where your emigration clearance is processed <sup>[38](#o38)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
-   1. In Google Chrome open employee.oep.gov.bd/employee/login-with-otp, type every detail exactly as on your NID and verify with the OTP (one-time code) sent to your phone <sup>[55](#o55)</sup>.
-   2. Pay the Tk 200 government fee by bKash, Nagad or another mobile-banking service and download your registration card <sup>[56](#o56), [55](#o55)</sup>.
-   3. Take 2 copies of the registration slip to your DEMO (district employment and manpower office) to give your fingerprints <sup>[56](#o56)</sup>.
+   1. In Google Chrome open employee.oep.gov.bd/employee/login-with-otp, type every detail exactly as on your NID and verify with the OTP (one-time code) sent to your phone <sup>[57](#o57)</sup>.
+   2. Pay the Tk 200 government fee by bKash, Nagad or another mobile-banking service and download your registration card <sup>[58](#o58), [57](#o57)</sup>.
+   3. Take 2 copies of the registration slip to your DEMO (district employment and manpower office) to give your fingerprints <sup>[58](#o58)</sup>.
 
-   **If it fails:** OEP hotline 09614445271, or Probash-Bondhu, the 24-hour call centre of the Wage Earners' Welfare Board: 16135 free in Bangladesh, +8809610102030 from abroad <sup>[57](#o57), [12](#o12)</sup>.
+   **If it fails:** OEP hotline 09614445271, or Probash-Bondhu, the 24-hour call centre of the Wage Earners' Welfare Board: 16135 free in Bangladesh, +8809610102030 from abroad <sup>[59](#o59), [12](#o12)</sup>.
 
 > **Need to know**
 > - Does BOESL require EPS candidates to have OEP registration and DEMO fingerprints before the job application, or does BOESL do this for selected workers?
@@ -693,8 +707,8 @@ Bangladeshis go mainly into manufacturing: food, paper, plastics, electrical and
 ### 4.4 Step 3: Learn Korean, and what to study
 
 1. <a id="step-3-learn-korean-and-what-to-study-item-1"></a>**Get the textbook.** Every EPS-TOPIK question comes from an unpublished question bank based on HRD Korea's "EPS-TOPIK Standard Textbook" <sup>[3](#o3)</sup>. Download it free from epstopik.hrdkorea.or.kr/epstopik/book/std/standardBookList.do?lang=ko <sup>[3](#o3)</sup>.
-2. <a id="step-3-learn-korean-and-what-to-study-item-2"></a>**Know what is tested.** The test checks basic everyday Korean, the Korean needed in industry and understanding of Korean workplace culture <sup>[52](#o52)</sup>. It has 40 multiple-choice questions in 50 minutes: 20 reading (100 marks, 25 minutes) then 20 listening (100 marks, 25 minutes), with no break between <sup>[3](#o3)</sup>. In the Special EPS-TOPIK for returning workers, 8 of the 20 reading questions for manufacturing are job-related <sup>[58](#o58)</sup>.
-3. <a id="step-3-learn-korean-and-what-to-study-item-3"></a>**Where to learn.** In 2022 BOESL said Korean was taught at 40 government technical training centres across the country <sup>[N3 (2022)](#n3)</sup>. Korean is also taught at Dhaka University's Institute of Modern Languages and the Bangladesh Korea Technical Training Centre <sup>[N41 (2024)](#n41)</sup>. Its next course is four months from January 2027, for Tk 1,000. You need SSC and must know the 40 letters before the admission test. Apply by 20 December 2026 (Skills and training guide, Government training centres (TTCs)).
+2. <a id="step-3-learn-korean-and-what-to-study-item-2"></a>**Know what is tested.** The test checks basic everyday Korean, the Korean needed in industry and understanding of Korean workplace culture <sup>[54](#o54)</sup>. It has 40 multiple-choice questions in 50 minutes: 20 reading (100 marks, 25 minutes) then 20 listening (100 marks, 25 minutes), with no break between <sup>[3](#o3)</sup>. In the Special EPS-TOPIK for returning workers, 8 of the 20 reading questions for manufacturing are job-related <sup>[60](#o60)</sup>.
+3. <a id="step-3-learn-korean-and-what-to-study-item-3"></a>**Where to learn.** In 2022 BOESL said Korean was taught at 40 government technical training centres across the country <sup>[N3 (2022)](#n3)</sup>. Korean is also taught at Dhaka University's Institute of Modern Languages and the Bangladesh Korea Technical Training Centre <sup>[N43 (2024)](#n43)</sup>. Its next course is four months from January 2027, for Tk 1,000. You need SSC and must know the 40 letters before the admission test. Apply by 20 December 2026 (Skills and training guide, Government training centres (TTCs)).
 4. <a id="step-3-learn-korean-and-what-to-study-item-4"></a>**Know the gap.** Many who pass the test still lack practical Korean and cannot follow the regional dialects and accents of Korean cities, North South University researchers wrote in 2024 <sup>[N10 (2024)](#n10)</sup>.
 
 > **Need to know**
@@ -731,16 +745,16 @@ You'll need <sup>[3](#o3)</sup>:
 
 **Where:** the EPS-TOPIK CBT (computer-based test) centre, M floor, Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Dhaka-1000: the building BOESL is in; take the left-hand lift to M, between the 6th and 7th floors <sup>[3](#o3)</sup>. The 2026 tests were to start on 1 September 2026, with dates announced on 15 August <sup>[3](#o3)</sup>.
 
-You'll need <sup>[3](#o3), [59](#o59)</sup>:
+You'll need <sup>[3](#o3), [61](#o61)</sup>:
 - the admit card;
 - the original passport you registered with (no photocopy, and no police GD copy if it is lost).
 
-1. Find your seat number on BOESL's notice board, go to the BOESL briefing room, check your details on the candidate list and sign it <sup>[59](#o59)</sup>.
+1. Find your seat number on BOESL's notice board, go to the BOESL briefing room, check your details on the candidate list and sign it <sup>[61](#o61)</sup>.
 2. Get your identity checked in the briefing room in your session's slot: 08:00 to 09:00, 09:30 to 10:30, 12:00 to 13:00 or 13:30 to 14:30 <sup>[3](#o3)</sup>.
 3. Be inside the test room by 09:00, 10:30, 13:00 or 14:30 for your session, or you cannot sit the test <sup>[3](#o3)</sup>.
 4. Leave your phone, MP3 player, digital dictionary, digital watch, paper and pen outside: carrying them gets you expelled <sup>[3](#o3)</sup>.
 
-**The pass mark.** For Bangladesh in 2026, of those who score more than 120 out of 200, a set number pass in order of the highest marks <sup>[3](#o3)</sup>. Only those who pass may submit a job application under EPS <sup>[3](#o3)</sup>. HRD Korea announces the number of passers later <sup>[3](#o3)</sup>; in April 2026 it raised Bangladesh's annual qualifiers quota from 500 to 2,000 <sup>[49](#o49)</sup>.
+**The pass mark.** For Bangladesh in 2026, of those who score more than 120 out of 200, a set number pass in order of the highest marks <sup>[3](#o3)</sup>. Only those who pass may submit a job application under EPS <sup>[3](#o3)</sup>. HRD Korea announces the number of passers later <sup>[3](#o3)</sup>; in April 2026 it raised Bangladesh's annual qualifiers quota from 500 to 2,000 <sup>[51](#o51)</sup>.
 
 **Your result** is announced on the test day, on www.eps.go.kr, www.boesl.gov.bd and BOESL's notice board, and epstopik.hrdkorea.or.kr; it is valid for 2 years <sup>[3](#o3)</sup>.
 
@@ -769,10 +783,10 @@ The final list for the roster is published from the Korean test and skills test 
 
 ### 4.8 Step 7: Medical, job application and the roster
 
-1. <a id="step-7-medical-job-application-and-the-roster-item-1"></a>**Medical at the Civil Surgeon's office.** Final passers take a medical at the Civil Surgeon's office before going on the roster <sup>[3](#o3)</sup>. A medical taken before your result is announced is not accepted <sup>[53](#o53)</sup>. If anyone there harasses you or asks for unofficial money, tell the Civil Surgeon's senior officials, then report it on BOESL's form forms.gle/FDqhMJd7GrM4ZkYD6 <sup>[53](#o53)</sup>.
-2. <a id="step-7-medical-job-application-and-the-roster-item-2"></a>**Job application.** BOESL calls passers who are medically fit (in its June 2026 notice, to a set date and time) to Room 701, Probashi Kallyan Bhaban (7th floor), for an EPS briefing; you hand in HRD Korea's job application form and get a receipt <sup>[53](#o53), [3](#o3)</sup>. Each candidate gets a time slot by serial number (in August 2025: 10:00, 10:30, 12:00, 14:30 or 15:00) <sup>[N21](#n21)</sup>. Late submission delays your roster <sup>[53](#o53)</sup>.
+1. <a id="step-7-medical-job-application-and-the-roster-item-1"></a>**Medical at the Civil Surgeon's office.** Final passers take a medical at the Civil Surgeon's office before going on the roster <sup>[3](#o3)</sup>. A medical taken before your result is announced is not accepted <sup>[55](#o55)</sup>. If anyone there harasses you or asks for unofficial money, tell the Civil Surgeon's senior officials, then report it on BOESL's form forms.gle/FDqhMJd7GrM4ZkYD6 <sup>[55](#o55)</sup>.
+2. <a id="step-7-medical-job-application-and-the-roster-item-2"></a>**Job application.** BOESL calls passers who are medically fit (in its June 2026 notice, to a set date and time) to Room 701, Probashi Kallyan Bhaban (7th floor), for an EPS briefing; you hand in HRD Korea's job application form and get a receipt <sup>[55](#o55), [3](#o3)</sup>. Each candidate gets a time slot by serial number (in August 2025: 10:00, 10:30, 12:00, 14:30 or 15:00) <sup>[N21](#n21)</sup>. Late submission delays your roster <sup>[55](#o55)</sup>.
 
-   You'll need <sup>[53](#o53)</sup>:
+   You'll need <sup>[55](#o55)</sup>:
    - 1 colour passport-size photo on a white background;
    - the original medical-pass certificate (keep a photocopy);
    - the original passport and a clear colour copy with at least 395 days' validity left;
@@ -780,28 +794,28 @@ The final list for the roster is published from the Korean test and skills test 
    - if your name, date of birth or passport number is wrong anywhere, tell BOESL.
 
    You also sign an affidavit on Tk 300 non-judicial stamp paper that being on the roster does not guarantee a job <sup>[3](#o3)</sup>.
-3. <a id="step-7-medical-job-application-and-the-roster-item-3"></a>**E-mail BOESL within 12 hours.** Send five separate files (the job application in Word, at most 100 KB; the passport scan, at most 80 KB; the photo, at most 50 KB; the medical-fit certificate and the SSC certificate, at most 100 KB each) to boesleps@gmail.com, with your 16-digit EPS-TOPIK ID in the subject; if you don't, your data is not sent for the roster <sup>[53](#o53)</sup>.
-4. <a id="step-7-medical-job-application-and-the-roster-item-4"></a>**The roster.** BOESL sends your data to HRD Korea, which translates it into Korean, checks you meet the basic requirements, certifies you and puts you on the job-seeker roster on the job portal of Korea's Ministry of Employment and Labor <sup>[47](#o47), [3](#o3)</sup>. The roster lasts 1 year, renewable once: 2 years at most <sup>[8](#o8), [3](#o3)</sup>.
+3. <a id="step-7-medical-job-application-and-the-roster-item-3"></a>**E-mail BOESL within 12 hours.** Send five separate files (the job application in Word, at most 100 KB; the passport scan, at most 80 KB; the photo, at most 50 KB; the medical-fit certificate and the SSC certificate, at most 100 KB each) to boesleps@gmail.com, with your 16-digit EPS-TOPIK ID in the subject; if you don't, your data is not sent for the roster <sup>[55](#o55)</sup>.
+4. <a id="step-7-medical-job-application-and-the-roster-item-4"></a>**The roster.** BOESL sends your data to HRD Korea, which translates it into Korean, checks you meet the basic requirements, certifies you and puts you on the job-seeker roster on the job portal of Korea's Ministry of Employment and Labor <sup>[49](#o49), [3](#o3)</sup>. The roster lasts 1 year, renewable once: 2 years at most <sup>[8](#o8), [3](#o3)</sup>.
 5. <a id="step-7-medical-job-application-and-the-roster-item-5"></a>**Check it was done.** Log in to the EPS online system (www.eps.go.kr) with your own ID to see your roster status, any labour contract issued, selection by an employer and job progress; BOESL sees the same data <sup>[3](#o3)</sup>.
 
-   - **In Bangla:** open [eps.go.kr/eo/langMain.eo?langCD=bd](https://eps.go.kr/eo/langMain.eo?langCD=bd), and sign up with your EPS-TOPIK ID, or your date of birth, together with the passport or NID number you used for the test <sup>[60](#o60)</sup>. Your progress is under "অভিবাসন প্রক্রিয়া অবলোকন" <sup>[61](#o61)</sup>.
-   - **"Mediation" is not a job.** It means your application has gone to an employer to look at <sup>[N42 (2024)](#n42), [6:14](https://www.youtube.com/watch?v=9s3NDRaoo8c&t=374s)</sup>. If he chooses someone else, the word disappears <sup>[N42 (2024)](#n42), [4:57](https://www.youtube.com/watch?v=9s3NDRaoo8c&t=297s)</sup>.
-   - **"Hired"** means an employer has chosen you <sup>[N42 (2024)](#n42), [6:33](https://www.youtube.com/watch?v=9s3NDRaoo8c&t=393s)</sup>. The YouTube channel LearnOne Tech explained both words in June 2024, "as far as I know".
-   - **A broker asked for money?** The same site has a page for reporting it: "দূর্নীতি / দালাল সম্পর্কে রিপোর্ট" <sup>[61](#o61)</sup>.
+   - **In Bangla:** open [eps.go.kr/eo/langMain.eo?langCD=bd](https://eps.go.kr/eo/langMain.eo?langCD=bd), and sign up with your EPS-TOPIK ID, or your date of birth, together with the passport or NID number you used for the test <sup>[62](#o62)</sup>. Your progress is under "অভিবাসন প্রক্রিয়া অবলোকন" <sup>[63](#o63)</sup>.
+   - **"Mediation" is not a job.** It means your application has gone to an employer to look at <sup>[N44 (2024)](#n44), [6:14](https://www.youtube.com/watch?v=9s3NDRaoo8c&t=374s)</sup>. If he chooses someone else, the word disappears <sup>[N44 (2024)](#n44), [4:57](https://www.youtube.com/watch?v=9s3NDRaoo8c&t=297s)</sup>.
+   - **"Hired"** means an employer has chosen you <sup>[N44 (2024)](#n44), [6:33](https://www.youtube.com/watch?v=9s3NDRaoo8c&t=393s)</sup>. The YouTube channel LearnOne Tech explained both words in June 2024, "as far as I know".
+   - **A broker asked for money?** The same site has a page for reporting it: "দূর্নীতি / দালাল সম্পর্কে রিপোর্ট" <sup>[63](#o63)</sup>.
 
-**Police clearance comes later.** It is not needed with the job application, but one issued within 3 months must go with the visa form, so get it as soon as a labour contract is issued on the EPS site <sup>[53](#o53)</sup>. Apply at pcc.police.gov.bd: register, fill in your details, upload a passport scan attested by a first-class gazetted officer, and pay by treasury challan or online <sup>[51](#o51)</sup>. The fee is Tk 1,500 until 20 December 2026 and Tk 1,725 from 21 December <sup>[51](#o51), [62](#o62)</sup>. Track it by texting "PCC S \<reference number\>" to 26969, and collect it with a copy of your passport or application; an applicant who is abroad can have someone else collect it by uploading, with the application, an attested authorisation letter naming that person and their NID number <sup>[51](#o51)</sup>.
+**Police clearance comes later.** It is not needed with the job application, but one issued within 3 months must go with the visa form, so get it as soon as a labour contract is issued on the EPS site <sup>[55](#o55)</sup>. Apply at pcc.police.gov.bd: register, fill in your details, upload a passport scan attested by a first-class gazetted officer, and pay by treasury challan or online <sup>[53](#o53)</sup>. The fee is Tk 1,500 until 20 December 2026 and Tk 1,725 from 21 December <sup>[53](#o53), [64](#o64)</sup>. Track it by texting "PCC S \<reference number\>" to 26969, and collect it with a copy of your passport or application; an applicant who is abroad can have someone else collect it by uploading, with the application, an attested authorisation letter naming that person and their NID number <sup>[53](#o53)</sup>.
 
 <a id="step-8-wait-for-an-employer-and-how-employers-choose"></a>
 
 ### 4.9 Step 8: Wait for an employer, and how employers choose
 
-**How the job reaches you.** A Korean employer must first try for 7 days to hire Koreans through its local Job Center (Korea's public employment office) <sup>[46](#o46)</sup>. It then applies for an employment permit and is shown 3 roster candidates for each vacancy: either the Job Center refers them, or the employer picks, interviews and hires from 3 per vacancy on the EPS website <sup>[46](#o46)</sup>. Candidates are put in front of employers by random selection at that 1:3 ratio, and the employer chooses 1 of the 3 <sup>[3](#o3)</sup>.
+**How the job reaches you.** A Korean employer must first try for 7 days to hire Koreans through its local Job Center (Korea's public employment office) <sup>[48](#o48)</sup>. It then applies for an employment permit and is shown 3 roster candidates for each vacancy: either the Job Center refers them, or the employer picks, interviews and hires from 3 per vacancy on the EPS website <sup>[48](#o48)</sup>. Candidates are put in front of employers by random selection at that 1:3 ratio, and the employer chooses 1 of the 3 <sup>[3](#o3)</sup>.
 
 **What the employer looks at:** your photo, age, height, weight, work experience, skills, physical fitness and the video taken at your skills test <sup>[3](#o3)</sup>. Those high on the merit list tend to be noticed first <sup>[8](#o8)</sup>. A 2025 Korean press investigation found employers also weigh preferred nationality, age and physique <sup>[N18](#n18)</sup>. In a World Bank study of 2011 to 2015 hiring, Bangladesh ranked seventh among sending countries in employers' preferences <sup>[N5](#n5)</sup>.
 
-**No one can get you picked.** Whether, whom, when and from which country to hire is entirely the employer's decision; no person, organisation, sending agency or third party can intervene <sup>[3](#o3)</sup>. In Korea, anyone other than the Job Center who intervenes in selecting or hiring EPS workers faces up to 1 year in prison or a fine of up to KRW 10 million <sup>[47](#o47)</sup>.
+**No one can get you picked.** Whether, whom, when and from which country to hire is entirely the employer's decision; no person, organisation, sending agency or third party can intervene <sup>[3](#o3)</sup>. In Korea, anyone other than the Job Center who intervenes in selecting or hiring EPS workers faces up to 1 year in prison or a fine of up to KRW 10 million <sup>[49](#o49)</sup>.
 
-**If no employer picks you.** Korea keeps up to three times the quota on the roster: for a quota of 1,000, 3,000 are rostered and 2,000 will be deleted <sup>[8](#o8)</sup>. So about two-thirds of rostered candidates are likely to be dropped when the 2 years run out <sup>[8](#o8)</sup>. A deleted candidate must pass the Korean test and the other stages again <sup>[3](#o3)</sup>. In April 2026 HRD Korea refused to restore deleted Bangladeshis to the roster or set a special cut-off for them, but let eligible deleted workers sit the next test without the lottery <sup>[49](#o49)</sup>.
+**If no employer picks you.** Korea keeps up to three times the quota on the roster: for a quota of 1,000, 3,000 are rostered and 2,000 will be deleted <sup>[8](#o8)</sup>. So about two-thirds of rostered candidates are likely to be dropped when the 2 years run out <sup>[8](#o8)</sup>. A deleted candidate must pass the Korean test and the other stages again <sup>[3](#o3)</sup>. In April 2026 HRD Korea refused to restore deleted Bangladeshis to the roster or set a special cut-off for them, but let eligible deleted workers sit the next test without the lottery <sup>[51](#o51)</sup>.
 
 > **Need to know**
 > - How long does a rostered Bangladeshi typically wait for a labour contract in 2026?
@@ -810,14 +824,14 @@ The final list for the roster is published from the Korean test and skills test 
 
 ### 4.10 Step 9: The Standard Labour Contract: read it before you agree
 
-When the employer gets the permit, the conditions it wrote become a Standard Labour Contract (SLC), Korea's fixed-form employment contract, sent through HRD Korea to BOESL <sup>[46](#o46)</sup>. BOESL contacts you to confirm you agree, then returns it electronically and the contract is concluded <sup>[46](#o46), [47](#o47)</sup>. Any correction must be approved by HRD Korea <sup>[46](#o46)</sup>.
+When the employer gets the permit, the conditions it wrote become a Standard Labour Contract (SLC), Korea's fixed-form employment contract, sent through HRD Korea to BOESL <sup>[48](#o48)</sup>. BOESL contacts you to confirm you agree, then returns it electronically and the contract is concluded <sup>[48](#o48), [49](#o49)</sup>. Any correction must be approved by HRD Korea <sup>[48](#o48)</sup>.
 
 **Read these lines before you agree:**
 - **Wage:** at least Korea's minimum wage, KRW 10,320 an hour in 2026, paid at least once a month on a set payday <sup>[16](#o16)</sup>.
 - **Hours:** 8 a day and 40 a week, with at most 12 hours' overtime a week <sup>[16](#o16)</sup>.
-- **Probation:** at most 3 months; during it the hourly minimum wage can be cut by up to 10%, and the pay agreed in the contract cannot be lowered afterwards <sup>[47](#o47)</sup>.
+- **Probation:** at most 3 months; during it the hourly minimum wage can be cut by up to 10%, and the pay agreed in the contract cannot be lowered afterwards <sup>[49](#o49)</sup>.
 - **Housing and food:** the employer is not obliged to pay for them and may charge you, but only up to the amount written in the contract <sup>[32 (2022)](#o32)</sup>. Korea's guidance caps the charge at 20% of monthly ordinary wage for housing and food in a house or flat (13% in temporary housing such as containers or vinyl greenhouses), or 15% for housing alone (8% temporary) <sup>[32 (2022)](#o32)</sup>. Taking the money out of your wage in advance needs a separate written consent in your own language that matches the contract <sup>[32 (2022)](#o32)</sup>.
-- **Start date:** the contract takes effect on the day you enter Korea <sup>[46](#o46)</sup>.
+- **Start date:** the contract takes effect on the day you enter Korea <sup>[48](#o48)</sup>.
 
 BOESL's leaflet says an EPS job pays about Tk 2 lakh a month and allows up to nine and a half years' work over two terms <sup>[8](#o8)</sup>.
 
@@ -828,16 +842,16 @@ BOESL's leaflet says an EPS job pays about Tk 2 lakh a month and allows up to ni
 
 ### 4.11 Step 10: CCVI and the visa
 
-1. <a id="step-10-ccvi-and-the-visa-item-1"></a>**The employer gets the CCVI.** After the contract, the employer or its agent applies to Korea's Ministry of Justice immigration office for a Certificate for Confirmation of Visa Issuance (CCVI, also called a Visa Issuance Confirmation or VIC), with the CCVI application, a copy of the employment permit, a copy of the contract, its business registration and a guarantee of your identity <sup>[46](#o46)</sup>. The CCVI goes to HRD Korea, which passes it to you through BOESL <sup>[46](#o46)</sup>.
-2. <a id="step-10-ccvi-and-the-visa-item-2"></a>**Get a TB test.** The Korean Embassy's designated TB test centre in Dhaka is Praava Health, Plot 9, Road 17, Block C, Banani, Dhaka-1213: Tk 1,500 for an X-ray, Tk 7,000 with a sputum test <sup>[63](#o63)</sup>.
-3. <a id="step-10-ccvi-and-the-visa-item-3"></a>**Apply for the E-9 visa.** You'll need <sup>[46](#o46), [64](#o64)</sup>:
+1. <a id="step-10-ccvi-and-the-visa-item-1"></a>**The employer gets the CCVI.** After the contract, the employer or its agent applies to Korea's Ministry of Justice immigration office for a Certificate for Confirmation of Visa Issuance (CCVI, also called a Visa Issuance Confirmation or VIC), with the CCVI application, a copy of the employment permit, a copy of the contract, its business registration and a guarantee of your identity <sup>[48](#o48)</sup>. The CCVI goes to HRD Korea, which passes it to you through BOESL <sup>[48](#o48)</sup>.
+2. <a id="step-10-ccvi-and-the-visa-item-2"></a>**Get a TB test.** The Korean Embassy's designated TB test centre in Dhaka is Praava Health, Plot 9, Road 17, Block C, Banani, Dhaka-1213: Tk 1,500 for an X-ray, Tk 7,000 with a sputum test <sup>[65](#o65)</sup>.
+3. <a id="step-10-ccvi-and-the-visa-item-3"></a>**Apply for the E-9 visa.** You'll need <sup>[48](#o48), [66](#o66)</sup>:
    - the 2-page "Application for Visa for Those in Possession of Visa Issuance Confirmation", with bar code;
    - the CCVI;
    - a colour photo taken within 6 months;
    - a passport valid at least 6 months, and a photocopy;
    - a Bangladesh Police clearance and the TB result, each within 3 months.
 
-   VIC holders can apply at the Korea Visa Application Centre (KVAC), B&T Nehaleeya Tower, 2nd floor, Plot 80, Block B, Kamal Ataturk Avenue, Banani, Dhaka-1213, 9 am to 2 pm, without an appointment, in queue order <sup>[65](#o65), [66](#o66)</sup>. The KVAC only collects papers and returns passports; the Embassy of the Republic of Korea (4 Madani Avenue, Baridhara, Dhaka-1212) alone decides <sup>[65](#o65), [49](#o49)</sup>. BOESL's cost table includes Tk 5,400 for endorsement or visa processing <sup>[7 (2022)](#o7)</sup>.
+   VIC holders can apply at the Korea Visa Application Centre (KVAC), B&T Nehaleeya Tower, 2nd floor, Plot 80, Block B, Kamal Ataturk Avenue, Banani, Dhaka-1213, 9 am to 2 pm, without an appointment, in queue order <sup>[67](#o67), [68](#o68)</sup>. The KVAC only collects papers and returns passports; the Embassy of the Republic of Korea (4 Madani Avenue, Baridhara, Dhaka-1212) alone decides <sup>[67](#o67), [51](#o51)</sup>. BOESL's cost table includes Tk 5,400 for endorsement or visa processing <sup>[7 (2022)](#o7)</sup>.
 
 > **Need to know**
 > - Does BOESL submit EPS workers' visa applications to the Embassy in a group, or does each worker go to the KVAC?
@@ -847,30 +861,30 @@ BOESL's leaflet says an EPS job pays about Tk 2 lakh a month and allows up to ni
 
 ### 4.12 Step 11: Before you fly
 
-1. <a id="step-11-before-you-fly-item-1"></a>**Pre-departure training.** EPS workers with a contract take pre-departure training in their own country, lasting 1 to 2.5 weeks <sup>[47](#o47)</sup>. In August 2026 BOESL ran a 13-day course for 124 workers with job offers at the Bangladesh-Korea Technical Training Centre, Mirpur: 10 days of Korean language, culture, behaviour and work, with the HRD Korea EPS Center; 3 days of welding, grinding and physical exercise in BOESL's welding lab; and a day's industrial attachment at BITAC (Bangladesh Industrial Technical Assistance Centre) <sup>[N40](#n40)</sup>. BOESL paid for it <sup>[N40](#n40)</sup>.
-2. <a id="step-11-before-you-fly-item-2"></a>**BMET clearance (the smart card).** BOESL's charges include the smart card fee (Tk 250), welfare fee, insurance premium and immigration clearance ([Who pays what](#who-pays-what)) <sup>[7 (2022)](#o7)</sup>. The smart card is your emigration clearance; with it you need no separate Welfare Board membership, and your family gets a Tk 3 lakh grant if you die abroad <sup>[67](#o67), [68](#o68)</sup>. Check it is real at portal.wewb.gov.bd/bmet-wewbm-check; welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards before departure <sup>[67](#o67), [50](#o50)</sup>.
-3. <a id="step-11-before-you-fly-item-3"></a>**Bangladesh insurance.** Workers leaving with BMET clearance are insured by Jiban Bima Corporation for Tk 10 lakh, for a one-time Tk 1,000 premium, for 5 years from the smart card's date <sup>[69 (2024)](#o69), [38](#o38)</sup>. It pays on death, permanent disability, and Tk 50,000 for job loss with return within 6 months <sup>[38](#o38), [69 (2024)](#o69)</sup>.
-4. <a id="step-11-before-you-fly-item-4"></a>**A loan, if you need one.** PKB (Probashi Kallyan Bank, the government bank for migrant workers) lends up to Tk 3 lakh at 9% simple interest a year over up to 3 years, decided within 7 working days of complete papers <sup>[70](#o70)</sup>. You must be 18 to 60, not in default, and live permanently in the branch's area, with two guarantors <sup>[70](#o70)</sup>. Apply at the branch for your permanent address or online on mygov.bd, paying nothing when you apply <sup>[71 (2019)](#o71)</sup>. Bring the bank's free application form, 3 recent photos, copies of your NID, passport, visa and BMET card, and 3 signed cheque leaves from an active account in your own name with its statement, and open a PKB savings account with at least Tk 500 <sup>[70](#o70)</sup>. PKB helpline 16238; loans department 01716-175560, migration@pkb.gov.bd <sup>[70](#o70), [72](#o72)</sup>.
-5. <a id="step-11-before-you-fly-item-5"></a>**Flights.** There is no direct Dhaka-Korea flight; Bangladeshis in Korea said in 2026 that they mostly fly through a third country, which takes longer and costs more <sup>[N43](#n43)</sup>.
+1. <a id="step-11-before-you-fly-item-1"></a>**Pre-departure training.** EPS workers with a contract take pre-departure training in their own country, lasting 1 to 2.5 weeks <sup>[49](#o49)</sup>. In August 2026 BOESL ran a 13-day course for 124 workers with job offers at the Bangladesh-Korea Technical Training Centre, Mirpur: 10 days of Korean language, culture, behaviour and work, with the HRD Korea EPS Center; 3 days of welding, grinding and physical exercise in BOESL's welding lab; and a day's industrial attachment at BITAC (Bangladesh Industrial Technical Assistance Centre) <sup>[N42](#n42)</sup>. BOESL paid for it <sup>[N42](#n42)</sup>.
+2. <a id="step-11-before-you-fly-item-2"></a>**BMET clearance (the smart card).** BOESL's charges include the smart card fee (Tk 250), welfare fee, insurance premium and immigration clearance ([Who pays what](#who-pays-what)) <sup>[7 (2022)](#o7)</sup>. The smart card is your emigration clearance; with it you need no separate Welfare Board membership, and your family gets a Tk 3 lakh grant if you die abroad <sup>[69](#o69), [70](#o70)</sup>. Check it is real at portal.wewb.gov.bd/bmet-wewbm-check; welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards before departure <sup>[69](#o69), [52](#o52)</sup>.
+3. <a id="step-11-before-you-fly-item-3"></a>**Bangladesh insurance.** Workers leaving with BMET clearance are insured by Jiban Bima Corporation for Tk 10 lakh, for a one-time Tk 1,000 premium, for 5 years from the smart card's date <sup>[71 (2024)](#o71), [38](#o38)</sup>. It pays on death, permanent disability, and Tk 50,000 for job loss with return within 6 months <sup>[38](#o38), [71 (2024)](#o71)</sup>.
+4. <a id="step-11-before-you-fly-item-4"></a>**A loan, if you need one.** PKB (Probashi Kallyan Bank, the government bank for migrant workers) lends up to Tk 3 lakh at 9% simple interest a year over up to 3 years, decided within 7 working days of complete papers <sup>[72](#o72)</sup>. You must be 18 to 60, not in default, and live permanently in the branch's area, with two guarantors <sup>[72](#o72)</sup>. Apply at the branch for your permanent address or online on mygov.bd, paying nothing when you apply <sup>[73 (2019)](#o73)</sup>. Bring the bank's free application form, 3 recent photos, copies of your NID, passport, visa and BMET card, and 3 signed cheque leaves from an active account in your own name with its statement, and open a PKB savings account with at least Tk 500 <sup>[72](#o72)</sup>. PKB helpline 16238; loans department 01716-175560, migration@pkb.gov.bd <sup>[72](#o72), [74](#o74)</sup>.
+5. <a id="step-11-before-you-fly-item-5"></a>**Flights.** There is no direct Dhaka-Korea flight; Bangladeshis in Korea said in 2026 that they mostly fly through a third country, which takes longer and costs more <sup>[N45](#n45)</sup>.
 6. <a id="step-11-before-you-fly-item-6"></a>**Pack and check.** Keep one set of copies of all papers at home and at least 3 with you, and open at least 2 bank accounts before going, one in your name and one in a family member's <sup>[38](#o38)</sup>. Never carry a packet for anyone whose contents you don't know <sup>[38](#o38)</sup>.
 
 > **Need to know**
-> - Do EPS workers also do BMET's 3-day PDO (pre-departure orientation), or does BOESL's PEPT training replace it <sup>[50](#o50), [7 (2022)](#o7)</sup>?
+> - Do EPS workers also do BMET's 3-day PDO (pre-departure orientation), or does BOESL's PEPT training replace it <sup>[52](#o52), [7 (2022)](#o7)</sup>?
 > - Who books and pays the flight: does BOESL book a group flight, as its "committed candidates and flight information" notices suggest?
 
 <a id="step-12-arrival-employment-training-and-the-four-insurances"></a>
 
 ### 4.13 Step 12: Arrival, employment training and the four insurances
 
-1. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-1"></a>**At Incheon airport** you are escorted in by BOESL, handed to HRD Korea staff, checked, and passed to the escort of the training institution for your country and industry <sup>[47](#o47), [46](#o46)</sup>. KBIZ (the Korea Federation of SMEs) meets workers at the airport, runs their medical and training, and hands them to the employer <sup>[8](#o8)</sup>.
-2. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-2"></a>**Employment training:** at least 16 hours over 2 nights and 3 days, covering Korean, Korean culture, the laws that apply to you, occupational safety and health and basic skills <sup>[46](#o46)</sup>. The employer must have you trained within 15 days of entry, the training counts as work, and the employer pays <sup>[46](#o46)</sup>. Bangladeshi manufacturing and services workers train with KBIZ; farm workers with NongHyup (the National Agricultural Cooperative Federation); fishing workers with Suhyup (the National Federation of Fisheries Cooperatives); construction workers with the Construction Association of Korea <sup>[46](#o46)</sup>.
-3. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-3"></a>**Health check:** done during training <sup>[46](#o46)</sup>. A worker who tests positive for drugs or tuberculosis after entering is sent home at his own cost <sup>[3](#o3)</sup>.
-4. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-4"></a>**The four insurances.** The EPS law requires four insurances just for foreign workers, on top of Korea's social insurances; all are signed during training <sup>[33](#o33), [46](#o46)</sup>. Departure guarantee, return cost and casualty insurance are run by Samsung Fire & Marine, and wage guarantee insurance by SGI Seoul Guarantee <sup>[33](#o33)</sup>.
+1. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-1"></a>**At Incheon airport** you are escorted in by BOESL, handed to HRD Korea staff, checked, and passed to the escort of the training institution for your country and industry <sup>[49](#o49), [48](#o48)</sup>. KBIZ (the Korea Federation of SMEs) meets workers at the airport, runs their medical and training, and hands them to the employer <sup>[8](#o8)</sup>.
+2. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-2"></a>**Employment training:** at least 16 hours over 2 nights and 3 days, covering Korean, Korean culture, the laws that apply to you, occupational safety and health and basic skills <sup>[48](#o48)</sup>. The employer must have you trained within 15 days of entry, the training counts as work, and the employer pays <sup>[48](#o48)</sup>. Bangladeshi manufacturing and services workers train with KBIZ; farm workers with NongHyup (the National Agricultural Cooperative Federation); fishing workers with Suhyup (the National Federation of Fisheries Cooperatives); construction workers with the Construction Association of Korea <sup>[48](#o48)</sup>.
+3. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-3"></a>**Health check:** done during training <sup>[48](#o48)</sup>. A worker who tests positive for drugs or tuberculosis after entering is sent home at his own cost <sup>[3](#o3)</sup>.
+4. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-4"></a>**The four insurances.** The EPS law requires four insurances just for foreign workers, on top of Korea's social insurances; all are signed during training <sup>[33](#o33), [48](#o48)</sup>. Departure guarantee, return cost and casualty insurance are run by Samsung Fire & Marine, and wage guarantee insurance by SGI Seoul Guarantee <sup>[33](#o33)</sup>.
    - **Departure guarantee insurance (출국만기보험, employer):** taken out within 15 days of the contract taking effect, 8.3% of your monthly ordinary wage every month, as your severance pay <sup>[33](#o33), [39](#o39)</sup>. An employer who does not take it out within 15 days faces a fine of up to KRW 5 million <sup>[33](#o33)</sup>. It is paid to you only if you worked at least 1 year at the same workplace and leave Korea (not on a temporary trip); if you leave before 1 year, it goes to the employer <sup>[39](#o39)</sup>. If it is less than legal severance pay, the employer must pay the difference <sup>[39](#o39)</sup>.
-   - **Wage guarantee insurance (보증보험, employer):** compulsory for employers with fewer than 300 regular workers or not covered by the Wage Claim Guarantee Act; it pays up to KRW 4,000,000 of unpaid wages (to claim, see [If you aren't paid](#if-you-arent-paid)) <sup>[33](#o33), [73](#o73)</sup>.
-   - **Return cost insurance (귀국비용보험, you):** KRW 500,000 for Bangladeshis, who fall in the "other countries" group (KRW 400,000 for China, the Philippines, Indonesia, Thailand and Vietnam, KRW 600,000 for Sri Lanka), paid within 3 months of entry, in one go or up to 3 instalments, into the bank account opened during training <sup>[39](#o39), [33](#o33)</sup>. Not taking it out can bring a fine of up to KRW 5 million <sup>[74](#o74)</sup>. It is paid back into your own account before you leave, with a little interest after a year, and to your family if you die <sup>[39](#o39)</sup>.
+   - **Wage guarantee insurance (보증보험, employer):** compulsory for employers with fewer than 300 regular workers or not covered by the Wage Claim Guarantee Act; it pays up to KRW 4,000,000 of unpaid wages (to claim, see [If you aren't paid](#if-you-arent-paid)) <sup>[33](#o33), [75](#o75)</sup>.
+   - **Return cost insurance (귀국비용보험, you):** KRW 500,000 for Bangladeshis, who fall in the "other countries" group (KRW 400,000 for China, the Philippines, Indonesia, Thailand and Vietnam, KRW 600,000 for Sri Lanka), paid within 3 months of entry, in one go or up to 3 instalments, into the bank account opened during training <sup>[39](#o39), [33](#o33)</sup>. Not taking it out can bring a fine of up to KRW 5 million <sup>[76](#o76)</sup>. It is paid back into your own account before you leave, with a little interest after a year, and to your family if you die <sup>[39](#o39)</sup>.
    - **Casualty insurance (상해보험, you):** a one-off KRW 15,600, paid within 15 days of the contract taking effect, for the contract period <sup>[33](#o33), [39](#o39)</sup>. It pays only for death or disability from causes not related to work, not for ordinary hospital treatment: up to KRW 30 million for death or permanent disability from a non-work accident and KRW 15 million for death or severe disability from illness; unused premium is refunded when you leave <sup>[33](#o33), [39](#o39)</sup>.
-5. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-5"></a>**To the workplace.** If the health check is clear and training is complete, the employer collects you from the training institution <sup>[46](#o46)</sup>.
+5. <a id="step-12-arrival-employment-training-and-the-four-insurances-item-5"></a>**To the workplace.** If the health check is clear and training is complete, the employer collects you from the training institution <sup>[48](#o48)</sup>.
 
 **Claiming the insurances when you leave:** follow the checklist in Coming home (see [Before you leave Korea](#before-you-leave-korea)) <sup>[39](#o39)</sup>.
 
@@ -878,7 +892,7 @@ BOESL's leaflet says an EPS job pays about Tk 2 lakh a month and allows up to ni
 
 ### 4.14 Step 13: Alien registration card
 
-Anyone staying more than 90 days must register within 90 days of entry at the immigration office for their place of residence and get a residence (alien registration) card, the ARC (외국인등록증) <sup>[75](#o75), [11](#o11)</sup>. You'll need the application form, your passport, a 3.5 x 4.5 cm colour photo, the documents for your status and KRW 35,000; book a visit on HiKorea (www.hikorea.go.kr) first <sup>[75](#o75)</sup>. The card comes in about four weeks, in person or by post <sup>[75](#o75)</sup>. Carry it at all times; it is your ID for opening a bank account, and registration also enrols you in health insurance <sup>[75](#o75), [76](#o76), [77](#o77)</sup>.
+Anyone staying more than 90 days must register within 90 days of entry at the immigration office for their place of residence and get a residence (alien registration) card, the ARC (외국인등록증) <sup>[77](#o77), [11](#o11)</sup>. You'll need the application form, your passport, a 3.5 x 4.5 cm colour photo, the documents for your status and KRW 35,000; book a visit on HiKorea (www.hikorea.go.kr) first <sup>[77](#o77)</sup>. The card comes in about four weeks, in person or by post <sup>[77](#o77)</sup>. Carry it at all times; it is your ID for opening a bank account, and registration also enrols you in health insurance <sup>[77](#o77), [78](#o78), [40](#o40)</sup>.
 
 Report a change of address within 15 days of moving <sup>[16](#o16)</sup>. Not registering is a ground for deportation and can bring up to 1 year in prison or a KRW 10 million fine <sup>[11](#o11)</sup>.
 
@@ -890,67 +904,67 @@ Report a change of address within 15 days of moving <sup>[16](#o16)</sup>. Not r
 
 ### 4.15 Coming back: the sincere worker re-entry and the Special EPS-TOPIK
 
-**Sincere worker (성실근로자) re-entry.** Korea started the "sincere worker" re-entry system on 2 July 2012 to stop workers overstaying and keep skilled ones <sup>[78](#o78)</sup>. An E-9 worker whose 4 years 10 months have run out can, at the employer's request, leave Korea and come back after 1 month to the same workplace <sup>[79](#o79)</sup>.
+**Sincere worker (성실근로자) re-entry.** Korea started the "sincere worker" re-entry system on 2 July 2012 to stop workers overstaying and keep skilled ones <sup>[79](#o79)</sup>. An E-9 worker whose 4 years 10 months have run out can, at the employer's request, leave Korea and come back after 1 month to the same workplace <sup>[80](#o80)</sup>.
 
-You qualify if <sup>[79](#o79)</sup>:
+You qualify if <sup>[80](#o80)</sup>:
 - you stayed at one workplace until the 4 years 10 months ran out, or changed workplace within the same industry or for reasons not your fault and have at least a 1-year contract with your last employer;
 - your total stay on E-9 is under 5 years (6 if extended);
 - you have a contract of at least 1 year from the day you return;
-- the business is in a sector where Koreans are hard to hire <sup>[74](#o74)</sup>.
+- the business is in a sector where Koreans are hard to hire <sup>[76](#o76)</sup>.
 
-1. You and the employer sign the contract <sup>[79](#o79)</sup>.
-2. The employer applies 90 to 7 days before your re-employment period ends, with your signed consent, the standard contract, copies of your alien registration card and passport, and your departure notice <sup>[79](#o79)</sup>.
-3. The employment permit is issued; you leave Korea <sup>[79](#o79)</sup>.
-4. After 1 month you return in a group under HRD Korea's entry plan, take the health check and insurance, and go back to the employer <sup>[79](#o79)</sup>. You skip the Korean test, skills test and employment training <sup>[79](#o79)</sup>.
-5. Back in Bangladesh, within a week, e-mail BOESL the arrival-report form and a colour passport scan (JPEG, at most 200 KB) to committedeps@gmail.com, with the reference and registration numbers from BOESL's list in the subject <sup>[80](#o80)</sup>.
+1. You and the employer sign the contract <sup>[80](#o80)</sup>.
+2. The employer applies 90 to 7 days before your re-employment period ends, with your signed consent, the standard contract, copies of your alien registration card and passport, and your departure notice <sup>[80](#o80)</sup>.
+3. The employment permit is issued; you leave Korea <sup>[80](#o80)</sup>.
+4. After 1 month you return in a group under HRD Korea's entry plan, take the health check and insurance, and go back to the employer <sup>[80](#o80)</sup>. You skip the Korean test, skills test and employment training <sup>[80](#o80)</sup>.
+5. Back in Bangladesh, within a week, e-mail BOESL the arrival-report form and a colour passport scan (JPEG, at most 200 KB) to committedeps@gmail.com, with the reference and registration numbers from BOESL's list in the subject <sup>[81](#o81)</sup>.
 
-It is allowed only once and gives another 3 years plus 1 year 10 months <sup>[79](#o79)</sup>.
+It is allowed only once and gives another 3 years plus 1 year 10 months <sup>[80](#o80)</sup>.
 
-**Special EPS-TOPIK, for returnees without an employer.** Workers who left Korea voluntarily within their permitted stay (on or after 1 January 2010) can sit a separate Special EPS-TOPIK; if HRD Korea finds you did not leave voluntarily, your test is void whatever your score <sup>[58](#o58)</sup>. Those who worked more than a year at their last workplace and test for the same industry can be placed directly with a job ("designated job placement") <sup>[58](#o58)</sup>. Passers are chosen from those scoring 120 or more, by each country's quota <sup>[58](#o58)</sup>. In 2026 HRD Korea listed 936 Bangladeshi returnees; they registered on brms.boesl.gov.bd on 10 and 11 March for Tk 3,916 (US$28 test fee, Tk 3,416, plus Tk 500), sat the test on 8 May and got results on 8 June <sup>[81](#o81)</sup>. Returnees who took HRD Korea's resettlement support training paid no test fee and could get up to 25 extra points, and those who came home after seasonal work got 10 <sup>[81](#o81)</sup>.
+**Special EPS-TOPIK, for returnees without an employer.** Workers who left Korea voluntarily within their permitted stay (on or after 1 January 2010) can sit a separate Special EPS-TOPIK; if HRD Korea finds you did not leave voluntarily, your test is void whatever your score <sup>[60](#o60)</sup>. Those who worked more than a year at their last workplace and test for the same industry can be placed directly with a job ("designated job placement") <sup>[60](#o60)</sup>. Passers are chosen from those scoring 120 or more, by each country's quota <sup>[60](#o60)</sup>. In 2026 HRD Korea listed 936 Bangladeshi returnees; they registered on brms.boesl.gov.bd on 10 and 11 March for Tk 3,916 (US$28 test fee, Tk 3,416, plus Tk 500), sat the test on 8 May and got results on 8 June <sup>[82](#o82)</sup>. Returnees who took HRD Korea's resettlement support training paid no test fee and could get up to 25 extra points, and those who came home after seasonal work got 10 <sup>[82](#o82)</sup>.
 
 <a id="e-8-seasonal-agricultural-work"></a>
 
 ### 4.16 E-8 seasonal agricultural work
 
-The E-8 visa lets Korean local governments (counties and cities) hire foreign workers legally for a short period in the busy farming and fishing seasons <sup>[82](#o82)</sup>. Korea's Ministry of Justice shares out seasonal workers to local governments twice a year, judging each one's capacity to manage them and to prevent human-rights abuses and absconding <sup>[82](#o82)</sup>.
+The E-8 visa lets Korean local governments (counties and cities) hire foreign workers legally for a short period in the busy farming and fishing seasons <sup>[83](#o83)</sup>. Korea's Ministry of Justice shares out seasonal workers to local governments twice a year, judging each one's capacity to manage them and to prevent human-rights abuses and absconding <sup>[83](#o83)</sup>.
 
 **Is Bangladesh a source?** Yes, through MoUs that BOESL runs; private agencies have not managed to send workers:
 - *Private agencies, 2023-24.* KM International got demand for over 2,000 seasonal workers and collected 700 passports; the Bangladesh Embassy's labour wing in Seoul inspected the employers and attested demand letters for 80, and the ministry approved, but the Korean Embassy issued no visas: the job letters were for 90 days, which needs a 3-month C-4-5 visa that Korea was not issuing for recruitment, and KM returned the passports <sup>[N11 (2024)](#n11)</sup>. Korea's Hampyeong-gun (Hampyeong County) had signed an MoU with Chapainawabganj Zila Parishad (district council), but the agency Hope Human Resources could not send workers under Korea's rules <sup>[N11 (2024)](#n11)</sup>. The E-8, for up to eight months, needs an agreement with a Korean local government, and in April 2024 the Korean Embassy was not issuing visas for any job under a year <sup>[N11 (2024)](#n11)</sup>.
-- In April 2025 the first 25 Bangladeshis went as E-8 workers to fisheries companies under an MoU between the Ministry of Expatriates' Welfare and a Korean company <sup>[N44](#n44)</sup>.
-- In March 2026 BOESL recruited 20 workers (16 men, 4 women) for farms in Hampyeong County under an MoU between the Ministry and the county, for 3 to 8 months at KRW 10,030 an hour <sup>[83](#o83)</sup>.
+- In April 2025 the first 25 Bangladeshis went as E-8 workers to fisheries companies under an MoU between the Ministry of Expatriates' Welfare and a Korean company <sup>[N46](#n46)</sup>.
+- In March 2026 BOESL recruited 20 workers (16 men, 4 women) for farms in Hampyeong County under an MoU between the Ministry and the county, for 3 to 8 months at KRW 10,030 an hour <sup>[84](#o84)</sup>.
 
-BOESL says no organisation other than a government one can send E-8 workers from Bangladesh under Korean rules <sup>[83](#o83)</sup>.
+BOESL says no organisation other than a government one can send E-8 workers from Bangladesh under Korean rules <sup>[84](#o84)</sup>.
 
 **How they recruit (Hampyeong, 2026).**
-1. Only genuine farmers living in Rajshahi division and listed with the Department of Agricultural Extension could apply, aged 30 to 39, Korean-speaking, with over 1 year's farm experience certified by the upazila or district agricultural extension office and a passport valid at least 1 year; roster-deleted EPS candidates from Rajshahi got priority <sup>[83](#o83)</sup>. As for EPS, colour-blind people, drug users, people with syphilis or a criminal punishment, people who stayed illegally in Korea and people barred from leaving Bangladesh were excluded <sup>[83](#o83)</sup>.
-2. Applications ran on brms.boesl.gov.bd from 10 am to 3:30 pm on 16 March 2026, first come, first served, and closed automatically at 300 registrations for 20 places <sup>[83](#o83)</sup>. Register, verify with the OTP sent to your phone, log in, complete your profile (personal details, passport, work experience with the certificate as a PDF, family) and pay the Tk 100 fee by mobile banking <sup>[84](#o84), [83](#o83)</sup>.
-3. Those selected pay Tk 60,700 (service charge, training, travel tax, VAT, visa, welfare fee and insurance), a separate processing fee by pay order, and the air fare both ways <sup>[83](#o83)</sup>.
-4. Two guarantors (a parent, sibling, spouse or close relative who is a government employee) each give BOESL an account-payee MICR cheque for Tk 5 lakh, and the worker signs a promise on Tk 300 stamp paper to come back <sup>[83](#o83)</sup>. The cheques are used if the worker avoids the job or overstays, and are returned when the worker comes home <sup>[83](#o83)</sup>. The guarantors need not hold Tk 5 lakh in their accounts, and BOESL takes all money from selected workers by pay order <sup>[83](#o83)</sup>.
+1. Only genuine farmers living in Rajshahi division and listed with the Department of Agricultural Extension could apply, aged 30 to 39, Korean-speaking, with over 1 year's farm experience certified by the upazila or district agricultural extension office and a passport valid at least 1 year; roster-deleted EPS candidates from Rajshahi got priority <sup>[84](#o84)</sup>. As for EPS, colour-blind people, drug users, people with syphilis or a criminal punishment, people who stayed illegally in Korea and people barred from leaving Bangladesh were excluded <sup>[84](#o84)</sup>.
+2. Applications ran on brms.boesl.gov.bd from 10 am to 3:30 pm on 16 March 2026, first come, first served, and closed automatically at 300 registrations for 20 places <sup>[84](#o84)</sup>. Register, verify with the OTP sent to your phone, log in, complete your profile (personal details, passport, work experience with the certificate as a PDF, family) and pay the Tk 100 fee by mobile banking <sup>[85](#o85), [84](#o84)</sup>.
+3. Those selected pay Tk 60,700 (service charge, training, travel tax, VAT, visa, welfare fee and insurance), a separate processing fee by pay order, and the air fare both ways <sup>[84](#o84)</sup>.
+4. Two guarantors (a parent, sibling, spouse or close relative who is a government employee) each give BOESL an account-payee MICR cheque for Tk 5 lakh, and the worker signs a promise on Tk 300 stamp paper to come back <sup>[84](#o84)</sup>. The cheques are used if the worker avoids the job or overstays, and are returned when the worker comes home <sup>[84](#o84)</sup>. The guarantors need not hold Tk 5 lakh in their accounts, and BOESL takes all money from selected workers by pay order <sup>[84](#o84)</sup>.
 
-**The risks.** The worker must do whatever work the employer needs and return on time; workers who return get priority next time <sup>[83](#o83)</sup>. A worker who returns after seasonal work also earns 10 points towards a later Special EPS-TOPIK <sup>[81](#o81)</sup>.
+**The risks.** The worker must do whatever work the employer needs and return on time; workers who return get priority next time <sup>[84](#o84)</sup>. A worker who returns after seasonal work also earns 10 points towards a later Special EPS-TOPIK <sup>[82](#o82)</sup>.
 
-**The scams.** BOESL says anyone asking money beyond its set charge is a fraudster <sup>[83](#o83)</sup>. In 2024 private-sector recruiters described Korean seasonal farm work (dried-fish processing, vegetable farms, pig farms) as eight months' work, three months' leave and eight more months, with the employer paying the fares for the leave trip, over Tk 1.5 lakh a month and no Korean needed; Korea takes seasonal workers for jobs such as dried-fish processing, vegetable farming and pig farming, but none of KM International's workers got a visa <sup>[N11 (2024)](#n11)</sup>. Applying online does not guarantee an interview or selection, and BOESL takes no charge until you are finally selected <sup>[83](#o83)</sup>.
+**The scams.** BOESL says anyone asking money beyond its set charge is a fraudster <sup>[84](#o84)</sup>. In 2024 private-sector recruiters described Korean seasonal farm work (dried-fish processing, vegetable farms, pig farms) as eight months' work, three months' leave and eight more months, with the employer paying the fares for the leave trip, over Tk 1.5 lakh a month and no Korean needed; Korea takes seasonal workers for jobs such as dried-fish processing, vegetable farming and pig farming, but none of KM International's workers got a visa <sup>[N11 (2024)](#n11)</sup>. Applying online does not guarantee an interview or selection, and BOESL takes no charge until you are finally selected <sup>[84](#o84)</sup>.
 
-**Where to get help:** BOESL, Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000, +88-02-58313838, 48319125 or 48317515, info@boesl.gov.bd <sup>[83](#o83)</sup>; for fraud, see ["Where to get help, by stage"](#where-to-get-help-by-stage).
+**Where to get help:** BOESL, Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000, +88-02-58313838, 48319125 or 48317515, info@boesl.gov.bd <sup>[84](#o84)</sup>; for fraud, see ["Where to get help, by stage"](#where-to-get-help-by-stage).
 
 > **Need to know**
 > - Which Korean company signed the 2025 fisheries E-8 MoU, and which other counties have E-8 MoUs with Bangladesh?
-> - Does the Tk 60,700 E-8 total rise with the welfare fee's increase to Tk 5,500 from 1 October 2026 <sup>[83](#o83), [29](#o29)</sup>?
+> - Does the Tk 60,700 E-8 total rise with the welfare fee's increase to Tk 5,500 from 1 October 2026 <sup>[84](#o84), [29](#o29)</sup>?
 > - What happened to the 2025 E-8 group: did they finish and come home, and were any guarantor cheques cashed?
 
 <a id="e-10-seafarers-on-coastal-fishing-boats"></a>
 
 ### 4.17 E-10 seafarers on coastal fishing boats
 
-Foreign fishers enter Korea by boat size: boats under 20 tonnes, fish farms and salt farms hire through EPS on an E-9 visa (run by the Ministry of Employment and Labor and HRD Korea), while boats of 20 tonnes or more hire through the "foreign seafarer system" on an E-10-2 visa (run by the Ministry of Oceans and Fisheries and Suhyup) <sup>[N45 (2023)](#n45)</sup>.
+Foreign fishers enter Korea by boat size: boats under 20 tonnes, fish farms and salt farms hire through EPS on an E-9 visa (run by the Ministry of Employment and Labor and HRD Korea), while boats of 20 tonnes or more hire through the "foreign seafarer system" on an E-10-2 visa (run by the Ministry of Oceans and Fisheries and Suhyup) <sup>[N47 (2023)](#n47)</sup>.
 
-**Is Bangladesh a source country?** For E-9 fishing, yes: Korea lists Bangladesh as a specialised sending country for E-9 fishing, and the 2026 BOESL notice mentions Bangladeshis deleted from the fishing roster <sup>[48](#o48), [3](#o3)</sup>. For E-10, Suhyup's 2023 report names Indonesia, Vietnam, China and Myanmar as the source countries, not Bangladesh <sup>[N45 (2023)](#n45)</sup>.
+**Is Bangladesh a source country?** For E-9 fishing, yes: Korea lists Bangladesh as a specialised sending country for E-9 fishing, and the 2026 BOESL notice mentions Bangladeshis deleted from the fishing roster <sup>[50](#o50), [3](#o3)</sup>. For E-10, Suhyup's 2023 report names Indonesia, Vietnam, China and Myanmar as the source countries, not Bangladesh <sup>[N47 (2023)](#n47)</sup>.
 
-**How E-10 recruits.** E-10 runs on private contracts: Suhyup with Korean management firms, and those firms with sending companies abroad, which recruit people with boat experience or fisheries schooling; EPS instead recruits through government agencies on Korean test scores <sup>[N45 (2023)](#n45)</sup>.
+**How E-10 recruits.** E-10 runs on private contracts: Suhyup with Korean management firms, and those firms with sending companies abroad, which recruit people with boat experience or fisheries schooling; EPS instead recruits through government agencies on Korean test scores <sup>[N47 (2023)](#n47)</sup>.
 
-**The risks.** Suhyup sets a cap on what E-10 sending firms may charge (US$4,900, about KRW 7 million), but Korea has in effect no law regulating these fees <sup>[N46](#n46)</sup>. In 2026 an Indonesian E-10 fisher told Newstapa he paid about KRW 13 million, half as an "escape deposit" against running away <sup>[N46](#n46)</sup>. He described working 3 am to 9 pm, about five hours' sleep, up to 40 days at sea with no contact home, and no life jacket <sup>[N46](#n46)</sup>. In 2025, 9,517 foreigners worked on Korean coastal boats of 20 tonnes or more, over half the crew <sup>[N46](#n46)</sup>.
+**The risks.** Suhyup sets a cap on what E-10 sending firms may charge (US$4,900, about KRW 7 million), but Korea has in effect no law regulating these fees <sup>[N48](#n48)</sup>. In 2026 an Indonesian E-10 fisher told Newstapa he paid about KRW 13 million, half as an "escape deposit" against running away <sup>[N48](#n48)</sup>. He described working 3 am to 9 pm, about five hours' sleep, up to 40 days at sea with no contact home, and no life jacket <sup>[N48](#n48)</sup>. In 2025, 9,517 foreigners worked on Korean coastal boats of 20 tonnes or more, over half the crew <sup>[N48](#n48)</sup>.
 
-**The scams.** Suhyup recruits E-10 fishers from Indonesia, Vietnam, China and Myanmar, not Bangladesh, so an "E-10 fishing visa" sold in Bangladesh is not a listed route; an E-9 fishing job comes only through BOESL and the EPS-TOPIK <sup>[N45 (2023)](#n45), [3](#o3)</sup>.
+**The scams.** Suhyup recruits E-10 fishers from Indonesia, Vietnam, China and Myanmar, not Bangladesh, so an "E-10 fishing visa" sold in Bangladesh is not a listed route; an E-9 fishing job comes only through BOESL and the EPS-TOPIK <sup>[N47 (2023)](#n47), [3](#o3)</sup>.
 
 **Where to get help:** to report a fishing-job offer made in BOESL's name, call BOESL on 02-48319125 or 01765411653, 9 am to 4 pm, or Probash Bondhu, 16135 <sup>[6](#o6)</sup>.
 
@@ -965,42 +979,42 @@ Foreign fishers enter Korea by boat size: boats under 20 tonnes, fish farms and 
 
 #### 4.18.1 Done to workers
 
-**Fake EPS jobs and "Korea visa" sales.** In June 2026 BOESL warned that people were using its name in social-media adverts to cheat people with jobs in South Korea, Russia, Jordan, Malaysia and other countries <sup>[6](#o6)</sup>. BOESL posts jobs only on www.boesl.gov.bd and facebook.com/boesl.gov.bd and takes applications only on brms.boesl.gov.bd (and eps.boesl.gov.bd for the test) <sup>[6](#o6), [3](#o3)</sup>. Selling or buying a visa inside Bangladesh, or getting one by illegal means, is a crime under Bangladesh's 2013 Act: 2 to 7 years' rigorous imprisonment and a fine of at least Tk 3 lakh <sup>[85](#o85)</sup>. **Spot it:** BOESL has no agent or sub-agent, takes no cash, and charges nothing beyond the test fee until you are selected and medically fit <sup>[6](#o6)</sup>.
+**Fake EPS jobs and "Korea visa" sales.** In June 2026 BOESL warned that people were using its name in social-media adverts to cheat people with jobs in South Korea, Russia, Jordan, Malaysia and other countries <sup>[6](#o6)</sup>. BOESL posts jobs only on www.boesl.gov.bd and facebook.com/boesl.gov.bd and takes applications only on brms.boesl.gov.bd (and eps.boesl.gov.bd for the test) <sup>[6](#o6), [3](#o3)</sup>. Selling or buying a visa inside Bangladesh, or getting one by illegal means, is a crime under Bangladesh's 2013 Act: 2 to 7 years' rigorous imprisonment and a fine of at least Tk 3 lakh <sup>[86](#o86)</sup>. **Spot it:** BOESL has no agent or sub-agent, takes no cash, and charges nothing beyond the test fee until you are selected and medically fit <sup>[6](#o6)</sup>.
 
 **Private "farm visas".** Agencies, brokers and training centres offer farm work in Korea for money. **Spot it:** Korea gave Bangladeshis no EPS visa for farm work in 2025, and in December 2023 the Korean Embassy said that the farm visa certificates agencies sold were fake <sup>[9](#o9), [28 (2023)](#o28)</sup>. Seasonal farm jobs come only through the government, for named districts (see [E-8 seasonal agricultural work](#e-8-seasonal-agricultural-work)) <sup>[N7](#n7)</sup>. Before you pay, ask BOESL on 01765411653, 9 am to 4 pm <sup>[6](#o6)</sup>.
 
 **Paying to be "picked" by an employer.** **Spot it:** the employer alone chooses, from 3 candidates the system shows it, and no one can intervene ([Step 8: Wait for an employer, and how employers choose](#step-8-wait-for-an-employer-and-how-employers-choose)) <sup>[3](#o3)</sup>. A BOESL official said in 2025 that the whole process is controlled by Korea <sup>[N5](#n5)</sup>.
 
-**EPS-TOPIK proxy test-takers.** In 2025 a proxy-exam company on Telegram offered to sit the EPS-TOPIK for a foreigner and forge ID for KRW 2.2 million, with a KRW 500,000 deposit in mobile gift vouchers or Tether, saying it works in all EPS countries including Bangladesh <sup>[N18](#n18)</sup>. Such firms advertised in 2025 that they bribe local exam supervisors; HRD Korea says it appoints local examiners fairly <sup>[N18](#n18)</sup>. **Spot it:** proxy test-taking is listed cheating, and the person who orders it is caught too: in 2020, 51 of 52 Nepalese who ordered proxy tests were deported from Korea <sup>[86](#o86), [N18](#n18)</sup>.
+**EPS-TOPIK proxy test-takers.** In 2025 a proxy-exam company on Telegram offered to sit the EPS-TOPIK for a foreigner and forge ID for KRW 2.2 million, with a KRW 500,000 deposit in mobile gift vouchers or Tether, saying it works in all EPS countries including Bangladesh <sup>[N18](#n18)</sup>. Such firms advertised in 2025 that they bribe local exam supervisors; HRD Korea says it appoints local examiners fairly <sup>[N18](#n18)</sup>. **Spot it:** proxy test-taking is listed cheating, and the person who orders it is caught too: in 2020, 51 of 52 Nepalese who ordered proxy tests were deported from Korea <sup>[87](#o87), [N18](#n18)</sup>.
 
 **Coaching centres that "guarantee" a pass or a visa.** In October 2026 SRB-4 (Special Response Battalion-4) arrested 12 members of a ring at Technical Mor, Dhaka, after complaints from BKTTC (Bangladesh-Korea Technical Training Centre) and BOESL; SRB-4 said they took Tk 40,000 to Tk 10 lakh per person for promised cheap work visas and passes in the written test, and a mobile court jailed 7 and fined 5 <sup>[N4](#n4)</sup>. **Spot it:** BKTTC trains in 24 trades but does not send workers or arrange jobs <sup>[N4](#n4)</sup>; the test questions come from an unpublished question bank <sup>[3](#o3)</sup>.
 
-**"We can put you back on the roster."** **Spot it:** HRD Korea does not reinstate deleted names; a deleted candidate must sit the test again ([Step 8: Wait for an employer, and how employers choose](#step-8-wait-for-an-employer-and-how-employers-choose)) <sup>[49](#o49), [3](#o3)</sup>.
+**"We can put you back on the roster."** **Spot it:** HRD Korea does not reinstate deleted names; a deleted candidate must sit the test again ([Step 8: Wait for an employer, and how employers choose](#step-8-wait-for-an-employer-and-how-employers-choose)) <sup>[51](#o51), [3](#o3)</sup>.
 
-**Bribes for the medical.** **Spot it:** report anyone at the Civil Surgeon's office who asks for unofficial money ([Step 7, item 1: Medical at the Civil Surgeon's office](#step-7-medical-job-application-and-the-roster-item-1)) <sup>[53](#o53)</sup>.
+**Bribes for the medical.** **Spot it:** report anyone at the Civil Surgeon's office who asks for unofficial money ([Step 7, item 1: Medical at the Civil Surgeon's office](#step-7-medical-job-application-and-the-roster-item-1)) <sup>[55](#o55)</sup>.
 
 <a id="tried-by-workers"></a>
 
 #### 4.18.2 Tried by workers
 
-- **Sending someone else to sit the test, or swapping names and numbers:** this is cheating, and HRD Korea bars cheaters from applying for 4 years <sup>[86](#o86)</sup>. Anyone caught using unfair means at a Bangladesh test has the test cancelled and is barred from the next test <sup>[3](#o3), [59](#o59)</sup>.
-- **False documents:** on the Special EPS-TOPIK's extra-points form you swear that if any document you submit is proven falsified, your result is void and you cannot take any EPS-TOPIK for 4 years <sup>[81](#o81)</sup>.
+- **Sending someone else to sit the test, or swapping names and numbers:** this is cheating, and HRD Korea bars cheaters from applying for 4 years <sup>[87](#o87)</sup>. Anyone caught using unfair means at a Bangladesh test has the test cancelled and is barred from the next test <sup>[3](#o3), [61](#o61)</sup>.
+- **False documents:** on the Special EPS-TOPIK's extra-points form you swear that if any document you submit is proven falsified, your result is void and you cannot take any EPS-TOPIK for 4 years <sup>[82](#o82)</sup>.
 - **Wrong details:** wrong passport or personal details cancel the registration and forfeit the fee; a name or date of birth that does not match the passport bars entry to Korea even after passing <sup>[3](#o3)</sup>.
-- **Not leaving Korea when the stay ends:** people who stayed illegally in Korea can never re-register, and a Special EPS-TOPIK result is void if you did not leave voluntarily <sup>[3](#o3), [58](#o58)</sup>. An E-8 worker who overstays puts his guarantors' Tk 5 lakh cheques at risk <sup>[83](#o83)</sup>.
+- **Not leaving Korea when the stay ends:** people who stayed illegally in Korea can never re-register, and a Special EPS-TOPIK result is void if you did not leave voluntarily <sup>[3](#o3), [60](#o60)</sup>. An E-8 worker who overstays puts his guarantors' Tk 5 lakh cheques at risk <sup>[84](#o84)</sup>.
 
 > **Need to know**
-> - Is the ban for EPS-TOPIK cheating 2, 3 or 4 years for a Bangladeshi caught at the Dhaka centre? BOESL's July 2026 notice says 3, its Special-UBT notice 2, and HRD Korea 4 <sup>[3](#o3), [59](#o59), [86](#o86)</sup>.
+> - Is the ban for EPS-TOPIK cheating 2, 3 or 4 years for a Bangladeshi caught at the Dhaka centre? BOESL's July 2026 notice says 3, its Special-UBT notice 2, and HRD Korea 4 <sup>[3](#o3), [61](#o61), [87](#o87)</sup>.
 > - Have any Bangladeshis been caught sitting the EPS-TOPIK for someone else, and what happened to them?
 
 <a id="where-to-get-help-by-stage"></a>
 
 #### 4.18.3 Where to get help, by stage
 
-- **Registering and testing in Bangladesh:** BOESL, Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000, 02-48319125 or 01765411653, 9 am to 4 pm except government holidays, info@boesl.gov.bd <sup>[8](#o8), [6](#o6)</sup>. Registration problems: forms.gle/H7yLiFckTEZpPn7E6; complaints against a person or organisation over registration: forms.gle/BkNGTrrNzX7HHPit9 <sup>[3](#o3)</sup>. HRD Korea EPS Center, c/o Embassy of the Republic of Korea, 4 Madani Avenue, Baridhara, Dhaka-1212, 02-222289927 or 02-222289925 <sup>[49](#o49)</sup>.
-- **Test fraud and proxy test-takers:** HRD Korea's EPS Fraud Reporting Online Center: download the Fraud Report Form from epstopik.hrdkorea.or.kr and e-mail it to cleaneps@hrdkorea.or.kr; your identity is kept confidential, the EPS Center investigates and tells you the result <sup>[86](#o86)</sup>.
-- **Someone took your money for a Korea job:** report fraud using BOESL's name to BOESL or Probash Bondhu, 16135 <sup>[6](#o6)</sup>. Complain to the Ministry's enforcement branch at sasenforcement@probashi.gov.bd or 02-41030255 with an application, documentary proof and your full address; it is free and settled within 30 working days <sup>[87](#o87)</sup>. Taking money on a false promise of a job abroad is a crime with up to 5 years' jail and a fine of at least Tk 1 lakh, cognisable and non-bailable <sup>[85](#o85)</sup>.
-- **In Korea:** the Foreign Workforce Counselling Centre, 1577-0071, press 12 then * for Bangla <sup>[13](#o13)</sup>. The labour ministry, immigration, legal aid and the Bangladesh Embassy's labour wing are listed with their numbers (see [Where to get help in Korea](#where-to-get-help-in-korea)) <sup>[88 (2023)](#o88)</sup>.
-- **What actually happens:** when roster-deleted candidates appealed in 2026, BOESL, the Bangladesh Embassy in Seoul and the Ministry took their concerns to HRD Korea, which refused reinstatement but let them sit the next test without the lottery <sup>[49](#o49)</sup>. BOESL has warned that protests have disrupted Bangladesh's EPS programme and could make HRD Korea reconsider taking Bangladeshi workers <sup>[89](#o89)</sup>.
+- **Registering and testing in Bangladesh:** BOESL, Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000, 02-48319125 or 01765411653, 9 am to 4 pm except government holidays, info@boesl.gov.bd <sup>[8](#o8), [6](#o6)</sup>. Registration problems: forms.gle/H7yLiFckTEZpPn7E6; complaints against a person or organisation over registration: forms.gle/BkNGTrrNzX7HHPit9 <sup>[3](#o3)</sup>. HRD Korea EPS Center, c/o Embassy of the Republic of Korea, 4 Madani Avenue, Baridhara, Dhaka-1212, 02-222289927 or 02-222289925 <sup>[51](#o51)</sup>.
+- **Test fraud and proxy test-takers:** HRD Korea's EPS Fraud Reporting Online Center: download the Fraud Report Form from epstopik.hrdkorea.or.kr and e-mail it to cleaneps@hrdkorea.or.kr; your identity is kept confidential, the EPS Center investigates and tells you the result <sup>[87](#o87)</sup>.
+- **Someone took your money for a Korea job:** report fraud using BOESL's name to BOESL or Probash Bondhu, 16135 <sup>[6](#o6)</sup>. Complain to the Ministry's enforcement branch at sasenforcement@probashi.gov.bd or 02-41030255 with an application, documentary proof and your full address; it is free and settled within 30 working days <sup>[88](#o88)</sup>. Taking money on a false promise of a job abroad is a crime with up to 5 years' jail and a fine of at least Tk 1 lakh, cognisable and non-bailable <sup>[86](#o86)</sup>.
+- **In Korea:** the Foreign Workforce Counselling Centre, 1577-0071, press 12 then * for Bangla <sup>[13](#o13)</sup>. The labour ministry, immigration, legal aid and the Bangladesh Embassy's labour wing are listed with their numbers (see [Where to get help in Korea](#where-to-get-help-in-korea)) <sup>[89 (2023)](#o89)</sup>.
+- **What actually happens:** when roster-deleted candidates appealed in 2026, BOESL, the Bangladesh Embassy in Seoul and the Ministry took their concerns to HRD Korea, which refused reinstatement but let them sit the next test without the lottery <sup>[51](#o51)</sup>. BOESL has warned that protests have disrupted Bangladesh's EPS programme and could make HRD Korea reconsider taking Bangladeshi workers <sup>[90](#o90)</sup>.
 
 <a id="your-rights-at-work"></a>
 
@@ -1012,13 +1026,13 @@ Foreign fishers enter Korea by boat size: boats under 20 tonnes, fish farms and 
 
 E-9 (Non-Professional Employment) workers are hired under the Employment Permit System (EPS), the government-to-government scheme run by Korea's Ministry of Employment and Labor (MOEL) <sup>[16](#o16)</sup>. Three laws matter most:
 
-- **The Labor Standards Act (근로기준법).** Korea's main labour law, covering every workplace with 5 or more regular workers <sup>[90](#o90)</sup>. Foreign workers get the same hours, breaks and leave as Koreans <sup>[16](#o16)</sup>.
-- **The Act on the Employment of Foreign Workers (외국인고용법).** The EPS law: it sets your work period, workplace changes, the four EPS insurances and the employer's duties <sup>[16](#o16), [17](#o17)</sup>. It bans unfair discrimination against you for being a foreign worker <sup>[74](#o74)</sup>.
+- **The Labor Standards Act (근로기준법).** Korea's main labour law, covering every workplace with 5 or more regular workers <sup>[91](#o91)</sup>. Foreign workers get the same hours, breaks and leave as Koreans <sup>[16](#o16)</sup>.
+- **The Act on the Employment of Foreign Workers (외국인고용법).** The EPS law: it sets your work period, workplace changes, the four EPS insurances and the employer's duties <sup>[16](#o16), [17](#o17)</sup>. It bans unfair discrimination against you for being a foreign worker <sup>[76](#o76)</sup>.
 - **The Minimum Wage Act.** You must be paid at least the minimum wage, at least once a month on a fixed payday <sup>[16](#o16)</sup>.
 
-**Your contract.** The employer must use the standard employment contract, made in two copies, and give one copy to you <sup>[40 (2023)](#o40)</sup>. Keep it for the whole job: it is the proof for every claim below. The contract takes effect on the day you enter Korea <sup>[40 (2023)](#o40)</sup>.
+**Your contract.** The employer must use the standard employment contract, made in two copies, and give one copy to you <sup>[42 (2023)](#o42)</sup>. Keep it for the whole job: it is the proof for every claim below. The contract takes effect on the day you enter Korea <sup>[42 (2023)](#o42)</sup>.
 
-**What the employer can never do.** No employer may force you to work through violence, threats, confinement or other unjust restraint <sup>[90](#o90)</sup>. No employer may hit you, for any reason <sup>[90](#o90)</sup>.
+**What the employer can never do.** No employer may force you to work through violence, threats, confinement or other unjust restraint <sup>[91](#o91)</sup>. No employer may hit you, for any reason <sup>[91](#o91)</sup>.
 
 <a id="pay-the-minimum-wage"></a>
 
@@ -1026,7 +1040,7 @@ E-9 (Non-Professional Employment) workers are hired under the Employment Permit 
 
 The minimum wage for 2026 is KRW 10,320 an hour, KRW 290 (2.9%) more than in 2025 <sup>[15](#o15), [16](#o16)</sup>. For a 209-hour month that is KRW 2,156,880 a month <sup>[15](#o15)</sup>. In 2027 it rises 3.7% to KRW 10,700 an hour, or KRW 2,236,300 a month on a 40-hour week and 209 hours <sup>[30](#o30)</sup>.
 
-**How you must be paid.** Wages must be paid in money, directly to you and in full, at least once a month on a fixed date <sup>[90](#o90)</sup>. Deductions are allowed only where a law or collective agreement allows them <sup>[90](#o90)</sup>.
+**How you must be paid.** Wages must be paid in money, directly to you and in full, at least once a month on a fixed date <sup>[91](#o91)</sup>. Deductions are allowed only where a law or collective agreement allows them <sup>[91](#o91)</sup>.
 
 > **Need to know**
 > - What is the most common monthly take-home pay for a Bangladeshi E-9 worker in manufacturing in 2026, after overtime and deductions?
@@ -1036,28 +1050,28 @@ The minimum wage for 2026 is KRW 10,320 an hour, KRW 290 (2.9%) more than in 202
 #### 4.19.3 Hours, overtime, night and holiday pay
 
 - **Normal hours:** 8 hours a day and 40 a week <sup>[16](#o16)</sup>.
-- **Overtime:** up to 12 hours a week, by agreement <sup>[16](#o16), [90](#o90)</sup>. Every overtime hour is paid at least 50% extra on your ordinary wage <sup>[90](#o90)</sup>.
-- **Night work (10 pm to 6 am):** at least 50% extra <sup>[90](#o90)</sup>.
-- **Holiday work:** at least 50% extra for up to 8 hours, and 100% extra beyond 8 hours <sup>[90](#o90)</sup>.
+- **Overtime:** up to 12 hours a week, by agreement <sup>[16](#o16), [91](#o91)</sup>. Every overtime hour is paid at least 50% extra on your ordinary wage <sup>[91](#o91)</sup>.
+- **Night work (10 pm to 6 am):** at least 50% extra <sup>[91](#o91)</sup>.
+- **Holiday work:** at least 50% extra for up to 8 hours, and 100% extra beyond 8 hours <sup>[91](#o91)</sup>.
 - **Breaks:** 30 minutes for 4 hours of work, 1 hour for 8 hours <sup>[16](#o16)</sup>.
 
 <a id="rest-days-and-leave"></a>
 
 #### 4.19.4 Rest days and leave
 
-- **Weekly rest day:** at least one paid day off a week on average <sup>[90](#o90)</sup>; a worker with full attendance in the week is entitled to it <sup>[16](#o16)</sup>.
-- **Annual leave:** 15 paid days a year after a year with at least 80% attendance <sup>[16](#o16)</sup>. In your first year, or with under 80% attendance, you get 1 paid day for each full month worked <sup>[16](#o16)</sup>. After 3 years you gain 1 extra day every 2 years, up to 25 days <sup>[90](#o90)</sup>.
+- **Weekly rest day:** at least one paid day off a week on average <sup>[91](#o91)</sup>; a worker with full attendance in the week is entitled to it <sup>[16](#o16)</sup>.
+- **Annual leave:** 15 paid days a year after a year with at least 80% attendance <sup>[16](#o16)</sup>. In your first year, or with under 80% attendance, you get 1 paid day for each full month worked <sup>[16](#o16)</sup>. After 3 years you gain 1 extra day every 2 years, up to 25 days <sup>[91](#o91)</sup>.
 
 <a id="the-5-employee-exception-and-the-farm-and-fishing-exception"></a>
 
 #### 4.19.5 The 5-employee exception and the farm and fishing exception
 
-**Workplaces with 4 or fewer workers.** The Labor Standards Act applies in full only to workplaces with 5 or more regular workers; for 4 or fewer, only the parts listed in a presidential decree apply <sup>[90](#o90)</sup>. Severance (retirement pay) is owed even at workplaces with 4 or fewer workers, in full since 1 January 2013 <sup>[91 (2015)](#o91)</sup>. Choose the right workplace size ("4 or fewer" or "5 or more") when you check your severance in the EPS app ([Before you leave Korea, item 2: Check your severance](#before-you-leave-korea-item-2)) <sup>[33](#o33)</sup>.
+**Workplaces with 4 or fewer workers.** The Labor Standards Act applies in full only to workplaces with 5 or more regular workers; for 4 or fewer, only the parts listed in a presidential decree apply <sup>[91](#o91)</sup>. Severance (retirement pay) is owed even at workplaces with 4 or fewer workers, in full since 1 January 2013 <sup>[92 (2015)](#o92)</sup>. Choose the right workplace size ("4 or fewer" or "5 or more") when you check your severance in the EPS app ([Before you leave Korea, item 2: Check your severance](#before-you-leave-korea-item-2)) <sup>[33](#o33)</sup>.
 
 > **Need to know**
 > - Which Labor Standards Act protections (overtime premium, night premium, annual leave, unfair dismissal) does an E-9 worker at a 4-worker factory actually lose, as applied by labour offices in 2026?
 
-**Farms, livestock and fishing.** The Labor Standards Act's rules on working hours, breaks and holidays do not apply to farming, livestock or fisheries work <sup>[90](#o90)</sup>. So the weekly overtime limit, the break rules and the weekly rest day in this section do not bind farm, livestock or fishing employers <sup>[90](#o90)</sup>.
+**Farms, livestock and fishing.** The Labor Standards Act's rules on working hours, breaks and holidays do not apply to farming, livestock or fisheries work <sup>[91](#o91)</sup>. So the weekly overtime limit, the break rules and the weekly rest day in this section do not bind farm, livestock or fishing employers <sup>[91](#o91)</sup>.
 
 > **Need to know**
 > - Do labour offices in 2026 still treat the overtime and holiday premiums as owed to farm and fishing workers, given the Article 63 exclusion?
@@ -1067,9 +1081,9 @@ The minimum wage for 2026 is KRW 10,320 an hour, KRW 290 (2.9%) more than in 202
 
 #### 4.19.6 Housing, and deductions for accommodation and food
 
-**What the law requires.** If the employer gives you a dormitory, it must meet the Labor Standards Act standards and keep you healthy and safe <sup>[74](#o74), [90](#o90)</sup>. Before you sign the contract the employer must tell you the dormitory's structure and facilities, location, living environment and floor area, and tell you again if any of this changes <sup>[74](#o74)</sup>. A dormitory that breaks these rules is a ground for changing workplace that does not count against your limit (see [How many changes](#how-many-changes-and-for-what-reasons), and for what reasons) <sup>[17](#o17)</sup>. Even temporary housing must have a washroom and toilet in or near it, and men and women may not be housed in the same room <sup>[32 (2022)](#o32)</sup>.
+**What the law requires.** If the employer gives you a dormitory, it must meet the Labor Standards Act standards and keep you healthy and safe <sup>[76](#o76), [91](#o91)</sup>. Before you sign the contract the employer must tell you the dormitory's structure and facilities, location, living environment and floor area, and tell you again if any of this changes <sup>[76](#o76)</sup>. A dormitory that breaks these rules is a ground for changing workplace that does not count against your limit (see [How many changes](#how-many-changes-and-for-what-reasons), and for what reasons) <sup>[17](#o17)</sup>. Even temporary housing must have a washroom and toilet in or near it, and men and women may not be housed in the same room <sup>[32 (2022)](#o32)</sup>.
 
-**A tighter rule from 10 June 2027.** From that date the use recorded for the housing in the building register (or the register of temporary buildings) must be fit for living in, and the employer must also file the housing information with the job centre <sup>[74](#o74)</sup>.
+**A tighter rule from 10 June 2027.** From that date the use recorded for the housing in the building register (or the register of temporary buildings) must be fit for living in, and the employer must also file the housing information with the job centre <sup>[76](#o76)</sup>.
 
 **Deduction caps.** The Human Resources Development Service of Korea (HRD Korea) guides employers to keep what they charge within these caps, as a share of your monthly ordinary wage <sup>[32 (2022)](#o32)</sup>:
 
@@ -1087,10 +1101,10 @@ The minimum wage for 2026 is KRW 10,320 an hour, KRW 290 (2.9%) more than in 202
 
 #### 4.19.7 Health insurance and the other social insurances
 
-- **National Health Insurance (NHI):** as an E-9 worker with alien registration, you are automatically a workplace subscriber <sup>[16](#o16), [77](#o77)</sup>. The employer must report you to the National Health Insurance Service within 14 days of employment <sup>[77](#o77)</sup>. You and the employer each pay half of the premium, deducted from your wage <sup>[77](#o77)</sup>.
+- **National Health Insurance (NHI):** as an E-9 worker with alien registration, you are automatically a workplace subscriber <sup>[16](#o16), [40](#o40)</sup>. The employer must report you to the National Health Insurance Service within 14 days of employment <sup>[40](#o40)</sup>. You and the employer each pay half of the premium, deducted from your wage <sup>[40](#o40), [41](#o41)</sup>.
 - **Industrial accident insurance:** mandatory; you get the same compensation as a Korean for a work injury, illness, disability or death <sup>[16](#o16)</sup>.
-- **Employment insurance:** mandatory for the job-stability and training parts; the unemployment-benefit part is voluntary for E-9 workers <sup>[92](#o92)</sup>.
-- **National Pension:** normally not for you. Nationals of countries whose pension schemes do not cover Koreans are excluded, and Korea's National Pension Service listed Bangladesh as excluded on 1 February 2025 <sup>[92](#o92), [34](#o34)</sup>. If your payslip shows 국민연금 (national pension), ask NPS why, and about a refund (see [Before you leave Korea](#before-you-leave-korea)).
+- **Employment insurance:** mandatory for the job-stability and training parts; the unemployment-benefit part is voluntary for E-9 workers <sup>[41](#o41)</sup>.
+- **National Pension:** normally not for you. Nationals of countries whose pension schemes do not cover Koreans are excluded, and Korea's National Pension Service listed Bangladesh as excluded on 1 February 2025 <sup>[41](#o41), [34](#o34)</sup>. If your payslip shows 국민연금 (national pension), ask NPS why, and about a refund (see [Before you leave Korea](#before-you-leave-korea)).
 
 **The four EPS insurances.** On top of these, the EPS law requires departure guarantee, wage guarantee, return cost and casualty insurance just for foreign workers; what each costs, who pays and what it covers are under [Step 12: Arrival, employment training and the four insurances](#step-12-arrival-employment-training-and-the-four-insurances) <sup>[33](#o33)</sup>.
 
@@ -1111,13 +1125,13 @@ No one, including your employer, may take your passport or alien registration ca
 
 **The Serious Accidents Punishment Act (중대재해처벌법).** A "serious industrial accident" is one that kills at least one worker, or injures two or more in the same accident so that they need 6 months or more of treatment <sup>[93 (2022)](#o93)</sup>. An owner or chief executive whose breach of safety duties causes a death faces at least 1 year in prison or a fine of up to KRW 1 billion <sup>[93 (2022)](#o93)</sup>. The law has covered workplaces with fewer than 50 workers since January 2024, 3 years after it was promulgated on 26 January 2021, but not individually owned businesses with fewer than 5 workers <sup>[93 (2022)](#o93)</sup>. Victims can claim damages of up to 5 times the loss for intentional or grossly negligent breaches <sup>[93 (2022)](#o93)</sup>.
 
-**Employers who kill.** An employer punished under the Occupational Safety and Health Act for a foreign worker's death can be barred from hiring foreign workers for 3 years <sup>[74](#o74)</sup>.
+**Employers who kill.** An employer punished under the Occupational Safety and Health Act for a foreign worker's death can be barred from hiring foreign workers for 3 years <sup>[76](#o76)</sup>.
 
 <a id="bullying-and-harassment"></a>
 
 #### 4.19.10 Bullying and harassment
 
-Workplace harassment, meaning using a superior position to cause physical or mental suffering beyond the proper scope of work, is banned <sup>[90](#o90)</sup>. Anyone can report it to the employer, who must then investigate objectively without delay <sup>[90](#o90)</sup>. For the complaint route, see [If you are abused or sexually harassed](#if-you-are-abused-or-sexually-harassed).
+Workplace harassment, meaning using a superior position to cause physical or mental suffering beyond the proper scope of work, is banned <sup>[91](#o91)</sup>. Anyone can report it to the employer, who must then investigate objectively without delay <sup>[91](#o91)</sup>. For the complaint route, see [If you are abused or sexually harassed](#if-you-are-abused-or-sexually-harassed).
 
 <a id="your-stay"></a>
 
@@ -1128,9 +1142,9 @@ Workplace harassment, meaning using a superior position to cause physical or men
 #### 4.20.1 How long you can stay
 
 - **First period:** you may work for up to 3 years from the day you enter <sup>[16](#o16)</sup>.
-- **Extension (re-employment):** if your employer applies to MOEL before the 3 years end, you can extend once by up to 1 year 10 months <sup>[16](#o16)</sup>. The employer files the application at the local job centre at least 7 days before your work period ends <sup>[74](#o74)</sup>. That makes 4 years 10 months in total <sup>[94](#o94)</sup>.
+- **Extension (re-employment):** if your employer applies to MOEL before the 3 years end, you can extend once by up to 1 year 10 months <sup>[16](#o16)</sup>. The employer files the application at the local job centre at least 7 days before your work period ends <sup>[76](#o76)</sup>. That makes 4 years 10 months in total <sup>[94](#o94)</sup>.
 - **Extension of stay:** after the work period is extended you must still get an extension of stay from immigration before your current stay expires <sup>[16](#o16)</sup>. Apply by the expiry date, by booking a visit on HiKorea (hikorea.go.kr) or online; the fee is KRW 60,000 <sup>[95](#o95)</sup>.
-- **See the day your stay ends:** on hikorea.go.kr choose English, then "Information Lookup" and "Expiry Date check", and type your passport number, nationality and date of birth. It shows your status (E9) and the last day, as the YouTube channel PKKR showed in October 2026 <sup>[N47](#n47), [0:30](https://www.youtube.com/watch?v=AEMYa9MF6aU&t=30s)</sup>. Since 15 December 2026 you must first make a HiKorea account for this, for the card check and for booking a visit <sup>[96](#o96)</sup>. Or call 1345 <sup>[97](#o97)</sup>.
+- **See the day your stay ends:** on hikorea.go.kr choose English, then "Information Lookup" and "Expiry Date check", and type your passport number, nationality and date of birth. It shows your status (E9) and the last day, as the YouTube channel PKKR showed in October 2026 <sup>[N49](#n49), [0:30](https://www.youtube.com/watch?v=AEMYa9MF6aU&t=30s)</sup>. Since 15 December 2026 you must first make a HiKorea account for this, for the card check and for booking a visit <sup>[96](#o96)</sup>. Or call 1345 <sup>[97](#o97)</sup>.
 
 **Your details may have leaked from HiKorea.** Someone got into HiKorea without permission at about 11.35 am on 14 December 2026, the Seoul Immigration Office of the Ministry of Justice said the next day <sup>[98](#o98)</sup>. Passport number, nationality, date of birth, status and the last day of your stay may have been taken <sup>[98](#o98)</sup>. It is still checking whether they were, and will say so when it knows <sup>[98](#o98)</sup>. Someone who knows these can sound like an officer.
 
@@ -1159,13 +1173,13 @@ Registration, the card, address changes and the penalty for not registering are 
 
 #### 4.20.4 Ramadan, prayer and halal food
 
-Korea gives no concession on working hours in Ramadan, unlike Middle Eastern countries, the president of the Korea-Bangla Press Club wrote in 2025; most Bangladeshi workers break the fast with dates and water during work, and no iftar food is sold outside <sup>[N48](#n48)</sup>. Mosques across Korea hold iftar on Saturdays and Sundays; Korea has more than 300 mosques, and the Seoul Central Mosque and Islamic Center was built in 1969 on land the Korean government gave <sup>[N48](#n48)</sup>. Most Korean food contains pork, the same writer said, so Muslims read the label even on snacks to check it is halal <sup>[N48](#n48)</sup>. The Korea Muslim Federation counts about 65,000 Korean Muslims and more than 300,000 migrant Muslims <sup>[N48](#n48)</sup>.
+Korea gives no concession on working hours in Ramadan, unlike Middle Eastern countries, the president of the Korea-Bangla Press Club wrote in 2025; most Bangladeshi workers break the fast with dates and water during work, and no iftar food is sold outside <sup>[N50](#n50)</sup>. Mosques across Korea hold iftar on Saturdays and Sundays; Korea has more than 300 mosques, and the Seoul Central Mosque and Islamic Center was built in 1969 on land the Korean government gave <sup>[N50](#n50)</sup>. Most Korean food contains pork, the same writer said, so Muslims read the label even on snacks to check it is halal <sup>[N50](#n50)</sup>. The Korea Muslim Federation counts about 65,000 Korean Muslims and more than 300,000 migrant Muslims <sup>[N50](#n50)</sup>.
 
 <a id="leaving-and-returning-holidays"></a>
 
 #### 4.20.5 Leaving and returning (holidays)
 
-A registered E-9 worker who leaves Korea and comes back within 1 year (or before the stay ends, if that is sooner) does not need a re-entry permit <sup>[101](#o101)</sup>. A trip home does not end your departure guarantee insurance: it is paid only on a departure that is not temporary <sup>[40 (2023)](#o40)</sup>.
+A registered E-9 worker who leaves Korea and comes back within 1 year (or before the stay ends, if that is sooner) does not need a re-entry permit <sup>[101](#o101)</sup>. A trip home does not end your departure guarantee insurance: it is paid only on a departure that is not temporary <sup>[42 (2023)](#o42)</sup>.
 
 > **Need to know**
 > - How many days of leave do employers in practice allow Bangladeshi E-9 workers for a trip home, and is the leave unpaid annual leave or a separate agreement?
@@ -1180,7 +1194,7 @@ A registered E-9 worker who leaves Korea and comes back within 1 year (or before
 
 Staying after your permitted stay ends, without an extension, is a crime punishable by up to 3 years in prison or a KRW 30 million fine, and you can be forcibly removed <sup>[16](#o16), [95](#o95)</sup>. People who leave under a deportation order can be refused entry for 5 years <sup>[11](#o11)</sup>.
 
-**How E-9 workers become undocumented.** The most common route is the workplace-change deadline: if you do not apply for a new workplace within 1 month of your contract ending, or do not get a new workplace within 3 months of applying, you must leave, and the job centre sends the names to immigration every month <sup>[17](#o17)</sup>. The other route is leaving the workplace: the employer must report you to the job centre and immigration within 15 days if you are absent 5 days or more without approval, or if your whereabouts become unknown <sup>[40 (2023)](#o40), [11](#o11), [74](#o74)</sup>. Korean law calls this leaving the workplace, 이탈 (i-tal) <sup>[40 (2023)](#o40)</sup>. Of the 397,522 undocumented people in Korea in 2024, 134,580 had originally been registered workers, E-9 holders among them <sup>[N28](#n28)</sup>.
+**How E-9 workers become undocumented.** The most common route is the workplace-change deadline: if you do not apply for a new workplace within 1 month of your contract ending, or do not get a new workplace within 3 months of applying, you must leave, and the job centre sends the names to immigration every month <sup>[17](#o17)</sup>. The other route is leaving the workplace: the employer must report you to the job centre and immigration within 15 days if you are absent 5 days or more without approval, or if your whereabouts become unknown <sup>[42 (2023)](#o42), [11](#o11), [76](#o76)</sup>. Korean law calls this leaving the workplace, 이탈 (i-tal) <sup>[42 (2023)](#o42)</sup>. Of the 397,522 undocumented people in Korea in 2024, 134,580 had originally been registered workers, E-9 holders among them <sup>[N28](#n28)</sup>.
 
 **Leaving voluntarily.** Someone who would be deported but leaves at their own expense can get a departure order (출국명령) instead of a deportation order <sup>[11](#o11)</sup>. How to report and leave, the fines and bans, and the special departure schemes are set out step by step (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[97](#o97), [102](#o102)</sup>.
 
@@ -1188,7 +1202,7 @@ Staying after your permitted stay ends, without an extension, is a crime punisha
 
 #### 4.21.2 Working for another employer
 
-You may work only at the workplace named for you; working anywhere else breaks the Immigration Act <sup>[11](#o11)</sup>. It can bring up to 1 year in prison or a KRW 10 million fine, and is a ground for deportation <sup>[11](#o11)</sup>. An employer who makes you work at a site other than the one in your contract can be barred from hiring foreign workers <sup>[40 (2023)](#o40)</sup>.
+You may work only at the workplace named for you; working anywhere else breaks the Immigration Act <sup>[11](#o11)</sup>. It can bring up to 1 year in prison or a KRW 10 million fine, and is a ground for deportation <sup>[11](#o11)</sup>. An employer who makes you work at a site other than the one in your contract can be barred from hiring foreign workers <sup>[42 (2023)](#o42)</sup>.
 
 <a id="drugs"></a>
 
@@ -1237,29 +1251,29 @@ Entry can be banned for people who left under a deportation order less than 5 ye
 - **Foreign Workforce Counselling Centre (외국인력상담센터): 1577-0071.** MOEL's line for EPS and workplace problems, in 17 languages including Bengali <sup>[13](#o13)</sup>. Press 12 then * for Bangladesh <sup>[13](#o13)</sup>. It runs every day of the year, 09:00 to 18:00, and calls back after hours <sup>[13](#o13)</sup>. It can set up a three-way call: give the counsellor the other person's number (your employer, for example) and they interpret <sup>[13](#o13)</sup>. You can also visit for longer counselling <sup>[13](#o13)</sup>. Its website is HUG Korea (hugkorea.or.kr) <sup>[16](#o16)</sup>.
 - **MOEL customer centre: 1350.** Questions on labour law, weekdays 09:00 to 18:00 <sup>[13](#o13)</sup>.
 - **Immigration Contact Center: 1345.** Visa and stay questions, Monday to Friday 09:00 to 22:00, except public holidays; from abroad +82-2-1345 <sup>[97](#o97)</sup>.
-- **Korea Legal Aid Corporation: 132 (klac.or.kr).** Free legal advice and court representation for workers whose last three months' average wage is under KRW 4,000,000 <sup>[73](#o73)</sup>.
-- **Bangladesh Embassy, Seoul, Labour Wing.** Mr. Mikon Tangchanggya, Counsellor (Labour); +82-2-796-9010 ext. 300; hotline mobile +82-10-9188-4056; labourwingseoul@gmail.com <sup>[105](#o105), [14](#o14), [88 (2023)](#o88)</sup>. The embassy asks you to send a scan of your passport, ARC and your employer's business card by email, WhatsApp, imo or KakaoTalk when you contact it <sup>[88 (2023)](#o88)</sup>.
-- **Migrant worker support centres.** Government funding for the 9 hub and 31 local centres was cut to zero in the 2024 budget <sup>[N49 (2023)](#n49)</sup>. From 2024 MOEL funded 9 local governments instead, and 6 of the 9 hub centres reopened in March 2024 with about 6 staff each, down from 12 to 18 <sup>[N50 (2024)](#n50)</sup>. Workers sometimes arrive to find no interpreter for their language that day <sup>[N50 (2024)](#n50)</sup>.
+- **Korea Legal Aid Corporation: 132 (klac.or.kr).** Free legal advice and court representation for workers whose last three months' average wage is under KRW 4,000,000 <sup>[75](#o75)</sup>.
+- **Bangladesh Embassy, Seoul, Labour Wing.** Mr. Mikon Tangchanggya, Counsellor (Labour); +82-2-796-9010 ext. 300; hotline mobile +82-10-9188-4056; labourwingseoul@gmail.com <sup>[105](#o105), [14](#o14), [89 (2023)](#o89)</sup>. The embassy asks you to send a scan of your passport, ARC and your employer's business card by email, WhatsApp, imo or KakaoTalk when you contact it <sup>[89 (2023)](#o89)</sup>.
+- **Migrant worker support centres.** Government funding for the 9 hub and 31 local centres was cut to zero in the 2024 budget <sup>[N51 (2023)](#n51)</sup>. From 2024 MOEL funded 9 local governments instead, and 6 of the 9 hub centres reopened in March 2024 with about 6 staff each, down from 12 to 18 <sup>[N52 (2024)](#n52)</sup>. Workers sometimes arrive to find no interpreter for their language that day <sup>[N52 (2024)](#n52)</sup>.
 
 > **Need to know**
 > - Which migrant worker support centres and NGOs (for example in Ansan, Gimhae, Pocheon, Uijeongbu) have Bengali-speaking staff in 2026, and on which days?
 > - Does the Labour Wing hotline (+82-10-9188-4056) answer on weekends, when most E-9 workers are free to call?
-> - Does laborwingseoul@gmail.com, the address on the embassy's counselling page, still reach the wing, or only labourwingseoul@gmail.com <sup>[88 (2023)](#o88), [14](#o14)</sup>?
+> - Does laborwingseoul@gmail.com, the address on the embassy's counselling page, still reach the wing, or only labourwingseoul@gmail.com <sup>[89 (2023)](#o89), [14](#o14)</sup>?
 > - What is the walk-in address and opening time of the Foreign Workforce Counselling Centre for in-person counselling?
 
 <a id="if-you-arent-paid"></a>
 
 #### 4.22.2 If you aren't paid
 
-Your employer must pay everything owed, including wages and compensation, within 14 days of your leaving, unless you both agree in writing to a later date <sup>[90](#o90)</sup>. Before you go home the employer must settle all wages and money owed; not doing so is punishable by up to 1 year in prison or a KRW 10 million fine <sup>[74](#o74)</sup>.
+Your employer must pay everything owed, including wages and compensation, within 14 days of your leaving, unless you both agree in writing to a later date <sup>[91](#o91)</sup>. Before you go home the employer must settle all wages and money owed; not doing so is punishable by up to 1 year in prison or a KRW 10 million fine <sup>[76](#o76)</sup>.
 
 Claim in this order:
 
-1. <a id="if-you-arent-paid-item-1"></a>**File a petition (진정) with the labour office.** Do it online on the MOEL website (labor.moel.go.kr) or at the local employment and labour office covering your workplace, after counselling there <sup>[73](#o73)</sup>. You can ask either for payment (a petition) or for the employer to be punished (a criminal complaint) <sup>[73](#o73)</sup>.
-2. <a id="if-you-arent-paid-item-2"></a>**The investigation.** A labour inspector calls you and the employer in and investigates <sup>[73](#o73)</sup>. If unpaid wages are confirmed, the inspector orders the employer to pay; if the employer refuses, the case goes to the prosecutor <sup>[73](#o73)</sup>. Ask the office for a confirmation of unpaid wages (금품체불확인원): you need it for every claim below <sup>[33](#o33)</sup>.
-3. <a id="if-you-arent-paid-item-3"></a>**Claim the wage guarantee insurance.** If your employer's permit was cancelled for unpaid wages or you have changed workplace <sup>[33](#o33)</sup>, send SGI Seoul Guarantee the claim form, the confirmation of unpaid wages, a copy of your passport or ARC and a copy of your bank book; it pays up to KRW 4,000,000 <sup>[33](#o33), [73](#o73)</sup>.
-4. <a id="if-you-arent-paid-item-4"></a>**Claim substitute payment (대지급금) for the rest.** The state pays unpaid wages in place of the employer through the Korea Workers' Compensation and Welfare Service (KCOMWEL) <sup>[73](#o73)</sup>. The simplified version pays up to KRW 10 million at workplaces with industrial accident insurance <sup>[33](#o33)</sup>; ask the labour office's Labour Improvement Guidance Division (근로개선지도과) about it <sup>[33](#o33)</sup>. If you are still employed, the cap is KRW 7,000,000 for up to 3 months' wages, and you qualify only if your 3-month average ordinary wage is under 110% of the minimum wage and you have worked there at least 6 months; you must also file the petition and get the confirmation within 1 year of the latest unpaid wages, or a final court judgment within 2 years <sup>[73](#o73)</sup>. Claim with the labour office's confirmation or a court judgment <sup>[73](#o73)</sup>.
-5. <a id="if-you-arent-paid-item-5"></a>**Go to court if needed.** You can attach the employer's assets, use the small-claims procedure for KRW 30,000,000 or less, or sue <sup>[73](#o73)</sup>.
+1. <a id="if-you-arent-paid-item-1"></a>**File a petition (진정) with the labour office.** Do it online on the MOEL website (labor.moel.go.kr) or at the local employment and labour office covering your workplace, after counselling there <sup>[75](#o75)</sup>. You can ask either for payment (a petition) or for the employer to be punished (a criminal complaint) <sup>[75](#o75)</sup>.
+2. <a id="if-you-arent-paid-item-2"></a>**The investigation.** A labour inspector calls you and the employer in and investigates <sup>[75](#o75)</sup>. If unpaid wages are confirmed, the inspector orders the employer to pay; if the employer refuses, the case goes to the prosecutor <sup>[75](#o75)</sup>. Ask the office for a confirmation of unpaid wages (금품체불확인원): you need it for every claim below <sup>[33](#o33)</sup>.
+3. <a id="if-you-arent-paid-item-3"></a>**Claim the wage guarantee insurance.** If your employer's permit was cancelled for unpaid wages or you have changed workplace <sup>[33](#o33)</sup>, send SGI Seoul Guarantee the claim form, the confirmation of unpaid wages, a copy of your passport or ARC and a copy of your bank book; it pays up to KRW 4,000,000 <sup>[33](#o33), [75](#o75)</sup>.
+4. <a id="if-you-arent-paid-item-4"></a>**Claim substitute payment (대지급금) for the rest.** The state pays unpaid wages in place of the employer through the Korea Workers' Compensation and Welfare Service (KCOMWEL) <sup>[75](#o75)</sup>. The simplified version pays up to KRW 10 million at workplaces with industrial accident insurance <sup>[33](#o33)</sup>; ask the labour office's Labour Improvement Guidance Division (근로개선지도과) about it <sup>[33](#o33)</sup>. If you are still employed, the cap is KRW 7,000,000 for up to 3 months' wages, and you qualify only if your 3-month average ordinary wage is under 110% of the minimum wage and you have worked there at least 6 months; you must also file the petition and get the confirmation within 1 year of the latest unpaid wages, or a final court judgment within 2 years <sup>[75](#o75)</sup>. Claim with the labour office's confirmation or a court judgment <sup>[75](#o75)</sup>.
+5. <a id="if-you-arent-paid-item-5"></a>**Go to court if needed.** You can attach the employer's assets, use the small-claims procedure for KRW 30,000,000 or less, or sue <sup>[75](#o75)</sup>.
 
 Unpaid wages are also a ground for changing workplace without it counting against your limit (see [How many changes](#how-many-changes-and-for-what-reasons), and for what reasons) <sup>[17](#o17)</sup>.
 
@@ -1273,7 +1287,7 @@ Unpaid wages are also a ground for changing workplace without it counting agains
 1. <a id="if-you-are-injured-at-work-item-1"></a>**Get treatment and keep records.** Industrial accident compensation covers medical costs, medicine, nursing and transport <sup>[106](#o106)</sup>.
 2. <a id="if-you-are-injured-at-work-item-2"></a>**Apply to KCOMWEL.** If you need at least 4 days of treatment for a work accident, apply for medical care benefits to KCOMWEL, with the application form and a doctor's note <sup>[106](#o106)</sup>.
 3. <a id="if-you-are-injured-at-work-item-3"></a>**Payments while you can't work.** KCOMWEL pays 70% of your average daily wage for the days you cannot work <sup>[106](#o106)</sup>. If a disability remains, you get disability benefits by grade 1 to 14 <sup>[106](#o106)</sup>. Accidents on the way to or from work count if you used employer transport or a normal route <sup>[106](#o106)</sup>.
-4. <a id="if-you-are-injured-at-work-item-4"></a>**Changing workplace.** An injury that makes you unfit for that workplace but able to work elsewhere is a ground for changing workplace <sup>[40 (2023)](#o40)</sup>. The deadlines for changing workplace pause while you are in treatment <sup>[17](#o17)</sup>.
+4. <a id="if-you-are-injured-at-work-item-4"></a>**Changing workplace.** An injury that makes you unfit for that workplace but able to work elsewhere is a ground for changing workplace <sup>[42 (2023)](#o42)</sup>. The deadlines for changing workplace pause while you are in treatment <sup>[17](#o17)</sup>.
 
 In practice employers sometimes tell injured workers not to report the accident: a Bangladeshi worker injured in Pocheon in 2024 was told this, and then refused a transfer <sup>[N25](#n25)</sup>.
 
@@ -1284,8 +1298,8 @@ In practice employers sometimes tell injured workers not to report the accident:
 
 #### 4.22.4 If you are abused or sexually harassed
 
-- **Violence.** Assault by the employer is banned by the Labor Standards Act <sup>[90](#o90)</sup>.
-- **Workplace harassment.** Report it to the employer, who must investigate <sup>[90](#o90)</sup>; if nothing happens, file a petition with the labour office (see [If you aren't paid](#if-you-arent-paid)) <sup>[73](#o73)</sup>.
+- **Violence.** Assault by the employer is banned by the Labor Standards Act <sup>[91](#o91)</sup>.
+- **Workplace harassment.** Report it to the employer, who must investigate <sup>[91](#o91)</sup>; if nothing happens, file a petition with the labour office (see [If you aren't paid](#if-you-arent-paid)) <sup>[75](#o75)</sup>.
 - **Changing workplace.** Unfair treatment by the employer is a ground for changing workplace that does not count against your limit <sup>[17](#o17)</sup>. In practice workers often have to prove the abuse before they are allowed to move <sup>[N25](#n25)</sup>.
 
 > **Need to know**
@@ -1295,7 +1309,7 @@ In practice employers sometimes tell injured workers not to report the accident:
 
 #### 4.22.5 If the employer refuses to release you
 
-The law lets you apply to the job centre yourself when one of the legal reasons applies (see [How many changes](#how-many-changes-and-for-what-reasons), and for what reasons) <sup>[17](#o17)</sup>. Anyone who obstructs a foreign worker's workplace change can be punished with up to 1 year in prison or a KRW 10 million fine <sup>[74](#o74)</sup>. The job centre can cancel the employer's permit if the employer breaks the wage or conditions agreed before you entered, or if unpaid wages or other labour-law breaches make the contract hard to keep; the employer must then end your contract within 15 days <sup>[74](#o74)</sup>. In practice, transfer requests are often met with retaliation: unpaid wages, less work, or even criminal complaints against the worker <sup>[N25](#n25)</sup>.
+The law lets you apply to the job centre yourself when one of the legal reasons applies (see [How many changes](#how-many-changes-and-for-what-reasons), and for what reasons) <sup>[17](#o17)</sup>. Anyone who obstructs a foreign worker's workplace change can be punished with up to 1 year in prison or a KRW 10 million fine <sup>[76](#o76)</sup>. The job centre can cancel the employer's permit if the employer breaks the wage or conditions agreed before you entered, or if unpaid wages or other labour-law breaches make the contract hard to keep; the employer must then end your contract within 15 days <sup>[76](#o76)</sup>. In practice, transfer requests are often met with retaliation: unpaid wages, less work, or even criminal complaints against the worker <sup>[N25](#n25)</sup>.
 
 > **Need to know**
 > - In 2026, does a Bangladeshi E-9 worker need any signature from the employer to file a workplace change at the job centre when the reason is unpaid wages or abuse?
@@ -1312,7 +1326,7 @@ You must normally stay at the workplace you signed for before entering <sup>[16]
 
 1. <a id="how-many-changes-and-for-what-reasons-item-1"></a>**The employer ends or won't renew your contract.** The employer ends the contract during its term for a just reason, or refuses to renew it when it expires <sup>[17](#o17)</sup>.
 2. <a id="how-many-changes-and-for-what-reasons-item-2"></a>**It is not your fault.** Suspension or closure of the business, cancellation of the employer's permit, a hiring ban on the employer, a dormitory that breaks the housing rules, or the employer's breach of working conditions or unfair treatment, as listed in MOEL's notice <sup>[17](#o17)</sup>.
-3. <a id="how-many-changes-and-for-what-reasons-item-3"></a>**Injury.** You are unfit to keep working at that workplace but can work elsewhere <sup>[17](#o17), [40 (2023)](#o40)</sup>.
+3. <a id="how-many-changes-and-for-what-reasons-item-3"></a>**Injury.** You are unfit to keep working at that workplace but can work elsewhere <sup>[17](#o17), [42 (2023)](#o42)</sup>.
 
 You can change at most 3 times in the first 3 years and 2 times in the 1 year 10 month extension <sup>[17](#o17)</sup>. Changes for reason 2 do not count towards these limits <sup>[17](#o17)</sup>.
 
@@ -1326,9 +1340,9 @@ You can change at most 3 times in the first 3 years and 2 times in the 1 year 10
 
 You may choose to move from the capital region to a non-capital region, and if you get no referral within a month of applying you can be referred to another non-capital region <sup>[17](#o17)</sup>.
 
-**A change being discussed.** In July 2026 the labour ministry was reported to favour cutting the limit from three years to 18 months, keeping the region and sector limits, but ministries had not agreed <sup>[N51](#n51)</sup>. Until a change is announced, the rules above apply.
+**A change being discussed.** In July 2026 the labour ministry was reported to favour cutting the limit from three years to 18 months, keeping the region and sector limits, but ministries had not agreed <sup>[N53](#n53)</sup>. Until a change is announced, the rules above apply.
 
-**How often people move.** A Korea Labor Institute researcher said in April 2026 that 41.6% of foreign workers of all nationalities had changed workplace at least once between 2015 and 2025, and that 84.2% of the reasons were a contract ending or being ended <sup>[N52](#n52)</sup>.
+**How often people move.** A Korea Labor Institute researcher said in April 2026 that 41.6% of foreign workers of all nationalities had changed workplace at least once between 2015 and 2025, and that 84.2% of the reasons were a contract ending or being ended <sup>[N54](#n54)</sup>.
 
 <a id="the-deadlines"></a>
 
@@ -1343,8 +1357,8 @@ You may choose to move from the capital region to a non-capital region, and if y
 
 #### 4.23.3 The process at the Job Center
 
-1. <a id="the-process-at-the-job-center-item-1"></a>**Apply.** Go to the job centre (고용센터) of the employment and labour office for your workplace <sup>[17](#o17)</sup>. The EPS site also has an online application, "Change of Workplace", on its Bangla page; you need your EPS login <sup>[61](#o61)</sup>. Bring the workplace change application, the confirmation of the reason for change, your passport, your ARC and any proof of the reason (for example the labour office's confirmation of unpaid wages) <sup>[17](#o17)</sup>.
-2. <a id="the-process-at-the-job-center-item-2"></a>**Get your job-seeker certificate.** The job centre registers you and issues a job-seeker registration certificate (구직등록필증) <sup>[17](#o17)</sup>. It must decide within 15 days, extendable once by 15 days <sup>[74](#o74)</sup>.
+1. <a id="the-process-at-the-job-center-item-1"></a>**Apply.** Go to the job centre (고용센터) of the employment and labour office for your workplace <sup>[17](#o17)</sup>. The EPS site also has an online application, "Change of Workplace", on its Bangla page; you need your EPS login <sup>[63](#o63)</sup>. Bring the workplace change application, the confirmation of the reason for change, your passport, your ARC and any proof of the reason (for example the labour office's confirmation of unpaid wages) <sup>[17](#o17)</sup>.
+2. <a id="the-process-at-the-job-center-item-2"></a>**Get your job-seeker certificate.** The job centre registers you and issues a job-seeker registration certificate (구직등록필증) <sup>[17](#o17)</sup>. It must decide within 15 days, extendable once by 15 days <sup>[76](#o76)</sup>.
 3. <a id="the-process-at-the-job-center-item-3"></a>**Wait for referrals.** MOEL refers you to suitable workplaces; you cannot be referred to a workplace you choose yourself ("designated referral" is banned) <sup>[17](#o17)</sup>. The new employer must go through the normal hiring steps, including first trying to recruit Koreans <sup>[17](#o17)</sup>.
 4. <a id="the-process-at-the-job-center-item-4"></a>**Sign and register.** The new employer gets a new employment permit and you sign a new contract <sup>[17](#o17)</sup>. You then need immigration's permission for the change of workplace <sup>[16](#o16)</sup>.
 
@@ -1355,17 +1369,17 @@ You may choose to move from the capital region to a non-capital region, and if y
 
 #### 4.23.4 Leaving at the end of the job
 
-The departure notice, the severance and insurance claims and your final wages are set out in order (see [Before you leave Korea](#before-you-leave-korea)) <sup>[33](#o33), [90](#o90)</sup>.
+The departure notice, the severance and insurance claims and your final wages are set out in order (see [Before you leave Korea](#before-you-leave-korea)) <sup>[33](#o33), [91](#o91)</sup>.
 
 <a id="end-of-job-tricks"></a>
 
 #### 4.23.5 End-of-job tricks
 
 - **"Sign this resignation."** Contract expiry or non-renewal by the employer is a legal reason to change workplace <sup>[17](#o17)</sup>; resigning is not one of the listed reasons <sup>[17](#o17)</sup>.
-- **Being reported absent.** An employer can report a worker who stops coming for 5 days as missing, and must also report it to immigration within 15 days <sup>[40 (2023)](#o40), [11](#o11)</sup>.
-- **Pledging your severance.** Your right to the departure guarantee money cannot be transferred or used as security, except up to 50% in set hardship cases <sup>[40 (2023)](#o40)</sup>.
+- **Being reported absent.** An employer can report a worker who stops coming for 5 days as missing, and must also report it to immigration within 15 days <sup>[42 (2023)](#o42), [11](#o11)</sup>.
+- **Pledging your severance.** Your right to the departure guarantee money cannot be transferred or used as security, except up to 50% in set hardship cases <sup>[42 (2023)](#o42)</sup>.
 - **Selling your bank account before you fly.** Selling or lending your account or card is a crime with up to 5 years in prison (see [Never sell or lend your bank account or SIM](#never-sell-or-lend-your-bank-account-or-sim)) <sup>[104](#o104)</sup>.
-- **Holding back the last month's pay.** The employer must settle everything before you leave <sup>[74](#o74)</sup>; file a petition before your flight if not (see [If you aren't paid](#if-you-arent-paid)) <sup>[73](#o73)</sup>.
+- **Holding back the last month's pay.** The employer must settle everything before you leave <sup>[76](#o76)</sup>; file a petition before your flight if not (see [If you aren't paid](#if-you-arent-paid)) <sup>[75](#o75)</sup>.
 
 > **Need to know**
 > - Do employers commonly ask E-9 workers to sign a "voluntary resignation" to avoid a contract-expiry workplace change?
@@ -1409,7 +1423,7 @@ HiKorea's checklist lists <sup>[22](#o22)</sup>:
 > - Is a Bangladeshi degree accepted with Bangladesh Foreign Ministry attestation plus Korean Embassy Dhaka confirmation, or is an apostille required?
 > - Which passport copies and photos does the E-7-1 file need besides the contract and qualification papers?
 
-**Leaving Bangladesh.** A worker who found a job and visa on his own applies for emigration clearance himself at BMET's emigration branch in Dhaka (or the Chattogram district employment and manpower office), which decides within 3 working days <sup>[50](#o50)</sup>. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Bring your application, the visa copy, the contract if any, an attested copy of your OEP registration card, a declaration on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; the smart card costs Tk 250 by BMET's charter, though the ministry abolished this fee in December 2024 (see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) <sup>[50](#o50)</sup>.
+**Leaving Bangladesh.** A worker who found a job and visa on his own applies for emigration clearance himself at BMET's emigration branch in Dhaka (or the Chattogram district employment and manpower office), which decides within 3 working days <sup>[52](#o52)</sup>. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Bring your application, the visa copy, the contract if any, an attested copy of your OEP registration card, a declaration on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; the smart card costs Tk 250 by BMET's charter, though the ministry abolished this fee in December 2024 (see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) <sup>[52](#o52)</sup>.
 
 > **Need to know**
 > - Does BMET clear a Bangladeshi E-7-1 hire as an individual visa, or require a licensed recruiting agency?
@@ -1431,9 +1445,9 @@ E-7-3 covers 14 trade occupations, for example shipbuilding welders and power-li
 
 #### 5.2.1 How the job reaches you
 
-E-7-3 shipyard workers are selected privately, not by the Korean government: the Korea Offshore & Shipbuilding Association (KOSHIPA, the shipbuilders' industry body) runs skill tests in the workers' home countries, and MOJ then reviews the status of stay <sup>[N53](#n53)</sup>. Because selection is private, brokers have more room to operate than in the government-run E-9 system <sup>[N53](#n53)</sup>.
+E-7-3 shipyard workers are selected privately, not by the Korean government: the Korea Offshore & Shipbuilding Association (KOSHIPA, the shipbuilders' industry body) runs skill tests in the workers' home countries, and MOJ then reviews the status of stay <sup>[N55](#n55)</sup>. Because selection is private, brokers have more room to operate than in the government-run E-9 system <sup>[N55](#n55)</sup>.
 
-In January 2024 Hanwha Ocean hired Bangladeshi welders through RRC Human Resources Service Ltd, a Bangladeshi private recruiting agency <sup>[N54 (2024)](#n54)</sup>; by then Bangladesh had sent 76 workers on E-7, 36 of them through RRC <sup>[N54 (2024)](#n54)</sup>. RRC said it had sent 36 welders for Samsung Heavy Industries in 2023 <sup>[N54 (2024)](#n54)</sup>. RRC said 2 to 5 years of welding experience was required and that 10 to 12 years got preference <sup>[N54 (2024)](#n54)</sup>. The same report put migration cost at about Tk 500,000, roughly two months' pay, against a monthly salary of about Tk 250,000 <sup>[N54 (2024)](#n54)</sup>.
+In January 2024 Hanwha Ocean hired Bangladeshi welders through RRC Human Resources Service Ltd, a Bangladeshi private recruiting agency <sup>[N56 (2024)](#n56)</sup>; by then Bangladesh had sent 76 workers on E-7, 36 of them through RRC <sup>[N56 (2024)](#n56)</sup>. RRC said it had sent 36 welders for Samsung Heavy Industries in 2023 <sup>[N56 (2024)](#n56)</sup>. RRC said 2 to 5 years of welding experience was required and that 10 to 12 years got preference <sup>[N56 (2024)](#n56)</sup>. The same report put migration cost at about Tk 500,000, roughly two months' pay, against a monthly salary of about Tk 250,000 <sup>[N56 (2024)](#n56)</sup>.
 
 Two provinces also recruit shipyard workers under the pilot "metropolitan visa" (gwangyeok-hyeong visa, run by 15 provinces from April 2025 to December 2026, separate from F-2-R): Ulsan (440 places) and South Gyeongsang (540 places) <sup>[111](#o111)</sup>. Under it, the province runs its own skill test and Korean-language test, and only the experience requirement is relaxed for shipbuilding <sup>[111](#o111)</sup>. In January 2026, 206 people were in Korea on it in shipbuilding (88 in Ulsan, 118 in South Gyeongsang) <sup>[111](#o111)</sup>.
 
@@ -1446,25 +1460,25 @@ Two provinces also recruit shipyard workers under the pilot "metropolitan visa" 
 
 #### 5.2.2 Pay, cost and what ties you to the shipyard
 
-The E-7-3 wage standard was cut from 80% of Korea's per-capita GNI (gross national income) to 70% in 2023, and to the minimum wage in 2024 <sup>[N53](#n53)</sup>. A 2025 survey of shipyard migrants found 66.2% of E-7-3 workers earned under KRW 2.5 million a month, against 38.1% of E-9 workers <sup>[N53](#n53)</sup>. The official minimum for E-7-3 in 2026 is KRW 25,890,000 a year <sup>[109](#o109)</sup>.
+The E-7-3 wage standard was cut from 80% of Korea's per-capita GNI (gross national income) to 70% in 2023, and to the minimum wage in 2024 <sup>[N55](#n55)</sup>. A 2025 survey of shipyard migrants found 66.2% of E-7-3 workers earned under KRW 2.5 million a month, against 38.1% of E-9 workers <sup>[N55](#n55)</sup>. The official minimum for E-7-3 in 2026 is KRW 25,890,000 a year <sup>[109](#o109)</sup>.
 
-In the same survey, 58.1% of E-7-3 workers had paid broker fees of KRW 10 million or more and 13.1% had paid KRW 20 million or more; only 6.6% of E-9 workers had paid KRW 10 million or more <sup>[N53](#n53)</sup>. The researcher who ran it said in February 2026 that the going broker rate, KRW 8-12 million in a 2023 metal workers' union survey, seemed to have risen to KRW 15-20 million <sup>[N53](#n53)</sup>. A metal workers' union official said in February 2026 that workers repaying this debt keep at most about KRW 500,000 a month and send the rest home <sup>[N53](#n53)</sup>.
+In the same survey, 58.1% of E-7-3 workers had paid broker fees of KRW 10 million or more and 13.1% had paid KRW 20 million or more; only 6.6% of E-9 workers had paid KRW 10 million or more <sup>[N55](#n55)</sup>. The researcher who ran it said in February 2026 that the going broker rate, KRW 8-12 million in a 2023 metal workers' union survey, seemed to have risen to KRW 15-20 million <sup>[N55](#n55)</sup>. A metal workers' union official said in February 2026 that workers repaying this debt keep at most about KRW 500,000 a month and send the rest home <sup>[N55](#n55)</sup>.
 
-An E-7-3 shipyard worker can work only at shipyards and can move to another shipyard only if the company suspends or closes its business; metropolitan-visa holders are also restricted from changing where they live <sup>[N53](#n53)</sup>.
+An E-7-3 shipyard worker can work only at shipyards and can move to another shipyard only if the company suspends or closes its business; metropolitan-visa holders are also restricted from changing where they live <sup>[N55](#n55)</sup>.
 
 <a id="policy-changes"></a>
 
 #### 5.2.3 Policy changes
 
-In March 2026 MOJ set up an expert task force to decide whether to keep the metropolitan visa, after social conflict over the shipbuilding metropolitan visa centred on Ulsan <sup>[111](#o111)</sup>. MOJ also plans an in-depth survey of sectors where foreign labour grew sharply, such as shipbuilding <sup>[27](#o27)</sup>. For 2026 it set small pilot E-7 quotas, including 330 auto-repair sheet-metal and painting workers, and plans a pilot E-7-3 visa for mould makers <sup>[27](#o27)</sup>. On 9 February 2026 a ruling-party MP said the government would try to halt E-7-3 as far as possible and reduce numbers after a 2026 study <sup>[N53](#n53)</sup>.
+In March 2026 MOJ set up an expert task force to decide whether to keep the metropolitan visa, after social conflict over the shipbuilding metropolitan visa centred on Ulsan <sup>[111](#o111)</sup>. MOJ also plans an in-depth survey of sectors where foreign labour grew sharply, such as shipbuilding <sup>[27](#o27)</sup>. For 2026 it set small pilot E-7 quotas, including 330 auto-repair sheet-metal and painting workers, and plans a pilot E-7-3 visa for mould makers <sup>[27](#o27)</sup>. On 9 February 2026 a ruling-party MP said the government would try to halt E-7-3 as far as possible and reduce numbers after a 2026 study <sup>[N55](#n55)</sup>.
 
 <a id="scams-1"></a>
 
 #### 5.2.4 Scams
 
 **Done to workers:**
-- **Debt bondage by pledge.** According to the head of the Ulsan Migrant Centre and Weekly Kyunghyang (February 2026), workers who borrowed to pay brokers sign a pledge not to leave the workplace and a joint guarantee under which family members repay the debt; if the worker leaves, the guarantor pays a large penalty <sup>[N53](#n53)</sup>. Spot it: any paper asking a relative to guarantee a "penalty" if you leave the employer.
-- **Inflated fees.** Fees of KRW 10-20 million are common (see ["Pay, cost and what ties you to the shipyard"](#pay-cost-and-what-ties-you-to-the-shipyard)) <sup>[N53](#n53)</sup>. Spot it: pay a Bangladeshi agency only through the bank, into the agency's own account, and keep the receipts <sup>[38](#o38)</sup>. When an agency sends you, it applies for your BMET emigration clearance, which BMET gives within 3 working days after the visa <sup>[50](#o50)</sup>. To complain about an agency, send an application with your proof to BMET's Director General (it can be handed in at the complaint cell); it is free and decided within 30 working days <sup>[50](#o50)</sup>.
+- **Debt bondage by pledge.** According to the head of the Ulsan Migrant Centre and Weekly Kyunghyang (February 2026), workers who borrowed to pay brokers sign a pledge not to leave the workplace and a joint guarantee under which family members repay the debt; if the worker leaves, the guarantor pays a large penalty <sup>[N55](#n55)</sup>. Spot it: any paper asking a relative to guarantee a "penalty" if you leave the employer.
+- **Inflated fees.** Fees of KRW 10-20 million are common (see ["Pay, cost and what ties you to the shipyard"](#pay-cost-and-what-ties-you-to-the-shipyard)) <sup>[N55](#n55)</sup>. Spot it: pay a Bangladeshi agency only through the bank, into the agency's own account, and keep the receipts <sup>[38](#o38)</sup>. When an agency sends you, it applies for your BMET emigration clearance, which BMET gives within 3 working days after the visa <sup>[52](#o52)</sup>. To complain about an agency, send an application with your proof to BMET's Director General (it can be handed in at the complaint cell); it is free and decided within 30 working days <sup>[52](#o52)</sup>.
 
 **Tried by workers:** Submitting forged documents (for example a fake experience certificate) or false information for a stay permit, or helping someone else do so, is prohibited <sup>[11](#o11)</sup>; a foreigner who breaks the rules on status of stay can be deported <sup>[11](#o11)</sup>.
 
@@ -1716,7 +1730,7 @@ You'll need:
 1. <a id="step-4-book-a-kvac-appointment-item-1"></a>**Book on the Korea Visa Appointment system** (visa.vfsglobal.com/bgd/en/kor/login); every visa category needs an appointment <sup>[131](#o131)</sup>.
 2. <a id="step-4-book-a-kvac-appointment-item-2"></a>**Try on Monday between 9:00 and 10:00 am:** slots open then for the following week, and more are released daily in the same hour <sup>[131](#o131)</sup>.
 3. <a id="step-4-book-a-kvac-appointment-item-3"></a>**Book one appointment per person,** including each family member <sup>[124](#o124)</sup>.
-4. <a id="step-4-book-a-kvac-appointment-item-4"></a>**Keep the appointment:** if you book and do not turn up, you cannot book again for one month <sup>[66](#o66)</sup>. Without an appointment, KVAC may take a few people against no-shows between 2:00 and 2:30 pm <sup>[66](#o66)</sup>.
+4. <a id="step-4-book-a-kvac-appointment-item-4"></a>**Keep the appointment:** if you book and do not turn up, you cannot book again for one month <sup>[68](#o68)</sup>. Without an appointment, KVAC may take a few people against no-shows between 2:00 and 2:30 pm <sup>[68](#o68)</sup>.
 
 Buying an "appointment" from an agent is a trap: in 2024 the Embassy said agencies and individuals had been selling fake appointment papers, and that people who used them would face a visa restriction <sup>[132 (2024)](#o132)</sup>.
 
@@ -1748,14 +1762,14 @@ A C-3 visit allows at most 90 days and cannot be extended in Korea <sup>[118 (20
 
 ### 6.9 Can you work?
 
-No. C-3 is for non-profit purposes <sup>[10](#o10)</sup>, and working without a status that permits work is a crime with the same penalty of up to 3 years in prison or KRW 30 million <sup>[11](#o11)</sup>. Immigration raids reach workplaces, subway stations and markets (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N55](#n55)</sup>. People without status cannot get health insurance and cannot safely report abuse at work <sup>[N55](#n55)</sup>.
+No. C-3 is for non-profit purposes <sup>[10](#o10)</sup>, and working without a status that permits work is a crime with the same penalty of up to 3 years in prison or KRW 30 million <sup>[11](#o11)</sup>. Immigration raids reach workplaces, subway stations and markets (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N57](#n57)</sup>. People without status cannot get health insurance and cannot safely report abuse at work <sup>[N57](#n57)</sup>.
 
 <a id="if-the-visa-is-refused"></a>
 
 ### 6.10 If the visa is refused
 
 1. <a id="if-the-visa-is-refused-item-1"></a>**Do not expect the fee back:** visa and KVAC fees are not refunded <sup>[124](#o124)</sup>.
-2. <a id="if-the-visa-is-refused-item-2"></a>**Wait at least 3 months before reapplying;** KVAC says an earlier reapplication is possible but unlikely to succeed <sup>[66](#o66)</sup>.
+2. <a id="if-the-visa-is-refused-item-2"></a>**Wait at least 3 months before reapplying;** KVAC says an earlier reapplication is possible but unlikely to succeed <sup>[68](#o68)</sup>.
 3. <a id="if-the-visa-is-refused-item-3"></a>**Do not "fix" the file with bought documents:** forged bank statements, visas, immigration stamps and certificates lead to refusal, a ban on entering Korea and arrest <sup>[135 (2022)](#o135)</sup>.
 
 > **Need to know**
@@ -1785,7 +1799,7 @@ A C-3 visa never allows work <sup>[10](#o10), [11](#o11)</sup>. The Embassy says
 
 #### 6.12.2 Fake invitations
 
-In October 2024 Seoul police said they had broken a ring of Pakistani nationals that, since June 2022, had forged invitation letters from small Korean companies for short-term business visas, charging USD 10,000 to 13,000 per case plus USD 3,000 on arrival in Korea <sup>[N56 (2024)](#n56)</sup>. The forged papers went to four Korean missions, including the Embassy in Dubai <sup>[N56 (2024)](#n56)</sup>. The ring gave burner phone numbers so that embassy verification calls reached it, and used refugee claims to keep people in Korea working illegally <sup>[N56 (2024)](#n56)</sup>. Of the 29 people who entered this way, 18 were arrested and the other 11 were being pursued after being put on a no-fly list <sup>[N56 (2024)](#n56)</sup>.
+In October 2024 Seoul police said they had broken a ring of Pakistani nationals that, since June 2022, had forged invitation letters from small Korean companies for short-term business visas, charging USD 10,000 to 13,000 per case plus USD 3,000 on arrival in Korea <sup>[N58 (2024)](#n58)</sup>. The forged papers went to four Korean missions, including the Embassy in Dubai <sup>[N58 (2024)](#n58)</sup>. The ring gave burner phone numbers so that embassy verification calls reached it, and used refugee claims to keep people in Korea working illegally <sup>[N58 (2024)](#n58)</sup>. Of the 29 people who entered this way, 18 were arrested and the other 11 were being pursued after being put on a no-fly list <sup>[N58 (2024)](#n58)</sup>.
 
 <a id="fake-bank-statements-and-documents-tried-by-applicants"></a>
 
@@ -1825,7 +1839,7 @@ The C-3-4 short-term business visa is for business trips such as consulting or c
 3. <a id="what-is-different-item-3"></a>**If you are an employee,** add your employment certificate and office ID card <sup>[123 (2022)](#o123)</sup>.
 4. <a id="what-is-different-item-4"></a>**Add the air-ticket booking, hotel booking and tour itinerary** <sup>[123 (2022)](#o123)</sup>.
 5. <a id="what-is-different-item-5"></a>**If you want a multiple-entry visa, ask for it:** business applicants may apply for one, but the Embassy decides single or multiple entry, and the fee is not refunded if you get single entry <sup>[10](#o10), [124](#o124)</sup>.
-6. <a id="what-is-different-item-6"></a>**If the invitation comes from the Korean government, an international organisation or a major company such as Samsung, LG, Hyundai or Youngone,** you may submit without an appointment in consultation with the Embassy <sup>[66](#o66)</sup>.
+6. <a id="what-is-different-item-6"></a>**If the invitation comes from the Korean government, an international organisation or a major company such as Samsung, LG, Hyundai or Youngone,** you may submit without an appointment in consultation with the Embassy <sup>[68](#o68)</sup>.
 
 For seminars, events and meetings the sub-type is C-3-1, which needs the organiser's invitation and guarantee letter and proof of the event, such as its schedule <sup>[122 (2022)](#o122), [128](#o128)</sup>.
 
@@ -1839,7 +1853,7 @@ The stay is at most 90 days and cannot be extended <sup>[118 (2023)](#o118)</sup
 
 ### 7.3 Scams
 
-The invitation-forging ring broken in Seoul in 2024 sold short-term business visas based on fake invitations from small Korean companies (see [Fake invitations](#fake-invitations)) <sup>[N56 (2024)](#n56)</sup>. Korean embassies call the inviting company to check, and the ring answered those calls on burner phones <sup>[N56 (2024)](#n56)</sup>.
+The invitation-forging ring broken in Seoul in 2024 sold short-term business visas based on fake invitations from small Korean companies (see [Fake invitations](#fake-invitations)) <sup>[N58 (2024)](#n58)</sup>. Korean embassies call the inviting company to check, and the ring answered those calls on burner phones <sup>[N58 (2024)](#n58)</sup>.
 
 > **Need to know**
 > - What do Dhaka brokers charge in 2026 for a Korean company invitation for a C-3-4 business visa?
@@ -1849,7 +1863,7 @@ The invitation-forging ring broken in Seoul in 2024 sold short-term business vis
 
 ### 7.4 If the visa is refused and where to get help
 
-Refusal and reapplication work as for the visit visa (see [If the visa is refused](#if-the-visa-is-refused)): fees are not refunded, and KVAC advises waiting at least 3 months before reapplying <sup>[124](#o124), [66](#o66)</sup>. For help, contact KVAC on 09606777156 or info.korea.BD@vfshelpline.com <sup>[124](#o124)</sup>, and report a broker or fake invitation to the Korean Embassy consular section, +880-2-5881-2088 to 90, consuldhaka@mofa.go.kr <sup>[137 (2023)](#o137)</sup>.
+Refusal and reapplication work as for the visit visa (see [If the visa is refused](#if-the-visa-is-refused)): fees are not refunded, and KVAC advises waiting at least 3 months before reapplying <sup>[124](#o124), [68](#o68)</sup>. For help, contact KVAC on 09606777156 or info.korea.BD@vfshelpline.com <sup>[124](#o124)</sup>, and report a broker or fake invitation to the Korean Embassy consular section, +880-2-5881-2088 to 90, consuldhaka@mofa.go.kr <sup>[137 (2023)](#o137)</sup>.
 
 <a id="student-visas-d-2-degree-d-4-language"></a>
 
@@ -1863,18 +1877,18 @@ Students on degree courses (associate, bachelor's, master's, doctorate, research
 
 - **IEQAS-certified universities** (International Education Quality Assurance System, certified each year by the Ministries of Justice and Education): 184 institutions for degree programmes and 126 for Korean language programmes; their students get relaxed visa screening and more weekday work hours <sup>[141](#o141)</sup>. The list is on studyinkorea.go.kr under "Accredited Universities" <sup>[141](#o141)</sup>.
 - **Non-accredited universities** that fail inspection are designated for stricter visa screening on language and finances <sup>[141](#o141)</sup>.
-- **E-visa universities.** A November 2025 student-written piece listed 11 universities whose students do the whole visa online without visiting the Embassy: Anyang, Busan University of Foreign Studies, Dong-Eui, Dongshin, Woosuk, Kyungsung, Konkuk (Seoul), Woosong, Korea Tech, Jeonbuk National and Sunchon National <sup>[N57](#n57)</sup>. Education consultancies said these are Bangladeshi students' top choice; the piece said their master's classes meet one day a week, master's entry generally needs a bachelor's CGPA (cumulative grade point average) of at least 2.50 and IELTS (International English Language Testing System) 5.5 or equivalent, and many offer a spouse visa on conditions <sup>[N57](#n57)</sup>. Part-time hours are set by law, not by the university (see [Part-time work](#part-time-work)) <sup>[142](#o142)</sup>.
+- **E-visa universities.** A November 2025 student-written piece listed 11 universities whose students do the whole visa online without visiting the Embassy: Anyang, Busan University of Foreign Studies, Dong-Eui, Dongshin, Woosuk, Kyungsung, Konkuk (Seoul), Woosong, Korea Tech, Jeonbuk National and Sunchon National <sup>[N59](#n59)</sup>. Education consultancies said these are Bangladeshi students' top choice; the piece said their master's classes meet one day a week, master's entry generally needs a bachelor's CGPA (cumulative grade point average) of at least 2.50 and IELTS (International English Language Testing System) 5.5 or equivalent, and many offer a spouse visa on conditions <sup>[N59](#n59)</sup>. Part-time hours are set by law, not by the university (see [Part-time work](#part-time-work)) <sup>[142](#o142)</sup>.
 
 <a id="costs"></a>
 
 ### 8.2 Costs
 
 - **Tuition (yearly averages):** undergraduate KRW 6,820,244 (private KRW 7,625,336; national and public KRW 4,265,842); graduate KRW 4,216,103 <sup>[143](#o143)</sup>.
-- **Living costs:** KRW 750,000 to 1,000,000 a month for housing, food, transport and daily costs, by Korean government guidance as cited by an education consultancy's chief executive <sup>[N58](#n58)</sup>.
-- **A first year in all, without a scholarship:** Tk 12.38 to 15.18 lakh at a national or public university (Tk 10.39 to 13.19 lakh with a 50% tuition waiver) and Tk 15.52 to 18.32 lakh at a private one, by one education consultancy's estimate; air fare, application and admission fees, visa, document attestation, setup and an emergency fund come on top <sup>[N58](#n58)</sup>.
-- **Scholarships:** the Korean government's GKS (Global Korea Scholarship) 2027 undergraduate guideline is out; universities such as Kyungpook and Pusan National give tuition waivers on TOPIK results, on conditions <sup>[N58](#n58)</sup>.
+- **Living costs:** KRW 750,000 to 1,000,000 a month for housing, food, transport and daily costs, by Korean government guidance as cited by an education consultancy's chief executive <sup>[N60](#n60)</sup>.
+- **A first year in all, without a scholarship:** Tk 12.38 to 15.18 lakh at a national or public university (Tk 10.39 to 13.19 lakh with a 50% tuition waiver) and Tk 15.52 to 18.32 lakh at a private one, by one education consultancy's estimate; air fare, application and admission fees, visa, document attestation, setup and an emergency fund come on top <sup>[N60](#n60)</sup>.
+- **Scholarships:** the Korean government's GKS (Global Korea Scholarship) 2027 undergraduate guideline is out; universities such as Kyungpook and Pusan National give tuition waivers on TOPIK results, on conditions <sup>[N60](#n60)</sup>.
 - **Visa fee:** USD 60 (Tk 7,500) single entry for a stay over 90 days, plus Tk 2,150 KVAC fee <sup>[144 (2021)](#o144), [10](#o10), [124](#o124)</sup>.
-- **What families actually paid in one 2026 case:** KRW 7.13 million (about Tk 600,000) per student for tuition, admission and dormitory at SinGyeongju University, paid before any visa <sup>[N59](#n59)</sup>.
+- **What families actually paid in one 2026 case:** KRW 7.13 million (about Tk 600,000) per student for tuition, admission and dormitory at SinGyeongju University, paid before any visa <sup>[N61](#n61)</sup>.
 
 > **Need to know**
 > - What bank balance (in USD) and for how long must a Bangladeshi D-2 and D-4 applicant show, and does the Embassy accept a parent's or relative's account?
@@ -1886,14 +1900,14 @@ Students on degree courses (associate, bachelor's, master's, doctorate, research
 
 1. <a id="step-1-get-admitted-and-pay-the-university-item-1"></a>**Apply directly to the university** and confirm everything on its official website or with its international office; the Embassy says not to rely only on consultants or agencies <sup>[145](#o145)</sup>.
 2. <a id="step-1-get-admitted-and-pay-the-university-item-2"></a>**Before paying, check in writing:** an official Certificate of Admission in the university's name, the exact fees and the bank account, refund terms if enrolment is cancelled or the visa refused, the refund period, whether the agency is registered, and that the university is operating normally and allowed to recruit foreign students <sup>[145](#o145)</sup>.
-3. <a id="step-1-get-admitted-and-pay-the-university-item-3"></a>**Pay the university before any visa papers are filed:** students report that the university takes the money first and only then files the visa papers with Korea Immigration; in one 2026 case the fees were due a week after the offer letter and were paid by bank transfer to the university's account <sup>[N59](#n59)</sup>. Keep the contract, receipts, emails and messages <sup>[145](#o145)</sup>.
+3. <a id="step-1-get-admitted-and-pay-the-university-item-3"></a>**Pay the university before any visa papers are filed:** students report that the university takes the money first and only then files the visa papers with Korea Immigration; in one 2026 case the fees were due a week after the offer letter and were paid by bank transfer to the university's account <sup>[N61](#n61)</sup>. Keep the contract, receipts, emails and messages <sup>[145](#o145)</sup>.
 4. <a id="step-1-get-admitted-and-pay-the-university-item-4"></a>**Get the Certificate of Admission and the University Payment Certificate** <sup>[144 (2021)](#o144), [146](#o146)</sup>.
 
 <a id="step-2-the-university-may-get-you-a-visa-issuance-confirmation-vic"></a>
 
 ### 8.4 Step 2: The university may get you a Visa Issuance Confirmation (VIC)
 
-Some universities file your papers with Korea Immigration first, which issues a VIC (Visa Issuance Confirmation, an approval number from Korea) <sup>[N59](#n59), [147](#o147)</sup>. With a VIC you submit a shorter list in Dhaka: the 2-page VIC application form with bar code, photo, passport and copy, admission certificate, payment certificate, parents' NID and passport copies if possible, police clearance and TB test within 3 months, and an air-ticket booking <sup>[147](#o147), [146](#o146)</sup>. VIC holders can submit at KVAC without an appointment, in queue order <sup>[66](#o66)</sup>. Master's and PhD students at accredited universities can instead receive an e-Visa <sup>[110](#o110)</sup>.
+Some universities file your papers with Korea Immigration first, which issues a VIC (Visa Issuance Confirmation, an approval number from Korea) <sup>[N61](#n61), [147](#o147)</sup>. With a VIC you submit a shorter list in Dhaka: the 2-page VIC application form with bar code, photo, passport and copy, admission certificate, payment certificate, parents' NID and passport copies if possible, police clearance and TB test within 3 months, and an air-ticket booking <sup>[147](#o147), [146](#o146)</sup>. VIC holders can submit at KVAC without an appointment, in queue order <sup>[68](#o68)</sup>. Master's and PhD students at accredited universities can instead receive an e-Visa <sup>[110](#o110)</sup>.
 
 <a id="step-3-get-the-bangladesh-side-papers"></a>
 
@@ -1915,7 +1929,7 @@ You'll need:
 ### 8.6 Step 4: Apply at KVAC
 
 1. <a id="step-4-apply-at-kvac-item-1"></a>**Fill in the e-Form** on visa.go.kr and print it with the bar code; it is mandatory for D-2 and D-4 <sup>[129](#o129)</sup>.
-2. <a id="step-4-apply-at-kvac-item-2"></a>**Book a KVAC appointment** (VIC holders can walk in) and submit in person <sup>[131](#o131), [66](#o66)</sup>.
+2. <a id="step-4-apply-at-kvac-item-2"></a>**Book a KVAC appointment** (VIC holders can walk in) and submit in person <sup>[131](#o131), [68](#o68)</sup>.
 3. <a id="step-4-apply-at-kvac-item-3"></a>**Submit at least 5 days before term starts;** the Embassy asks for this to allow processing and travel <sup>[148](#o148)</sup>.
 4. <a id="step-4-apply-at-kvac-item-4"></a>**Track and collect the passport** as for the visit visa (see Visit visa (C-3), [Step 6: Track, collect and check the visa](#step-6-track-collect-and-check-the-visa)) <sup>[134](#o134)</sup>.
 
@@ -1948,7 +1962,7 @@ You must get permission before you start <sup>[142](#o142)</sup>. Working withou
 4. <a id="part-time-work-item-4"></a>**Apply online or in person** with passport, residence card, application form, advisor's form, transcript or attendance record, Korean certificate, the employer's business registration and the contract <sup>[142](#o142)</sup>.
 5. <a id="part-time-work-item-5"></a>**Get the sticker or printed permit** before you start <sup>[142](#o142)</sup>.
 
-Korea's government has proposed reforms, reported in November 2026, under which TOPIK 3 would be needed for part-time work and TOPIK 4 or KIIP level 4 would let most students skip proof of funds; they are proposals, not yet rules <sup>[N60](#n60)</sup>.
+Korea's government has proposed reforms, reported in November 2026, under which TOPIK 3 would be needed for part-time work and TOPIK 4 or KIIP level 4 would let most students skip proof of funds; they are proposals, not yet rules <sup>[N62](#n62)</sup>.
 
 <a id="after-graduation-the-d-10-job-seeker-visa"></a>
 
@@ -1976,7 +1990,7 @@ A D-2 bachelor's-or-higher student who has stayed more than 6 months can invite 
 
 #### 8.12.1 "Language school" and "student visa that leads to a job"
 
-A D-4 language visa does not allow work for the first 6 months, and then only 10 to 25 hours a week with a permit <sup>[142](#o142)</sup>. Ministry of Justice data for August 2026 showed 29.2% of people who entered on D-4 language visas were in Korea illegally, against 3.6% of those on D-2 degree visas <sup>[N61](#n61)</sup>. At one university in the Jeonnam-Gwangju area, 207 of 690 language students admitted in 2025 became illegal <sup>[N61](#n61)</sup>. A Bangladeshi interviewed in February 2026 came on a D-4 nearly 20 years ago, worked on the side and overstayed when his employer urged him to; he now faces raids around his workplace every one to two months and cannot get his children health insurance <sup>[N55](#n55)</sup>.
+A D-4 language visa does not allow work for the first 6 months, and then only 10 to 25 hours a week with a permit <sup>[142](#o142)</sup>. Ministry of Justice data for August 2026 showed 29.2% of people who entered on D-4 language visas were in Korea illegally, against 3.6% of those on D-2 degree visas <sup>[N63](#n63)</sup>. At one university in the Jeonnam-Gwangju area, 207 of 690 language students admitted in 2025 became illegal <sup>[N63](#n63)</sup>. A Bangladeshi interviewed in February 2026 came on a D-4 nearly 20 years ago, worked on the side and overstayed when his employer urged him to; he now faces raids around his workplace every one to two months and cannot get his children health insurance <sup>[N57](#n57)</sup>.
 
 > **Need to know**
 > - What do Dhaka agents charge for a D-4 "language course plus job" package, and which Korean institutions do they use?
@@ -1985,7 +1999,7 @@ A D-4 language visa does not allow work for the first 6 months, and then only 10
 
 #### 8.12.2 Universities that take the money and file nothing
 
-For the 2026 intake, nearly 300 Bangladeshi students paid SinGyeongju University about Tk 600,000 (KRW 7.13 million) each, through its official representatives and partner agencies <sup>[N59](#n59), [N62](#n62)</sup>. According to the students and the university's own Bangladeshi representative, as reported in July 2026, the university did not file visa papers for most of them, so they could not even apply <sup>[N59](#n59)</sup>. A Korean court declared its operator, the Wonseok Educational Foundation, bankrupt on 3 July 2026, with about Tk 180 million of the students' money in the university's accounts; families had sold land, taken bank loans or borrowed from relatives <sup>[N59](#n59)</sup>. The Korean Embassy in Dhaka confirmed the difficulties and said it has no authority to intervene in contractual or financial disputes between students and universities or agencies <sup>[145](#o145)</sup>. In July 2026 Korea's education authorities asked the university for an emergency status report and were negotiating possible refund procedures <sup>[N62](#n62)</sup>.
+For the 2026 intake, nearly 300 Bangladeshi students paid SinGyeongju University about Tk 600,000 (KRW 7.13 million) each, through its official representatives and partner agencies <sup>[N61](#n61), [N64](#n64)</sup>. According to the students and the university's own Bangladeshi representative, as reported in July 2026, the university did not file visa papers for most of them, so they could not even apply <sup>[N61](#n61)</sup>. A Korean court declared its operator, the Wonseok Educational Foundation, bankrupt on 3 July 2026, with about Tk 180 million of the students' money in the university's accounts; families had sold land, taken bank loans or borrowed from relatives <sup>[N61](#n61)</sup>. The Korean Embassy in Dhaka confirmed the difficulties and said it has no authority to intervene in contractual or financial disputes between students and universities or agencies <sup>[145](#o145)</sup>. In July 2026 Korea's education authorities asked the university for an emergency status report and were negotiating possible refund procedures <sup>[N64](#n64)</sup>.
 
 <a id="fake-appointments-and-documents"></a>
 
@@ -1997,7 +2011,7 @@ Student agencies have sold fake Embassy appointment papers <sup>[132 (2024)](#o1
 
 ### 8.13 Universities' crackdowns on vanishing students
 
-Universities reported 4,074 new cases of students becoming illegal in 2026 (to October), up from 3,631 in 2025, and 208 universities reported cases among language students <sup>[N61](#n61)</sup>. Universities that fail inspection are put under stricter visa screening, which hits every applicant they admit <sup>[141](#o141)</sup>. A published study found 34,267 of 263,775 international students in breach of their visas at the end of 2024 <sup>[N63](#n63)</sup>.
+Universities reported 4,074 new cases of students becoming illegal in 2026 (to October), up from 3,631 in 2025, and 208 universities reported cases among language students <sup>[N63](#n63)</sup>. Universities that fail inspection are put under stricter visa screening, which hits every applicant they admit <sup>[141](#o141)</sup>. A published study found 34,267 of 263,775 international students in breach of their visas at the end of 2024 <sup>[N65](#n65)</sup>.
 
 <a id="where-to-get-help-2"></a>
 
@@ -2014,7 +2028,7 @@ Universities reported 4,074 new cases of students becoming illegal in 2026 (to O
 
 ## 9 Transit
 
-Bangladeshis cannot use Korea's visa-free transit, even with a US, Canadian, Australian, New Zealand or European visa or residence permit <sup>[44](#o44)</sup>. The Incheon Airport Transit Tourism Program, which lets transfer passengers out on a guided tour for up to 3 days, excludes the nationals of the 23 countries not granted visa-free entry to Jeju <sup>[44](#o44)</sup>. To leave the airport during a stopover, apply for a C-3 visa, which covers transit (see ["Visit visa (C-3)"](#visit-visa-c-3)) <sup>[10](#o10)</sup>. Questions about a specific itinerary go to Korea Immigration on +82-2-2100-1345 <sup>[44](#o44)</sup>.
+Bangladeshis cannot use Korea's visa-free transit, even with a US, Canadian, Australian, New Zealand or European visa or residence permit <sup>[46](#o46)</sup>. The Incheon Airport Transit Tourism Program, which lets transfer passengers out on a guided tour for up to 3 days, excludes the nationals of the 23 countries not granted visa-free entry to Jeju <sup>[46](#o46)</sup>. To leave the airport during a stopover, apply for a C-3 visa, which covers transit (see ["Visit visa (C-3)"](#visit-visa-c-3)) <sup>[10](#o10)</sup>. Questions about a specific itinerary go to Korea Immigration on +82-2-2100-1345 <sup>[46](#o46)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi change planes at Incheon on one ticket without a Korean visa if they stay in the international transit area, and do airlines in Dhaka accept this?
@@ -2024,22 +2038,22 @@ Bangladeshis cannot use Korea's visa-free transit, even with a US, Canadian, Aus
 
 ## 10 Medical treatment visit (C-3-3 / G-1-10)
 
-C-3-3 is the medical tourist visa for treatment and travel of 90 days or less; G-1-10 is for long-term treatment or rehabilitation for up to a year, and the patient's spouse and children can come as carers <sup>[41](#o41)</sup>.
+C-3-3 is the medical tourist visa for treatment and travel of 90 days or less; G-1-10 is for long-term treatment or rehabilitation for up to a year, and the patient's spouse and children can come as carers <sup>[43](#o43)</sup>.
 
 <a id="step-1-arrange-the-hospital"></a>
 
 ### 10.1 Step 1: Arrange the hospital
 
-1. <a id="step-1-arrange-the-hospital-item-1"></a>**Get an appointment from a Korean hospital** and its written confirmation of your treatment or recuperation <sup>[41](#o41)</sup>.
-2. <a id="step-1-arrange-the-hospital-item-2"></a>**Bring your diagnosis from your Bangladeshi doctor** <sup>[41](#o41)</sup>.
-3. <a id="step-1-arrange-the-hospital-item-3"></a>**If the hospital is registered to attract foreign patients,** it or a registered agency can apply online for a Visa Issuance Confirmation for you, and patients they invite can get an e-Visa <sup>[41](#o41), [110](#o110)</sup>.
+1. <a id="step-1-arrange-the-hospital-item-1"></a>**Get an appointment from a Korean hospital** and its written confirmation of your treatment or recuperation <sup>[43](#o43)</sup>.
+2. <a id="step-1-arrange-the-hospital-item-2"></a>**Bring your diagnosis from your Bangladeshi doctor** <sup>[43](#o43)</sup>.
+3. <a id="step-1-arrange-the-hospital-item-3"></a>**If the hospital is registered to attract foreign patients,** it or a registered agency can apply online for a Visa Issuance Confirmation for you, and patients they invite can get an e-Visa <sup>[43](#o43), [110](#o110)</sup>.
 
 <a id="step-2-apply-in-dhaka"></a>
 
 ### 10.2 Step 2: Apply in Dhaka
 
 1. <a id="step-2-apply-in-dhaka-item-1"></a>**Use the tourist list** (see Visit visa (C-3), [Step 3: Prepare the papers](#step-3-prepare-the-papers)) plus your medical documents; the Dhaka C-3-3 checklist is the tourist checklist with medical papers added <sup>[149](#o149), [121 (2024)](#o121)</sup>.
-2. <a id="step-2-apply-in-dhaka-item-2"></a>**Add proof you can pay** for the treatment and the stay, and proof of family relationship for carers <sup>[41](#o41)</sup>.
+2. <a id="step-2-apply-in-dhaka-item-2"></a>**Add proof you can pay** for the treatment and the stay, and proof of family relationship for carers <sup>[43](#o43)</sup>.
 3. <a id="step-2-apply-in-dhaka-item-3"></a>**For a G-1-10 stay over 90 days,** add a TB test from Praava Health in Banani <sup>[10](#o10)</sup>.
 4. <a id="step-2-apply-in-dhaka-item-4"></a>**Book at KVAC and submit** as for the visit visa <sup>[131](#o131)</sup>.
 
@@ -2047,7 +2061,7 @@ C-3-3 is the medical tourist visa for treatment and travel of 90 days or less; G
 
 ### 10.3 How long you can stay and can you work?
 
-C-3-3 allows up to 90 days; G-1-10 up to a year <sup>[41](#o41)</sup>. C-3 visits must not be for profit, and working without a status that permits work is punishable by up to 3 years in prison or a KRW 30 million fine <sup>[10](#o10), [11](#o11)</sup>.
+C-3-3 allows up to 90 days; G-1-10 up to a year <sup>[43](#o43)</sup>. C-3 visits must not be for profit, and working without a status that permits work is punishable by up to 3 years in prison or a KRW 30 million fine <sup>[10](#o10), [11](#o11)</sup>.
 
 > **Need to know**
 > - What does a Bangladeshi patient pay a registered Korean medical-tourism agency, and which Korean hospitals most often invite Bangladeshi patients?
@@ -2058,7 +2072,7 @@ C-3-3 allows up to 90 days; G-1-10 up to a year <sup>[41](#o41)</sup>. C-3 visit
 
 ### 10.4 Scams and where to get help
 
-Use only hospitals and agencies registered to attract foreign patients, since only they can apply for a VIC or e-Visa for you <sup>[41](#o41), [110](#o110)</sup>. For help with an application, contact KVAC on 09606777156 or info.korea.BD@vfshelpline.com; report a broker or fake hospital invitation to the Korean Embassy consular section, +880-2-5881-2088 to 90, consuldhaka@mofa.go.kr <sup>[124](#o124), [137 (2023)](#o137)</sup>.
+Use only hospitals and agencies registered to attract foreign patients, since only they can apply for a VIC or e-Visa for you <sup>[43](#o43), [110](#o110)</sup>. For help with an application, contact KVAC on 09606777156 or info.korea.BD@vfshelpline.com; report a broker or fake hospital invitation to the Korean Embassy consular section, +880-2-5881-2088 to 90, consuldhaka@mofa.go.kr <sup>[124](#o124), [137 (2023)](#o137)</sup>.
 
 <a id="family-visas"></a>
 
@@ -2137,7 +2151,7 @@ Inside Korea, you or an agent apply for the change of status at the local immigr
 
 #### 11.1.6 Scams
 
-**Sham-marriage brokers:** In 2011 the Seoul Immigration Office arrested brokers accused of promising homeless Korean men KRW 2-3 million each to marry Vietnamese women; investigators said each woman had paid the brokers USD 18,000-20,000 for a marriage visa so she could work, and 20 of the women questioned had already been deported <sup>[N64 (2011)](#n64)</sup>.
+**Sham-marriage brokers:** In 2011 the Seoul Immigration Office arrested brokers accused of promising homeless Korean men KRW 2-3 million each to marry Vietnamese women; investigators said each woman had paid the brokers USD 18,000-20,000 for a marriage visa so she could work, and 20 of the women questioned had already been deported <sup>[N66 (2011)](#n66)</sup>.
 
 **Tried by the migrant:** A sponsor with a conviction for false marriage registration cannot sponsor again for 5 years <sup>[150](#o150)</sup>. Using forged documents or false statements to get a stay permit, or arranging this for someone, is punishable by up to 3 years in prison or a KRW 30 million fine <sup>[11](#o11)</sup>.
 
@@ -2268,7 +2282,7 @@ When a Korean mission issues a C-3 short-term visit visa (90 days or less), it m
 
 ## 14 Asylum
 
-Korea acceded to the 1951 Refugee Convention and its 1967 Protocol in 1992, and its Refugee Act came into force on 1 July 2013 <sup>[N65 (2024)](#n65)</sup>. A refugee is a foreigner who cannot or will not accept the protection of their own country because of a well-founded fear of persecution for race, religion, nationality, membership of a social group or political opinion <sup>[155 (2016)](#o155)</sup>. Debt is not a ground: in June 2024 the Supreme Court rejected a debt-based claim, ruling that pressure from creditors is not persecution under the Refugee Act <sup>[N66](#n66)</sup>.
+Korea acceded to the 1951 Refugee Convention and its 1967 Protocol in 1992, and its Refugee Act came into force on 1 July 2013 <sup>[N67 (2024)](#n67)</sup>. A refugee is a foreigner who cannot or will not accept the protection of their own country because of a well-founded fear of persecution for race, religion, nationality, membership of a social group or political opinion <sup>[155 (2016)](#o155)</sup>. Debt is not a ground: in June 2024 the Supreme Court rejected a debt-based claim, ruling that pressure from creditors is not persecution under the Refugee Act <sup>[N68](#n68)</sup>.
 
 <a id="how-few-are-recognised"></a>
 
@@ -2288,7 +2302,7 @@ Bangladeshis made 3,526 claims from 1994 to 2022, 394 in 2024 and 468 in January
 1. Apply in writing at the local immigration office, with your passport or residence card and any evidence <sup>[155 (2016)](#o155)</sup>. You get a receipt at once <sup>[155 (2016)](#o155)</sup>.
 2. You are interviewed; MOJ must decide within 6 months, extendable by 6 months <sup>[155 (2016)](#o155)</sup>.
 3. If refused, you can object to MOJ within 30 days through the immigration office; the Refugee Committee reviews it <sup>[155 (2016)](#o155)</sup>.
-4. You can stay in Korea until the decision is final, including any court case <sup>[155 (2016)](#o155)</sup>. The whole process (first decision, objection, courts) averages over 4 years <sup>[N66](#n66)</sup>.
+4. You can stay in Korea until the decision is final, including any court case <sup>[155 (2016)](#o155)</sup>. The whole process (first decision, objection, courts) averages over 4 years <sup>[N68](#n68)</sup>.
 
 Humanitarian stay is for someone who is not a refugee but faces a real risk of torture or inhumane treatment <sup>[155 (2016)](#o155)</sup>. No recognised refugee, humanitarian sojourner or applicant may be forcibly returned <sup>[155 (2016)](#o155)</sup>.
 
@@ -2315,13 +2329,13 @@ Missing three interviews in a row lets MOJ end the case <sup>[155 (2016)](#o155)
 
 ### 14.5 Brokers selling refugee claims
 
-Brokers sell refugee applications as a way to stay long-term and work <sup>[158 (2023)](#o158), [N66](#n66)</sup>. MOJ caught 9 brokers in 2021, 14 in 2022, 24 in 2023 and 24 in 2024 <sup>[N66](#n66)</sup>; a legal-sector source quoted in April 2025 said brokers supply fake documents for KRW 600,000 to 10 million per case <sup>[N66](#n66)</sup>. Cases:
+Brokers sell refugee applications as a way to stay long-term and work <sup>[158 (2023)](#o158), [N68](#n68)</sup>. MOJ caught 9 brokers in 2021, 14 in 2022, 24 in 2023 and 24 in 2024 <sup>[N68](#n68)</sup>; a legal-sector source quoted in April 2025 said brokers supply fake documents for KRW 600,000 to 10 million per case <sup>[N68](#n68)</sup>. Cases:
 - 2023: Incheon Airport Immigration caught two Malaysian brokers who arranged false claims for 184 Malaysians at KRW 800,000 each, as a way to stay and work illegally, and on 21 November 2023 referred them to prosecutors in detention on suspicion of Immigration Act violations and forging documents <sup>[158 (2023)](#o158)</sup>.
-- 2026: immigration officials referred a Korean broker and 10 alleged accomplices to prosecutors, accused of taking about KRW 400 million from 131 Vietnamese on seasonal or short-term visas <sup>[N67](#n67)</sup>; investigators said the broker had them memorise fabricated stories and spread the filings across 21 immigration offices <sup>[N67](#n67)</sup>.
+- 2026: immigration officials referred a Korean broker and 10 alleged accomplices to prosecutors, accused of taking about KRW 400 million from 131 Vietnamese on seasonal or short-term visas <sup>[N69](#n69)</sup>; investigators said the broker had them memorise fabricated stories and spread the filings across 21 immigration offices <sup>[N69](#n69)</sup>.
 
-Brokering false applications is punishable under the Immigration Act by up to 3 years in prison or a KRW 30 million fine <sup>[N66](#n66)</sup>. At end-September 2026, 29,463 first-instance cases and 12,761 objections were waiting <sup>[115](#o115)</sup>.
+Brokering false applications is punishable under the Immigration Act by up to 3 years in prison or a KRW 30 million fine <sup>[N68](#n68)</sup>. At end-September 2026, 29,463 first-instance cases and 12,761 objections were waiting <sup>[115](#o115)</sup>.
 
-**Where to get help:** MOJ Refugee Policy Division, 02-2110-4178 <sup>[156](#o156)</sup>; UNHCR (the UN refugee agency) has an office in Seoul <sup>[N65 (2024)](#n65)</sup>.
+**Where to get help:** MOJ Refugee Policy Division, 02-2110-4178 <sup>[156](#o156)</sup>; UNHCR (the UN refugee agency) has an office in Seoul <sup>[N67 (2024)](#n67)</sup>.
 
 > **Need to know**
 > - Have brokers been caught selling refugee claims to Bangladeshi E-9 workers in Korea?
@@ -2336,7 +2350,7 @@ Korean nationality at birth comes through a parent: a child with at least one Ko
 
 ### 15.1 Korean birth registration for foreign children
 
-Korea has no law for registering the births of foreign children: on 27 August 2026 the Constitutional Court unanimously held this gap unconstitutional <sup>[N68](#n68)</sup>. The case was brought for a child born in April 2019 to Vietnamese parents who had come on E-9 and become undocumented <sup>[N68](#n68)</sup>. The Court said Korea's family registers and foreigner registration do not effectively protect a foreign child's right to be registered <sup>[N68](#n68)</sup>. It held that the state must pass a law letting any child born in Korea be registered under Korean law, whatever the parents' nationality or status of stay, with safeguards so that parents registering a birth are not targeted for Immigration Act enforcement <sup>[N68](#n68)</sup>.
+Korea has no law for registering the births of foreign children: on 27 August 2026 the Constitutional Court unanimously held this gap unconstitutional <sup>[N70](#n70)</sup>. The case was brought for a child born in April 2019 to Vietnamese parents who had come on E-9 and become undocumented <sup>[N70](#n70)</sup>. The Court said Korea's family registers and foreigner registration do not effectively protect a foreign child's right to be registered <sup>[N70](#n70)</sup>. It held that the state must pass a law letting any child born in Korea be registered under Korean law, whatever the parents' nationality or status of stay, with safeguards so that parents registering a birth are not targeted for Immigration Act enforcement <sup>[N70](#n70)</sup>.
 
 > **Need to know**
 > - Has the National Assembly passed a foreign-child birth registration law since the August 2026 ruling, and from when?
@@ -2372,52 +2386,52 @@ The Bangladesh Embassy in Seoul (17 Jangmun-ro 6-gil, Yongsan-gu; hotline +82 10
 ### 15.4 Step 3: Get the baby a Bangladeshi e-passport
 
 1. Apply online at epassport.gov.bd, choosing "KOREA, REPUBLIC OF" as the present address <sup>[162](#o162)</sup>.
-2. Give the father's or mother's NID (national ID) number, because the baby has none <sup>[54](#o54)</sup>.
-3. Submit the online birth registration certificate (English version), or a copy verified on everify.bdris.gov.bd <sup>[54](#o54), [162](#o162)</sup>.
-4. Bring a 3R lab-print photo with a grey background (all applicants under 6) <sup>[54](#o54)</sup>.
-5. Pay KRW 150,000 (KRW 154,000 by card) for a 5-year, 48-page passport, by bank or ATM deposit to KEB Hana Bank account 166-890000-59001; only a bank or ATM receipt is accepted <sup>[100](#o100), [162](#o162), [54](#o54)</sup>.
+2. Give the father's or mother's NID (national ID) number, because the baby has none <sup>[56](#o56)</sup>.
+3. Submit the online birth registration certificate (English version), or a copy verified on everify.bdris.gov.bd <sup>[56](#o56), [162](#o162)</sup>.
+4. Bring a 3R lab-print photo with a grey background (all applicants under 6) <sup>[56](#o56)</sup>.
+5. Pay KRW 150,000 (KRW 154,000 by card) for a 5-year, 48-page passport, by bank or ATM deposit to KEB Hana Bank account 166-890000-59001; only a bank or ATM receipt is accepted <sup>[100](#o100), [162](#o162), [56](#o56)</sup>.
 6. For postal return, bring an envelope with a KRW 5,000 delivery sticker, your name, mobile and Korean address <sup>[162](#o162)</sup>.
 
 <a id="if-the-parents-are-undocumented"></a>
 
 ### 15.5 If the parents are undocumented
 
-Undocumented parents' children can get status through MOJ's scheme for long-term resident children, open from 1 April 2025 to 31 March 2028 <sup>[163](#o163)</sup>. A child qualifies if born in Korea or arrived before age 6 and has lived in Korea 6+ years (7+ years if they arrived aged 6 or older), and attends a Korean school or has finished high school in Korea <sup>[163](#o163)</sup>. The child gets D-4 until high-school graduation, then a study or work status or G-1; minor siblings get G-1 <sup>[163](#o163)</sup>. The parents must in principle leave, but after paying a fine for their illegal stay they may stay on G-1 to raise the child, and parents who cannot pay may get a further reduction <sup>[163](#o163)</sup>; since 26 February 2026 they may stay until the child turns 24 <sup>[164](#o164)</sup>. Under the earlier scheme announced in April 2021, only about 1,000 of an estimated 10,000-20,000 undocumented migrant children got status in 4 years, and it was criticised for strict conditions and heavy fines <sup>[N69](#n69)</sup>. Enquiries: the local immigration office or 1345 (weekdays 09:00-22:00; after 18:00 only Korean, English and Chinese) <sup>[163](#o163)</sup>.
+Undocumented parents' children can get status through MOJ's scheme for long-term resident children, open from 1 April 2025 to 31 March 2028 <sup>[163](#o163)</sup>. A child qualifies if born in Korea or arrived before age 6 and has lived in Korea 6+ years (7+ years if they arrived aged 6 or older), and attends a Korean school or has finished high school in Korea <sup>[163](#o163)</sup>. The child gets D-4 until high-school graduation, then a study or work status or G-1; minor siblings get G-1 <sup>[163](#o163)</sup>. The parents must in principle leave, but after paying a fine for their illegal stay they may stay on G-1 to raise the child, and parents who cannot pay may get a further reduction <sup>[163](#o163)</sup>; since 26 February 2026 they may stay until the child turns 24 <sup>[164](#o164)</sup>. Under the earlier scheme announced in April 2021, only about 1,000 of an estimated 10,000-20,000 undocumented migrant children got status in 4 years, and it was criticised for strict conditions and heavy fines <sup>[N71](#n71)</sup>. Enquiries: the local immigration office or 1345 (weekdays 09:00-22:00; after 18:00 only Korean, English and Chinese) <sup>[163](#o163)</sup>.
 
 <a id="sending-money-home"></a>
 
 ## 16 Sending money home
 
-Bangladesh asks workers to send money only through legal channels, never through hundi (informal transfer through unlicensed agents) <sup>[38](#o38)</sup>. Money sent through legal channels earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N70](#n70), [165](#o165)</sup>.
+Bangladesh asks workers to send money only through legal channels, never through hundi (informal transfer through unlicensed agents) <sup>[38](#o38)</sup>. Money sent through legal channels earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N72](#n72), [165](#o165)</sup>.
 
 <a id="the-legal-channels-from-korea"></a>
 
 ### 16.1 The legal channels from Korea
 
-In Korea a foreigner sends money abroad either through a foreign exchange bank he has designated for remittances or through a registered small-sum overseas remittance company (소액해외송금업자) <sup>[76](#o76), [166](#o166)</sup>.
+In Korea a foreigner sends money abroad either through a foreign exchange bank he has designated for remittances or through a registered small-sum overseas remittance company (소액해외송금업자) <sup>[78](#o78), [166](#o166)</sup>.
 
-- **Banks:** through his designated foreign exchange bank a foreigner can send up to USD 50,000 a year with no supporting documents; above that he must prove where the money came from, for example with a payslip or income statement <sup>[76](#o76)</sup>. Any single transfer over USD 10,000 is reported to the National Tax Service and the Korea Customs Service <sup>[76](#o76)</sup>.
-- **Small-sum remittance companies:** each registered company may send up to USD 5,000 per transfer and USD 50,000 a year <sup>[166](#o166)</sup>. The four Korean companies that bKash lists as its partners are all on the Financial Supervisory Service (FSS) register <sup>[N70](#n70)</sup>:
+- **Banks:** through his designated foreign exchange bank a foreigner can send up to USD 50,000 a year with no supporting documents; above that he must prove where the money came from, for example with a payslip or income statement <sup>[78](#o78)</sup>. Any single transfer over USD 10,000 is reported to the National Tax Service and the Korea Customs Service <sup>[78](#o78)</sup>.
+- **Small-sum remittance companies:** each registered company may send up to USD 5,000 per transfer and USD 50,000 a year <sup>[166](#o166)</sup>. The four Korean companies that bKash lists as its partners are all on the Financial Supervisory Service (FSS) register <sup>[N72](#n72)</sup>:
   - E9pay (이나인페이), registration 2017-1, 02-877-7200 <sup>[167](#o167)</sup>.
   - GME, registered as Global Money Express (글로벌머니익스프레스), registration 2017-2, 1588-6864 <sup>[167](#o167)</sup>.
   - Gmoney Trans (지머니트랜스), registration 2017-6, 1670-4565 <sup>[168](#o168)</sup>.
-  - Hanpass (한패스), registration 2017-11, 1522-0767; Hanpass says sign-up needs only a passport or Alien Registration Card (ARC) <sup>[168](#o168), [N71](#n71)</sup>.
-- **Global operators:** Western Union and MoneyGram also send from Korea to bKash <sup>[N70](#n70)</sup>.
+  - Hanpass (한패스), registration 2017-11, 1522-0767; Hanpass says sign-up needs only a passport or Alien Registration Card (ARC) <sup>[168](#o168), [N73](#n73)</sup>.
+- **Global operators:** Western Union and MoneyGram also send from Korea to bKash <sup>[N72](#n72)</sup>.
 
 You'll need:
-- To send to a bKash wallet: the receiver's bKash number and full name exactly as given when the account was opened <sup>[N70](#n70)</sup>.
+- To send to a bKash wallet: the receiver's bKash number and full name exactly as given when the account was opened <sup>[N72](#n72)</sup>.
 - To send to a bank account: your own or a relative's account in Bangladesh; banks and exchange houses with a "drawing arrangement" with a Bangladeshi bank pay straight into it <sup>[169](#o169)</sup>.
 
 1. <a id="the-legal-channels-from-korea-item-1"></a>**Check the company is registered.** Open the FSS consumer portal FINE (fine.fss.or.kr), go to 소액해외송금업자 > 등록현황 조회(독립형), and look for the company's name, registration number and phone; the list showed 33 entries in November 2026 <sup>[170](#o170), [166](#o166)</sup>. A company marked 폐지 (closed) is no longer registered, even though it stays on the list <sup>[166](#o166)</sup>.
-2. <a id="the-legal-channels-from-korea-item-2"></a>**Send.** For bKash, give the partner the receiver's bKash number and registered name; up to Tk 2.5 lakh per transfer, as often as you like <sup>[N70](#n70)</sup>. Banks in Bangladesh credit remittances within 3 days at most <sup>[169](#o169)</sup>.
-3. <a id="the-legal-channels-from-korea-item-3"></a>**The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATMs for Tk 7 per thousand <sup>[N70](#n70)</sup>.
+2. <a id="the-legal-channels-from-korea-item-2"></a>**Send.** For bKash, give the partner the receiver's bKash number and registered name; up to Tk 2.5 lakh per transfer, as often as you like <sup>[N72](#n72)</sup>. Banks in Bangladesh credit remittances within 3 days at most <sup>[169](#o169)</sup>.
+3. <a id="the-legal-channels-from-korea-item-3"></a>**The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATMs for Tk 7 per thousand <sup>[N72](#n72)</sup>.
 
 > **Need to know**
-> - Which Korean companies send to a Nagad wallet? Nagad names only Western Union among its overseas partners <sup>[N72](#n72)</sup>.
+> - Which Korean companies send to a Nagad wallet? Nagad names only Western Union among its overseas partners <sup>[N74](#n74)</sup>.
 > - What do E9pay, GME, Gmoney Trans and Hanpass charge, and what exchange-rate margin do they take, for sending 1 million won to bKash in 2026?
-> - Does money used to buy Wage Earner Development Bonds, freelancing income, gifts, trade payments or donations get the 2.5% incentive, when a bank's 2025 guide says not <sup>[N73](#n73)</sup>?
+> - Does money used to buy Wage Earner Development Bonds, freelancing income, gifts, trade payments or donations get the 2.5% incentive, when a bank's 2025 guide says not <sup>[N75](#n75)</sup>?
 
-**If something goes wrong:** bKash helpline 16247, or +88-02-55663001 from abroad <sup>[N70](#n70)</sup>.
+**If something goes wrong:** bKash helpline 16247, or +88-02-55663001 from abroad <sup>[N72](#n72)</sup>.
 
 <a id="hwanchigi-hundi-in-korea"></a>
 
@@ -2496,7 +2510,7 @@ You'll need <sup>[175 (2024)](#o175)</sup>:
 
 ## 17 Going home without valid papers
 
-A foreign worker who stays after his permitted stay ends may be forcibly removed from Korea and faces up to 3 years' imprisonment or a fine of up to 30 million won <sup>[16](#o16)</sup>. Enforcement runs all year, with regional crackdown teams at 8 immigration offices (Suwon, Busan, Gwangju, Daejeon, Daegu, Yangju, Incheon and Ulsan) and regular joint crackdowns by 5 ministries <sup>[178](#o178)</sup>. Almost 140,000 foreigners were deported, fined or given a departure order in 2024, up from 98,000 in 2022 <sup>[N55](#n55)</sup>. In a 2026 crackdown on undocumented foreign delivery riders, 541 of the 628 caught were fined and 55 removed from Korea <sup>[179](#o179)</sup>. A Bangladeshi undocumented worker in Hwaseong told The Korea Herald in 2026 that raids come every one to two months, now also at subway stations and markets, and that people caught are taken to immigration offices to wait for deportation; a friend broke his arm falling from a second floor while running from officers <sup>[N55](#n55)</sup>.
+A foreign worker who stays after his permitted stay ends may be forcibly removed from Korea and faces up to 3 years' imprisonment or a fine of up to 30 million won <sup>[16](#o16)</sup>. Enforcement runs all year, with regional crackdown teams at 8 immigration offices (Suwon, Busan, Gwangju, Daejeon, Daegu, Yangju, Incheon and Ulsan) and regular joint crackdowns by 5 ministries <sup>[178](#o178)</sup>. Almost 140,000 foreigners were deported, fined or given a departure order in 2024, up from 98,000 in 2022 <sup>[N57](#n57)</sup>. In a 2026 crackdown on undocumented foreign delivery riders, 541 of the 628 caught were fined and 55 removed from Korea <sup>[179](#o179)</sup>. A Bangladeshi undocumented worker in Hwaseong told The Korea Herald in 2026 that raids come every one to two months, now also at subway stations and markets, and that people caught are taken to immigration offices to wait for deportation; a friend broke his arm falling from a second floor while running from officers <sup>[N57](#n57)</sup>.
 
 Since November 2025, government officials are exempt from their duty to report undocumented status when the person is a foreign worker owed unpaid wages, so a worker can report unpaid wages without being handed to immigration (see [If you aren't paid](#if-you-arent-paid)) <sup>[179](#o179)</sup>.
 
@@ -2565,13 +2579,13 @@ You'll need <sup>[187 (2020)](#o187)</sup>:
 2. <a id="step-3-leave-from-the-airport-item-2"></a>**The check.** Immigration checks your criminal record, sets your fine and any entry-ban reduction; you pay the fine and can leave at once <sup>[97](#o97), [187 (2020)](#o187)</sup>. If your passport details differ from the report, or a criminal record turns up, you may not be able to leave that day <sup>[97](#o97)</sup>.
 3. <a id="step-3-leave-from-the-airport-item-3"></a>**Claim your insurance before you go.** The Return Cost Insurance pays out even on voluntary departure or deportation ([Before you leave Korea, item 4: Claim the Return Cost Insurance](#before-you-leave-korea-item-4)) <sup>[39](#o39)</sup>.
 
-**Help:** Immigration Contact Center 1345, Monday-Friday 9 am-10 pm (charged); from abroad +82-2-6908-1345 <sup>[97](#o97), [45](#o45)</sup>.
+**Help:** Immigration Contact Center 1345, Monday-Friday 9 am-10 pm (charged); from abroad +82-2-6908-1345 <sup>[97](#o97), [47](#o47)</sup>.
 
 <a id="help-from-bangladesh"></a>
 
 ### 17.6 Help from Bangladesh
 
-A close relative in Bangladesh can ask the Ministry of Expatriates' Welfare to help bring a worker home; the Ministry acts through the Embassy, WEWB (the Wage Earners' Welfare Board) or BMET (the Bureau of Manpower, Employment and Training), free, within 7 working days <sup>[87](#o87)</sup>. The relative gives proof that the person is a migrant worker, the workplace and home address in Korea, the recruiting agency's name and address, and the employer's mobile number <sup>[87](#o87)</sup>.
+A close relative in Bangladesh can ask the Ministry of Expatriates' Welfare to help bring a worker home; the Ministry acts through the Embassy, WEWB (the Wage Earners' Welfare Board) or BMET (the Bureau of Manpower, Employment and Training), free, within 7 working days <sup>[88](#o88)</sup>. The relative gives proof that the person is a migrant worker, the workplace and home address in Korea, the recruiting agency's name and address, and the employer's mobile number <sup>[88](#o88)</sup>.
 
 > **Need to know**
 > - Where are Bangladeshis held after a crackdown (for example the Hwaseong or Cheongju immigration detention centres), how long do they wait for a flight, and who pays the ticket?
@@ -2581,7 +2595,7 @@ A close relative in Bangladesh can ask the Ministry of Expatriates' Welfare to h
 
 ## 18 If a worker dies, is injured or loses the job
 
-WEWB pays grants and helps with the migrant insurance for workers who left with BMET clearance or joined the Board <sup>[68](#o68), [69 (2024)](#o69)</sup>. In 2023-24 WEWB paid out Tk 127.6 crore (1 crore is Tk 10 million) in death compensation, unpaid wages, insurance and service benefits that the labour wings recovered from employers abroad, for 1,852 cases <sup>[188 (2024)](#o188)</sup>. From all countries, 4,745 bodies came home in 2023-24, a record 5,038 in 2025, and 4,060 from January to September 2026 <sup>[188 (2024)](#o188), [N74](#n74), [N75](#n75)</sup>. From January to September 2026, 66% came with "natural death" as the cause, and accidents (road, work, fire, falls, electric shock) caused more than 16% <sup>[N75](#n75)</sup>. In Korea, foreign workers are about 3.5% of the workforce but over 10% of deaths at work <sup>[N76](#n76)</sup>.
+WEWB pays grants and helps with the migrant insurance for workers who left with BMET clearance or joined the Board <sup>[70](#o70), [71 (2024)](#o71)</sup>. In 2023-24 WEWB paid out Tk 127.6 crore (1 crore is Tk 10 million) in death compensation, unpaid wages, insurance and service benefits that the labour wings recovered from employers abroad, for 1,852 cases <sup>[188 (2024)](#o188)</sup>. From all countries, 4,745 bodies came home in 2023-24, a record 5,038 in 2025, and 4,060 from January to September 2026 <sup>[188 (2024)](#o188), [N76](#n76), [N77](#n77)</sup>. From January to September 2026, 66% came with "natural death" as the cause, and accidents (road, work, fire, falls, electric shock) caused more than 16% <sup>[N77](#n77)</sup>. In Korea, foreign workers are about 3.5% of the workforce but over 10% of deaths at work <sup>[N78](#n78)</sup>.
 
 > **Need to know**
 > - How many Bangladeshi workers died in Korea each year from 2023 to 2026, and of what causes?
@@ -2590,7 +2604,7 @@ WEWB pays grants and helps with the migrant insurance for workers who left with 
 
 ### 18.1 Check you are covered
 
-WEWB's death grant needs BMET emigration clearance or Board membership, and death in the country the clearance was for <sup>[68](#o68)</sup>. Anyone can check clearance or membership at portal.wewb.gov.bd/bmet-wewbm-check <sup>[67](#o67)</sup>. A worker in Korea without clearance can join online at portal.wewb.gov.bd with his passport and proof of legal work, paying the equivalent of Tk 6,500, life insurance included; the Embassy's labour wing processes it <sup>[67](#o67)</sup>. Workers cleared from 1 January 2023 also have the JBC (Jiban Bima Corporation) migrant insurance of Tk 10 lakh ([Step 11, item 3: Bangladesh insurance](#step-11-before-you-fly-item-3)) <sup>[69 (2024)](#o69), [38](#o38)</sup>.
+WEWB's death grant needs BMET emigration clearance or Board membership, and death in the country the clearance was for <sup>[70](#o70)</sup>. Anyone can check clearance or membership at portal.wewb.gov.bd/bmet-wewbm-check <sup>[69](#o69)</sup>. A worker in Korea without clearance can join online at portal.wewb.gov.bd with his passport and proof of legal work, paying the equivalent of Tk 6,500, life insurance included; the Embassy's labour wing processes it <sup>[69](#o69)</sup>. Workers cleared from 1 January 2023 also have the JBC (Jiban Bima Corporation) migrant insurance of Tk 10 lakh ([Step 11, item 3: Bangladesh insurance](#step-11-before-you-fly-item-3)) <sup>[71 (2024)](#o71), [38](#o38)</sup>.
 
 In Korea, every EPS worker also holds return cost and casualty insurance of his own with Samsung Fire & Marine (see [Step 12: Arrival, employment training and the four insurances](#step-12-arrival-employment-training-and-the-four-insurances)) <sup>[39](#o39), [16](#o16)</sup>.
 
@@ -2598,49 +2612,49 @@ In Korea, every EPS worker also holds return cost and casualty insurance of his 
 
 ### 18.2 If you are injured or fall ill
 
-1. <a id="if-you-are-injured-or-fall-ill-item-1"></a>**Industrial accident compensation in Korea.** Once KCOMWEL (the Korea Workers' Compensation and Welfare Service) accepts the injury as work-related, it pays medical care, 70% of your average daily wage while you cannot work, and disability benefit by grade <sup>[106](#o106)</sup>. It covers all workers, undocumented ones included <sup>[N76](#n76)</sup>. How to claim is under If you are injured at work <sup>[106](#o106)</sup>.
+1. <a id="if-you-are-injured-or-fall-ill-item-1"></a>**Industrial accident compensation in Korea.** Once KCOMWEL (the Korea Workers' Compensation and Welfare Service) accepts the injury as work-related, it pays medical care, 70% of your average daily wage while you cannot work, and disability benefit by grade <sup>[106](#o106)</sup>. It covers all workers, undocumented ones included <sup>[N78](#n78)</sup>. How to claim is under If you are injured at work <sup>[106](#o106)</sup>.
 2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**An injury or illness not caused by work.** Claim the Casualty Insurance: claim form, your own bankbook copy, passport or ARC copy, and the scheduled-departure confirmation or the employer's employment-change notice, sent to Samsung Fire & Marine <sup>[39](#o39)</sup>.
 3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home <sup>[189](#o189)</sup>. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request <sup>[190](#o190)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[191](#o191)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports, a bank statement, a copy of the arrival stamp and the passport <sup>[192](#o192)</sup>.
 5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**BOESL's help.** BOESL (Bangladesh Overseas Employment and Services Limited, the state agency that sends EPS workers) has given 17 sick or injured returnees from Korea Tk 20,10,500 in all from its CSR (corporate social responsibility) fund, for example Tk 1 lakh to a worker who lost a limb in an industrial accident, and refunded the security deposits of two of them <sup>[N2](#n2)</sup>.
-6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**The JBC insurance** pays 100% of Tk 10 lakh for total permanent disability and 10-90% for partial disability; claims go through WEWB to JBC <sup>[69 (2024)](#o69)</sup>.
+6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**The JBC insurance** pays 100% of Tk 10 lakh for total permanent disability and 10-90% for partial disability; claims go through WEWB to JBC <sup>[71 (2024)](#o71)</sup>.
 
 <a id="if-a-worker-dies"></a>
 
 ### 18.3 If a worker dies
 
-1. <a id="if-a-worker-dies-item-1"></a>**The cost of bringing the body home.** WEWB says a body is usually brought home at the employer's cost; if no employer is found, it refuses, or the community cannot help, the Board pays from money it gives the labour wings each year <sup>[188 (2024)](#o188)</sup>. Korea's industrial accident insurance does not cover repatriation, and KCOMWEL's head said families of migrant workers killed at work often leave the remains in Korea because they cannot afford to bring them home <sup>[N76](#n76)</sup>. KCOMWEL is piloting funeral support and wants to add families' air fares, cremation and transport of remains <sup>[N76](#n76)</sup>.
+1. <a id="if-a-worker-dies-item-1"></a>**The cost of bringing the body home.** WEWB says a body is usually brought home at the employer's cost; if no employer is found, it refuses, or the community cannot help, the Board pays from money it gives the labour wings each year <sup>[188 (2024)](#o188)</sup>. Korea's industrial accident insurance does not cover repatriation, and KCOMWEL's head said families of migrant workers killed at work often leave the remains in Korea because they cannot afford to bring them home <sup>[N78](#n78)</sup>. KCOMWEL is piloting funeral support and wants to add families' air fares, cremation and transport of remains <sup>[N78](#n78)</sup>.
 
    > **Need to know**
    > - What does it cost to send a body from Korea to Dhaka (embalming, coffin, air freight), and does the employer or the Embassy usually pay for EPS workers?
 2. <a id="if-a-worker-dies-item-2"></a>**Register the death at the Embassy.** The Embassy needs the deceased's passport, 2 passport-size photos, the death or medical certificate from the Korean health authority, and its Death Registration form <sup>[193 (2021)](#o193)</sup>. Labour wing: +82-2-796-9010 ext. 300, mobile +8210-9188-4056, labourwingseoul@gmail.com <sup>[14](#o14)</sup>.
-3. <a id="if-a-worker-dies-item-3"></a>**The family in Bangladesh applies to WEWB,** which takes the family's choice (body home or burial in Korea) to the Embassy and follows the case until the body arrives, free <sup>[194](#o194), [195](#o195)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[87](#o87)</sup>. BRAC's Migration Programme (BRAC is the organisation behind this guide) said in October 2026 that an irregular worker's body takes a long time to come home <sup>[N75](#n75)</sup>. Probash-Bondhu (WEWB's call centre): 16135, +8809610102030 from abroad <sup>[12](#o12)</sup>.
-4. <a id="if-a-worker-dies-item-4"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial <sup>[196](#o196)</sup>. You'll need <sup>[197](#o197), [50](#o50)</sup>:
+3. <a id="if-a-worker-dies-item-3"></a>**The family in Bangladesh applies to WEWB,** which takes the family's choice (body home or burial in Korea) to the Embassy and follows the case until the body arrives, free <sup>[194](#o194), [195](#o195)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[88](#o88)</sup>. BRAC's Migration Programme (BRAC is the organisation behind this guide) said in October 2026 that an irregular worker's body takes a long time to come home <sup>[N77](#n77)</sup>. Probash-Bondhu (WEWB's call centre): 16135, +8809610102030 from abroad <sup>[12](#o12)</sup>.
+4. <a id="if-a-worker-dies-item-4"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial <sup>[196](#o196)</sup>. You'll need <sup>[197](#o197), [52](#o52)</sup>:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
    - The NID of the wife, father or mother.
    - The death certificate and the Embassy's NOC (No Objection Certificate).
    - The original airway bill.
    - BMET clearance or membership proof, if any.
-5. <a id="if-a-worker-dies-item-5"></a>**The Tk 3 lakh grant.** If the family took the airport cheque, no separate application is needed; if the body was buried in Korea, apply within 1 year of the death to WEWB's Director General or the district welfare centre <sup>[68](#o68)</sup>. It goes to the spouse, children and parents (for an unmarried worker with no living parents, to full siblings), paid into the family's bank account by BEFTN (Bangladesh Electronic Funds Transfer Network) with an SMS <sup>[68](#o68)</sup>. The family applies with a family-members certificate from the UP (Union Parishad) chairman, mayor or councillor countersigned by the UNO (Upazila Nirbahi Officer), an undertaking on Tk 400 stamp paper, the NOC or death certificate, a bank statement with routing number, attested photos of each family member and the deceased's passport copy <sup>[68](#o68)</sup>.
+5. <a id="if-a-worker-dies-item-5"></a>**The Tk 3 lakh grant.** If the family took the airport cheque, no separate application is needed; if the body was buried in Korea, apply within 1 year of the death to WEWB's Director General or the district welfare centre <sup>[70](#o70)</sup>. It goes to the spouse, children and parents (for an unmarried worker with no living parents, to full siblings), paid into the family's bank account by BEFTN (Bangladesh Electronic Funds Transfer Network) with an SMS <sup>[70](#o70)</sup>. The family applies with a family-members certificate from the UP (Union Parishad) chairman, mayor or councillor countersigned by the UNO (Upazila Nirbahi Officer), an undertaking on Tk 400 stamp paper, the NOC or death certificate, a bank statement with routing number, attested photos of each family member and the deceased's passport copy <sup>[70](#o70)</sup>.
 6. <a id="if-a-worker-dies-item-6"></a>**The Korean insurances go to the survivors.** The Departure Guarantee money (the severance insurance) is claimed by the survivors with a survivor confirmation certified in Bangladesh and a bankbook copy in a survivor's name; the Return Cost Insurance is also paid to the survivors <sup>[39](#o39)</sup>. Casualty Insurance pays up to 30 million won for a death from a non-work injury, and 15 million won for a death from illness <sup>[39](#o39)</sup>.
-7. <a id="if-a-worker-dies-item-7"></a>**Compensation from the employer.** WEWB's legal cell helps the heirs prepare a power of attorney for claims abroad <sup>[198](#o198)</sup>. Attesting a power of attorney at the Embassy in Seoul costs 75,000 won normal or 112,000 won urgent for the first 5 pages, plus 8,000 won a page after that (October-December 2026, by bank transfer or ATM) <sup>[100](#o100)</sup>. The next of kin can also apply to the Ministry at aswelfare@probashi.gov.bd; free; the Ministry writes to the mission and WEWB within 7 working days <sup>[87](#o87)</sup>.
-8. <a id="if-a-worker-dies-item-8"></a>**The JBC insurance: Tk 10 lakh** for natural or accidental death; WEWB checks the claim and recommends it to JBC, and helps the family claim on 16135 <sup>[69 (2024)](#o69), [199](#o199)</sup>.
+7. <a id="if-a-worker-dies-item-7"></a>**Compensation from the employer.** WEWB's legal cell helps the heirs prepare a power of attorney for claims abroad <sup>[198](#o198)</sup>. Attesting a power of attorney at the Embassy in Seoul costs 75,000 won normal or 112,000 won urgent for the first 5 pages, plus 8,000 won a page after that (October-December 2026, by bank transfer or ATM) <sup>[100](#o100)</sup>. The next of kin can also apply to the Ministry at aswelfare@probashi.gov.bd; free; the Ministry writes to the mission and WEWB within 7 working days <sup>[88](#o88)</sup>.
+8. <a id="if-a-worker-dies-item-8"></a>**The JBC insurance: Tk 10 lakh** for natural or accidental death; WEWB checks the claim and recommends it to JBC, and helps the family claim on 16135 <sup>[71 (2024)](#o71), [199](#o199)</sup>.
 
    > **Need to know**
-   > - Must the family apply for the JBC death payment, or does it reach the worker's bank account without an application, as a 2024 news report says <sup>[N77 (2024)](#n77)</sup>?
+   > - Must the family apply for the JBC death payment, or does it reach the worker's bank account without an application, as a 2024 news report says <sup>[N79 (2024)](#n79)</sup>?
 
 <a id="if-you-lose-the-job"></a>
 
 ### 18.4 If you lose the job
 
 1. <a id="if-you-lose-the-job-item-1"></a>**In Korea,** if wages are unpaid, report to the Ministry of Employment and Labor's labour office, get a certificate of unpaid wages and claim from the Wage Guarantee Insurance at Seoul Guarantee Insurance (see [If you aren't paid](#if-you-arent-paid)) <sup>[39](#o39)</sup>. Ministry of Employment and Labor helpline: 1350, weekdays 9 am-6 pm <sup>[200](#o200)</sup>.
-2. <a id="if-you-lose-the-job-item-2"></a>**From Bangladesh,** you or your family can apply to the Ministry about unpaid wages, allowances or insurance, with proof of status, the employer's name and address and the amounts owed; free, within 7 working days <sup>[87](#o87)</sup>.
-3. <a id="if-you-lose-the-job-item-3"></a>**Job-loss insurance (JBC).** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost <sup>[69 (2024)](#o69)</sup>. Claim through WEWB <sup>[199](#o199)</sup>.
+2. <a id="if-you-lose-the-job-item-2"></a>**From Bangladesh,** you or your family can apply to the Ministry about unpaid wages, allowances or insurance, with proof of status, the employer's name and address and the amounts owed; free, within 7 working days <sup>[88](#o88)</sup>.
+3. <a id="if-you-lose-the-job-item-3"></a>**Job-loss insurance (JBC).** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost <sup>[71 (2024)](#o71)</sup>. Claim through WEWB <sup>[199](#o199)</sup>.
 
 **If a claim stalls:**
 - Probash-Bondhu: 16135, +8809610102030 from abroad <sup>[12](#o12)</sup>.
-- JBC Group Insurance: 02-223381423, gid@jbc.gov.bd <sup>[69 (2024)](#o69)</sup>.
+- JBC Group Insurance: 02-223381423, gid@jbc.gov.bd <sup>[71 (2024)](#o71)</sup>.
 - WEWB complaints focal person: 02-222220976, ad.pro@wewb.gov.bd <sup>[188 (2024)](#o188)</sup>.
 
 <a id="coming-home"></a>
@@ -2652,34 +2666,34 @@ In Korea, every EPS worker also holds return cost and casualty insurance of his 
 ### 19.1 Before you leave Korea
 
 1. <a id="before-you-leave-korea-item-1"></a>**File your departure notice.** From 1 month before your departure date, go to your Job Center (고용센터, the Ministry of Employment and Labor's local employment office) and file the departure notice (출국예정신고서); you get a Confirmation of Scheduled Departure (출국예정사실 확인서) <sup>[39](#o39), [33](#o33)</sup>. Job Centers do not accept it more than 1 month ahead, and a temporary trip home does not count <sup>[39](#o39)</sup>.
-2. <a id="before-you-leave-korea-item-2"></a>**Check your severance.** Log in to eps.go.kr or the EPS app and use "EPS severance simulation", choosing your workplace size ("4 or fewer" or "5 or more"), to see your expected departure guarantee payout and any severance difference <sup>[33](#o33)</sup>. Samsung Fire & Marine (02-2261-8400) must tell you each year how much has been paid in, and will confirm the amount by phone or in writing if you ask <sup>[40 (2023)](#o40), [39](#o39)</sup>.
-3. <a id="before-you-leave-korea-item-3"></a>**Claim the Departure Guarantee Insurance (출국만기보험), your severance.** If you worked 1 year or more at the same workplace, send Samsung Fire the claim form with the departure confirmation, a copy of a bankbook in your own name and a copy of your passport or ARC; under 1 year, it goes to the employer <sup>[39](#o39), [33](#o33)</sup>. It must pay within 14 days of departure, or within 14 days of your claim if you claim after leaving <sup>[74](#o74)</sup>. If it is less than the retirement pay owed under the Retirement Benefit Act, the employer must pay you the difference, and in a dispute the labour office calculates the amount <sup>[16](#o16), [91 (2015)](#o91)</sup>. The right to it cannot be sold or pledged <sup>[39](#o39)</sup>.
-4. <a id="before-you-leave-korea-item-4"></a>**Claim the Return Cost Insurance.** Send the claim form with the confirmation, a copy of your own bankbook, a copy of your passport or ARC and the designated-foreign-exchange-bank certificate (거래외국환지정 확인서) from your bank to Samsung Fire & Marine; EPS says it is paid into your own account before your departure date <sup>[39](#o39), [33](#o33)</sup>. You get your premium back (under 1 year), 101.5% after 1 year, 102% after 2, 103.5% after 3 and 106% after 4 years <sup>[39](#o39)</sup>. You cannot claim through an agent while you are in Korea <sup>[39](#o39)</sup>. A worker who had left the workplace, and then leaves voluntarily or is deported, can still claim it <sup>[40 (2023)](#o40)</sup>.
+2. <a id="before-you-leave-korea-item-2"></a>**Check your severance.** Log in to eps.go.kr or the EPS app and use "EPS severance simulation", choosing your workplace size ("4 or fewer" or "5 or more"), to see your expected departure guarantee payout and any severance difference <sup>[33](#o33)</sup>. Samsung Fire & Marine (02-2261-8400) must tell you each year how much has been paid in, and will confirm the amount by phone or in writing if you ask <sup>[42 (2023)](#o42), [39](#o39)</sup>.
+3. <a id="before-you-leave-korea-item-3"></a>**Claim the Departure Guarantee Insurance (출국만기보험), your severance.** If you worked 1 year or more at the same workplace, send Samsung Fire the claim form with the departure confirmation, a copy of a bankbook in your own name and a copy of your passport or ARC; under 1 year, it goes to the employer <sup>[39](#o39), [33](#o33)</sup>. It must pay within 14 days of departure, or within 14 days of your claim if you claim after leaving <sup>[76](#o76)</sup>. If it is less than the retirement pay owed under the Retirement Benefit Act, the employer must pay you the difference, and in a dispute the labour office calculates the amount <sup>[16](#o16), [92 (2015)](#o92)</sup>. The right to it cannot be sold or pledged <sup>[39](#o39)</sup>.
+4. <a id="before-you-leave-korea-item-4"></a>**Claim the Return Cost Insurance.** Send the claim form with the confirmation, a copy of your own bankbook, a copy of your passport or ARC and the designated-foreign-exchange-bank certificate (거래외국환지정 확인서) from your bank to Samsung Fire & Marine; EPS says it is paid into your own account before your departure date <sup>[39](#o39), [33](#o33)</sup>. You get your premium back (under 1 year), 101.5% after 1 year, 102% after 2, 103.5% after 3 and 106% after 4 years <sup>[39](#o39)</sup>. You cannot claim through an agent while you are in Korea <sup>[39](#o39)</sup>. A worker who had left the workplace, and then leaves voluntarily or is deported, can still claim it <sup>[42 (2023)](#o42)</sup>.
 5. <a id="before-you-leave-korea-item-5"></a>**Don't expect a national pension refund.** Korea's National Pension Service (NPS) lists Bangladeshis as excluded from its scheme, so normally you pay nothing in and get nothing back <sup>[34](#o34)</sup>. Look at your payslips. Only if they show 국민연금 (national pension) ask NPS about a refund: an E-9 worker who was enrolled gets back what was paid in, with interest <sup>[201](#o201)</sup>. To claim, within 1 month before departure, take your passport, ARC, flight ticket and bankbook copy to any NPS office; you get a Certificate of Application Acceptance <sup>[201](#o201)</sup>.
    - **Cash at Incheon airport:** choose "Airport Payment"; your employer must report your loss of coverage to NPS by the day before you fly <sup>[201](#o201)</sup>. On a weekday flight (10:30-24:00 from Terminal 1, 11:00-24:00 from Terminal 2), go to the NPS Incheon Airport Center, Terminal 1, 1st floor between Exits 1 and 2 (9 am-6 pm), even if you fly from Terminal 2; then to the Woori Bank exchange before immigration; then collect the cash in foreign currency (not won) at the Woori Bank booth after immigration, near Gate 11 (T1) or Gate 250 (T2) <sup>[201](#o201)</sup>. Give a bank account as a backup <sup>[201](#o201)</sup>.
    - **From Bangladesh:** send an agent to an NPS office or post the application, passport and bank proof; documents made in Bangladesh must be attested by a consulate (private ones also notarised) and translated into Korean <sup>[201](#o201)</sup>. The refund must be claimed within 5 years <sup>[201](#o201)</sup>.
-6. <a id="before-you-leave-korea-item-6"></a>**Collect your final wages.** All wages and money owed must be paid within 14 days of leaving, unless you both agree in writing to a later date; if the employer holds them back, file a petition before your flight (see [If you aren't paid](#if-you-arent-paid)) <sup>[90](#o90), [74](#o74), [73](#o73)</sup>.
+6. <a id="before-you-leave-korea-item-6"></a>**Collect your final wages.** All wages and money owed must be paid within 14 days of leaving, unless you both agree in writing to a later date; if the employer holds them back, file a petition before your flight (see [If you aren't paid](#if-you-arent-paid)) <sup>[91](#o91), [76](#o76), [75](#o75)</sup>.
 7. <a id="before-you-leave-korea-item-7"></a>**Empty and close your bank account.** Selling or lending it is a crime (see [Never sell or lend your bank account or SIM](#never-sell-or-lend-your-bank-account-or-sim)) <sup>[171 (2020)](#o171)</sup>.
 
-Workers who forget to collect this money lose a lot: in 2022 the EPS Center in Dhaka of HRD Korea (the Korean agency that runs EPS policy, tests and the job roster) looked for over 300 returnees who had left Tk 30,000 to Tk 3 lakh each in insurance behind, and in 2024, with BOESL, for about 400 returnees <sup>[202](#o202), [N78 (2022)](#n78), [N79 (2024)](#n79)</sup>. The lists were posted on the EPS Center's Facebook page, and a dead worker's wife or children (or parents, if unmarried) could apply with proof <sup>[N78 (2022)](#n78), [N80 (2022)](#n80)</sup>. Unclaimed Departure Guarantee and Return Cost money expires 3 years after it falls due and is then moved to HRD Korea within 1 month <sup>[74](#o74)</sup>.
+Workers who forget to collect this money lose a lot: in 2022 the EPS Center in Dhaka of HRD Korea (the Korean agency that runs EPS policy, tests and the job roster) looked for over 300 returnees who had left Tk 30,000 to Tk 3 lakh each in insurance behind, and in 2024, with BOESL, for about 400 returnees <sup>[202](#o202), [N80 (2022)](#n80), [N81 (2024)](#n81)</sup>. The lists were posted on the EPS Center's Facebook page, and a dead worker's wife or children (or parents, if unmarried) could apply with proof <sup>[N80 (2022)](#n80), [N82 (2022)](#n82)</sup>. Unclaimed Departure Guarantee and Return Cost money expires 3 years after it falls due and is then moved to HRD Korea within 1 month <sup>[76](#o76)</sup>.
 
 > **Need to know**
 > - How does a returnee in Bangladesh claim Departure Guarantee or Return Cost money he left behind in Korea, and does the EPS Center in Dhaka still help?
 > - How much is BOESL's refundable security deposit in 2026, when does a worker lose it, and how does a returnee get it back <sup>[N2](#n2)</sup>?
 > - Are any Bangladeshi E-9 workers enrolled in the national pension, although NPS lists them as excluded?
-> - Is the Return Cost Insurance paid before departure, as EPS says, or only after the insurer confirms with immigration that the worker has left, as the Enforcement Decree says <sup>[39](#o39), [40 (2023)](#o40)</sup>?
+> - Is the Return Cost Insurance paid before departure, as EPS says, or only after the insurer confirms with immigration that the worker has left, as the Enforcement Decree says <sup>[39](#o39), [42 (2023)](#o42)</sup>?
 
 <a id="at-the-airport-in-bangladesh"></a>
 
 ### 19.2 At the airport in Bangladesh
 
-WEWB's Probashi Kallyan (expatriate welfare) desks at Dhaka, Chattogram and Sylhet airports help with customs and lost luggage, send sick returnees to hospital by ambulance, arrange a stay at the Wage Earners' Centre, and take complaints from abused or cheated returnees <sup>[50](#o50), [197](#o197)</sup>. Women back within 1 year after abuse or fraud get Tk 5,000 in cash <sup>[50](#o50)</sup>. Desks:
+WEWB's Probashi Kallyan (expatriate welfare) desks at Dhaka, Chattogram and Sylhet airports help with customs and lost luggage, send sick returnees to hospital by ambulance, arrange a stay at the Wage Earners' Centre, and take complaints from abused or cheated returnees <sup>[52](#o52), [197](#o197)</sup>. Women back within 1 year after abuse or fraud get Tk 5,000 in cash <sup>[52](#o52)</sup>. Desks:
 - Dhaka: +88 02 8901040, mobile +880 1971 430203, welfaredesk@gmail.com <sup>[197](#o197)</sup>.
 - Chattogram: +880 2333300957, mobile +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[197](#o197)</sup>.
 - Sylhet: 01321158330, mobile 01973-898375, pkdsylhet@gmail.com <sup>[197](#o197)</sup>.
 
 > **Need to know**
-> - Which desk numbers answer now, given that WEWB's ambulance page gives Dhaka mobile 01404 413388 and Chattogram 031-2500957 and 01913631797, and BMET's citizen charter gives Sylhet 01558277904 <sup>[190](#o190), [50](#o50)</sup>?
+> - Which desk numbers answer now, given that WEWB's ambulance page gives Dhaka mobile 01404 413388 and Chattogram 031-2500957 and 01913631797, and BMET's citizen charter gives Sylhet 01558277904 <sup>[190](#o190), [52](#o52)</sup>?
 
 The Wage Earners' Centre near Shahjalal airport (Khilkhet, Dhaka-1229) gives a short stay: book at wec.wewb.gov.bd or in person with clearance proof, a passport copy and an air-ticket copy; it costs Tk 100 to check in and Tk 200 a night <sup>[203](#o203)</sup>. The Probashi Lounge at Shahjalal airport is free on clearance or membership proof <sup>[204](#o204)</sup>.
 
@@ -2700,11 +2714,11 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 (SRO 261, gazetted 3 June 
 
 ### 19.4 Support after return
 
-1. <a id="support-after-return-item-1"></a>**Korean-company jobs and the returnee community.** In 2019, 73 Bangladeshi EPS workers in Korea filled in job application forms from HRD Korea for Korean companies in Bangladesh, at an Embassy seminar <sup>[N81 (2019)](#n81)</sup>. With the Korean Embassy, returnees from Korea have formed a community with eight local groups, including Dhaka, meeting at least once a year to share experience and help each other settle, for example by starting businesses <sup>[N79 (2024)](#n79)</sup>.
+1. <a id="support-after-return-item-1"></a>**Korean-company jobs and the returnee community.** In 2019, 73 Bangladeshi EPS workers in Korea filled in job application forms from HRD Korea for Korean companies in Bangladesh, at an Embassy seminar <sup>[N83 (2019)](#n83)</sup>. With the Korean Embassy, returnees from Korea have formed a community with eight local groups, including Dhaka, meeting at least once a year to share experience and help each other settle, for example by starting businesses <sup>[N81 (2024)](#n81)</sup>.
 
    > **Need to know**
    > - Does HRD Korea still run a job-matching service or job fair in Dhaka for returnees with Korean companies in Bangladesh, and how does a returnee register?
-2. <a id="support-after-return-item-2"></a>**PKB (Probashi Kallyan Bank) rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh: up to Tk 3 lakh without collateral; up to 10 years at 9% simple interest; decided within 15 working days <sup>[208](#o208)</sup>. Fees: 0.50% processing and 0.50% documentation, each at most Tk 15,000 <sup>[208](#o208)</sup>. Apply at the branch for the project's area with 3 photos, your passport, NID, an address certificate from the municipality or union parishad, an updated trade licence (compulsory), the project details, copies of your return papers, 3 signed cheques and a solvent guarantor with a clean credit (CIB) report <sup>[208](#o208)</sup>. By 2021 only about 2% of pandemic returnees had got PKB's special reintegration loan <sup>[N82 (2021)](#n82)</sup>.
+2. <a id="support-after-return-item-2"></a>**PKB (Probashi Kallyan Bank) rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh: up to Tk 3 lakh without collateral; up to 10 years at 9% simple interest; decided within 15 working days <sup>[208](#o208)</sup>. Fees: 0.50% processing and 0.50% documentation, each at most Tk 15,000 <sup>[208](#o208)</sup>. Apply at the branch for the project's area with 3 photos, your passport, NID, an address certificate from the municipality or union parishad, an updated trade licence (compulsory), the project details, copies of your return papers, 3 signed cheques and a solvent guarantor with a clean credit (CIB) report <sup>[208](#o208)</sup>. By 2021 only about 2% of pandemic returnees had got PKB's special reintegration loan <sup>[N84 (2021)](#n84)</sup>.
 3. <a id="support-after-return-item-3"></a>**BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972 and the organisation behind this guide, runs a Migration Programme that gives returnees airport help, counselling, help to start earning, and legal assistance <sup>[209](#o209), [210](#o210)</sup>.
 4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC (Secondary School Certificate) level, Tk 34,000 at HSC (Higher Secondary Certificate) level) <sup>[188 (2024)](#o188)</sup>.
 5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB directly or through the Deputy Commissioner's office or the DEMO (district employment and manpower office); WEWB writes to the local administration <sup>[211](#o211), [188 (2024)](#o188)</sup>.
@@ -2719,10 +2733,10 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 (SRO 261, gazetted 3 June 
 ### 20.1 In Korea
 
 - **Bangladesh Embassy, Seoul:** 17 Jangmun-ro 6-gil, Yongsan-gu, Seoul 04393 (Itaewon Station, Line 6, Exit 4); (82-2) 796-4056/7, 795-6535; hotline +8210-2881-4056; mission.seoul@mofa.gov.bd; consular.seoul@mofa.gov.bd <sup>[112 (2023)](#o112)</sup>. Open Monday-Friday 9 am-5 pm; e-passport and other consular services 9 am-5 pm, visa and attestation 9 am-12 pm <sup>[185 (2024)](#o185), [186 (2024)](#o186)</sup>. KakaoTalk, IMO and Viber ID: bdootseoul <sup>[112 (2023)](#o112)</sup>.
-- **Labour and welfare wing:** Counsellor (Labour) Mikon Tangchanggya, +82-2-796-9010 ext. 300, hotline mobile +8210-9188-4056, labourwingseoul@gmail.com; WEWB lists fsseoul@probashi.gov.bd <sup>[105](#o105), [14](#o14), [188 (2024)](#o188)</sup>. In a labour dispute the Embassy asks you to send a scan of your passport, ARC and the employer's business card by email, WhatsApp, IMO or KakaoTalk, and points you to the nearest Korea Legal Aid Corporation office to file a complaint <sup>[88 (2023)](#o88)</sup>.
-- **Immigration Contact Center:** 1345, Monday-Friday 9 am-10 pm; from abroad +82-2-6908-1345 <sup>[97](#o97), [45](#o45)</sup>.
+- **Labour and welfare wing:** Counsellor (Labour) Mikon Tangchanggya, +82-2-796-9010 ext. 300, hotline mobile +8210-9188-4056, labourwingseoul@gmail.com; WEWB lists fsseoul@probashi.gov.bd <sup>[105](#o105), [14](#o14), [188 (2024)](#o188)</sup>. In a labour dispute the Embassy asks you to send a scan of your passport, ARC and the employer's business card by email, WhatsApp, IMO or KakaoTalk, and points you to the nearest Korea Legal Aid Corporation office to file a complaint <sup>[89 (2023)](#o89)</sup>.
+- **Immigration Contact Center:** 1345, Monday-Friday 9 am-10 pm; from abroad +82-2-6908-1345 <sup>[97](#o97), [47](#o47)</sup>.
 - **Ministry of Employment and Labor:** 1350, weekdays 9 am-6 pm <sup>[200](#o200)</sup>.
-- **Emergencies:** police 112; fire and ambulance 119 <sup>[45](#o45)</sup>. Free interpretation (BBB): 1588-5644 <sup>[45](#o45)</sup>.
+- **Emergencies:** police 112; fire and ambulance 119 <sup>[47](#o47)</sup>. Free interpretation (BBB): 1588-5644 <sup>[47](#o47)</sup>.
 - **Migrant worker support:** HUG Korea, hugkorea.or.kr, 1577-0071, gives foreign workers legal and general help <sup>[16](#o16), [202](#o202)</sup>.
 - **Insurers:** Samsung Fire & Marine (Departure Guarantee, Return Cost and Casualty insurance), 02-2261-8400 <sup>[39](#o39)</sup>.
 - **Hwanchigi reports:** Korea Customs Service, 125 <sup>[103](#o103)</sup>.
@@ -2732,7 +2746,7 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 (SRO 261, gazetted 3 June 
 ### 20.2 Korea's offices in Bangladesh
 
 - **Embassy of the Republic of Korea:** 4 Madani Avenue, Baridhara, Dhaka-1212; (+8802) 5881-2088~90; Sunday-Thursday 9:00-12:30 and 13:30-17:00 <sup>[135 (2022)](#o135)</sup>.
-- **HRD Korea EPS Center (Dhaka):** works from the Korean Embassy; it represents the Korean government in the EPS process in Bangladesh, running the lottery and tests and overseeing BOESL's EPS work <sup>[N79 (2024)](#n79), [202](#o202)</sup>. It posts notices on its Facebook page <sup>[N78 (2022)](#n78)</sup>.
+- **HRD Korea EPS Center (Dhaka):** works from the Korean Embassy; it represents the Korean government in the EPS process in Bangladesh, running the lottery and tests and overseeing BOESL's EPS work <sup>[N81 (2024)](#n81), [202](#o202)</sup>. It posts notices on its Facebook page <sup>[N80 (2022)](#n80)</sup>.
 
 > **Need to know**
 > - What are the EPS Center Dhaka's own phone, email and visiting hours?
@@ -2743,13 +2757,13 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 (SRO 261, gazetted 3 June 
 
 - **BOESL:** Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000; +88-02-58313838, 48319125, 48317515, or 01765411653 to report fraud, 9 am to 4 pm except government holidays; info@boesl.gov.bd; www.boesl.gov.bd <sup>[202](#o202), [8](#o8), [6](#o6)</sup>.
 - **Probash-Bondhu call centre (WEWB), 24/7:** 16135 toll free in Bangladesh, +8809610102030 from abroad <sup>[12](#o12)</sup>.
-- **WEWB:** membership check portal.wewb.gov.bd/bmet-wewbm-check <sup>[67](#o67)</sup>; complaints focal person, 02-222220976, ad.pro@wewb.gov.bd <sup>[188 (2024)](#o188)</sup>.
-- **Ministry of Expatriates' Welfare:** complaint cell for Bangladeshis abroad, minister.expat@gmail.com <sup>[212](#o212)</sup>; deaths and compensation, aswelfare@probashi.gov.bd <sup>[87](#o87)</sup>; grievance officer, 02-41030224, adsadmin@probashi.gov.bd <sup>[87](#o87)</sup>.
-- **BMET:** Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[50](#o50)</sup>; complaints against agencies by application with proof to the Director General <sup>[50](#o50)</sup>. OEP (Overseas Employment Platform) hotline 09614445271 <sup>[57](#o57)</sup>.
-- **PKB (Probashi Kallyan Bank):** helpline 16238, from abroad +880 9677-787878 <sup>[70](#o70)</sup>; loans department 01716-175560, migration@pkb.gov.bd <sup>[72](#o72)</sup>.
-- **JBC (migrant insurance):** Group Insurance Division, 24 Motijheel C/A, Dhaka-1000; 02-223381423; gid@jbc.gov.bd <sup>[69 (2024)](#o69)</sup>.
+- **WEWB:** membership check portal.wewb.gov.bd/bmet-wewbm-check <sup>[69](#o69)</sup>; complaints focal person, 02-222220976, ad.pro@wewb.gov.bd <sup>[188 (2024)](#o188)</sup>.
+- **Ministry of Expatriates' Welfare:** complaint cell for Bangladeshis abroad, minister.expat@gmail.com <sup>[212](#o212)</sup>; deaths and compensation, aswelfare@probashi.gov.bd <sup>[88](#o88)</sup>; grievance officer, 02-41030224, adsadmin@probashi.gov.bd <sup>[88](#o88)</sup>.
+- **BMET:** Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[52](#o52)</sup>; complaints against agencies by application with proof to the Director General <sup>[52](#o52)</sup>. OEP (Overseas Employment Platform) hotline 09614445271 <sup>[59](#o59)</sup>.
+- **PKB (Probashi Kallyan Bank):** helpline 16238, from abroad +880 9677-787878 <sup>[72](#o72)</sup>; loans department 01716-175560, migration@pkb.gov.bd <sup>[74](#o74)</sup>.
+- **JBC (migrant insurance):** Group Insurance Division, 24 Motijheel C/A, Dhaka-1000; 02-223381423; gid@jbc.gov.bd <sup>[71 (2024)](#o71)</sup>.
 - **National Pension Authority:** 16131, +88 09610 900800, support@upension.gov.bd <sup>[174](#o174)</sup>.
-- **bKash:** 16247, or +88-02-55663001 from abroad <sup>[N70](#n70)</sup>.
+- **bKash:** 16247, or +88-02-55663001 from abroad <sup>[N72](#n72)</sup>.
 
 <a id="references"></a>
 
@@ -2798,59 +2812,59 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 (SRO 261, gazetted 3 June 
 37. <a id="o37"></a>Ministry of Employment and Labor (Korea), 31 Mar 2026. [2025 fatal occupational accidents (survivors' benefit approvals)](https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19160). Accessed 19 Nov 2026.
 38. <a id="o38"></a>BMET. [What to do for safe migration (leaflet, Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/98db1e08e0654b68843c08c81a892444.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
 39. <a id="o39"></a>Ministry of Employment and Labor, Korea (EPS site, eps.go.kr). [EPS: insurances and benefits](https://www.eps.go.kr/eo/EmployPerSystem.eo?natNm=en&tabGb=06). Accessed 19 Nov 2026. Undated: possibly outdated.
-40. <a id="o40"></a>Ministry of Government Legislation, National Law Information Center (law.go.kr), 3 Feb 2023. [외국인근로자의 고용 등에 관한 법률 시행령 (Enforcement Decree of the Act on the Employment of Foreign Workers)](https://www.law.go.kr/법령/외국인근로자의고용등에관한법률시행령). Accessed 19 Nov 2026. Possibly outdated.
-41. <a id="o41"></a>Korea Health Industry Development Institute (Medical Korea). [Medical Visa (C-3-3, G-1-10)](https://www.medicalkorea.or.kr/en/medicalvisa). Accessed 19 Nov 2026. Undated: possibly outdated.
-42. <a id="o42"></a>Ministry of Justice, Korea Immigration Service (K-ETA). [K-ETA eligibility: eligible countries and applicants](https://www.k-eta.go.kr/portal/guide/viewetaalification.do?locale=EN). Accessed 19 Nov 2026. Undated: possibly outdated.
-43. <a id="o43"></a>Embassy of the Republic of Korea in Israel, 1 Feb 2024. [K-ETA (Korea Electronic Travel Authorization) notice](https://www.mofa.go.kr/il-en/brd/m_11417/view.do?seq=759921). Accessed 19 Nov 2026. Possibly outdated.
-44. <a id="o44"></a>Embassy of the Republic of Korea in Canada, 30 Dec 2025. [[B-2] Visa Free Entry for Transfer Passengers](https://www.mofa.go.kr/ca-en/brd/m_5238/view.do?seq=727682). Accessed 19 Nov 2026.
-45. <a id="o45"></a>Working Holiday Info Center, Ministry of Foreign Affairs, May 2026. [Korea Working Holiday 2026 guide](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). Accessed 19 Nov 2026.
-46. <a id="o46"></a>Ministry of Employment and Labor, Korea (EPS site, eps.go.kr). [EPS: employment procedure for employers](https://www.eps.go.kr/eo/EmployJobProc.eo?tabGb=01). Accessed 19 Nov 2026. Undated: possibly outdated.
-47. <a id="o47"></a>Ministry of Employment and Labor, Korea (EPS site, eps.go.kr). [EPS: employment procedure for general foreign workers](https://www.eps.go.kr/eo/EmployJobProc.eo?tabGb=06). Accessed 19 Nov 2026. Undated: possibly outdated.
-48. <a id="o48"></a>Ministry of Employment and Labor (Work24). [Employment Permit System overview (고용허가제)](https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systId=SI00000332). Accessed 19 Nov 2026. Undated: possibly outdated.
-49. <a id="o49"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 3 May 2026. [Urgent notice on roster-deleted EPS workers, with HRD Korea EPS Center letter of 28 April 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/4/3e519561-dfab-41bc-980e-345ab7e59d5d.pdf). Accessed 19 Nov 2026.
-50. <a id="o50"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 8 Nov 2026.
-51. <a id="o51"></a>Bangladesh Police. [Online Police Clearance Certificate portal](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 8 Nov 2026. Undated: possibly outdated.
-52. <a id="o52"></a>Human Resources Development Service of Korea (HRD Korea). [EPS-TOPIK: What is EPS-TOPIK?](https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectTopikDesc.do?lang=en). Accessed 19 Nov 2026. Undated: possibly outdated.
-53. <a id="o53"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 8 Jun 2026. [Special EPS-TOPIK UBT 2026 (30th round) passers: medical and job application form (memo 49.02.0000.006.01.008.18/137), redacted transcription](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/5/5a6de636-e00a-42d5-83e5-db9ece51f3ad.pdf). Accessed 19 Nov 2026.
-54. <a id="o54"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal), 3 Aug 2026. [e-Passport form filling instructions (Bangla)](https://www.epassport.gov.bd/instructions/instructions). Accessed 8 Nov 2026.
-55. <a id="o55"></a>Technical Training Centre, Joypurhat (BMET), 1 Jan 2026. [How to register on OEP and enrol in a TTC course (Bangla), Jan 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-ttc-joypurhat/2026/1/a0fe79c1-78a6-46e3-91e0-08c6879b583b.pdf). Accessed 8 Nov 2026.
-56. <a id="o56"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [BMET registration process for people seeking to go abroad](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 9 Nov 2026. Possibly outdated.
-57. <a id="o57"></a>BMET (Overseas Employment Platform). [Country clearance report page](https://www.oep.gov.bd/reports/country-clearance). Accessed 8 Nov 2026. Undated: possibly outdated.
-58. <a id="o58"></a>Human Resources Development Service of Korea (HRD Korea). [EPS-TOPIK: Special EPS-TOPIK](https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectTopikDescSpecial.do?lang=en). Accessed 19 Nov 2026. Undated: possibly outdated.
-59. <a id="o59"></a>HRD Korea EPS Center in Bangladesh / BOESL, Apr 2026. [Special EPS-TOPIK UBT (30th round, 2026) test schedule](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/3/34faac88-1683-4bde-95b8-40b319470bb8.pdf). Accessed 19 Nov 2026.
-60. <a id="o60"></a>Ministry of Employment and Labor, Korea (EPS), 17 Dec 2026. [EPS site in Bangla: sign-up page](https://eps.go.kr/eo/mypage/join/step1.eo?pgID=P_000000023&langCD=bd&menuID=10034). Accessed 17 Dec 2026.
-61. <a id="o61"></a>Ministry of Employment and Labor, Korea (EPS), 17 Dec 2026. [EPS site in Bangla](https://eps.go.kr/eo/langMain.eo?langCD=bd). Accessed 17 Dec 2026.
-62. <a id="o62"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
-63. <a id="o63"></a>Embassy of the Republic of Korea in Bangladesh. [Designated TB test center for visa applicants](https://www.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=12). Accessed 19 Nov 2026. Undated: possibly outdated.
-64. <a id="o64"></a>Korea Visa Application Centre, Dhaka (VFS Global, for the Embassy of the Republic of Korea). [Documents for visa applicants in possession of a Visa Issuance Confirmation (VIC)](https://www.visaforkorea-bd.com/assets/pdfs/short-term/Holding%20VIC%20for%20General%20Visa%20Aplicants.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
-65. <a id="o65"></a>VFS Global, 2 Sep 2026. [VFS Global launches South Korea visa services in Bangladesh (media release)](https://www.vfsglobal.com/en/PDF/media-releases/2026/MR_South_Korea_launch_in_Bangladesh_Sept_2026.pdf). Accessed 19 Nov 2026.
-66. <a id="o66"></a>Korea Visa Application Centre, Dhaka (VFS Global), Nov 2026. [Korea Visa Application Centre Dhaka: home and notices](https://www.visaforkorea-bd.com/). Accessed 19 Nov 2026.
-67. <a id="o67"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 8 Nov 2026.
-68. <a id="o68"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 8 Nov 2026.
-69. <a id="o69"></a>Jiban Bima Corporation / Wage Earners' Welfare Board, 24 Apr 2024. [Probashi Karmi Bima (migrant worker insurance) leaflet (transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/256fdcbd0bee4e73a6f0cedbd53a207b.pdf#transcription). Accessed 8 Nov 2026. Possibly outdated.
-70. <a id="o70"></a>Probashi Kallyan Bank. [Migration loan (অভিবাসন ঋণ), page printed 28 Oct 2026](https://pkb.gov.bd/pages/static-pages/6922dca4933eb65569e11660). Accessed 8 Nov 2026. Undated: possibly outdated.
-71. <a id="o71"></a>MyGov (Government of Bangladesh) / Probashi Kallyan Bank, 29 Nov 2019. [Migration loan online application](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 8 Nov 2026. Possibly outdated.
-72. <a id="o72"></a>Probashi Kallyan Bank, 29 Sep 2026. [Citizen Charter (head office), published 29 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 8 Nov 2026.
-73. <a id="o73"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [Wage Arrears (Unpaid Wages)](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2800). Accessed 19 Nov 2026.
-74. <a id="o74"></a>Ministry of Government Legislation, National Law Information Center (law.go.kr), 9 Jun 2026. [외국인근로자의 고용 등에 관한 법률 (Act on the Employment of Foreign Workers) and its Enforcement Rule](https://www.law.go.kr/법령/외국인근로자의고용등에관한법률). Accessed 19 Nov 2026.
-75. <a id="o75"></a>Jung-gu Office, Seoul, Jan 2025. [Alien Registration](https://www.junggu.seoul.kr/english/content.do?cmsid=14873). Accessed 19 Nov 2026. Possibly outdated.
-76. <a id="o76"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [Financial Transactions](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2500). Accessed 19 Nov 2026.
-77. <a id="o77"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [National Health Insurance (Self-employed Insured and Employee Insured)](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2802). Accessed 19 Nov 2026.
-78. <a id="o78"></a>Ministry of Employment and Labor, Korea (EPS site, eps.go.kr). [EPS: meaning and history of the Employment Permit System](https://www.eps.go.kr/eo/EmployPerSystem.eo?natNm=en&tabGb=01). Accessed 19 Nov 2026. Undated: possibly outdated.
-79. <a id="o79"></a>Ministry of Employment and Labor / Korea Employment Information Service (Work24), 23 Jan 2026. [Re-entry special case (재입국 특례)](https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000333&systId=SI00000333). Accessed 19 Nov 2026.
-80. <a id="o80"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 21 Sep 2025. [Notice on online arrival report for committed EPS re-entry workers (memo 49.02.0000.006.01.051.20-198)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/7/5953d896-9079-4c10-b11d-6768f89abef2.pdf). Accessed 19 Nov 2026. Possibly outdated.
-81. <a id="o81"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 3 Mar 2026. [Registration notice for Special UBT 2026 (memo 49.02.0000.006.01.008.18-45)](https://brms.boesl.gov.bd/uploads/public/document/job_post/SfpYXSH3e2HnFcvdczleaGAch3rwUHXwmCfAaKSP.pdf). Accessed 19 Nov 2026.
-82. <a id="o82"></a>Korea Immigration Service, Ministry of Justice. [The Seasonal Worker Program (SWP)](https://www.immigration.go.kr/immigration_eng/1860/subview.do). Accessed 19 Nov 2026. Undated: possibly outdated.
-83. <a id="o83"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 12 Mar 2026. [Applications for seasonal agricultural workers to South Korea (Hampyeong County MoU, Rajshahi division only)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/2/b7fb0705-e650-4e2b-a239-04ba13e1a391.pdf). Accessed 19 Nov 2026.
-84. <a id="o84"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), Mar 2026. [Steps to apply for a job online through BOESL (brms.boesl.gov.bd)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/2/dad5ae9e-e306-4a64-806f-cdb87624ae33.pdf). Accessed 19 Nov 2026.
-85. <a id="o85"></a>Legislative and Parliamentary Affairs Division, Ministry of Law (bdlaws.minlaw.gov.bd). [Overseas Employment and Migrants Act, 2013 (Act 48 of 2013), consolidated](https://bdlaws.minlaw.gov.bd/act-details-1131.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-86. <a id="o86"></a>Human Resources Development Service of Korea (HRD Korea). [EPS-TOPIK: Punishment of Wrongdoer](https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectRuleDesc.do?lang=en). Accessed 19 Nov 2026. Undated: possibly outdated.
-87. <a id="o87"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
-88. <a id="o88"></a>Embassy of Bangladesh, Seoul, 14 Jul 2023. [Counselling and Dispute Settlement](https://seoul.mofa.gov.bd/pages/static-pages/6952668535ce18e1c05a9bfd). Accessed 19 Nov 2026. Possibly outdated.
-89. <a id="o89"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 10 May 2026. [Warning on a planned gathering of workers deleted from the EPS roster (memo 49.02.0000.006.01.018.26-119)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/4/e3c0a942-b727-4a89-ac02-819172bd5a5e.pdf). Accessed 19 Nov 2026.
-90. <a id="o90"></a>Ministry of Government Legislation, National Law Information Center (law.go.kr), 8 Oct 2026. [근로기준법 (Labor Standards Act), in force 8 Oct 2026](https://www.law.go.kr/법령/근로기준법). Accessed 19 Nov 2026.
-91. <a id="o91"></a>Ministry of Employment and Labor / HRD Korea, Foreign Workforce Bureau, Oct 2015. [EPS Mobile Service App Manual: estimated calculation of severance pay](https://www.hrdkorea.or.kr/cms/download/downloadFile.hrd?attachSeq=2033588). Accessed 19 Nov 2026. Possibly outdated.
-92. <a id="o92"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [Subscribing to Four Major Social Insurance Programs](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2808). Accessed 19 Nov 2026.
+40. <a id="o40"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [National Health Insurance (Self-employed Insured and Employee Insured)](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2802). Accessed 19 Nov 2026.
+41. <a id="o41"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [Subscribing to Four Major Social Insurance Programs](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2808). Accessed 19 Nov 2026.
+42. <a id="o42"></a>Ministry of Government Legislation, National Law Information Center (law.go.kr), 3 Feb 2023. [외국인근로자의 고용 등에 관한 법률 시행령 (Enforcement Decree of the Act on the Employment of Foreign Workers)](https://www.law.go.kr/법령/외국인근로자의고용등에관한법률시행령). Accessed 19 Nov 2026. Possibly outdated.
+43. <a id="o43"></a>Korea Health Industry Development Institute (Medical Korea). [Medical Visa (C-3-3, G-1-10)](https://www.medicalkorea.or.kr/en/medicalvisa). Accessed 19 Nov 2026. Undated: possibly outdated.
+44. <a id="o44"></a>Ministry of Justice, Korea Immigration Service (K-ETA). [K-ETA eligibility: eligible countries and applicants](https://www.k-eta.go.kr/portal/guide/viewetaalification.do?locale=EN). Accessed 19 Nov 2026. Undated: possibly outdated.
+45. <a id="o45"></a>Embassy of the Republic of Korea in Israel, 1 Feb 2024. [K-ETA (Korea Electronic Travel Authorization) notice](https://www.mofa.go.kr/il-en/brd/m_11417/view.do?seq=759921). Accessed 19 Nov 2026. Possibly outdated.
+46. <a id="o46"></a>Embassy of the Republic of Korea in Canada, 30 Dec 2025. [[B-2] Visa Free Entry for Transfer Passengers](https://www.mofa.go.kr/ca-en/brd/m_5238/view.do?seq=727682). Accessed 19 Nov 2026.
+47. <a id="o47"></a>Working Holiday Info Center, Ministry of Foreign Affairs, May 2026. [Korea Working Holiday 2026 guide](https://whic.mofa.go.kr/upload/temp/kr_workingholiday_english.pdf). Accessed 19 Nov 2026.
+48. <a id="o48"></a>Ministry of Employment and Labor, Korea (EPS site, eps.go.kr). [EPS: employment procedure for employers](https://www.eps.go.kr/eo/EmployJobProc.eo?tabGb=01). Accessed 19 Nov 2026. Undated: possibly outdated.
+49. <a id="o49"></a>Ministry of Employment and Labor, Korea (EPS site, eps.go.kr). [EPS: employment procedure for general foreign workers](https://www.eps.go.kr/eo/EmployJobProc.eo?tabGb=06). Accessed 19 Nov 2026. Undated: possibly outdated.
+50. <a id="o50"></a>Ministry of Employment and Labor (Work24). [Employment Permit System overview (고용허가제)](https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systId=SI00000332). Accessed 19 Nov 2026. Undated: possibly outdated.
+51. <a id="o51"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 3 May 2026. [Urgent notice on roster-deleted EPS workers, with HRD Korea EPS Center letter of 28 April 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/4/3e519561-dfab-41bc-980e-345ab7e59d5d.pdf). Accessed 19 Nov 2026.
+52. <a id="o52"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 8 Nov 2026.
+53. <a id="o53"></a>Bangladesh Police. [Online Police Clearance Certificate portal](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 8 Nov 2026. Undated: possibly outdated.
+54. <a id="o54"></a>Human Resources Development Service of Korea (HRD Korea). [EPS-TOPIK: What is EPS-TOPIK?](https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectTopikDesc.do?lang=en). Accessed 19 Nov 2026. Undated: possibly outdated.
+55. <a id="o55"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 8 Jun 2026. [Special EPS-TOPIK UBT 2026 (30th round) passers: medical and job application form (memo 49.02.0000.006.01.008.18/137), redacted transcription](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/5/5a6de636-e00a-42d5-83e5-db9ece51f3ad.pdf). Accessed 19 Nov 2026.
+56. <a id="o56"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal), 3 Aug 2026. [e-Passport form filling instructions (Bangla)](https://www.epassport.gov.bd/instructions/instructions). Accessed 8 Nov 2026.
+57. <a id="o57"></a>Technical Training Centre, Joypurhat (BMET), 1 Jan 2026. [How to register on OEP and enrol in a TTC course (Bangla), Jan 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-ttc-joypurhat/2026/1/a0fe79c1-78a6-46e3-91e0-08c6879b583b.pdf). Accessed 8 Nov 2026.
+58. <a id="o58"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [BMET registration process for people seeking to go abroad](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 9 Nov 2026. Possibly outdated.
+59. <a id="o59"></a>BMET (Overseas Employment Platform). [Country clearance report page](https://www.oep.gov.bd/reports/country-clearance). Accessed 8 Nov 2026. Undated: possibly outdated.
+60. <a id="o60"></a>Human Resources Development Service of Korea (HRD Korea). [EPS-TOPIK: Special EPS-TOPIK](https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectTopikDescSpecial.do?lang=en). Accessed 19 Nov 2026. Undated: possibly outdated.
+61. <a id="o61"></a>HRD Korea EPS Center in Bangladesh / BOESL, Apr 2026. [Special EPS-TOPIK UBT (30th round, 2026) test schedule](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/3/34faac88-1683-4bde-95b8-40b319470bb8.pdf). Accessed 19 Nov 2026.
+62. <a id="o62"></a>Ministry of Employment and Labor, Korea (EPS), 17 Dec 2026. [EPS site in Bangla: sign-up page](https://eps.go.kr/eo/mypage/join/step1.eo?pgID=P_000000023&langCD=bd&menuID=10034). Accessed 17 Dec 2026.
+63. <a id="o63"></a>Ministry of Employment and Labor, Korea (EPS), 17 Dec 2026. [EPS site in Bangla](https://eps.go.kr/eo/langMain.eo?langCD=bd). Accessed 17 Dec 2026.
+64. <a id="o64"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
+65. <a id="o65"></a>Embassy of the Republic of Korea in Bangladesh. [Designated TB test center for visa applicants](https://www.mofa.go.kr/bd-en/brd/m_23302/view.do?seq=12). Accessed 19 Nov 2026. Undated: possibly outdated.
+66. <a id="o66"></a>Korea Visa Application Centre, Dhaka (VFS Global, for the Embassy of the Republic of Korea). [Documents for visa applicants in possession of a Visa Issuance Confirmation (VIC)](https://www.visaforkorea-bd.com/assets/pdfs/short-term/Holding%20VIC%20for%20General%20Visa%20Aplicants.pdf). Accessed 19 Nov 2026. Undated: possibly outdated.
+67. <a id="o67"></a>VFS Global, 2 Sep 2026. [VFS Global launches South Korea visa services in Bangladesh (media release)](https://www.vfsglobal.com/en/PDF/media-releases/2026/MR_South_Korea_launch_in_Bangladesh_Sept_2026.pdf). Accessed 19 Nov 2026.
+68. <a id="o68"></a>Korea Visa Application Centre, Dhaka (VFS Global), Nov 2026. [Korea Visa Application Centre Dhaka: home and notices](https://www.visaforkorea-bd.com/). Accessed 19 Nov 2026.
+69. <a id="o69"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 8 Nov 2026.
+70. <a id="o70"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 8 Nov 2026.
+71. <a id="o71"></a>Jiban Bima Corporation / Wage Earners' Welfare Board, 24 Apr 2024. [Probashi Karmi Bima (migrant worker insurance) leaflet (transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/256fdcbd0bee4e73a6f0cedbd53a207b.pdf#transcription). Accessed 8 Nov 2026. Possibly outdated.
+72. <a id="o72"></a>Probashi Kallyan Bank. [Migration loan (অভিবাসন ঋণ), page printed 28 Oct 2026](https://pkb.gov.bd/pages/static-pages/6922dca4933eb65569e11660). Accessed 8 Nov 2026. Undated: possibly outdated.
+73. <a id="o73"></a>MyGov (Government of Bangladesh) / Probashi Kallyan Bank, 29 Nov 2019. [Migration loan online application](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 8 Nov 2026. Possibly outdated.
+74. <a id="o74"></a>Probashi Kallyan Bank, 29 Sep 2026. [Citizen Charter (head office), published 29 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 8 Nov 2026.
+75. <a id="o75"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [Wage Arrears (Unpaid Wages)](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2800). Accessed 19 Nov 2026.
+76. <a id="o76"></a>Ministry of Government Legislation, National Law Information Center (law.go.kr), 9 Jun 2026. [외국인근로자의 고용 등에 관한 법률 (Act on the Employment of Foreign Workers) and its Enforcement Rule](https://www.law.go.kr/법령/외국인근로자의고용등에관한법률). Accessed 19 Nov 2026.
+77. <a id="o77"></a>Jung-gu Office, Seoul, Jan 2025. [Alien Registration](https://www.junggu.seoul.kr/english/content.do?cmsid=14873). Accessed 19 Nov 2026. Possibly outdated.
+78. <a id="o78"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [Financial Transactions](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2500). Accessed 19 Nov 2026.
+79. <a id="o79"></a>Ministry of Employment and Labor, Korea (EPS site, eps.go.kr). [EPS: meaning and history of the Employment Permit System](https://www.eps.go.kr/eo/EmployPerSystem.eo?natNm=en&tabGb=01). Accessed 19 Nov 2026. Undated: possibly outdated.
+80. <a id="o80"></a>Ministry of Employment and Labor / Korea Employment Information Service (Work24), 23 Jan 2026. [Re-entry special case (재입국 특례)](https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000333&systId=SI00000333). Accessed 19 Nov 2026.
+81. <a id="o81"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 21 Sep 2025. [Notice on online arrival report for committed EPS re-entry workers (memo 49.02.0000.006.01.051.20-198)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/7/5953d896-9079-4c10-b11d-6768f89abef2.pdf). Accessed 19 Nov 2026. Possibly outdated.
+82. <a id="o82"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 3 Mar 2026. [Registration notice for Special UBT 2026 (memo 49.02.0000.006.01.008.18-45)](https://brms.boesl.gov.bd/uploads/public/document/job_post/SfpYXSH3e2HnFcvdczleaGAch3rwUHXwmCfAaKSP.pdf). Accessed 19 Nov 2026.
+83. <a id="o83"></a>Korea Immigration Service, Ministry of Justice. [The Seasonal Worker Program (SWP)](https://www.immigration.go.kr/immigration_eng/1860/subview.do). Accessed 19 Nov 2026. Undated: possibly outdated.
+84. <a id="o84"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 12 Mar 2026. [Applications for seasonal agricultural workers to South Korea (Hampyeong County MoU, Rajshahi division only)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/2/b7fb0705-e650-4e2b-a239-04ba13e1a391.pdf). Accessed 19 Nov 2026.
+85. <a id="o85"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), Mar 2026. [Steps to apply for a job online through BOESL (brms.boesl.gov.bd)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/2/dad5ae9e-e306-4a64-806f-cdb87624ae33.pdf). Accessed 19 Nov 2026.
+86. <a id="o86"></a>Legislative and Parliamentary Affairs Division, Ministry of Law (bdlaws.minlaw.gov.bd). [Overseas Employment and Migrants Act, 2013 (Act 48 of 2013), consolidated](https://bdlaws.minlaw.gov.bd/act-details-1131.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+87. <a id="o87"></a>Human Resources Development Service of Korea (HRD Korea). [EPS-TOPIK: Punishment of Wrongdoer](https://epstopik.hrdkorea.or.kr/epstopik/abot/exam/selectRuleDesc.do?lang=en). Accessed 19 Nov 2026. Undated: possibly outdated.
+88. <a id="o88"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
+89. <a id="o89"></a>Embassy of Bangladesh, Seoul, 14 Jul 2023. [Counselling and Dispute Settlement](https://seoul.mofa.gov.bd/pages/static-pages/6952668535ce18e1c05a9bfd). Accessed 19 Nov 2026. Possibly outdated.
+90. <a id="o90"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 10 May 2026. [Warning on a planned gathering of workers deleted from the EPS roster (memo 49.02.0000.006.01.018.26-119)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/4/e3c0a942-b727-4a89-ac02-819172bd5a5e.pdf). Accessed 19 Nov 2026.
+91. <a id="o91"></a>Ministry of Government Legislation, National Law Information Center (law.go.kr), 8 Oct 2026. [근로기준법 (Labor Standards Act), in force 8 Oct 2026](https://www.law.go.kr/법령/근로기준법). Accessed 19 Nov 2026.
+92. <a id="o92"></a>Ministry of Employment and Labor / HRD Korea, Foreign Workforce Bureau, Oct 2015. [EPS Mobile Service App Manual: estimated calculation of severance pay](https://www.hrdkorea.or.kr/cms/download/downloadFile.hrd?attachSeq=2033588). Accessed 19 Nov 2026. Possibly outdated.
 93. <a id="o93"></a>Ministry of Government Legislation, National Law Information Center (law.go.kr), 27 Jan 2022. [중대재해 처벌 등에 관한 법률 (Serious Accidents Punishment Act)](https://www.law.go.kr/법령/중대재해처벌등에관한법률). Accessed 19 Nov 2026. Possibly outdated.
 94. <a id="o94"></a>Ministry of Employment and Labor. [Policy guide: foreign worker programmes 2025-2026 (Korean)](http://www.moel.go.kr/policyitrd/policyItrdList.do?searchMclsCdList=E). Accessed 19 Nov 2026. Undated: possibly outdated.
 95. <a id="o95"></a>Ministry of Government Legislation (Easy Law), 15 Jul 2026. [Extension of Stay and Change of Status of Stay](https://www.easylaw.go.kr/CSP/FileDownload.laf?flType=pdf&onhunqnaYn=N&csmSeq=2492). Accessed 19 Nov 2026.
@@ -3015,50 +3029,52 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n33"></a>N33. M A Bashar (YouTube), 12 Feb 2023. [দক্ষিণ কোরিয়া ইপিএস ভাই বোনদের উদ্দেশ্যে সেরা মোটিভেশন||M A Bashar||South Korea||Eps korea](https://www.youtube.com/watch?v=d2G1om30Bt8). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n34"></a>N34. M A Bashar (YouTube), 4 Aug 2022. [দক্ষিণ কোরিয়াতে ইপিএস কর্মীদের কোম্পানি পরিবর্তনে যুক্ত হচ্ছে নতুন শাস্তি|South Korea|Eps](https://www.youtube.com/watch?v=Q41C4Qbhbo4). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n35"></a>N35. This Is Sufian (YouTube), 22 Feb 2024. [কোরিয়াতে মৎস খাতে কাজ কেমন?? হতে পারে বিস্তারিত জেনে নিন ! Fishing work in South korea 2024..](https://www.youtube.com/watch?v=lldJ0IUrkMA). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n36"></a>N36. Arju With South korea (YouTube), 13 Dec 2025. [দক্ষিণ কোরিয়াতে 2026 সালে বেতন কত?আর খরচ কত? What is the salary and expenses in South Korea 2026?🇰🇷](https://www.youtube.com/watch?v=DY_21GzBfrk). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n37"></a>N37. Tanvir in Korea (YouTube), 2 May 2026. [দক্ষিণ কোরিয়া স্টুডেন্ট ভিসা মাসিক ইনকাম কতো?  | South Korea Student Visa Monthly Income | Korea](https://www.youtube.com/watch?v=Ymp5o6x9BvA). Accessed 17 Dec 2026.
-- <a id="n38"></a>N38. Days in South Korea (YouTube), 1 Sep 2023. [কৃষি কাজের অভিজ্ঞতা এবং টাকার পরিমান দক্ষিণ কোরিয়ায়-](https://www.youtube.com/watch?v=bS83dC3ou9o). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n39"></a>N39. SOMOY TV (YouTube), 14 Oct 2024. [কাজের চাপে অবৈধ হচ্ছেন দক্ষিণ কোরিয়া প্রবাসীরা | Worker | South Korea | Expat | International News](https://www.youtube.com/watch?v=sLWmIvPyyJU). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n40"></a>N40. BSS, 15 Aug 2026. [13-day training begins for 124 candidates with South Korea job offers (Bangla)](https://www.bssnews.net/bangla/news/332701). Accessed 19 Nov 2026.
-- <a id="n41"></a>N41. Prothom Alo, 16 Apr 2024. [যে ১০ বিদেশি ভাষা শিক্ষা উন্নত ক্যারিয়ার গঠনে এগিয়ে রাখবে আপনাকে](https://www.prothomalo.com/education/scholarship/xh0e9pniyt). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n42"></a>N42. LearnOne Tech (YouTube), 3 Jun 2024. [কোরিয়ান VISA ISSUE- Mediation & Hired সম্পর্কে বিস্তারিত জানুন | Mediation VS Hired in EPS ID](https://www.youtube.com/watch?v=9s3NDRaoo8c). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n43"></a>N43. Prothom Alo, 29 May 2026. [ঢাকা-টোকিও রুটে ইনচন ট্রানজিট চালুর দাবি কোরিয়াপ্রবাসী বাংলাদেশিদের](https://nagorik.prothomalo.com/durporobash/m5f7jsu0y7). Accessed 23 Nov 2026.
-- <a id="n44"></a>N44. BSS (Bangladesh Sangbad Sangstha), 29 Apr 2025. [25 Bangladeshi workers reach South Korea under MoU](https://www.bssnews.net/others/268165). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n45"></a>N45. National Federation of Fisheries Cooperatives (Suhyup), May 2023. [Improving the foreign fishing crew system and operating efficiency (외국인어선원 제도개선 및 운영 효율화 방향)](https://suhyup.co.kr/bbs/fei/89/13590/download.do). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n46"></a>N46. Newstapa, 11 Sep 2026. [[K-fishing brokers] 1: The price of becoming a Korean fisher, KRW 13 million](https://newstapa.org/article/vx8Gc). Accessed 19 Nov 2026.
-- <a id="n47"></a>N47. PKKR (YouTube), 3 Oct 2026. [How to Check Korea Visa Expiry Date Online (Step-by-Step Guide)](https://www.youtube.com/watch?v=AEMYa9MF6aU). Accessed 17 Dec 2026.
-- <a id="n48"></a>N48. Prothom Alo, 12 Mar 2025. [দক্ষিণ কোরিয়ায় প্রবাসী বাংলাদেশিরা যেভাবে রোজা পালন করেন](https://nagorik.prothomalo.com/durporobash/a8x2u9058i). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n49"></a>N49. Hankyoreh, 14 Sep 2023. [Migrant worker support centre budget cut to zero; hub centres effectively abolished (Korean)](https://www.hani.co.kr/arti/society/labor/1108536.html). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n50"></a>N50. Danbi News, 8 Jul 2024. ['Half-revived' migrant worker centres: confusion continues (Korean)](https://www.danbinews.com/news/articleView.html?idxno=27053). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n51"></a>N51. Newsis, 29 Jul 2026. ["회사 바꿔달라" 외국인력 민원 3년새 3배…의무근무 '1.5년' 단축 추진](https://www.newsis.com/view/NISX20260729_0003728864). Accessed 17 Dec 2026.
-- <a id="n52"></a>N52. The Herald Business (Herald Korea), 8 Apr 2026. [외국인 노동자 ‘3년 단위’ 체류 재편해…숙련 인력 최대 12년까지](https://www.heraldk.com/article/2026040821270446375). Accessed 17 Dec 2026.
-- <a id="n53"></a>N53. Weekly Kyunghyang, 23 Feb 2026. [Cheaper, more: 'cheap migrant workers' come back as a boomerang](https://weekly.khan.co.kr/article/202602230600021). Accessed 19 Nov 2026.
-- <a id="n54"></a>N54. The Financial Express (Bangladesh), 30 Jan 2024. [24 skilled workers fly to S Korea with E-7 jobs today](https://today.thefinancialexpress.com.bd/print/24-skilled-workers-fly-to-s-korea-with-e-7-jobs-today-1706549905). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n55"></a>N55. Asia News Network (The Korea Herald), 27 Feb 2026. [Inside South Korea's immigration dragnet](https://asianews.network/?p=259519). Accessed 19 Nov 2026.
-- <a id="n56"></a>N56. The Korea Times, 25 Oct 2024. [Fraudsters' ring arrested for forging invitation letters, facilitating illegal entry into Korea](https://www.koreatimes.co.kr/southkorea/defense/20241025/fraudsters-ring-arrested-for-forging-invitation-letters-facilitating-illegal-entry-into-korea). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n57"></a>N57. Prothom Alo, 26 Nov 2025. [দক্ষিণ কোরিয়ায় আন্তর্জাতিক শিক্ষার্থীদের জন্য ই-ভিসা](https://www.bondhushava.com/career/rv3l44bnql). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n58"></a>N58. Prothom Alo, 17 Nov 2026. [দক্ষিণ কোরিয়ায় উচ্চশিক্ষা: বাংলাদেশি শিক্ষার্থীদের জন্য বাস্তব বাজেটের ধারণা](https://www.prothomalo.com/education/higher-education/ig2cviw5k6). Accessed 23 Nov 2026.
-- <a id="n59"></a>N59. Bonik Barta, 22 Jul 2026. [BDT 180m trapped after Korean university fails to process Bangladeshi students' visas](https://en.bonikbarta.com/bangladesh/E3c3tMol3ygueAfH). Accessed 19 Nov 2026.
-- <a id="n60"></a>N60. Channel 24, 8 Nov 2026. [দক্ষিণ কোরিয়ায় শিক্ষার্থী ভিসায় নতুন শর্ত, পড়া শেষে থাকা যাবে ৩ বছর](https://www.channel24bd.tv/education/article/357523). Accessed 19 Nov 2026.
-- <a id="n61"></a>N61. The Korea Herald, 23 Oct 2026. [Over 31,000 foreign students overstaying visas in Korea: data](https://www.koreaherald.com/article/10912950). Accessed 19 Nov 2026.
-- <a id="n62"></a>N62. The Daily Observer, 22 Jul 2026. [SinGyeongju University students (Observer report)](https://observerbd.com/news/584466). Accessed 19 Nov 2026.
-- <a id="n63"></a>N63. Asia News Network (The Korea Herald), 16 Jan 2026. [South Korea's foreign student push runs into visa wall](https://asianews.network/?p=251518). Accessed 19 Nov 2026.
-- <a id="n64"></a>N64. Korea JoongAng Daily, 13 Oct 2011. [Homeless men paid for sham marriages](https://www.koreajoongangdaily.com/korea/homeless-men-paid-for-sham-marriages/11327023). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n65"></a>N65. UNHCR, Apr 2024. [Republic of Korea fact sheet, April 2024](https://www.unhcr.org/sites/default/files/2024-04/UNHCR_Korea_Fact%20Sheet_ENG_202404.pdf). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n66"></a>N66. Money Today, 21 Apr 2025. ['Fake' refugees extending stays by abusing the system; brokers mushroom](https://www.mt.co.kr/society/2025/04/21/2025041413524677163). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n67"></a>N67. The Korea Times, 14 Jul 2026. [Broker referred to prosecution over fake asylum applications for Vietnamese nationals](https://www.koreatimes.co.kr/southkorea/law-crime/20260714/broker-referred-to-prosecution-over-fake-asylum-applications-for-vietnamese-nationals). Accessed 19 Nov 2026.
-- <a id="n68"></a>N68. Law Times (Beopryul Sinmun), 27 Aug 2026. [Constitutional Court: no birth-registration law for foreign children born in Korea is unconstitutional](https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=225475). Accessed 19 Nov 2026.
-- <a id="n69"></a>N69. Newsis, 29 Jan 2025. [Migrant children's stay-rights scheme nearing its end](https://www.newsis.com/view/NISX20250129_0003047662). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n70"></a>N70. bKash Limited. [Money Transfer Service (remittance partners by country)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n71"></a>N71. Hanpass Co., Ltd.. [Send Money from Korea to the Philippines - Remittance Guide](https://www.hanpass.com/en/business/remittance/guide/philippines). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n72"></a>N72. Nagad (Bangladesh Post Office digital financial service). [Remittance](https://nagad.com.bd/en/services/?service=remittance). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n73"></a>N73. Mutual Trust Bank PLC, 14 May 2025. [Government Incentive on Wage Earners' Remittance](https://www.mutualtrustbank.com/government-incentive-on-wage-earners-remittance/). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n74"></a>N74. Alap News, 17 Jul 2026. [প্রতিদিন ফিরছে ১৪ প্রবাসী কর্মীর মরদেহ](https://www.alap.news/nrb/1890/why-bangladeshi-migrant-workers-are-dying-abroad). Accessed 9 Nov 2026.
-- <a id="n75"></a>N75. Prothom Alo, 6 Oct 2026. [প্রবাসী শ্রমিকের মৃত্যু: দিনে গড়ে ১৪টির বেশি মরদেহ এসেছে, কোন দেশে বেশি (migrant worker deaths: more than 14 bodies a day)](https://www.prothomalo.com/bangladesh/1ojrmbhc8u). Accessed 9 Nov 2026.
-- <a id="n76"></a>N76. The Korea Times, 4 May 2026. [New Korean initiative honors foreign workers killed on job (interview)](https://www.koreatimes.co.kr/southkorea/globalcommunity/20260504/new-korean-initiative-honors-foreign-workers-killed-on-job). Accessed 19 Nov 2026.
-- <a id="n77"></a>N77. Prothom Alo, 22 Jan 2024. [প্রবাসে কেবল মৃত্যু হলেই বিমার টাকা সহজে পায় অভিবাসী কর্মী (Migrant workers easily get insurance money only when they die abroad)](https://www.prothomalo.com/bangladesh/e5seget393). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n78"></a>N78. The Daily Star, 30 Nov 2022. [HRD Korea EPS Center looking for over 300 Bangladeshis to pay insurance](https://www.thedailystar.net/news/bangladesh/news/hrd-korea-eps-center-looking-over-300-bangladeshis-pay-insurance-3183811). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n79"></a>N79. ICSF (reprint of a Bangladeshi news report), Feb 2024. [Bangladesh: Korea opens door for construction, fisheries sectors](https://icsf.net/?p=114466). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n80"></a>N80. The Daily Star Bangla, 30 Nov 2022. [কোরিয়াফেরত ৩ শতাধিক ইপিএস কর্মী বিমার টাকা ফেরত পাবেন](https://bangla.thedailystar.net/abroad/immigration/skilled-manpower-others/news-423301). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n81"></a>N81. UNB, 28 Jan 2019. [Seminar on do's and don'ts for Bangladeshi workers in Korea held](https://unb.com.bd/category/bangladesh/seminar-on-dos-donts-for-bangladeshi-workers-in-korea-held/11518). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n82"></a>N82. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n36"></a>N36. Hello Korea Life (YouTube), 18 Jan 2026. [২০২৬ সালে কোরিয়ার বেতন এবং ব্যয় ||কোরিয়াতে আমি কত টাকা স্যালারি পাই || 2026 salary in korea.](https://www.youtube.com/watch?v=IR4914wWQJs). Accessed 17 Dec 2026.
+- <a id="n37"></a>N37. Arju With South korea (YouTube), 13 Dec 2025. [দক্ষিণ কোরিয়াতে 2026 সালে বেতন কত?আর খরচ কত? What is the salary and expenses in South Korea 2026?🇰🇷](https://www.youtube.com/watch?v=DY_21GzBfrk). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n38"></a>N38. Nazmul The Great (YouTube), 13 Apr 2026. [দক্ষিণ কোরিয়া 🇰🇷 ওয়ার্ক পার্মিট ১০ দিনে? 😲সত্যিটা জানুন (এজেন্সি তথ্যসহ)](https://www.youtube.com/watch?v=Y5q3TpZzpQo). Accessed 17 Dec 2026.
+- <a id="n39"></a>N39. Tanvir in Korea (YouTube), 2 May 2026. [দক্ষিণ কোরিয়া স্টুডেন্ট ভিসা মাসিক ইনকাম কতো?  | South Korea Student Visa Monthly Income | Korea](https://www.youtube.com/watch?v=Ymp5o6x9BvA). Accessed 17 Dec 2026.
+- <a id="n40"></a>N40. Days in South Korea (YouTube), 1 Sep 2023. [কৃষি কাজের অভিজ্ঞতা এবং টাকার পরিমান দক্ষিণ কোরিয়ায়-](https://www.youtube.com/watch?v=bS83dC3ou9o). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n41"></a>N41. SOMOY TV (YouTube), 14 Oct 2024. [কাজের চাপে অবৈধ হচ্ছেন দক্ষিণ কোরিয়া প্রবাসীরা | Worker | South Korea | Expat | International News](https://www.youtube.com/watch?v=sLWmIvPyyJU). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n42"></a>N42. BSS, 15 Aug 2026. [13-day training begins for 124 candidates with South Korea job offers (Bangla)](https://www.bssnews.net/bangla/news/332701). Accessed 19 Nov 2026.
+- <a id="n43"></a>N43. Prothom Alo, 16 Apr 2024. [যে ১০ বিদেশি ভাষা শিক্ষা উন্নত ক্যারিয়ার গঠনে এগিয়ে রাখবে আপনাকে](https://www.prothomalo.com/education/scholarship/xh0e9pniyt). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n44"></a>N44. LearnOne Tech (YouTube), 3 Jun 2024. [কোরিয়ান VISA ISSUE- Mediation & Hired সম্পর্কে বিস্তারিত জানুন | Mediation VS Hired in EPS ID](https://www.youtube.com/watch?v=9s3NDRaoo8c). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n45"></a>N45. Prothom Alo, 29 May 2026. [ঢাকা-টোকিও রুটে ইনচন ট্রানজিট চালুর দাবি কোরিয়াপ্রবাসী বাংলাদেশিদের](https://nagorik.prothomalo.com/durporobash/m5f7jsu0y7). Accessed 23 Nov 2026.
+- <a id="n46"></a>N46. BSS (Bangladesh Sangbad Sangstha), 29 Apr 2025. [25 Bangladeshi workers reach South Korea under MoU](https://www.bssnews.net/others/268165). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n47"></a>N47. National Federation of Fisheries Cooperatives (Suhyup), May 2023. [Improving the foreign fishing crew system and operating efficiency (외국인어선원 제도개선 및 운영 효율화 방향)](https://suhyup.co.kr/bbs/fei/89/13590/download.do). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n48"></a>N48. Newstapa, 11 Sep 2026. [[K-fishing brokers] 1: The price of becoming a Korean fisher, KRW 13 million](https://newstapa.org/article/vx8Gc). Accessed 19 Nov 2026.
+- <a id="n49"></a>N49. PKKR (YouTube), 3 Oct 2026. [How to Check Korea Visa Expiry Date Online (Step-by-Step Guide)](https://www.youtube.com/watch?v=AEMYa9MF6aU). Accessed 17 Dec 2026.
+- <a id="n50"></a>N50. Prothom Alo, 12 Mar 2025. [দক্ষিণ কোরিয়ায় প্রবাসী বাংলাদেশিরা যেভাবে রোজা পালন করেন](https://nagorik.prothomalo.com/durporobash/a8x2u9058i). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n51"></a>N51. Hankyoreh, 14 Sep 2023. [Migrant worker support centre budget cut to zero; hub centres effectively abolished (Korean)](https://www.hani.co.kr/arti/society/labor/1108536.html). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n52"></a>N52. Danbi News, 8 Jul 2024. ['Half-revived' migrant worker centres: confusion continues (Korean)](https://www.danbinews.com/news/articleView.html?idxno=27053). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n53"></a>N53. Newsis, 29 Jul 2026. ["회사 바꿔달라" 외국인력 민원 3년새 3배…의무근무 '1.5년' 단축 추진](https://www.newsis.com/view/NISX20260729_0003728864). Accessed 17 Dec 2026.
+- <a id="n54"></a>N54. The Herald Business (Herald Korea), 8 Apr 2026. [외국인 노동자 ‘3년 단위’ 체류 재편해…숙련 인력 최대 12년까지](https://www.heraldk.com/article/2026040821270446375). Accessed 17 Dec 2026.
+- <a id="n55"></a>N55. Weekly Kyunghyang, 23 Feb 2026. [Cheaper, more: 'cheap migrant workers' come back as a boomerang](https://weekly.khan.co.kr/article/202602230600021). Accessed 19 Nov 2026.
+- <a id="n56"></a>N56. The Financial Express (Bangladesh), 30 Jan 2024. [24 skilled workers fly to S Korea with E-7 jobs today](https://today.thefinancialexpress.com.bd/print/24-skilled-workers-fly-to-s-korea-with-e-7-jobs-today-1706549905). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n57"></a>N57. Asia News Network (The Korea Herald), 27 Feb 2026. [Inside South Korea's immigration dragnet](https://asianews.network/?p=259519). Accessed 19 Nov 2026.
+- <a id="n58"></a>N58. The Korea Times, 25 Oct 2024. [Fraudsters' ring arrested for forging invitation letters, facilitating illegal entry into Korea](https://www.koreatimes.co.kr/southkorea/defense/20241025/fraudsters-ring-arrested-for-forging-invitation-letters-facilitating-illegal-entry-into-korea). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n59"></a>N59. Prothom Alo, 26 Nov 2025. [দক্ষিণ কোরিয়ায় আন্তর্জাতিক শিক্ষার্থীদের জন্য ই-ভিসা](https://www.bondhushava.com/career/rv3l44bnql). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n60"></a>N60. Prothom Alo, 17 Nov 2026. [দক্ষিণ কোরিয়ায় উচ্চশিক্ষা: বাংলাদেশি শিক্ষার্থীদের জন্য বাস্তব বাজেটের ধারণা](https://www.prothomalo.com/education/higher-education/ig2cviw5k6). Accessed 23 Nov 2026.
+- <a id="n61"></a>N61. Bonik Barta, 22 Jul 2026. [BDT 180m trapped after Korean university fails to process Bangladeshi students' visas](https://en.bonikbarta.com/bangladesh/E3c3tMol3ygueAfH). Accessed 19 Nov 2026.
+- <a id="n62"></a>N62. Channel 24, 8 Nov 2026. [দক্ষিণ কোরিয়ায় শিক্ষার্থী ভিসায় নতুন শর্ত, পড়া শেষে থাকা যাবে ৩ বছর](https://www.channel24bd.tv/education/article/357523). Accessed 19 Nov 2026.
+- <a id="n63"></a>N63. The Korea Herald, 23 Oct 2026. [Over 31,000 foreign students overstaying visas in Korea: data](https://www.koreaherald.com/article/10912950). Accessed 19 Nov 2026.
+- <a id="n64"></a>N64. The Daily Observer, 22 Jul 2026. [SinGyeongju University students (Observer report)](https://observerbd.com/news/584466). Accessed 19 Nov 2026.
+- <a id="n65"></a>N65. Asia News Network (The Korea Herald), 16 Jan 2026. [South Korea's foreign student push runs into visa wall](https://asianews.network/?p=251518). Accessed 19 Nov 2026.
+- <a id="n66"></a>N66. Korea JoongAng Daily, 13 Oct 2011. [Homeless men paid for sham marriages](https://www.koreajoongangdaily.com/korea/homeless-men-paid-for-sham-marriages/11327023). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n67"></a>N67. UNHCR, Apr 2024. [Republic of Korea fact sheet, April 2024](https://www.unhcr.org/sites/default/files/2024-04/UNHCR_Korea_Fact%20Sheet_ENG_202404.pdf). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n68"></a>N68. Money Today, 21 Apr 2025. ['Fake' refugees extending stays by abusing the system; brokers mushroom](https://www.mt.co.kr/society/2025/04/21/2025041413524677163). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n69"></a>N69. The Korea Times, 14 Jul 2026. [Broker referred to prosecution over fake asylum applications for Vietnamese nationals](https://www.koreatimes.co.kr/southkorea/law-crime/20260714/broker-referred-to-prosecution-over-fake-asylum-applications-for-vietnamese-nationals). Accessed 19 Nov 2026.
+- <a id="n70"></a>N70. Law Times (Beopryul Sinmun), 27 Aug 2026. [Constitutional Court: no birth-registration law for foreign children born in Korea is unconstitutional](https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=225475). Accessed 19 Nov 2026.
+- <a id="n71"></a>N71. Newsis, 29 Jan 2025. [Migrant children's stay-rights scheme nearing its end](https://www.newsis.com/view/NISX20250129_0003047662). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n72"></a>N72. bKash Limited. [Money Transfer Service (remittance partners by country)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n73"></a>N73. Hanpass Co., Ltd.. [Send Money from Korea to the Philippines - Remittance Guide](https://www.hanpass.com/en/business/remittance/guide/philippines). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n74"></a>N74. Nagad (Bangladesh Post Office digital financial service). [Remittance](https://nagad.com.bd/en/services/?service=remittance). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n75"></a>N75. Mutual Trust Bank PLC, 14 May 2025. [Government Incentive on Wage Earners' Remittance](https://www.mutualtrustbank.com/government-incentive-on-wage-earners-remittance/). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n76"></a>N76. Alap News, 17 Jul 2026. [প্রতিদিন ফিরছে ১৪ প্রবাসী কর্মীর মরদেহ](https://www.alap.news/nrb/1890/why-bangladeshi-migrant-workers-are-dying-abroad). Accessed 9 Nov 2026.
+- <a id="n77"></a>N77. Prothom Alo, 6 Oct 2026. [প্রবাসী শ্রমিকের মৃত্যু: দিনে গড়ে ১৪টির বেশি মরদেহ এসেছে, কোন দেশে বেশি (migrant worker deaths: more than 14 bodies a day)](https://www.prothomalo.com/bangladesh/1ojrmbhc8u). Accessed 9 Nov 2026.
+- <a id="n78"></a>N78. The Korea Times, 4 May 2026. [New Korean initiative honors foreign workers killed on job (interview)](https://www.koreatimes.co.kr/southkorea/globalcommunity/20260504/new-korean-initiative-honors-foreign-workers-killed-on-job). Accessed 19 Nov 2026.
+- <a id="n79"></a>N79. Prothom Alo, 22 Jan 2024. [প্রবাসে কেবল মৃত্যু হলেই বিমার টাকা সহজে পায় অভিবাসী কর্মী (Migrant workers easily get insurance money only when they die abroad)](https://www.prothomalo.com/bangladesh/e5seget393). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n80"></a>N80. The Daily Star, 30 Nov 2022. [HRD Korea EPS Center looking for over 300 Bangladeshis to pay insurance](https://www.thedailystar.net/news/bangladesh/news/hrd-korea-eps-center-looking-over-300-bangladeshis-pay-insurance-3183811). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n81"></a>N81. ICSF (reprint of a Bangladeshi news report), Feb 2024. [Bangladesh: Korea opens door for construction, fisheries sectors](https://icsf.net/?p=114466). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n82"></a>N82. The Daily Star Bangla, 30 Nov 2022. [কোরিয়াফেরত ৩ শতাধিক ইপিএস কর্মী বিমার টাকা ফেরত পাবেন](https://bangla.thedailystar.net/abroad/immigration/skilled-manpower-others/news-423301). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n83"></a>N83. UNB, 28 Jan 2019. [Seminar on do's and don'ts for Bangladeshi workers in Korea held](https://unb.com.bd/category/bangladesh/seminar-on-dos-donts-for-bangladeshi-workers-in-korea-held/11518). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n84"></a>N84. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 8 Nov 2026. Possibly outdated.

@@ -1,0 +1,10 @@
+count_id	doc	phrase
+wm-women	global/women/doc.md	{n} women who worked abroad tell their own story in the videos used here
+wm-women-saudi-house	global/women/doc.md	{n} of them did house work in Saudi Arabia
+sa-house-women	global/women/doc.md	The Saudi Arabia guide counts {n} women on video
+wm-more-houses	global/women/doc.md	{W} women in these videos were made to work in more houses
+wm-more-houses-stopped	global/women/doc.md	{W} of them tells of stopping it
+wm-key	global/women/doc.md	the {w} woman on video here who spoke of a key
+sa-house-women-unpaid	global/women/doc.md	{n} of the 15 women on video who came home from a Saudi house
+sa-house-women-home	global/women/doc.md	of the {n} women on video who came home from a Saudi house
+wm-earning-borrowed	global/women/doc.md	{W} of them borrowed as well

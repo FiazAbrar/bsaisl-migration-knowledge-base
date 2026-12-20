@@ -1,0 +1,11 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR SAUDI ARABIA, BY KIND OF WORK
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026.
+Added up on 20 December 2026 from the saved report (passes/2026-12-17-jobs-study/map/clearances.csv), with each job name put in a group by passes/2026-12-17-jobs-study/map/labels.csv. 2026 runs from 1 January to 16 December. A clearance is permission to leave Bangladesh, not proof of the work done.
+
+Group "Loading and unloading", men: 2025 247,653; 2026 125,097.
+Group "Warehouse, packing and shelves", men: 2025 100,567; 2026 59,204.
+Group "Cleaning", men: 2025 89,969; 2026 43,150.
+Group "Cleaning", women: 2025 5,585; 2026 3,550.
+Group "House work (cleaning, cooking, children)", women: 2025 35,214; 2026 38,812.
+Group "House work (cleaning, cooking, children)", men: 2025 21,544; 2026 25,294.
