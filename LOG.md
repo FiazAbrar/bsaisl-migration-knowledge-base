@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · people_like_you: who each speaker is and how many said the same · agent for Abrar
+
+- **Why:** a note on its own doesn't show whether it happened to the speaker or is hearsay, whether he sells, or whether he is one voice or one of many. The model needs that to judge a story (prompts/system.md already says how).
+- **Done:** `global/people.csv` rebuilt from the corrected harvest notes (branch harvest-rest, copied into `passes/2026-12-17-jobs-study/harvest/`): 1,298 rows before, 3,781 after, from 1,008 videos; 100 notes flagged private left out (flags.csv and flags-rest.csv); seller and irregular flags kept as marks. New columns: `kind` (own, saw, heard, opinion, official), `people`, `channels`, `sellers`; `sells` is now yes/no and also yes when the note's gain is "sells" (410). people_like_you offers only own or saw notes as a person like them, and shows each as e.g. "(Kuwait, 2025-08, own story; 5 people on 3 channels said the same)" or "nobody else found saying it", with the seller mark as before. Added JOBS lines for trainees, stalls, barista and the like.
+- **How "the same" was counted:** `repeats` in the notes is a yes/no (he repeats someone else's claim), not a count, and word overlap between claims found almost nothing (49 pairs over 0.35 cosine, mostly same topic, different claim). So Claude subagents read every note, country by country, and grouped notes from different videos that say the same specific thing (329 groups); two more subagents checked every group strictly and dropped 74 notes. Result: `harvest/same.csv`, 312 groups, 773 notes. The build then counts, per group, separate people (the channel when `who` shares a name with it, else the name in `who`, else the channel for a presenter or news report, else one per `who` per video: a guest may be counted with his host, never one man as two) and separate channels. 760 notes are said by more than one person; the largest group is 9 people on 9 channels.
+- **Where:** `tools/build_people.py`, `global/people.csv`, `passes/2026-12-17-jobs-study/harvest/` (notes, flags-rest.csv, check-rest.md, same.csv), `navigator-bot/src/kb/people.ts`, `navigator-bot/src/ai/people-like-you.ts`, `navigator-bot/test/ai/people.test.ts`.
+- **Checked by:** `npm run check` and `npm run kb:check`; group precision by a second subagent read (8.7% of grouped notes dropped). Not run against the paid API.
+- **Open:** grouping misses paraphrases across countries and is a judgment, so "nobody else found saying it" means none found, not none exist. Rerun the grouping when notes change: same.csv keys are file:line.
+
 ## 2026-12-20 · Bot: one short system prompt instead of patches · agent for Abrar
 
 - **Why:** the prompt had grown to 10,883 words, one rule for each bad answer, many contradicting each other, and code added 1,000 to 2,000 more words of instructions after every guide lookup, which won over the prompt because they came last. Abrar asked for it to be audited and simple.

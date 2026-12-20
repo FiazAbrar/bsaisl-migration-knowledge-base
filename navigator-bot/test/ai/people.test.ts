@@ -73,6 +73,26 @@ describe("people_like_you", () => {
     expect([sells.link, irregular.link, kb.people[7]?.link]).toEqual([undefined, undefined, undefined]);
     expect(noteLine(note(0))).not.toContain("{");
   });
+  it("says what sort of claim each note is and how many people on how many channels said the same", async () => {
+    const head =
+      "video,who,claim,quote,country,job,group,topic,kind,use,sells,irregular,people,channels,sellers,channel,date,url";
+    const rows = [
+      `kuwa0000001,Driver in Kuwait,Boss kept his passport,q,Kuwait,driver,Driving,trouble,own,3,no,,6,4,2,A,2025-03-01,${url("kuwa0000001", "&t=5s")}`,
+      `kuwa0000002,Driver in Kuwait,Bosses keep passports,q,Kuwait,driver,Driving,trouble,opinion,3,no,,6,4,2,B,2025-03-01,${url("kuwa0000002", "&t=5s")}`,
+      `kuwa0000003,Agent in Kuwait,Kuwait pays well,q,Kuwait,driver,Driving,pay,saw,3,yes,,1,1,1,C,2025-03-01,${url("kuwa0000003", "&t=5s")}`,
+    ];
+    const made = await makeKb({ "global/people.csv": `${head}\n${rows.join("\n")}\n` });
+    const people = (await KnowledgeBase.build(made.dir)).people;
+    const got = peopleLike(people, { countries: ["Kuwait"], kindsOfWork: [], topics: [], words: [] });
+    expect(ids(got)).toEqual(["PN0001", "PN0003"]); // a view is not offered as a person like them
+    expect(passageLine(people, got[0] as never)).toContain(
+      "(Kuwait, 2025-03, own story; 6 people on 4 channels said the same, 2 of them sell): [PN0001]",
+    );
+    expect(noteLine(got[1] as never)).toContain(
+      "saw it happen; nobody else found saying it): Kuwait pays well {SELLS",
+    );
+    await made.cleanup();
+  });
   it("gives the people of a country whose guide was read, if nobody was asked for, and not twice", async () => {
     const people = `${HEAD}\n${ROWS[0]?.replace(",q,Oman,", ",q,Saudi Arabia,")}\n`;
     const saudi = await makeKb({ "global/people.csv": people });
