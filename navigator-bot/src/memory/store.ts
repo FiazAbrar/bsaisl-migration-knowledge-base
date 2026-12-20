@@ -178,6 +178,22 @@ export class MemoryStore {
     await this.db.delete(users).where(eq(users.userKey, key)); // turns go with it (ON DELETE CASCADE)
   }
 
+  /**
+   * "reset" and the web page's "New chat": delete the messages, the summary, a check in progress, the reply
+   * language and the bot's notes of what it already told them, but keep what the person told the bot about
+   * themselves (the rest of the profile), so a new chat doesn't start from nothing. "delete my data" is forget().
+   */
+  async clearConversation(key: string): Promise<void> {
+    const user = await this.get(key);
+    if (!user) return;
+    const { told: _told, ...profile } = user.profile;
+    await this.db.delete(turns).where(eq(turns.userKey, key)); // their ratings go with them (ON DELETE CASCADE)
+    await this.db
+      .update(users)
+      .set({ profile, summary: "", summarisedTo: 0, checkFlow: null, replyLang: null })
+      .where(eq(users.userKey, key));
+  }
+
   /** Apply the retention rules. Returns how many rows were deleted. */
   async purge(now = new Date()): Promise<{ turns: number; users: number }> {
     if (!Number.isFinite(TURN_RETENTION_DAYS) && !Number.isFinite(USER_RETENTION_DAYS))

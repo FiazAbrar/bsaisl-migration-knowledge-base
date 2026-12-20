@@ -99,8 +99,8 @@ export const MESSAGES: Record<Lang, Messages> = {
           : "",
         can.voice ? "• Send your question as a **voice message**." : "",
         "Say the country, the job, and whether you are a man or a woman: the answer will fit you better.",
-        "Answers in Bangla: **Bangla**. Start over: **reset**.",
-        `I remember what you tell me, so you don't have to repeat it. To erase it all: **delete my data**.${privacyLink ? ` More: ${privacyLink}` : ""}`,
+        "Answers in Bangla: **Bangla**. New chat: **reset** (I still remember what you told me about yourself).",
+        `I remember what you tell me, so you don't have to repeat it. To see it or remove a wrong fact: **my info**. To erase it all: **delete my data**.${privacyLink ? ` More: ${privacyLink}` : ""}`,
         HELP_LINE.en,
       ]
         .filter(Boolean)
@@ -109,8 +109,10 @@ export const MESSAGES: Record<Lang, Messages> = {
     menuCompany: "Check a company",
     menuVisa: "Check a visa",
     menuHelp: "Examples",
-    deleted: "Your conversation history with this bot has been deleted.",
-    reset: "OK, let's start again. Which country are you asking about?",
+    deleted:
+      "Everything this bot kept about you (your conversation and what it remembered) has been deleted.",
+    reset:
+      "OK, a new chat. I still remember what you told me about yourself (send **my info** to see it). Which country are you asking about?",
     langSet: "OK, I'll answer in English from now on. To switch back to Bangla, send **Bangla**.",
     sendText: "Please send your question as a text message.",
     sendTextOrFile:
@@ -151,8 +153,8 @@ export const MESSAGES: Record<Lang, Messages> = {
         can.files ? "• চাকরির অফার, চুক্তি বা ভিসার **ছবি বা PDF** পাঠান, আমি পড়ে দেখব।" : "",
         can.voice ? "• **ভয়েস মেসেজে** প্রশ্ন বলতে পারেন।" : "",
         "কোন দেশ, কী কাজ, আর আপনি নারী না পুরুষ, লিখলে উত্তর আপনার সঙ্গে বেশি মিলবে।",
-        "উত্তর ইংরেজিতে চাইলে: **English**। নতুন করে শুরু: **reset**।",
-        `আপনার কথা আমি মনে রাখি, যাতে বারবার বলতে না হয়। সব মুছতে: **আমার তথ্য মুছে দিন**।${privacyLink ? ` বিস্তারিত: ${privacyLink}` : ""}`,
+        "উত্তর ইংরেজিতে চাইলে: **English**। নতুন চ্যাট: **reset** (আপনার সম্পর্কে যা বলেছেন, তা মনে থাকবে)।",
+        `আপনার কথা আমি মনে রাখি, যাতে বারবার বলতে না হয়। দেখতে বা ভুল কিছু মুছতে: **আমার তথ্য**। সব মুছতে: **আমার তথ্য মুছে দিন**।${privacyLink ? ` বিস্তারিত: ${privacyLink}` : ""}`,
         HELP_LINE.bn,
       ]
         .filter(Boolean)
@@ -162,7 +164,8 @@ export const MESSAGES: Record<Lang, Messages> = {
     menuVisa: "ভিসা যাচাই",
     menuHelp: "উদাহরণ দেখুন",
     deleted: "এই বটের সঙ্গে আপনার কথোপকথন ও তথ্য মুছে ফেলা হয়েছে।",
-    reset: "ঠিক আছে, নতুন করে শুরু করি। কোন দেশ নিয়ে জানতে চান?",
+    reset:
+      "ঠিক আছে, নতুন চ্যাট শুরু করি। আপনার সম্পর্কে যা বলেছেন তা মনে রেখেছি (দেখতে লিখুন **আমার তথ্য**)। কোন দেশ নিয়ে জানতে চান?",
     langSet: "ঠিক আছে, এখন থেকে বাংলায় উত্তর দেব। ইংরেজিতে চাইলে **English** লিখুন।",
     sendText: "দয়া করে আপনার প্রশ্নটি লিখে পাঠান।",
     sendTextOrFile:
