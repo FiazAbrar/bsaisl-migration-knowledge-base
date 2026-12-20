@@ -58,6 +58,24 @@ Exact words of the comments cited in this guide, copied on 17 December 2026. No 
 
 লোড আনলোড ভিসায়  আসছি ৩বছর চলে এখনো কাফেলা কিংবা ইকামা বানাতে পারি নাই 😢😢
 
+## V14
+
+- comment: https://www.youtube.com/watch?v=XBRfW9X8Fts&lc=Ugy6E9Db21B-ixhRGHl4AaABAg
+- date: about 2025 (YouTube gives only its age)
+- speaker: the worker
+- copied: from the 17 December 2026 record, passes/2026-12-17-jobs-study/roads/saudi-loaders/records-V.csv
+
+ভাই আমি সোইদি আরবে এসেছি লোড আনলোড বিশায় এসেছি এখন কমপানির মধ্যে কাফেলা হইছি এখন কি ভের হতে পারমু কি না জানাভেন ভাই 😭😭
+
+## V15
+
+- comment: https://www.youtube.com/watch?v=y9scLn91-sA&lc=Ugyfrs_64uQoJ-lU-qx4AaABAg
+- date: about 2026 (YouTube gives only its age)
+- speaker: the worker
+- copied: from the 17 December 2026 record, passes/2026-12-17-jobs-study/roads/saudi-loaders/records-V.csv
+
+আসসালামু আলাইকুম ভাই আমি লোড আনলোড ভিসায় এসেছি সৌদি আরবে, এখন একটা কোম্পানিতে কাফালা হয়েছি চাকরি করছি, আমার এই কোম্পানিতে থাকার ইচ্ছে নেই, আমি যদি চাই এখান থেকে বাহির হয়ে গিয়ে অন্য যায়গায় কাজ করতে পারবো কিনা এবং বের হওয়ার সিস্টেম টা কি ভাবে, জানতে চাই।
+
 ## V16
 
 - comment: https://www.youtube.com/watch?v=y9scLn91-sA&lc=Ugzd5-AEXtoVr73kbxt4AaABAg

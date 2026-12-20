@@ -1,0 +1,7 @@
+count_id	doc	phrase
+uae-own	countries/united-arab-emirates/doc.md	We counted {n} people who told their own work, pay or papers in the UAE
+uae-own	countries/united-arab-emirates/doc.md	None of the {n} people who told their own case on video said what they paid to go
+uae-pay-own	countries/united-arab-emirates/doc.md	We found {n} men on video who gave their own UAE pay
+uae-refused	countries/united-arab-emirates/doc.md	On video we found {n} people refused in 2026, one telling his own case
+uae-refused	countries/united-arab-emirates/doc.md	On video we found {n} people refused in 2026 and
+uae-renewed	countries/united-arab-emirates/doc.md	refused in 2026 and {n} renewed, too few

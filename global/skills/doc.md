@@ -1,18 +1,18 @@
 # Skills and training before you go
 
-Should you learn a trade before you go, which one, where, how long does it take, what does it cost, and does it really get you a better-paid job? This comes from about 30 videos (workers, trainees, reporters, presenters and sellers), the training centres' own notices, and studies. The videos show what can happen, not how often. Read on 17 and 18 December 2026.
+Should you learn a trade before you go, which one, where, how long does it take, what does it cost, and does it really get you a better-paid job? This comes from 28 videos (workers, trainees, reporters, presenters and sellers), the training centres' own notices, and studies. The videos show what can happen, not how often. Read on 17 and 18 December 2026.
 
 ## In one minute
 
 **Yes, learn a trade, if you can do it cheaply and you still have time.** It can get you better pay. It doesn't promise you a job abroad.
 
 - **Closing first: free courses at the Bangladesh-Korea centre (BKTTC) in Dhaka.** Apply by 4 pm on 19 December 2026 for welding, hotel housekeeping, CNC machines, substation work and garment quality control [TR0038, TR0039]. Apply online: "How to apply at BKTTC, step by step" below. Missed it? BKTTC's paid courses take applications until 26 December [TR0034]. After that, ask your own district's centre about the next round.
-- **The pay is better if you do the trade there.** Five workers on Saudi sites (2021 to 2025) told the same story. A helper gets about SR 80 to 110 a day, a tradesman about SR 120 to 150, and the best up to SR 200 [TR0073, TR0078, TR0139, TR0140]. By the hour, one went from SR 10 to SR 17 [TR0130], and another says SR 8 to 10 against SR 13 to 17 [TR0069, TR0070]. A new man hired by a company starts lower: SR 1,200 to 1,400 a month for a new welder, says a welder there (The Rahmat Hub, December 2026) [TR0060]. We found no workers comparing the two in other countries.
+- **The pay is better if you do the trade there.** Four men working in Saudi Arabia gave the gap from their own pay or the pay of men working beside them, 2021 to 2025. An AC duct fitter from Chandpur went from SR 80 to 100 a day in 2021 to SR 150 in 2025 [TR0073, SK0006]. Zakir, a welder from Faridpur, went from SR 10 to SR 17 an hour within 15 months [TR0130, SK0004]. A Pakistani pipe worker said helpers on his site got about SR 110 a day and the master SR 150 (December 2021) [TR0078]. A tile layer in Riyadh said his own helper got SR 100 a day and two meals, and he himself could make SR 3,500 to 4,000 a month (November 2021) [TR0184, TR0141]. Ariful Islam, an electrician there who teaches on his channel, puts site rates at SR 8 to 10 an hour for helpers and SR 13 to 17 for electricians (August 2024) [TR0069, TR0070]. A new welder hired by a company starts lower, at SR 1,200 to 1,400 a month, says Mohammad Hasan, a welder there (The Rahmat Hub, December 2026) [TR0060]. We found no workers comparing the two in other countries.
 - **A course is no ticket abroad.** Of every 100 people who took a welding or plumbing course at a government centre from 2022 to 2025, about 16 or 17 got work abroad; for driving 14, electrical work 13, AC 11 (Services guide, How many from each course got work abroad).
 - **The job decides.** You earn a tradesman's pay only if a real employer wants that trade and you can do the work in front of him. A certificate alone does neither.
 - **Start with a government centre (TTC).** Six months of welding, electrical work, plumbing or AC costs Tk 1,484 at BKTTC [TR0032]. If you live far from Dhaka, start with your own district's centre (Services guide, Government offices and training centres near you).
-- **Never pay for "training and a job abroad" as one package.** It is sold for Tk 5 to 6 lakh. A Bangladeshi welder abroad calls that the biggest mistake (Global Welder Bangladesh, March 2026) [TR0083]. Singapore's building jobs are sold this way too, for far more: see "Choosing a trade".
-- **Some learn after they go, but don't plan on it.** A tile layer from Faridpur went from helper to welder in Saudi Arabia in 10 months (Fruit World Bost, September 2025) [TR0128, TR0129]. He says he was lucky [TR0134]. The Rahmat Hub's welder says that going without the trade and hoping to weld there is "like a dream" [TR0185].
+- **Never pay for "training and a job abroad" as one package.** A Bangladeshi welder abroad, who plans to open a centre of his own, says people sign such deals with centres for Tk 5 to 6 lakh, and calls it the biggest mistake (Global Welder Bangladesh, March 2026) [TR0083, TR0086]. Singapore's building jobs are sold this way too, for far more: see "Choosing a trade".
+- **Some learn after they go, but don't plan on it.** Zakir, a tile layer from Bhanga, Faridpur, went to Saudi Arabia in 2024 and was a helper for about 10 of his first 15 months before he became a welder (Fruit World Bost, September 2025) [TR0128, TR0129, SK0004, SK0005]. He says he was lucky [TR0134]. Mohammad Hasan, the welder on The Rahmat Hub, says that going without the trade and hoping to weld there is "like a dream" [TR0185, SK0002].
 
 If you are 20 and want Saudi Arabia, you lose little by learning first. Saudi Arabia takes men only from 21 (Saudi Arabia guide, Who qualifies).
 
@@ -23,7 +23,7 @@ If you are 20 and want Saudi Arabia, you lose little by learning first. Saudi Ar
 | Where | Helper or labourer, a month | With a trade, a month |
 |---|---|---|
 | Saudi Arabia, BMET permission letters, 2025 (Saudi Arabia guide, What the job pays) | SR 1,100 with food and housing | SR 1,200 plus SR 300 for food |
-| Saudi Arabia, Fakhrul Islam, former joint secretary-general of the agencies' association BAIRA, September 2026 [TR0013] | SR 800 to 1,000 (cleaners, general workers) | SR 1,200 to 1,300 ("semi-skilled") |
+| Saudi Arabia, Fakhrul Islam, former joint secretary-general of the agencies' association BAIRA, September 2026 [TR0013] | SR 800 to 1,000 (cleaners, general workers) | about SR 1,200 to 1,300 ("semi-skilled") |
 | Kuwait, the Embassy's minimum (Kuwait guide, Step 1: Find a real job) | KD 90 | KD 150 |
 | Maldives, government job orders (Maldives guide, Step 1: Find a real job) | USD 250 to 300 | USD 325 to 350 |
 
@@ -41,20 +41,21 @@ Of people who left in 2015 to 2018, those listed as skilled earned Tk 29,477 a m
 - The same study found no clear pay gain from training for those who did go, but says its test of this was weak [TR0016].
 - More than half of those who did building work abroad had never done it before (survey of 2018 and 2019) [TR0018]. So you can go without a trade. You then start at the bottom.
 
-**What we think decides it.** This is our own conclusion, from the points above and the stories below:
+**Two things can undo a trade.** One is one man's case and the other one man's view, not rules:
 
-1. **The job is real and it is in your trade.** A tile layer reached Saudi Arabia and found that his company had no tiling work (Fruit World Bost, September 2025) [TR0135].
-2. **You can do it with your hands, the way it is done there.** Men with 20 or 25 years of electrical work in Bangladesh still start as helpers in Saudi Arabia, because they don't know the pipe systems used there (Saudi electric work, August 2024) [TR0066].
-3. **You paid little, for the course and for the visa.** A trade doesn't rescue a visa with no job behind it.
+1. **The job is real and it is in your trade.** Zakir, the tile layer from Faridpur, reached Saudi Arabia in 2024 and found that his company had no tiling work (Fruit World Bost, September 2025) [TR0135, SK0004].
+2. **You can do it with your hands, the way it is done there.** Ariful Islam, an electrician in Saudi Arabia who teaches on his channel Saudi electric work, says men with 20 or 25 years of electrical work in Bangladesh start there as helpers if they don't know the pipe systems used there (August 2024) [TR0066, SK0009].
 
-### Is it worth it? Two examples
+### Is it worth it? The figures to weigh
 
-Our own sums. They show how to think about it, not what will happen to you. SR 1 is about Tk 32.
+- **A government course:** a regular six-month course at the Bangladesh-Korea centre costs Tk 1,484, after BMET registration for Tk 200, Tk 1,684 in all [TR0032, TR0037].
+- **A private welding course:** Tk 80,000 to 90,000 for arc, MIG and TIG together at ordinary private centres, and up to Tk 1 to 1.2 lakh at well-known ones, says a welder abroad who plans to open a centre of his own (Global Welder Bangladesh, March 2026) [TR0080, TR0081, TR0086].
+- **The pay gap in Saudi Arabia:** cleaners and general workers earn SR 800 to 1,000 a month and semi-skilled workers about SR 1,200 to 1,300, says Fakhrul Islam, former joint secretary-general of BAIRA (September 2026) [TR0013].
 
-- **It goes well.** A six-month TTC course costs Tk 1,684 with registration [TR0032, TR0037], plus Tk 60,000 you didn't earn while you studied (our guess, Tk 10,000 a month). You get a trade job at SR 1,200 instead of SR 900. The extra SR 300 is about Tk 9,600 a month, so the course is paid back in 6 to 7 months of work. That is if you can live at home. If you must rent in Dhaka, add your room and food. At Tk 5,000 a month (our guess) that is Tk 30,000 more, and the course takes 9 to 10 months to pay back.
-- **It goes badly.** A private course costs Tk 90,000 [TR0080], plus Tk 40,000 you didn't earn in four months (the same guess). You borrow the Tk 90,000 at 24% a year, the most a microcredit NGO may charge. That is Tk 1,800 a month in interest. You land as a helper. There is no extra pay, so it never comes back.
+None of this counts the price of the visa, which is far bigger (see "How long until you get your money back" in the Jobs abroad guide).
 
-Both leave out the price of the visa, which is far bigger. See "How long until you get your money back" in the Jobs abroad guide.
+> **Need to know**
+> - How long after a six-month TTC course does a trainee usually wait for a visa in his own trade, and what monthly pay does he start at in Saudi Arabia?
 
 ## Choosing a trade
 
@@ -81,10 +82,10 @@ The counts are in the Jobs abroad guide, under each trade's own heading. Read it
 - **Electrical work, plumbing, AC and welding:** Qatar's labour minister asked for these four in May 2026, from five training centres (Qatar guide, Step 1: Find a real job). Few have been cleared so far.
 - **Phone repair:** the course is common and the jobs abroad are few. Saudi Arabia keeps this work for Saudis (Jobs abroad guide, Phone, mobile and electronics repair). Learn it for work in Bangladesh.
 - **Electrical work and hairdressing in the Maldives** are closing to foreigners (Maldives guide, Jobs closing to foreigners).
-- **Excavator:** drivers on a site in Qatar get QR 2,000 to 4,000 a month, says a man who works there and asked them (K Danger2, March 2026) [TR0092]. He promises success to everyone who learns it, so be careful. Few visas carry this job name.
+- **Excavator:** a man in Qatar who runs the channel K Danger2, which invites viewers to a WhatsApp group, filmed at the site where he works and says an excavator driver told him they get QR 2,000 to 4,000 a month (March 2026) [TR0092]. He doesn't drive one himself. He also "guarantees" that anyone who learns it will succeed abroad [SK0003]; that is his view. Few visas carry this job name.
 - **"Crane operator" on a Saudi visa:** if you can't drive a crane, read the Saudi Arabia guide, Step 1: Find a real job, first.
 
-**Welding has two sides.** A welder in Saudi Arabia (The Rahmat Hub, December 2026) earns SR 4,000 to 5,000 after four or five years [TR0061]. A new welder in a company there gets SR 1,200 to 1,400 in all, he says [TR0060]. He had worked at it for two years in Bangladesh and then joined a training centre [TR0057], and his first job there paid about SR 4,000 with extras [TR0058]. Welding harms your breathing and your eyes most, he says [TR0064]. Wear the mask every time.
+**Welding has two sides.** Mohammad Hasan, a welder from Bikrampur in Saudi Arabia (The Rahmat Hub, December 2026), earns SR 4,000 to 5,000 after four or five years there [TR0061, SK0002]. He had worked at it for two years in Bangladesh and then joined a training centre [TR0057], and his first company job there paid about SR 4,000 with extras [TR0058]. A new welder in a company gets SR 1,200 to 1,400 in all, he says, and one on a free visa, working outside his sponsor, SR 2,400 to 2,500 [TR0060, SK0001]; that is his reckoning, not his own pay. A free-visa worker pays his own sponsor fees, room and food out of that, as the AC duct fitter below does [TR0076], and working outside your sponsor is illegal (Saudi Arabia guide, What ties you to the employer). Welding harms your breathing and your eyes most, he says [TR0064]. Wear the mask every time.
 
 **Think about home too.** Can you earn from this trade in Bangladesh if the visa never comes, or after you return? If yes, the course isn't wasted.
 
@@ -140,13 +141,13 @@ Questions: BKTTC's office, 02-41002122 or 01617-358476 [TR0162].
 - **BKTTC's language courses keep your original SSC certificate** until the course ends [TR0050]. Take copies first. Don't join if you need the original for a visa in those months. The Arabic notice asks for it too, though class 8 is enough to join [TR0177]. If you have no SSC, ring the centre first.
 - **No class 8?** All these courses need class 8 or more. Work beside a tradesman, and ask your own TTC if it has a short course with no school rule.
 
-**Getting in.** Places are few: the German centre can't take everyone who applies for driving, computer and language courses [TR0007]. In Dinajpur about 400 people came for 40 driving places in September 2025, says a man who sat the test (Village life With Titu) [TR0096]. At the German centre's test for vehicle repair in June 2026, 10 to 12 marks out of 20 were enough, and the interview was the same day, says a man who sat it (Bus Terminal BD) [TR0103, TR0104].
+**Getting in.** Places are few: the German centre can't take everyone who applies for driving, computer and language courses [TR0007]. In Dinajpur about 400 people came for 40 driving places in September 2025, says a man who sat that test and runs the channel Village life With Titu [TR0096]. At the German centre's test for vehicle repair in June 2026, 10 to 12 marks out of 20 were enough, and the interview was the same day, says a man who sat it and filmed it for his channel Bus Terminal BD [TR0103, TR0104].
 
 Free courses are often only for people without work. The man in Dinajpur passed the written test. At the interview he said he already repaired fridges for a living and wanted to go abroad. The panel told him that his own trade is the one wanted in the Middle East [TR0196], and turned him down [TR0097].
 
 **Is the teaching good?** It depends on the centre and the trade, this year.
 
-- **BKTTC, Dhaka:** plumbing trainees praised their teachers on video (Voice Of Rokon, October 2025) [TR0094]. The same video says you can earn USD 6,000 to 9,000 a month after the course [TR0093]. Nothing we found supports that.
+- **BKTTC, Dhaka:** two plumbing trainees praised their teachers on video, one as good and patient, the other for giving them all they need to become a tradesman (Voice Of Rokon, October 2025) [TR0094, ZP0001]. The video's own narrator says you can earn USD 6,000 to 9,000 a month after the course [TR0093]. Nothing we found supports that.
 - **Feni TTC:** Shakil Ahmed, a guest instructor in the car workshop, told The Business Standard that trainees can name the parts but can't practise taking an engine apart [TR0004]. There were two permanent teachers where at least 16 were needed (April 2026) [TR0005].
 - **Kapasia TTC:** 81 of 85 posts were empty, and the four people left were the teachers [TR0029]. Machine tools and civil construction were shut (September 2026) [TR0155].
 - **The women's craft and farm training centre in Dinajpur** (not a TTC): sewing was taught on 16-year-old machines (Somoy TV, September 2025) [TR0106].
@@ -161,10 +162,10 @@ Free courses are often only for people without work. The man in Dinajpur passed 
 
 ### Free courses with an allowance
 
-- **SICIP.** A finance ministry programme that followed SEIP, which ended in 2024 [TR0154]. Courses last four months. Each centre has its own list, so ask at yours [TR0124]. If you took a SEIP or SICIP course before, BKTTC says you needn't apply [TR0041]. Each NID can take SICIP once, says a TTC channel (Ttc and Electronics, August 2025) [TR0123]. BKTTC keeps half its places for women [TR0040]. The German centre keeps about half in three trades and all of them in two [TR0054]. Poor people, people from ethnic minorities and disabled people come first [TR0167]. Don't hide a job: the German centre says it can bring legal action [TR0179].
+- **SICIP.** A finance ministry programme that followed SEIP, which ended in 2024 [TR0154]. Courses last four months. Each centre has its own list, so ask at yours [TR0124]. If you took a SEIP or SICIP course before, BKTTC says you needn't apply [TR0041]. Each NID can take SICIP once, says a channel about TTC courses (Ttc and Electronics, August 2025) [TR0123], and in the next breath he puts it as once in each trade [SK0015]. The same presenter says someone who took a course under SEIP can take its renamed course under SICIP, but not driving [SK0014]. That goes against BKTTC's notice above, so go by your own centre's notice. BKTTC keeps half its places for women [TR0040]. The German centre keeps about half in three trades and all of them in two [TR0054]. Poor people, people from ethnic minorities and disabled people come first [TR0167]. Don't hide a job: the German centre says it can bring legal action [TR0179].
 - **BRTC driving.** See "Driving" below.
 - **Short free courses for the Saudi test.** In December 2026 the German centre gave six days of barista or fast-food training, with a bed and food, only to people who already had a test ticket [TR0053]. Others are in the Saudi Arabia guide, Step 3: Pass the skill test.
-- **As-Sunnah Foundation, welding.** Three months with food and a bed. The trainee paid Tk 10,000 and the foundation the other Tk 90,000 (Times Today, March 2026) [TR0089]. It took 24 people [TR0090]. Applications open two to three weeks before a course on its Skill Development Institute's page, and there is an online test first [TR0198]. Trainees also sit the NSDA level 1 test [TR0199].
+- **As-Sunnah Foundation, welding.** Three months with food and a bed. The trainee pays Tk 10,000 and the foundation the other Tk 90,000, the foundation's own staff told Times Today (March 2026) [TR0089]. It took 24 people [TR0090]. Applications open two to three weeks before a course on its Skill Development Institute's page, and there is an online test first [TR0198]. Trainees also sit the NSDA level 1 test [TR0199].
 
 ### Private centres
 
@@ -172,18 +173,18 @@ Some teach well. All of them earn when you enrol, not when you get a job.
 
 **What they charge for welding:**
 
-- Safe Scan Technical Training Centre, Sonakanda, Narayanganj: Tk 25,000 to 35,000 (Chaarcha, November 2026) [TR0087]. Two or three who trained there have gone to Saudi Arabia, someone at the centre said [TR0088].
-- All three kinds (arc, MIG and TIG): Tk 80,000 to 90,000 [TR0080], and up to Tk 1.2 lakh at well-known centres [TR0081]. This is from a Bangladeshi welder abroad (Global Welder Bangladesh, March 2026). He plans to open a centre himself and to help its students go abroad [TR0086, TR0190], so he gains when others look bad.
+- Safe Scan Technical Training Centre, Sonakanda, Narayanganj: Tk 25,000 to 35,000 (Chaarcha, November 2026) [TR0087]. Two or three who trained there have gone to Saudi Arabia, said someone at the centre, which earns from the course [TR0088].
+- All three kinds (arc, MIG and TIG): Tk 80,000 to 90,000, and up to Tk 1.2 lakh at well-known centres, says a Bangladeshi welder abroad (Global Welder Bangladesh, March 2026) [TR0080, TR0081]. He plans to open a centre himself and to help its students go abroad [TR0086, TR0190], so he gains when others look bad.
 
 **What goes wrong, says the same welder:**
 
 - You pay for a fixed number of practice pieces, say 50. When they are done, you are done, whether you can weld or not [TR0082].
 - The centre takes you to the employer's test half-trained. Sometimes someone else does your piece [TR0084].
-- The company tests you again after you land. One trainee wrote to him that 10 to 15 people were sent home for failing [TR0085].
+- The company tests you again after you land. One trainee wrote to him that his company sent many of a group of about 10 to 15, his friends among them, home for failing its job test [TR0085]; the welder didn't see it himself.
 
-The welder in Saudi Arabia from The Rahmat Hub says the same: centres take a lot of money, let you weld a few pieces, and tell you that you have passed and can earn SR 20 to 25 an hour [TR0063].
+Mohammad Hasan, the welder on The Rahmat Hub, says the same of some centres: they take a lot of money, let you weld a few pieces, and tell you that you have passed and can earn SR 20 to 25 an hour [TR0063].
 
-**What an advert sounds like.** New Life Welding Training Center (May 2024): spend Tk 50,000 on training and we will try to arrange a job paying over Tk 1 lakh [TR0144]. With our certificate you can apply for any job in any country in Europe or Asia [TR0145]. No certificate is accepted everywhere: each country sets its own test.
+**What an advert sounds like.** New Life Welding Training Center, which sells its course on its own channel with a phone number to call (May 2024): spend Tk 50,000 on training and we will try to arrange a job paying over Tk 1 lakh [TR0144]. With our certificate you can apply for any job in any country in Europe or Asia [TR0145]. No certificate is accepted everywhere: each country sets its own test.
 
 **Before you pay a private centre:**
 
@@ -195,9 +196,9 @@ The welder in Saudi Arabia from The Rahmat Hub says the same: centres take a lot
 
 ### Working beside a tradesman in Bangladesh
 
-It is close to free, and it is what men with experience advise. The Rahmat Hub's welder says: at least six months in a shipyard first, then a centre [TR0062]. A BKTTC plumbing trainee plans it the other way round: the course, then three months with a plumber (Voice Of Rokon, October 2025) [TR0095]. Either way, do both. A course gives you the names and the rules. Work gives you the hands.
+It is close to free. Mohammad Hasan, the welder on The Rahmat Hub, advises at least six months in a shipyard first, then a centre [TR0062]. A BKTTC plumbing trainee plans it the other way round: the course, then three months with a plumber (Voice Of Rokon, October 2025) [TR0095].
 
-Even if you learn it fully here, count on half of it there, the same welder says [TR0059].
+Even if you learn it fully here, count on half of it there, Hasan says [TR0059].
 
 ### After the course
 
@@ -218,14 +219,14 @@ The certificate doesn't find you a job.
 - **The test of the country you are going to:** this is the paper that counts. See the next part.
 - **A bought certificate** is worse than none. You are tested again, and it is fraud.
 
-"Skill or certificate?" the Rahmat Hub welder was asked. "Skill," he said [TR0065]. In Singapore it is different: pay hardly rises without certificates, says a worker there (Younus Ahmed Sami, April 2025) [TR0091]. He means Singapore's own, taken after you arrive.
+"Skill or certificate?" Mohammad Hasan, the welder on The Rahmat Hub, was asked. "Skill," he said [TR0065]. In Singapore it is different: a worker there who runs the channel Younus Ahmed Sami thinks pay hardly rises without certificates (April 2025) [TR0091]. He means Singapore's own, taken after you arrive.
 
 ## The tests that count
 
 Nobody can sell you a pass. Here is what each country asks, and where the steps are.
 
 - **Saudi Arabia (SVP, also called Takamol):** needed for most company jobs, even cleaner and loader. USD 85 a try (Saudi Arabia guide, Step 3: Pass the skill test). Of 447,572 people who took it up to 16 September 2026, 122,909 failed [TR0014]. Agencies say low pay hasn't risen since the test came in [TR0012].
-  - **Khulna: don't book there until you have checked that it is open.** The test at Khulna TTC has been suspended since 15 November 2026 [TR0108]. People were failed on purpose, then passed if they paid a broker Tk 15,000 to 20,000, Channel 24 reported on 25 November [TR0107]. It showed a compliance report: 1,768 people passed there on a second try about 12 days later, with marks up from 45 to 67 [TR0187], and 2,126 who had failed elsewhere passed at Khulna [TR0188]. The report mentions proof of money changing hands [TR0186]. The principal denies it and says his centre is only the venue [TR0189]. BMET was investigating. We found no later news. If you booked Khulna, sign in to the test site and look at your booking before you travel (Saudi Arabia guide, Step 3: Pass the skill test).
+  - **Khulna: don't book there until you have checked that it is open.** The test at Khulna TTC has been suspended since 15 November 2026 [TR0108]. Channel 24 reported on 25 November the allegation that people were failed on purpose, then passed if they paid a broker Tk 15,000 to 20,000 [TR0107]. It showed a compliance report: 1,768 people passed there on a second try about 12 days later, with marks up from 45 to 67 [TR0187], and 2,126 who had failed elsewhere passed at Khulna [TR0188]. The report mentions proof of money changing hands [TR0186]. The principal denies it and says his centre is only the venue [TR0189]. BMET was investigating. We found no later news. If you booked Khulna, sign in to the test site and look at your booking before you travel (Saudi Arabia guide, Step 3: Pass the skill test).
 - **Singapore, building work (SEC(K)):** only through five approved centres, and testing in Bangladesh ends in January 2028 (Singapore guide, Construction: the SEC(K)). A door installer in Singapore (MX SAIDUR RAHMAN, September 2026) and the man behind the channel nuruzzaman bd (October 2026) said tests here had stopped or had almost no places (Jobs abroad guide, Building work in Singapore). Before you pay, get in writing the test date, every payment, and how much comes back if you fail or the entry letter is refused.
 - **Malaysia, building work:** a skills certificate, tested at Khulna TTC (Malaysia guide, Skill tests and narrower job orders). We don't know if that test is still running.
 - **South Korea (EPS):** the Korean test comes first, then a skills test. Training of up to 200 hours can add up to 3 points (South Korea guide, Step 6: The skills and competency test).
@@ -234,12 +235,12 @@ Nobody can sell you a pass. Here is what each country asks, and where the steps 
 
 ## The interview and trade-test day
 
-A real company sends someone to see you work (Jobs abroad guide, Is it a company, a supplier or a private person?). This part comes from three videos: a man who took the Saudi loading test at BKTTC and passed (Pordeshe Ami, December 2025), a trainer who plays the examiner for AC work in Saudi Arabia (Electrician Knowledge, February 2024), and a tour of the room where Jordan's sewing test is held (5 Minutes Job Circular, December 2023).
+A real company sends someone to see you work (Jobs abroad guide, Is it a company, a supplier or a private person?). This part comes from three videos: Shahidul Islam Naim, who took the Saudi loading test at BKTTC, passed, and filmed it for his channel Pordeshe Ami (December 2025) [SK0010]; a trainer at an AC and fridge training centre, which sells the course, playing the examiner for AC work in Saudi Arabia with one of its trainees (Electrician Knowledge, February 2024) [SK0011]; and a tour of the room where Jordan's sewing test is held (5 Minutes Job Circular, December 2023) [TR0116].
 
 **The weeks before**
 
 1. **Learn the name of every tool in your trade, in Bangla and English.** In the AC practice interview almost every question is "What is this called?" [TR0114]. The trainee is sent away because he doesn't know enough of them [TR0115]. In the loading test the examiner asked for names too: trolley, pallet, pallet jack [TR0110].
-2. **Electricians for Saudi Arabia:** learn the colour code for three-phase wires [TR0068], and EMT and RGS pipe, trays and trunking, which are hardly used here but come first there [TR0067]. For wiring you must know the colours fully [TR0142]. All this is from the channel Saudi electric work.
+2. **Electricians for Saudi Arabia:** learn the colour code for three-phase wires [TR0068], and EMT and RGS pipe, trays and trunking, which are hardly used here but come first there [TR0067]. For wiring you must know the colours fully [TR0142]. All this is from Ariful Islam, an electrician in Saudi Arabia who teaches on his channel Saudi electric work (2023 and 2024) [SK0009].
 3. **Do the whole task with a clock running,** in full safety gear.
 
 **On the day**
@@ -254,24 +255,24 @@ For Jordan you show that you can run the sewing machine [TR0116]. BOESL, the gov
 
 **Ask the employer's man before you leave:** the company's name, the basic pay, the hours, who pays for the residence card, and whether you are hired as a tradesman or a helper. Write down the answers. The contract must say the same.
 
-**Never let anyone do your piece for you.** If you pass the interview and can't do the work there, you get a labourer's job and a labourer's pay, says a tile layer in Riyadh (Mamun On The Go-Bangla, November 2021) [TR0138].
+**Never let anyone do your piece for you.** If you pass the interview and can't do the work there, you get a labourer's job and a labourer's pay, says a tile layer from Sakhipur, Tangail, working in Riyadh (Mamun On The Go-Bangla, November 2021) [TR0138, SK0008].
 
 ## Learning on the job abroad
 
-**It happens. It isn't a plan you can count on.** Three Bangladeshis in Saudi Arabia:
+**It happens. It isn't a plan you can count on.** Three Bangladeshis in Saudi Arabia, two who learned there and one who went as a tradesman:
 
-- **Helper to welder** (Fruit World Bost, September 2025). He laid tiles at home. He was a helper for 10 of his first 15 months [TR0129]. Learning to weld hurt his eyes and kept him awake [TR0201]. He says going abroad doesn't suit someone who knows no trade [TR0200]. His pay went from SR 10 to SR 17 an hour [TR0130]. As a helper he made up to SR 3,000 a month, now SR 4,000 to 4,500 [TR0131]. He paid Tk 4 lakh [TR0133] for a free visa [TR0132].
-- **No trade to AC duct fitter** (the channel সৌদি প্রবাসি খবর, February 2025). He had no work at home [TR0072]. He started at SR 80 to 100 a day and gets SR 150 [TR0073] after four years [TR0074]. He paid Tk 6.1 lakh for a free visa [TR0075], and he pays his sponsor, his room and his food himself [TR0076]. Without a trade you can still do well there, he says, but later [TR0077].
-- **A tradesman who went as one** (Mamun On The Go-Bangla, November 2021). He laid tiles in Bangladesh and for six years in Libya, then passed an interview [TR0137]. When he was filmed he was paid by the day, not by a company [TR0183]. He doesn't say whether his sponsor allowed that. He earned SR 3,500 to 4,000 a month, six days a week [TR0141]. Helpers there began at SR 85 to 90 a day, ordinary tile layers got SR 120 to 140, and the best up to SR 200 [TR0139, TR0140]. His own helper got SR 100 and two meals [TR0184].
+- **Helper to welder:** Zakir, from Bhanga, Faridpur, who went in 2024 (Fruit World Bost, September 2025) [SK0004, SK0005]. He laid tiles at home. He was a helper for about 10 of his first 15 months [TR0129]. Learning to weld hurt his eyes and kept him awake [TR0201]. He says going abroad doesn't suit someone who knows no trade [TR0200]. His pay went from SR 10 to SR 17 an hour [TR0130]. As a helper he made up to SR 3,000 a month, now SR 4,000 to 4,500 [TR0131]. He paid Tk 4 lakh [TR0133] for a free visa [TR0132], and a relative brought him [SK0012].
+- **No trade to AC duct fitter:** a man from Kachua, Chandpur, who went in 2021, during the Covid lockdown (the channel সৌদি প্রবাসি খবর, February 2025) [SK0007, SK0006]. He had no work at home [TR0072]. He started at SR 80 to 100 a day and gets SR 150 [TR0073] after four years [TR0074]. He paid Tk 6.1 lakh for a free visa [TR0075], and he pays his sponsor, his room and his food himself [TR0076]. Without a trade you can still do well there, he says, but later [TR0077].
+- **A tradesman who went as one:** a tile layer from Sakhipur, Tangail, in Riyadh (Mamun On The Go-Bangla, November 2021) [SK0008]. He laid tiles in Bangladesh and for six years in Libya, then passed an interview [TR0137]. When he was filmed he was paid by the day, not by a company [TR0183]. He doesn't say whether his sponsor allowed that. He earned SR 3,500 to 4,000 a month, six days a week [TR0141]. His own helper got SR 100 a day and two meals [TR0184]. He and the vlogger put tiling helpers in general at SR 85 to 90 a day to start, ordinary tile layers at SR 120 to 140, and the best up to SR 200 [TR0139, TR0140].
 
-A Pakistani pipe worker on another Saudi site said helpers got SR 110 and the master SR 150 for a day of 9 to 10 hours (Mamun On The Go-Bangla, December 2021) [TR0078, TR0079]. A helper who knows the work got SR 120 [TR0202].
+A Pakistani pipe worker on another Saudi site, filmed by the same vlogger, said helpers on that site got about SR 110 and the master SR 150 for a day of 9 to 10 hours (Mamun On The Go-Bangla, December 2021) [TR0078, TR0079]. A helper who knows the work got SR 120, he said [TR0202].
 
-**Read these stories with care.** The first two men are on a "free visa", and the third was working by the day. Working for anyone but your sponsor is illegal, and you can be caught and sent home (Saudi Arabia guide, What ties you to the employer). And these are men it went well for. The new welder says himself that many come for Tk 5 lakh and find no work [TR0136].
+**Read these stories with care.** The first two men are on a "free visa", and the third was working by the day. Working for anyone but your sponsor is illegal, and you can be caught and sent home (Saudi Arabia guide, What ties you to the employer). And these are men it went well for. Asked whether it is true, as many say, that many Bangladeshis there have no work, Zakir says it is: many come for Tk 5 lakh and find no work [TR0136]. That is his general impression, not something he says he saw, and not a count.
 
 **If you are already there as a helper:**
 
 1. Ask to be put with a tradesman, even as his helper. A cleaning team has no one to learn a trade from.
-2. Learn the first job on the site. In Saudi electrical work that is plastic pipe, which you can learn in a day or two, says Saudi electric work (June 2023) [TR0143]. The same man says he taught a complete beginner for a few days and got him in as an electrician [TR0071].
+2. Learn the first job on the site. In Saudi electrical work that is plastic pipe, which you can learn in a day or two, says Ariful Islam of Saudi electric work (June 2023) [TR0143, SK0009]. In a video of August 2024 he says he once kept a complete beginner with him for a few days, taught him, and got him in as an electrician, because the man was quick to learn [TR0071].
 3. Practise on waste pieces, with the foreman's yes. Never touch live wires, and never weld without a mask.
 4. After some months, ask for a trade test inside your own company.
 5. Have the job title on your permit changed too. Only the employer can do it, and not every employer may (Saudi Arabia guide, Changing the job title on the permit).
@@ -286,7 +287,7 @@ It still helps: you may need fewer lessons there, and you can earn at home.
 **Free courses:**
 
 - **BRTC,** the state road transport company. It is to train 40,000 new drivers from May 2026 to June 2028 [TR0023], at four institutes and 23 centres [TR0024]. About 6,400 had finished by October 2026, and about 6,600 were in the second round [TR0025].
-  - Four months, 80 classes. The first month is theory only, says a man who went through the selection (bd.jobs, September 2026) [TR0100].
+  - Four months, 80 classes. The first month is theory only, says a man who went through the selection and made a video about it for the channel bd.jobs (September 2026) [TR0100].
   - You get a certificate and a professional licence free [TR0026], and travel and snack money for the days you come [TR0027]. He puts it at about Tk 20,000 in all [TR0101].
   - At the interview he was asked what he does, why he wants the course, and if he can come every day [TR0099]. Answer honestly.
   - To apply, ask at the BRTC centre nearest you. New rounds are announced on the centres' Facebook pages [TR0102].
@@ -296,7 +297,7 @@ It still helps: you may need fewer lessons there, and you can earn at home.
 
 ## The words you need in week one
 
-A newcomer needs only a little of the language to start [TR0148], and picks it up in a week to a month from the people around him [TR0152], says a man in Saudi Arabia (Manik Miah Official, September 2021). That is enough for daily talk. It isn't enough for a contract, a doctor or a complaint.
+A newcomer needs only a little of the language to start [TR0148], and picks it up in a week to a month from the people around him [TR0152], says Manik Miah, a Bangladeshi living in Saudi Arabia, on his own channel (Manik Miah Official, September 2021); that is his view. That is enough for daily talk. It isn't enough for a contract, a doctor or a complaint.
 
 The first words he teaches:
 
@@ -310,12 +311,12 @@ For Japan, Korea and Germany the language is the main thing to learn, before any
 
 ## For women
 
-- **Housework in the Middle East:** the one-month course is compulsory (Frequently asked questions guide, What is the housekeeping course?). At Keraniganj TTC it cost Tk 8,770 in July 2026, with a bed and three meals a day (Explore With Akash) [TR0146]. You enrol on the third floor [TR0197], with a copy of your passport and NID [TR0147]. You must be 25 to 45 and have passed class 5, which can be relaxed (Frequently asked questions guide, What is the housekeeping course?). Ask your own centre for its price, and get a receipt. You owe the agency nothing to go (Frequently asked questions guide, Does a woman going as a domestic worker pay anything?). Don't buy the certificate: the course teaches you whom to call when you are in trouble.
+- **Housework in the Middle East:** the one-month course is compulsory (Frequently asked questions guide, What is the housekeeping course?). At Keraniganj TTC it cost Tk 8,770 in July 2026, with a bed and three meals a day, says a man who filmed the way to its enrolment office (Explore With Akash) [TR0146]; we found no official fee list. You enrol on the third floor [TR0197], with a copy of your passport and NID [TR0147]. You must be 25 to 45 and have passed class 5, which can be relaxed (Frequently asked questions guide, What is the housekeeping course?). Ask your own centre for its price, and get a receipt. You owe the agency nothing to go (Frequently asked questions guide, Does a woman going as a domestic worker pay anything?). Don't buy the certificate: the course teaches you whom to call when you are in trouble.
 - **Sewing:** Jordan's factories are the biggest legal road for women outside housework. The government agency charges almost nothing, but you must pass a machine test. A Bangladeshi man who sews in Jordan, outside the factories, says those chosen have three to four years of sewing (Jobs abroad guide, Sewing in a factory in Jordan). So a course alone may not be enough: work in a factory here first. The German centre has a free four-month sewing-machine course for women [TR0054].
-- **Caregiving:** few go. About 500 people were cleared in 2026, men and women (Jobs abroad guide, Caring for old, sick or young people). You need SSC and must be 18 to 45 [TR0194]. A private course costs Tk 20,000 to 35,000 (JMS Study Center, August 2025) [TR0122, TR0193]. Some TTCs teach it in three or six months [TR0118].
-  - Bhorosha Institute in Dhaka says they can teach care but not the language, so few reach Japan (The Business Standard, August 2026) [TR0120]. Only a handful of institutes teach it properly, the same report says [TR0121]. Learn the language first.
-  - Kumudini's training institute has run a free three-month course for women [TR0191], with a bed, food and Tk 3,000 [TR0192]. The video that says so reads an older notice, so ask if it still runs.
-  - Without a language, count on work in Bangladesh. The institute trained 2,049 people in five years and placed 352 in jobs [TR0119].
+- **Caregiving:** few go. About 500 people were cleared in 2026, men and women (Jobs abroad guide, Caring for old, sick or young people). You need SSC and must be 18 to 45 [TR0194]. Private courses cost at least Tk 20,000 to 25,000, and Tk 30,000 to 35,000 at some places, says the presenter of the channel JMS Study Center (August 2025) [TR0122, TR0193]; he names no centre. Some TTCs teach it in three or six months [TR0118].
+  - Someone from the management of Bhorosha Institute in Dhaka, which trains carers and places them in jobs, says care can be taught here but the language isn't, so few reach Japan (The Business Standard, August 2026) [TR0120]. Only a handful of institutes teach it properly, the same report says [TR0121]. Learn the language first.
+  - Kumudini's training institute has run a free three-month course for women [TR0191], with a bed, food and Tk 3,000 [TR0192]. The video that says so (JMS Study Center, August 2025) reads a notice whose closing date, 10 September, has passed [SK0013], so ask if it still runs.
+  - Without a language, count on work in Bangladesh. Bhorosha's institute trained 2,049 people, in care and other jobs, in five years, and Bhorosha Care gave jobs to 352 people in the same five years, The Business Standard reported (August 2026) [TR0119].
 - **Welding, car repair and AC:** the German centre keeps 12 of 25 places for women [TR0054]. We found no Bangladeshi woman on video doing these jobs abroad.
 
 ## What to watch out for

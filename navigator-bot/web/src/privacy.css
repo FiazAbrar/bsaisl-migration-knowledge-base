@@ -1,16 +1,10 @@
+/* Dark only, like the chat page. */
 :root {
-  --bg: #ffffff;
-  --text: #1d1b20;
-  --muted: #5f5b66;
-  --accent: #c4007a;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #17151a;
-    --text: #ece8f0;
-    --muted: #b3adbb;
-    --accent: #ff6cc4;
-  }
+  --bg: #17151a;
+  --text: #ece8f0;
+  --muted: #b3adbb;
+  --accent: #ff6cc4;
+  color-scheme: dark;
 }
 body {
   margin: 0;

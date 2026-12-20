@@ -2,19 +2,19 @@
 
 This guide is for a woman who is thinking of going, who has already gone, or who has come home, and for the family that stays behind. It holds only what a woman needs to know and a man is seldom asked: who decides, who keeps the pay, what happens behind the door of a private house, what to do when someone hurts you, and how to come home. Visas, prices and laws are in the country guides, and each part here says where.
 
-**Who speaks here.** Women on video, most of them about house work in Saudi Arabia, and studies by groups who talked with returned women. Television shows the worst cases. Most studies asked women who had already gone to an organisation for help. So this guide can tell you what happens and what helped. It can tell you only roughly how often it goes wrong (see If someone harasses you or hurts you). BRAC counted at least 69,090 women who came home between 2019 and April 2026, many after abuse, hunger or unpaid work [WM0129]. Women who did well say so here too.
+**Who speaks here.** Women on video, and studies by groups who talked with returned women. 28 women who worked abroad tell their own story in the videos used here, and 12 of them did house work in Saudi Arabia [WM0001, WM0010, WM0013, WM0192, WM0018, WM0023, WM0025, WM0031, WM0033, WM0055, WM0165, WM0185]. The Saudi Arabia guide counts 22 women on video who told their own story of a Saudi house (Saudi Arabia guide, What women who went found). They are not a sample: television shows the worst cases, and women who film themselves are mostly still at work. Most studies asked women who had already gone to an organisation for help. So this guide can tell you what happens and what helped. It can tell you only roughly how often it goes wrong (see If someone harasses you or hurts you). BRAC counted at least 69,090 women who came home between 2019 and April 2026, many after abuse, hunger or unpaid work [WM0129]. Women who did well say so here too.
 
 **Some can't speak.** The bodies of 799 women workers came home in eight years, by Welfare Board figures: most from Saudi Arabia, then Jordan and Lebanon. Most of the death certificates say suicide (The Daily Star, April 2026) [WM0125]. Families often don't know what happened in the house.
 
 ## If you are in danger now
 
-**Get to a safe place first. Papers, pay and bags come after.** If your money is in reach, take it: you will need a taxi [WM0294].
+**Get to a safe place first. Papers, pay and bags come after.** If your money is in reach, take it: Faisal, a Bangladeshi in Saudi Arabia whom women phone for help, says a woman who leaves needs money for a car or a room (Faisal Vlog 101, April 2025) [WM0294]. He also sells his services: he ends the video saying he does "all kinds of Saudi work" and showing his number [WV0009].
 
 1. **If the door is open, get out** and go to your embassy, the police, a hospital or a shop with people in it. Show the driver the address below. Don't go with a stranger who offers work or a room: a young woman in Saudi Arabia who did was forced into sex work (BBC Bangla, February 2026; Jobs abroad guide, Women in private homes in Saudi Arabia).
-2. **If you are locked in, don't climb or jump.** A young house worker jumped from a roof in Saudi Arabia to get away from a man of the family, and came home disabled (BBC Bangla, November 2019) [WM0192]. Call, or send a message with your location on the map.
-3. **Say three things first:** where you are (the street, a shop nearby, the employer's name), your own name, and "I am locked in" or "I am being beaten". If you don't know where you are, call all the same and stay on the line. The Saudi police can find the phone, says Faisal, a Bangladeshi there who sells services to other Bangladeshis and whom women phone for help (Faisal Vlog 101, April 2025) [WM0293].
+2. **If you are locked in, don't climb or jump.** Dalia Akter, a house worker in Saudi Arabia, jumped from a roof to get away from a man of the family, and came home disabled (BBC Bangla, November 2019) [WM0192]. Call, or send a message with your location on the map.
+3. **Say three things first:** where you are (the street, a shop nearby, the employer's name), your own name, and "I am locked in" or "I am being beaten". If you don't know where you are, call all the same and stay on the line. The Saudi police can trace the phone, says Faisal, though he names no source [WM0293].
 4. **When the police come, say it aloud in front of the employer:** "They beat me. I want to leave with you. Call the Bangladesh embassy." If you stay silent they go away, says Faisal [WM0035].
-5. **You may be held for days or weeks before you fly.** A house worker who had run from a family in Saudi Arabia told the police she would be killed if she was sent back. They did not hand her over. She was in jail for about 15 days, until a ticket was paid for from Bangladesh (Probash Barta, May 2018) [WM0024]. Ask every day that your embassy is told, and get one message home.
+5. **You may be held for days or weeks before you fly.** A house worker who had run from a family in Saudi Arabia, back home by May 2018, told the police she would be killed if she was sent back. They did not hand her over. She was in jail for about 15 days, until a ticket was paid for from Bangladesh (Probash Barta Channel, May 2018) [WM0024]. Ask every day that your embassy is told, and get one message home.
 
 ### Who to call, and where to go
 
@@ -74,11 +74,11 @@ Write yours on paper before you fly, the address in Arabic and English too.
 ## In one minute
 
 - For house work you pay no agency and no middleman. You pay for your passport, and the training centre may charge its own fee: pay it at its counter and take the receipt.
-- Open a bank account in your own name before you go, and send your pay there. Others spent the money of woman after woman in this guide.
+- Open a bank account in your own name before you go, and send your pay there. In this guide a husband and children spent a woman's pay, a neighbour kept part of it, and an employer kept nine months of it (see Keep the pay in your own name).
 - See the contract in Bangla. Know the employer's name, the city and the pay before you board.
-- Choose one person at home who will act if you go silent. It helped two women get home.
+- Choose one person at home who will act if you go silent. Two women got home from Saudi houses after their families complained for them (Jobs abroad guide, What got two women home).
 - Never leave your pay with the employer "to keep it safe".
-- Learn the words of the house before you go. One woman stopped the extra houses once she could say it. It isn't enough against a cruel employer.
+- Learn the words of the house before you go. Shopna, in Saudi Arabia, stopped being sent to extra houses once she could say it [WM0011]. It isn't enough against a cruel employer: a woman who knew the language told Faisal she was beaten all the same [WM0295].
 - If you run or stop working in Saudi Arabia, you have 60 days to leave or put it right.
 - If someone hurts you, it is not your fault, whatever anyone says.
 - A garment factory in Jordan through BOESL, the government's own agency, puts you among many other women. A private house puts you alone. Ask yourself which you can bear.
@@ -103,7 +103,7 @@ The law for house work asks for a letter of consent from your guardian, the age 
 
 ### Keep the pay in your own name
 
-In the BILS study of 323 returned women (2020), about seven in ten had no savings (the report gives both 69 and 75 in 100), and six in ten were in debt, about Tk 77,000 each [WM0290, WM0074, WM0075]. Over and over, the women say the same thing about why.
+In the BILS study of 323 returned women (2020), about seven in ten had no savings (the report gives both 69 and 75 in 100), and six in ten were in debt, about Tk 77,000 each [WM0290, WM0074, WM0075]. Where the money went, in the cases below:
 
 - **A husband's account.** A woman from Jashore came home to find he had married again and spent it all (BILS study, 2021) [WM0082]. A woman in Munshiganj who worked in Lebanon, the UAE and Qatar says: what I sent was spent, and my husband took another wife (Migrant-Rights.org, March 2024) [WM0118].
 - **The children.** A returned woman in Chattogram tells of another who sent them everything and now has nothing (BILS) [WM0081].
@@ -150,7 +150,7 @@ Good or bad depends on the one employer, not on the country, say returned women 
   - **Kuwait is closed** to Bangladeshi women for house work. The embassy approves no such visa and asks women not to go [WM0246, WM0247]. Whoever offers you one is sending you illegally.
   - **Oman** has stopped taking women for house work, an immigration officer said in September 2026 [WM0254]. Three women were cleared for Oman in 2026 up to 8 November [WM0253].
   - **The Emirates** is barely used and not confirmed open (United Arab Emirates guide, Work visa: domestic worker). **Jordan** is open on its own side. **Lebanon** is open, but parts of it are being bombed: look up the town first (Lebanon guide, Status).
-  - No cost to you by rule, and you are alone. Women who tell their pay in Saudi Arabia had SR 800 to 1,200 a month (Jobs abroad guide, Women in private homes in Saudi Arabia). See In the house.
+  - No cost to you by rule, and you are alone. Shamina, back from a Saudi house by May 2018, was told SR 1,000 a month and got SR 800 [WM0021]; Arju, ten years with one family, was told SR 1,200, got SR 1,000, and reached SR 1,200 only after about ten years (Jobs abroad guide, Women in private homes in Saudi Arabia). See In the house.
 - **A garment factory in Jordan.** Through BOESL, almost no cost, with a sewing test. Other women around you. See In a factory.
 - **A house in Hong Kong.** Better paid, with a weekly day off, but you must speak Cantonese or English and have two years' experience, and you do pay. See Hong Kong.
 - **Caring for old people in Japan.** You need SSC and Japanese first. See Nurses and carers.
@@ -170,22 +170,22 @@ In practice many women pay:
 
 - **Among 262 women who had gone up to 2019 and asked OKUP for legal help,** 65% had paid. Most gave between Tk 5,000 and Tk 50,000 [WM0089].
 - **Among 35 who complained to the government up to June 2026,** 40% had paid, Tk 31,900 on average [WM0106, WM0107].
-- **Makka Madina Travels,** an agency that sends women to Saudi Arabia, says it openly in its own video (Vibe International Travels, October 2025): come straight to the office and you pay nothing; come through someone in the village and you pay Tk 10,000, 20,000 or the whole cost [WM0036, WM0037]. We didn't find that name among the licensed recruiters, so this is proof of the price, not of the agency. The list does have Makkah Madina Trade International, RL-0810, which sent workers to Kyrgyzstan who said they were sold to a factory (Recruiting agencies guide). We can't tell if the two are connected.
+- **Habibur Rahman of Makka Madina Travels,** which offers to send women to Saudi house work and asks viewers to call the number on screen, says in his own video (VIBE INTERNATIONAL TRAVELS, October 2025): come straight to the office and you pay nothing; come through someone in a village or town and you pay Tk 10,000, 20,000 or the whole cost [WM0036, WM0037]. That is a seller's word about other people's middlemen; the two OKUP figures above come from the women themselves. We didn't find Makka Madina Travels among the licensed recruiters. The list does have Makkah Madina Trade International, RL-0810, which sent workers to Kyrgyzstan who said they were sold to a factory (Recruiting agencies guide). We can't tell if the two are connected.
 
 **What to say when he asks:** "House work is free for women. Which agency is it, and what is its RL number? I will take the paper to the manpower office in my district." If the name is real, go to the agency without him. To get back what you paid: Dalal scams guide, "I paid and did not go, or found no job: what to do today, this week, this month".
 
-**You do pay** for your own passport, for the training centre's own fee (Tk 8,770 with a bed and meals at Keraniganj in July 2026 [WM0285]; pay at its counter and take the receipt), and for jobs outside house work (Jordan guide, The cap; Hong Kong in this guide).
+**You do pay** for your own passport, for the training centre's own fee (a man who filmed Keraniganj TTC for his channel Explore With Akash in July 2026 says enrolling there costs Tk 8,770, with a bed and three meals a day [WM0285]; ask the centre, pay at its counter and take the receipt), and for jobs outside house work (Jordan guide, The cap; Hong Kong in this guide).
 
 ### How the middleman finds you
 
-He looks for a woman short of money or with trouble at home, says Shariful Hasan, head of BRAC's migration programme. Hardly one woman, he says, can tell which agency sent her (Probash Time, October 2020) [WM0065]. In OKUP's group of 262 women who asked for legal help (2019), 95 of 100 were recruited by a local man [WM0088]. Often he is a relative or a neighbour [WM0205]. That doesn't make him safe, or his promise true.
+He looks for a woman short of money or with trouble at home, says Shariful Hasan, head of BRAC's migration programme. Hardly one woman, he says, can tell which agency sent her (Probash Time, October 2020) [WM0065]. In OKUP's group of 262 women who asked for legal help (2019), 95 of 100 were recruited by a local man [WM0088]. At a training centre in November 2019, BBC Bangla's reporter said that many of the women there who were going to Saudi Arabia were being taken by relatives and neighbours already there, who vouched for them [WM0205]. That doesn't make such a person safe, or the promise true.
 
 **What he says, and what women found**
 
 - "Just one couple and two children." A house worker in Saudi Arabia found a madam, six daughters and their children (Probash Barta, May 2018) [WM0023].
 - "You will look after one sick child." The next day the woman was put in a house of 17 people (I Am a Migrant, 2012) [WM0171].
-- "SR 1,000." It was SR 800, says another woman back from eight months in Saudi Arabia (Probash Barta, May 2018) [WM0021].
-- "The agency will look after you." When the same woman called it, it said its duty ended at the airport [WM0022]. She names it only as "Al Khair, in Paltan" [WM0207]. Baitul Khair is a tower there where more than a dozen licensed agencies have their offices. So get the RL number, not a name.
+- "SR 1,000." It was SR 800, says Shamina, back from eight months in a Saudi house (Probash Barta, May 2018) [WM0021].
+- "The agency will look after you." When Shamina called it, it said its duty ended at the airport [WM0022]. She names it only as "Al Khair, in Paltan" [WM0207]. Baitul Khair is a tower there where more than a dozen licensed agencies have their offices. So get the RL number, not a name.
 - "An office job at SR 1,400." It was house work at SR 1,100. When the woman, a mother of two from Narsingdi, begged to go home, the agent told her: "We bought you. If you want to leave, you must pay 1,500 riyals" (The Daily Star, April 2026) [WM0297].
 - "Sign here, it is only a form." A woman bound for Saudi Arabia signed a blank paper, and her pay was sent to him, says a union organiser who helped her (Migrant-Rights.org, 2024) [WM0121]. Never sign a blank paper.
 
@@ -193,9 +193,9 @@ He looks for a woman short of money or with trouble at home, says Shariful Hasan
 
 A woman going to house work in the Middle East for the first time lives at a government training centre (TTC) for a month (FAQ, What is the housekeeping course?; Saudi Arabia guide, Step 3: Do the one-month housekeeping course (women)).
 
-In OKUP's group of 262, about one woman in four had never done it or had stayed only a few days. The agent got her the certificate [WM0091]. A woman in the film I Am a Migrant (2012) paid Tk 5,000 for the training and was told she didn't need it [WM0173]. **Go, and stay the whole month.** It is the one place where you can ask questions and nobody is selling you anything.
+In OKUP's group of 262, about one woman in four had never done it or had stayed only a few days. The agent got her the certificate [WM0091]. A woman in the film I Am a Migrant (GAATW, 2012) paid Tk 5,000 for the training, was told she didn't need it, and was sent without it [WM0173]. **Go, and stay the whole month.** It is the one place where you can ask questions and nobody is selling you anything.
 
-The language lessons are too short, a trainer told BBC Bangla in 2019 [WM0016]. A woman in I Am a Migrant kept bringing the wrong thing because she didn't know the words [WM0174]. The advice in that film: if you know the language, go; if you don't, don't even make a passport [WM0175]. **Use the month to learn these in Arabic, and say them aloud every day:** the things in a kitchen and a bathroom; "I don't understand, show me"; "I am ill"; "I need to sleep"; "my pay, please"; "this is not my work"; "don't touch me"; "I want the police"; "Bangladesh embassy". Ask the trainer to write them in Bangla letters.
+The everyday Saudi Arabic taught in the course is not enough, said a person who works with women migrants and spoke of "what we teach", in BBC Bangla's November 2019 report; the course should be three months instead of one, and residential, in that person's view [WM0016]. A woman in I Am a Migrant kept bringing the wrong thing because she didn't know the words [WM0174]. Her advice: if you know the language, go; if you don't, don't even make a passport [WM0175]. **Use the month to learn these in Arabic, and say them aloud every day:** the things in a kitchen and a bathroom; "I don't understand, show me"; "I am ill"; "I need to sleep"; "my pay, please"; "this is not my work"; "don't touch me"; "I want the police"; "Bangladesh embassy". Ask the trainer to write them in Bangla letters.
 
 How long it lasts has changed back and forth: the Cumilla manpower office said two months in March 2024 [WM0307]; OKUP and the government's rules say 30 days. Ask the centre.
 
@@ -211,7 +211,7 @@ For a garment job in Jordan the factory should not ask for a pregnancy test, but
 
 ### While you wait in Dhaka
 
-Some women are told to leave home and stay in a house or an office of the agency in Dhaka before the flight. We found no woman who describes it. A police unit freed 12 women in October 2026 who had been promised jobs in China and were shut in houses in Uttara and Bhatara (Dalal scams guide, Trafficking disguised as a job, especially for women).
+Some women are told to leave home and stay in a house or an office of the agency in Dhaka before the flight. No woman in the videos and studies behind this guide describes it. A police unit freed 12 women in October 2026 who had been promised jobs in China and were shut in houses in Uttara and Bhatara (Dalal scams guide, Trafficking disguised as a job, especially for women).
 
 - Don't give up your phone or your passport there. Photograph the passport first.
 - Send the address and a photo of the door to your person at home.
@@ -224,7 +224,7 @@ Some women are told to leave home and stay in a house or an office of the agency
 
 ### Before you fly
 
-The woman back from eight months in Saudi Arabia had waited three months in Bangladesh. Then, one night, the phone: your flight is in the morning [WM0018]. She knew that her fingerprints had never been taken, and asked how they could send her; they said it would be done at the airport. It wasn't [WM0019], and she was told to speak to nobody and answer nothing [WM0020]. **If your fingerprints haven't been taken, don't go to the airport.** If you are already there, go to the Probashi Kallyan desk (the migrants' welfare desk) and ask whether your clearance is real (Services guide, The Probashi Kallyan desk). Without clearance you have no insurance (FAQ, What does the migrant insurance cover?), and the government has no record that you left.
+Shamina, back from eight months in a Saudi house by May 2018 (Probash Barta), had waited three months in Bangladesh. Then, one night, the phone: your flight is in the morning [WM0018]. She knew that her fingerprints had never been taken, and asked how they could send her; they said it would be done at the airport. It wasn't [WM0019], and she was told to speak to nobody and answer nothing [WM0020]. **If your fingerprints haven't been taken, don't go to the airport.** If you are already there, go to the Probashi Kallyan desk (the migrants' welfare desk) and ask whether your clearance is real (Services guide, The Probashi Kallyan desk). Without clearance you have no insurance (FAQ, What does the migrant insurance cover?), and the government has no record that you left.
 
 **In your hand, at least a day before**
 
@@ -258,14 +258,14 @@ Several returned women told The Daily Star in April 2026 that the phone was take
 
 ### A room, and the night
 
-Ask to see where you will sleep. Arju, ten years with one family in Saudi Arabia, slept on a sofa for five years before she got a bed (Probashi Meye Arju, December 2026) [WM0001]. What matters more is the lock. When she was told to move to another room, she said: then with the key, so that nobody can come in [WM0004]. The daughter answered: we'll see [WM0300]. She doesn't say if she got it. The house worker in Oman had no room at all, and her employer came at night, lifted her blanket and touched her (Probash Time, October 2020) [WM0302].
+Ask to see where you will sleep. Arju, ten years with one family in Saudi Arabia, slept on a sofa for five or six years (Probashi Meye Arju, December 2026) [WM0001]. When she later took a spare mattress, her employer took it away up to three times, until she told him to send her home if he couldn't spare even that, and his daughters told him to let her have it [WV0001]. What matters more is the lock. In 2026, told to move to another room, she said: then with the key, so that nobody can come in [WM0004]. The daughter answered: we'll see [WM0300]. She doesn't say if she got it, and she is the one woman on video here who spoke of a key [WM0004]. The house worker in Oman had no room at all, and her employer came at night, lifted her blanket and touched her (Probash Time, October 2020) [WM0302].
 
 - Ask for a key on the first day, as a matter of course: "I sleep better with the door locked."
-- No woman in our sources tells that she was given one. If there is none, push something heavy against the door, and tell the madam that a man came. If he comes again, or she does nothing, see If someone harasses you or hurts you.
+- If there is none, push something heavy against the door, and tell the madam that a man came. If he comes again, or she does nothing, see If someone harasses you or hurts you.
 
 ### Hours, food, and being ill
 
-A day can run from six in the morning to half past one at night, says the woman back from eight months in Saudi Arabia (Probash Barta, 2018) [WM0195]. In OKUP's study of 34 women, four in five worked from dawn to midnight [WM0102]. What must be done now is done now, says Sanjida, who likes her house; it isn't like home [WM0032]. In Saudi Arabia the law says at most 10 hours a day, 8 hours of rest in a row, and one paid day off a week (Saudi Arabia guide, Your rights at work).
+A day can run from six in the morning to half past one or two at night, says Shamina, back from eight months in a Saudi house (Probash Barta, 2018) [WM0195]. In OKUP's study of 34 women, four in five worked from dawn to midnight [WM0102]. What must be done now is done now, says Sanjida, who likes her house; it isn't like home [WM0032]. In Saudi Arabia the law says at most 10 hours a day, 8 hours of rest in a row, and one paid day off a week (Saudi Arabia guide, Your rights at work).
 
 - **Food.** It goes from one or two pieces of bread a day, and a beating for asking for more (a woman back from Saudi Arabia, Prothom Alo, 2018) [WM0193], to cooking your own Bangladeshi food in their kitchen (Rehana, in a house in Dubai, January 2023) [WM0194]. But hers isn't an easy house: she calls that video "no mercy, they make you work all day, until twelve or one at night" [WM0301]. Say early what you can't eat, ask for rice, and ask if you may cook it yourself.
 - **Periods.** Bring pads for the first two months. Ask the madam for more with the weekly shopping. If the pain is bad, say you are ill and need to lie down; you don't have to say why.
@@ -274,33 +274,33 @@ A day can run from six in the morning to half past one at night, says the woman 
 
 ### More than one house
 
-This is one of the commonest things women tell, and one of the few they have stopped themselves. More than a third of OKUP's group of 262 had been sent to clean the houses of the employer's relatives for no extra pay [WM0095].
+More than a third of OKUP's group of 262 had been sent to clean the houses of the employer's relatives for no extra pay [WM0095]. Three women in these videos were made to work in more houses than the one they came for: Shopna in Saudi Arabia [WM0010]; a woman in a film about women OKUP had helped (May 2022) who was made to do the work of three houses instead of one [WM0053]; and a woman in a house of 17 people in Lebanon who was then sent to clean at the daughter's house and the brother's goat shed (I Am a Migrant, GAATW, 2012) [WV0002]. One of them tells of stopping it: Shopna [WM0011].
 
-Shopna looks after a police officer's old parents in Saudi Arabia. At first she was taken round four or five houses (Angel shopna, August 2023) [WM0010]. When she knew enough of the language she said: you brought me for this house, so why should I work in all of them? They stopped [WM0011]. In Saudi Arabia the employer may not make you work for others (Saudi Arabia guide, Your rights at work), and a worker who is lent out can be moved to a new employer (Saudi Arabia guide, If something goes wrong).
+Shopna looks after the old parents of her kafil (her sponsor-employer), a police officer in Riyadh [WV0008]. In her first months there she was taken round four or five houses (her channel Angel shopna, August 2023) [WM0010]. When she knew enough of the language she said: you brought me for this house, so why should I work in all of them? They stopped [WM0011], though the old woman still sometimes asks her to come and do a little work [WV0010]. In Saudi Arabia the employer may not make you work for others (Saudi Arabia guide, Your rights at work), and a worker who is lent out can be moved to a new employer (Saudi Arabia guide, If something goes wrong).
 
-If you agree to extra work, agree on the money first and write it down. Arju was promised SR 1,000 more for a second floor. After two months it became SR 500 [WM0003].
+If you agree to extra work, agree on the money first and write it down. Arju was promised SR 1,000 more to work in the madam's flat upstairs as well. After two months it became SR 500 [WM0003].
 
 ### Your pay
 
-- **Every month, not "later".** Into your own account or your own hand. Arju's pay goes through the family's daughter and then a friend before it reaches her bank (November 2026) [WM0007]: each hand in between is a risk. He now pays every two months, not every month [WM0298]. A returned house worker had worked three months and was paid for one (film by GAATW, June 2012) [WM0180]. Write the date and the sum in a notebook, and send a photo of the page home.
-- **If they take something off,** ask why, calmly, once. Shopna's employer wanted SR 200 for internet. She handed back two months' pay and said: then buy me my ticket. It was dropped [WM0009]. Her house otherwise respects her. Don't try it with someone who hits.
-- **If a month is missed,** tell your person at home now, and the embassy. **Don't take it to the man who placed you.** The house worker in Lebanon who had sold her house phoned him after six months without pay. He had her tied up and beaten and gave her to the police, and she was held for seven months (film by GAATW, June 2012) [WM0296]. Don't wait until the end: a house worker who had done three houses for the pay of one lost five months' pay when she left (film by OKUP, May 2022) [WM0053]. In Saudi Arabia, three unpaid months let you move to a new employer without the old one's consent (Saudi Arabia guide, If something goes wrong).
+- **Every month, not "later".** Into your own account or your own hand. Arju's pay goes through the family's daughter and then a friend before it reaches her bank (November 2026) [WM0007]: each hand in between is a risk. He now pays every two months, not every month [WM0298]. A returned house worker who worked three months was told that one month's pay had been sent to her father's bank account (film by GAATW, June 2012) [WM0180]. Write the date and the sum in a notebook, and send a photo of the page home.
+- **If they take something off,** ask why, calmly, once. Shopna's employer wanted SR 200 for internet. She handed back two months' pay and said: then buy me my ticket [WM0009]. Then another brother of her kafil said he would give her the internet, and she has stayed two years [WV0003]. She says the family otherwise respects her [WM0012]. Don't try it with someone who hits.
+- **If a month is missed,** tell your person at home now, and the embassy. **Don't take it to the man who placed you.** The house worker in Lebanon who had sold her house phoned him after six months without pay. He had her tied up and beaten and gave her to the police, and she was held for seven months (film by GAATW, June 2012) [WM0296]. Don't wait until the end: a house worker who had been made to do three houses' work instead of one lost five months' pay when she left (film by OKUP, May 2022) [WM0053]. In Saudi Arabia, three unpaid months let you move to a new employer without the old one's consent (Saudi Arabia guide, If something goes wrong).
 - **If they threaten,** "I will cut your pay", "I will tell the police you stole": two threats women tell of. Arju hears the first at every payday [WM0006]; women told OKUP of the second [WM0112]. Keep every message. Never carry anything of theirs out of the house, not even a gift, without a witness or a photo.
 - **The ticket home** after the contract is the employer's, but some take it from the pay they owe [WM0105].
 
 ### Good houses, and why they worked
 
-They exist, and women go back to them. Sabina, at a training centre in 2019, had been to Saudi Arabia twice, three years and one year, without any trouble, and was going again (BBC Bangla) [WM0013]. Others had 19 months, or almost 15 years, with one family (Jobs abroad guide, Women in private homes in Saudi Arabia). What these women have in common, as they tell it:
+They exist. Sabina, at a training centre in 2019, had been to Saudi Arabia twice, three years and one year, without any trouble, and was going again (BBC Bangla) [WM0013]. Fatima had 19 good months with one family, and Zharna almost 15 years with another (Jobs abroad guide, Women in private homes in Saudi Arabia). What the women themselves say helped:
 
 - **An employer who pays every month.** The house worker from Chattogram who saved Tk 7,000 a month in Oman says it plainly: without such a good employer she could not have done it [WM0080].
 - **They could speak,** and used it. Arju stays out of her madam's way when she is angry, and answers when it goes too far. With them you can't work with your mouth shut, she says [WM0008]. It isn't enough with a cruel one. A woman who had worked in Saudi Arabia for years told Faisal: I know the language, I can do everything, and still he beats me (Faisal Vlog 101, April 2025) [WM0295].
 - **They set a limit early.** Shopna did it twice: one house [WM0011], the internet [WM0009].
 
-The employer comes first in that list, and that is luck. No woman can make a cruel house kind by working harder. And a long stay is not proof that it was good. Arju's isn't one of the good houses: three others left it [WM0299]. Arju, after five years on a sofa, built and furnished her own house from that work, and is proud of it [WM0002]. She still worries how she will pay for it when she comes home [WM0005].
+A long stay is a different thing. Arju has stayed ten years with a family whose madam upstairs lost three other workers, from Bangladesh, Ethiopia and Uganda, while she was there [WM0299]. After five or six years on a sofa she built and furnished her own house in Bangladesh from that work, and is proud of it [WM0002]. She still worries how she will run her house with no income once she goes home [WM0005].
 
 ### Men you meet online
 
-You are alone, and someone is kind on the phone. A house worker in Riyadh met a Bangladeshi man on the Likee app. She left her employer's house and lived with him (Channel Satkahon, at Dhaka airport, December 2023). When she was five months pregnant, his uncle sent him home to Bangladesh, and he blocked her [WM0025, WM0026]. Her advice to other women: never leave the house because a man on the phone tells you to [WM0029].
+You are alone, and someone is kind on the phone. A house worker who went to Saudi Arabia in 2019 met a Bangladeshi man on the Likee app. She left her employer's house for a room he rented for her in Riyadh, where he came once or twice a week or month (Channel Satkahon, at Dhaka airport, December 2023) [ZP0001]. When she was five months pregnant, his uncle found out and the man went home to Bangladesh with the uncle's help, and he blocked her [WM0025, WV0007, WM0026]. Her advice to other women: never leave the house because a man on the phone tells you to [WM0029].
 
 A woman who leaves her employer can be reported absent. In Saudi Arabia she then has 60 days to leave or put it right, so she should call 8001000125 now, not hide (see Once you are safe, the days that count). She is afraid to call the police, and the man knows it. If someone asks you for a photo without clothes, he wants something to threaten you with. If it has already happened and he is threatening you, don't pay and don't go to him. Keep the messages and tell the embassy.
 
@@ -321,7 +321,7 @@ Women often don't tell, so the real number may be higher. Among women who went t
 1. Say no, loudly: "La! Haram!" Go to where the women and children are.
 2. Tell your person at home the word you agreed.
 3. Call the embassy and ask to be moved. You don't have to wait until it is worse.
-4. Don't count on the madam. In the stories we have, telling her did not help: one in OKUP's study of 34 women was warned to keep quiet [WM0196], and one who became pregnant was beaten and pushed down the stairs (Jamuna TV, June 2021) [WM0198]. If yours has been fair to you, you may try. But tell someone outside the house first.
+4. Don't count on the madam. For two women, the madam knowing made it worse: one in OKUP's study of 34 women was warned to keep quiet [WM0196], and one who became pregnant after the employer's son raped her was beaten and pushed down the stairs (Jamuna TV, June 2021) [WM0198]. If yours has been fair to you, you may try. But tell someone outside the house first.
 
 **If he has hurt or raped you**
 
@@ -332,12 +332,12 @@ Women often don't tell, so the real number may be higher. Among women who went t
 5. **Know the risk.** In Saudi Arabia sex outside marriage is a crime, and a hospital may report a pregnancy even after a rape. So go with someone from the embassy if you can (Saudi Arabia guide, If you are sexually abused).
 6. **Expect to be accused.** When a woman runs, a theft case is often filed against her, says Shariful Hasan of BRAC [WM0066]. Say to the embassy and the police at once: "I took nothing", and show your bag.
 
-**What got women home.** Photos sent to the family, who went to the ministry (Jobs abroad guide, What got two women home). Telling the police aloud, then about 15 days in jail and a ticket paid from home (Probash Barta, 2018) [WM0024]. Giving herself up at the embassy, which sent her on to the police, and then home (Prothom Alo, 2018) [WM0034]. In Riyadh, a Bangladeshi man who took the pregnant woman from the Likee story to his own sister, got her an out-pass (a travel paper in place of a passport) and collected money for the ticket [WM0028]. It can take days or months, some of it in custody, and many came home without their last pay. Not everyone comes home alive.
+**What got women home.** Photos sent to the family, who went to the ministry (Jobs abroad guide, What got two women home). Telling the police aloud, then about 15 days in jail and a ticket paid from home (Probash Barta, 2018) [WM0024]. Giving herself up at the embassy, which sent her on to the police, and then home (Prothom Alo, 2018) [WM0034]. In Riyadh, a Bangladeshi man who took the pregnant woman from the Likee story to his own sister, got her an out-pass (a travel paper in place of a passport) and collected money for the ticket [WM0028]. Custody ran from about 15 days for the woman in Probash Barta's film who ran from her house to seven months for a house worker in Lebanon (GAATW, 2012) [WM0024, WM0296]. 7 of the 15 women on video who came home from a Saudi house after abuse or unpaid months said all or part of their pay was never paid (Saudi Arabia guide, What women who went found). Not everyone comes home alive.
 
 ### If you are pregnant
 
 - **Tell one person you trust, and then the embassy.** The woman in Riyadh who met a man on Likee didn't go, because people told her she would be jailed for the pregnancy. She was homeless until a stranger helped her [WM0027].
-- The fear isn't empty. A house worker in Saudi Arabia, raped by her employer's son, was handed to the police by the madam when she was seven months pregnant, and had the baby in jail (Jamuna TV, June 2021) [WM0185]. The embassy is the safer door. Go there before anyone takes you anywhere else.
+- The fear isn't empty. A house worker who went to Saudi Arabia in about 2019, raped by her employer's middle son, was handed to the police by the madam when she was seven months pregnant, and had the baby in jail (Jamuna TV, June 2021) [WV0006, WM0185]. The embassy is the safer door. Go there before anyone takes you anywhere else.
 - Don't take pills that someone in the house gives you. The woman in OKUP's study of 34 who was warned to keep quiet got a tablet every evening "as a vitamin". It was a contraceptive, given by the madam whose husband and sons were raping her [WM0197].
 - **A baby born there** needs a birth certificate from that country and a Bangladeshi birth registration before it can have a passport (Saudi Arabia guide, If a baby is born in Saudi Arabia).
 - **You can come home with a baby.** BRAC took in the woman in the Jamuna TV report with her six-month-old [WM0186]. Her papers carried the seal of an agency the report calls Al B International; it said on camera that it had not sent her [WM0187]. That name isn't on the licence list. BRAC and had helped in 12 such cases by 2021 [WM0135]. Call BRAC's airport centre before you fly: 01700797182 (Saudi Arabia guide, Contacts). Ask for a room, a doctor and a lawyer. You don't have to decide about the child in the first weeks. If you want to keep it, say so. If you don't, adoption goes through BRAC or the state children's home, never through someone who offers money [WM0136].
@@ -378,12 +378,12 @@ This is the factory. House work in Jordan is another thing: a woman sent for hou
 
 Wages, the test and the rules: Jordan guide, Work visa: garment and factory worker. Here is what women tell.
 
-- **Pay.** A sewing worker from Narail had earned Tk 14,000 to 15,000 in Ashulia. After a year in Jordan she had about Tk 26,000, and up to Tk 30,000 with more overtime (Somota Global Vlogs, May 2024) [WM0038]. The channel wants more women to come [WM0310]. The Bangladeshi sewing worker in Jordan who runs the channel Hello Tourist says it is Tk 30,000 to 35,000, while brokers promise 50,000 to 60,000 (October 2026) [WM0043].
+- **Pay.** A sewing worker from Narail had earned Tk 14,000 to 15,000 in Ashulia. After a year in a Jordan factory she got about Tk 26,000 a month, and Tk 28,000 to 30,000 in months with more overtime (Somota Global Vlogs, May 2024) [WM0038]. The man who runs that channel says he hopes more women will come on garment visas [WM0310]. The Bangladeshi in Jordan who runs the channel Hello Tourist, and now sews outside the factories, says as a general rule, not as his own pay, that factory pay for workers from Bangladesh is about Tk 30,000 to 35,000, while brokers promise 50,000 to 60,000 (October 2026) [WM0043].
 - **The room.** The sewing worker from Narail shares it with nine others [WM0039]. She eats company rice, and her own curry, because she couldn't eat theirs [WM0040].
 - **The phone.** She keeps it, and calls home every day, in the breaks [WM0041]. She cried at first, and has settled [WM0042].
 - **Hours and shouting.** Migrants average over 58 hours a week [WM0140]. In 2024 nearly half the factories were found to have shouting and insults, mostly over the target [WM0141].
 - **A supervisor who wants something.** Six in 100 migrant workers said they had been asked for sex in return for something at work [WM0143]. It can be stopped: when women reported it in 2024, men were dismissed and deported, and women who wanted went back to work [WM0142]. Don't go to him. Complain to the Labour Ministry: complaint.hemayeh.jo, which takes Bangla, or 06 5008080, day and night [WM0235, WM0236, WM0229].
-- **Leaving the factory** for outside work: once you are out, you can't become legal there again, says the man of Hello Tourist, who left himself [WM0044]. No work, no pay, no doctor, and no way home when something serious happens there [WM0045]. He also says he earns more outside, after a hard first year (Jobs abroad guide, Sewing in a factory in Jordan). It is illegal, and you can be deported (Jordan guide, Working without a permit or for another employer).
+- **Leaving the factory** for outside work: once you are out, you can't become legal there again, says the man of Hello Tourist, who left himself [WM0044]. Outside, he says, there is no pay without work, no free doctor, and no way home when something serious happens at home [WM0045]. He also says he earns more outside, after a hard first year (Jobs abroad guide, Sewing in a factory in Jordan). It is illegal, and you can be deported (Jordan guide, Working without a permit or for another employer).
 - **If the phones are taken after trouble at work,** get one message home first. The woman from Patharghata, who had gone through the government, lost touch with her family that way, and came home to a husband who had married again [WM0058, WM0059].
 
 ### Mauritius
@@ -392,7 +392,7 @@ Women from Bangladesh sew there too. Official recruitment had stopped, and in Ju
 
 The investigators of Transparentem reported in 2023 on three makers, Denim de l'Ile, Firemount Group and R.E.A.L Garments: high fees, false promises, bad rooms and threats [WM0184]. Workers had paid USD 1,160 to 3,100 to get there [WM0144]. Two at Denim de l'Ile had been made to say on video that they paid nothing [WM0145]. In 2025 three brands paid money back to 637 Bangladeshis at R.E.A.L, but not to those who had left [WM0146].
 
-A sewing operator who had worked at Firemount Textiles told Reporter Voice BD in October 2022 that team leaders there picked out women for the owner, that women were filmed and threatened with the video, and that she was sent home without her pay [WM0046, WM0047]. She had paid about Tk 1 lakh to the agency Golam Rabbi International in Malibagh [WM0183]. (The government's list has a Gulam Rabbi International, RL-1078, in Khilgaon Chowdhurypara.) The video doesn't give the company's answer. A UN committee was also concerned about migrant workers in Mauritius who were dismissed because they were pregnant [WM0147].
+A sewing operator who went to Mauritius in about 2019 and worked at Firemount Textiles [WV0005] told Reporter Voice BD in October 2022 that team leaders there picked out women for the owner, that women were filmed and threatened with the video, and that she was sent home without her pay [WM0046, WM0047]. She had paid about Tk 1 lakh to the agency Golam Rabbi International in Malibagh [WM0183]. (The government's list has a Gulam Rabbi International, RL-1078, in Khilgaon Chowdhurypara.) The video doesn't give the company's answer. A UN committee was also concerned about migrant workers in Mauritius who were dismissed because they were pregnant [WM0147].
 
 > **Need to know**
 > - How do women in Mauritius's factories live and earn in 2026, and what happens if one becomes pregnant?
@@ -419,17 +419,18 @@ Monisha, four years at work in Hong Kong, says she is doing well (Love Guru Stud
 - **With HSC and English.** Sadia, who lives in Dubai, works as a learning support assistant in a British school (Dubai Vlogs By Sadia & Zakaria, May 2024) [WM0177].
 
 > **Need to know**
-> - No Bangladeshi nurse or carer abroad tells of her own pay and hours in the videos we found. What do they say?
+> - What pay and hours do Bangladeshi nurses and carers abroad really get? No nurse or carer in the videos used here gives her own.
 
 ## With your husband
 
-- **Both in a Jordan factory:** you may both work there, but you sleep in separate quarters for women and men, and neither may enter the other's, says the man of Hello Tourist (September 2023) [WM0178]. A room outside is about JD 50 a month from your own pay, and most factories don't allow it. Staying out at night can cost you the visa [WM0179].
+- **Both in a Jordan factory:** the man of Hello Tourist says that in the factories he knows a couple can both work, but sleep in separate quarters for women and men, each with its own guard, and neither may enter the other's (September 2023) [WM0178]. He says a room outside costs about JD 50 a month from your own pay, that most factories don't allow living out, and that a worker who isn't back by the night-time deadline is reported and risks losing the visa [WM0179]. These are his words, not a written rule (what the law says: Jordan guide, Working without a permit or for another employer).
 - **Both in house work:** a woman lives in the employer's house. If one household takes you both, have it written that you get one room together, with a key.
 - **Joining him as his wife:** whether you may work depends on the country. Look for "Family residence" in its guide.
 - **He is there without papers:** his trouble becomes yours. Don't go on a visit visa to work.
 
 > **Need to know**
 > - Where do couples go together to one household, and do they get a room?
+> - Can a Jordan garment factory cancel a worker's visa for nights spent outside its dormitory?
 
 ## Coming home
 
@@ -442,7 +443,7 @@ A woman who comes back within a year after abuse or fraud gets Tk 5,000 in cash 
 One in three returned women in the BILS study said they were treated as women of bad character [WM0084]. Fifteen of every 100 married women were divorced or separated afterwards [WM0085]. People said it also to women who had worked for years for a kind employer. It is said to make you small. You went alone to a country whose language you didn't know, and fed a family.
 
 - Decide yourself what you tell, and to whom. You owe nobody the story.
-- Meet others who have been abroad. OKUP has nearly 100 village groups, the Migrant Forums [WM0123]. In its film of May 2022 women say the training in courage helped them as much as the money [WM0052].
+- Meet others who have been abroad. OKUP has nearly 100 village groups, the Migrant Forums [WM0123]. In a film of May 2022 about women OKUP had helped, a woman who had been made to do three houses' work instead of one says OKUP treated her ear and took her to Dhaka for training in confidence and self-respect [WM0052].
 - **To the family:** be at the airport. Cook for her. Let her sleep. Don't ask about the pay for a week. If she tells you something terrible, say: "I believe you. It was not your fault."
 
 ### Your body and your mind
@@ -463,9 +464,7 @@ What returned women live from now, and what it took:
 - **A grant and training from BRAC.** The woman who was locked on the eighth floor came home with nothing. Now she buys and sells wood with her husband (Deshe-Probashe, December 2026). Then she raised a goat and sold it for Tk 20,000 [WM0168].
 - **Two sewing machines after a course.** A woman in Cumilla sews with her husband's help, but can run only one machine because she can't pay anyone (The Financial Express, December 2023) [WM0137]. The head of the women workers' centre BNSK says that such small help cannot change a woman's situation [WM0138].
 
-The films are by the organisations that gave the help. They chose who speaks.
-
-**What these women have in common:** something that sells every week, and a family that works with them. Two of them borrowed as well; one pays Tk 1,600 a month from what the rickshaw brings [WM0308]. A loan for women who came home after harassment: Services guide, PKB loans to restart.
+Two of them borrowed as well: the woman with the ducks took a loan of about Tk 6 lakh to free her land [WV0004], and the woman with the rickshaw pays instalments of Tk 1,600 out of what it brings [WM0308]. Every woman in the film (uploaded by Sahos Mostafiz, May 2022) is one OKUP had helped [WM0049]. A loan for women who came home after harassment: Services guide, PKB loans to restart.
 
 ### Going again
 

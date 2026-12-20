@@ -1,0 +1,12 @@
+count_id	doc	phrase
+my-workers	countries/malaysia/doc.md	We counted {n} men working in Malaysia who said on video
+my-2026-deal	countries/malaysia/doc.md	It filmed {n} men at their medical in Dhaka who said what they had agreed
+my-paid	countries/malaysia/doc.md	{W} men working there said what they paid to go
+my-promised	countries/malaysia/doc.md	Of the {n} who said what job they had been promised
+my-promised-got	countries/malaysia/doc.md	what job they had been promised, {w} got it
+my-pay	countries/malaysia/doc.md	{W} men working there gave their own pay
+my-pay-ot	countries/malaysia/doc.md	on 11- to 13-hour days ({n}):
+my-pay-basic	countries/malaysia/doc.md	**Gave only their basic ({n}):**
+my-senthome	countries/malaysia/doc.md	{W} men said what they send home
+my-detained	countries/malaysia/doc.md	Of the {n} men we found who told their own detention story on video
+my-detained-valid	countries/malaysia/doc.md	(2016 to 2025), {w} had a valid pass or visa and were held anyway
