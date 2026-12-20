@@ -26,7 +26,7 @@ export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state 
  */
 export type FactKinds = ReadonlyMap<
   string,
-  { sourceType: string; year: string; speaker?: string; claim?: string }
+  { sourceType: string; year: string; speaker?: string; claim?: string; video?: string }
 >;
 /** The news facts' claims a "partly" marker names. They are left out when a section's length is counted. */
 const NAMED_PARTS = /; only this is (?:reported|from the video): «[^»]*»(?:; «[^»]*»)*/g;
@@ -95,7 +95,11 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
   // plain report, some 1,500 official rules backed up by the news would have read as hearsay (18 Dec 2026).
   const partly = unofficial.length < found.length;
   const label = partly ? `partly ${kind}` : kind;
-  const dated = old ? `${label}, ${old}` : label;
+  // Where the video says it ("video id@second"), for read_transcript: a video sentence the bot doubts or needs whole
+  // can be read in the speaker's own words (Abrar, 20 Dec 2026).
+  const refs = video ? [...new Set(unofficial.map((k) => k.video).filter(Boolean))].slice(0, 2) : [];
+  const where = refs.length > 0 ? `, transcript ${refs.join(" ")}` : "";
+  const dated = (old ? `${label}, ${old}` : label) + where;
   // Which part is the report: its own claim. Without it the bot called Saudi Arabia's official Najiz wage rule
   // "news, not confirmed", because one news report backed the same sentence (Phase 3 check, 18 Dec 2026).
   const claims = partly

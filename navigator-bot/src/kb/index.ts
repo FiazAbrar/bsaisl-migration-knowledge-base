@@ -127,7 +127,12 @@ export class KnowledgeBase {
             {
               sourceType: f.sourceType,
               year: f.pageDate.slice(0, 4),
-              ...(video ? { speaker: videos.get(video) ?? "" } : {}),
+              ...(video
+                ? {
+                    speaker: videos.get(video) ?? "",
+                    video: `${video}@${/[?&]t=(\d+)/.exec(f.url)?.[1] ?? 0}`,
+                  }
+                : {}),
               claim: f.claim,
             },
           ];
