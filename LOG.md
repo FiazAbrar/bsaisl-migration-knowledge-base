@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Bot: the answering model searches the web itself · agent for Abrar
+
+- **Done:** web_search is now OpenRouter's `openrouter:web_search` server tool on the native engine (Anthropic's own search), given to the answering model with the other tools: it searches inside the same request, no second model reads the results, at most 2 searches a request. Replaces the old web_search tool (a second Haiku call per search) and the automatic trusted-news search at the start of each answer (one mechanism now). Pages a search returns become source chips (publisher, date, link) on the web and numbered sources on WhatsApp/Telegram, from a `⟨web <address> <date>⟩` mark or the address written out; an address no search returned is dropped. Pages found in one step are repeated to the next (after the cache point), since a later request no longer holds the results. Phone numbers are taken out of page text the link check accepts. Search cost is in OpenRouter's usage.cost, so BUDGET_WEB_USD and the other daily budgets count it. Prompt: "Where your answers come from" now says to search whenever something can change, the guides don't fully answer, or to check a guide line is current; newer official or national-paper lines beat an older guide line, with their date. who_hires tells the model to search now for a rare trade instead of searching itself.
+- **Where:** navigator-bot/src/ai/web-search.ts, answerer.ts, tools.ts, cited.ts, trusted-news.ts (now only the site lists), factory.ts, models.ts (no `search` model), prompts/system.md, docs/AI.md, README.md; tests.
+- **Checked by:** npm run check (767 tests), npm run kb:check. Unit tests only: no model was called.
+- **Tried and dropped:** keeping the restricted Exa news search beside it (two mechanisms, and Exa only through a second model call).
+- **Open:** not yet tried against the real API (needs Abrar's yes to a 3-question run). Unverified until then: whether OpenRouter's chat-completions route returns the native search's pages as url_citation annotations (without them there are no chips), whether it keeps search results across our tool steps, and how many tokens a native search adds to a request.
+
+
 ## 2026-12-20 · Web page: no new-chat button · agent for Abrar
 
 - **Done:** removed the "+" (new chat) button from the page's top bar: one browser keeps one thread. "Delete my data" still clears it. Also dropped the bare "check with BMET" advice: the line under the home box (only the date stays) and the photo warning about unusual promises.

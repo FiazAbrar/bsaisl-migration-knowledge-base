@@ -8,8 +8,6 @@ export const MODELS = {
   answer: process.env.TEST_MODEL ?? "anthropic/claude-haiku-5.5", // TEST_MODEL: for comparing models on a PC only
   /** Answers when the one above is rate-limited or down: dearer, so only then. */
   answerFallback: "anthropic/claude-sonnet-5.5",
-  /** Reads web search results and notes down what they say. */
-  search: "anthropic/claude-haiku-5.5",
   /** The profile card and the running summary. */
   memory: "anthropic/claude-haiku-5.5",
   /**

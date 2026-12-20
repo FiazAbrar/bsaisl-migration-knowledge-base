@@ -29,13 +29,16 @@ Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
 |---|---|---|---|
 | `answer` | Answers | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `answerFallback` | Answers when the first model is rate-limited, down or too slow | `anthropic/claude-sonnet-5.5` | $2 / $10 |
-| `search` | Reads web search results (`src/ai/web-search.ts`), and what trusted sites say is new (`src/ai/trusted-news.ts`, about $0.007 a search) | `anthropic/claude-haiku-5.5` | $0.10 / $0.50, plus the search |
 | `memory` | The profile card and the running summary | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `documents` | Reading photos and PDFs | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `voice` | Writing down voice notes | `google/gemini-3.5-flash-lite` (default) | $0.30 audio / $2.50 |
 
 Prices are OpenRouter's list prices on 3 Dec 2026 (voice: 8 Dec 2026)
 (`https://openrouter.ai/api/v1/models`). Model ids are OpenRouter's; that same address lists them all.
+
+Web search is the answering model's own: Anthropic's search, through OpenRouter's `openrouter:web_search` server tool
+with the native engine (`src/ai/web-search.ts`), at most 2 searches a request. Anthropic charges $10 per 1,000 searches,
+and the pages it reads count as input tokens. Both are in the request's own cost, so the daily budget counts them.
 
 ## Voice notes
 

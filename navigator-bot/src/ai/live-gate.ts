@@ -39,7 +39,7 @@ function canCutAt(text: string): boolean {
 }
 
 /**
- * What may come after a sentence's full stop and still belong to it: a source mark, "⟨src …⟩", "[PN0123]", "[NW1]". A
+ * What may come after a sentence's full stop and still belong to it: a source mark, "⟨src …⟩", "⟨web …⟩", "[PN0123]". A
  * sentence is cut only once something else follows, so its mark is never left to the next.
  */
 const MAYBE_MARK = /^[ \t]*(?:$|[⟨[(]|P(?:N\d*)?$|N(?:W\d*)?$|[a-z0-9-]+\/?$)/u;

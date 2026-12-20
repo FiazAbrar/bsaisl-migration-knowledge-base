@@ -4,10 +4,11 @@
  *
  * - a guide's facts, copied from the reference the section text carries: "⟨src saudi-arabia/A0001 N0002⟩" (parse.ts);
  * - a note of what someone said in a video: "[PN0123]" (people-like-you.ts);
- * - a line of trusted news found for this reply: "[NW1]" (trusted-news.ts).
+ * - a page the model's own web search returned for this reply: "⟨web https://… 2026-12-12⟩", the address with the
+ *   page's date if it showed one (web-search.ts). An address it wrote out plainly, or as a link, becomes the same.
  *
  * Each mark is resolved here against what was loaded or given: the fact's row in facts.csv and its source in
- * sources.csv, the note, the news line. One that resolves to nothing is dropped without a trace, so no raw id ever
+ * sources.csv, the note, the page the search returned. One that resolves to nothing is dropped without a trace, so no raw id ever
  * reaches the person and no source is shown that nobody checked. Several marks after one sentence are one group.
  * Sources are numbered in the order first used, one number per source (the same page or the same minute of a video
  * keeps its number), and the marks become "[1]", "[2]" before the sentence's full stop: "…1.65 লাখ টাকা [1]।".
@@ -22,7 +23,8 @@ import type { KnowledgeBase } from "../kb/index.ts";
 import type { PersonNote } from "../kb/people.ts";
 import { videoId } from "../kb/videos.ts";
 import { publisher, readableDate } from "./news-line.ts";
-import type { NewsLine } from "./trusted-news.ts";
+import { siteKind } from "./trusted-news.ts";
+import type { WebResult } from "./web-search.ts";
 
 type Lang = "en" | "bn";
 
@@ -34,7 +36,7 @@ export interface Cited {
   /** YYYY-MM-DD, YYYY-MM or YYYY; empty if not known. */
   date: string;
   url: string;
-  /** The page's or the video's title; for a news line, what it says. */
+  /** The page's or the video's title. */
   title: string;
   /** The source's own words for the fact, when short enough for a card; else empty. */
   quote: string;
@@ -44,8 +46,8 @@ export interface Cited {
 
 export interface CiteSources {
   kb?: KnowledgeBase;
-  /** The trusted-news lines given to the model for this reply, in their NW order. */
-  news?: readonly NewsLine[];
+  /** The pages the model's web searches returned for this reply. */
+  web?: readonly WebResult[];
   /** The notes of people given to the model for this reply. */
   notes?: readonly PersonNote[];
 }
@@ -59,13 +61,13 @@ const LIST_LABEL = { bn: "📚 সূত্র:", en: "📚 Sources:" };
 const CHAT_LABEL = { bn: "সূত্র:", en: "Sources:" };
 const OFFICIAL_WORD = { bn: "সরকারি", en: "official" };
 
-// The marks. Fact ids are 1-3 capitals and 3-5 digits; NW1 and PN0123 are the news and note ids.
-const ID = String.raw`(?:[A-Z]{1,3}\d{3,5}|NW\d{1,2})`;
+// The marks. Fact ids are 1-3 capitals and 3-5 digits; PN0123 is a note's id; ⟨web …⟩ a page from a web search.
+const ID = String.raw`(?:[A-Z]{1,3}\d{3,5})`;
 const SLUG_ID = String.raw`(?:[a-z0-9-]+\/)?${ID}`;
 const ANGLE = String.raw`⟨[^⟩\n]*⟩`;
 const IN_BRACKETS = String.raw`\[\s*(?:src\s+)?${SLUG_ID}(?:[\s,;]+${SLUG_ID})*\s*\]`;
-const IN_PARENS = String.raw`\(\s*(?:PN\d{4,5}|NW\d{1,2})\s*\)`;
-const BARE = String.raw`(?<![\w./:-])(?:PN\d{4,5}|NW\d{1,2}|[a-z0-9-]+\/[A-Z]{1,3}\d{3,5})(?![\w/])`;
+const IN_PARENS = String.raw`\(\s*PN\d{4,5}\s*\)`;
+const BARE = String.raw`(?<![\w./:-])(?:PN\d{4,5}|[a-z0-9-]+\/[A-Z]{1,3}\d{3,5})(?![\w/])`;
 const ONE = `(?:${ANGLE}|${IN_BRACKETS}|${IN_PARENS}|${BARE})`;
 const GROUP_SRC = `(?:[ \\t]*${ONE})+`;
 const GROUP = new RegExp(GROUP_SRC, "gu");
@@ -97,7 +99,7 @@ export const SOURCE_LIST_LINE =
 export type Token =
   | { kind: "fact"; slug: string | undefined; id: string }
   | { kind: "note"; id: string }
-  | { kind: "news"; n: number };
+  | { kind: "web"; url: string; date: string };
 
 /** What one mark names, in order. "⟨src oman/A0001 N0002⟩" is two facts of the Oman guide. */
 export function tokensIn(mark: string): Token[] {
@@ -106,6 +108,8 @@ export function tokensIn(mark: string): Token[] {
     .replace(/^[⟨[(]\s*/u, "")
     .replace(/\s*[⟩\])]$/u, "")
     .replace(/^src\b\s*/i, "");
+  const web = /^web\s+<?(https?:\/\/[^\s<>]+?)>?[,;]?(?:\s+(\d{4}(?:-\d{2}){0,2}))?\s*$/iu.exec(inner);
+  if (web?.[1]) return [{ kind: "web", url: web[1], date: web[2] ?? "" }];
   const out: Token[] = [];
   let slug: string | undefined;
   for (const piece of inner.split(/[\s,;]+/)) {
@@ -113,8 +117,7 @@ export function tokensIn(mark: string): Token[] {
     if (!m?.[2]) continue;
     if (m[1]) slug = m[1];
     const id = m[2];
-    if (/^NW\d{1,2}$/.test(id)) out.push({ kind: "news", n: Number(id.slice(2)) });
-    else if (/^PN\d{4,5}$/.test(id)) out.push({ kind: "note", id });
+    if (/^PN\d{4,5}$/.test(id)) out.push({ kind: "note", id });
     else if (/^[A-Z]{1,3}\d{3,5}$/.test(id)) out.push({ kind: "fact", slug, id });
   }
   return out;
@@ -143,17 +146,18 @@ const isShort = (quote: string) => {
 
 /** One token as a source, or undefined: an id nothing loaded holds, or a video that may not be sent. */
 export function resolve(token: Token, from: CiteSources, lang: Lang): Cited | undefined {
-  if (token.kind === "news") {
-    const l = from.news?.[token.n - 1];
-    if (!l) return undefined;
+  if (token.kind === "web") {
+    // Only a page a search really returned for this reply: an address the model made up shows nothing.
+    const w = from.web?.find((r) => sameUrl(r.url, token.url));
+    if (!w) return undefined;
     return {
-      key: l.url,
-      name: publisher(l.url, lang),
-      date: l.date,
-      url: l.url,
-      title: l.says,
+      key: w.url,
+      name: publisher(w.url, lang),
+      date: token.date,
+      url: w.url,
+      title: w.title,
       quote: "",
-      official: l.kind === "official",
+      official: siteKind(w.url) === "official",
       video: false,
     };
   }
@@ -203,9 +207,16 @@ export function resolve(token: Token, from: CiteSources, lang: Lang): Cited | un
   };
 }
 
+const sameUrl = (a: string, b: string) => a.replace(/[/#?.,)।]+$/u, "") === b.replace(/[/#?.,)।]+$/u, "");
+
+/** A link it wrote, "[The Daily Star](https://…)". */
+const MD_LINK = /\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)(?:\s+"[^"\n]*")?\)/g;
+/** An address it wrote out, maybe in brackets; not one already inside a ⟨web …⟩ mark. */
+const WRITTEN_URL = /(?<!⟨web[ \t]*)[ \t]*\(?<?\bhttps?:\/\/[^\s<>)\]⟩]+>?\)?/gu;
+
 /** The reply without what the model may write that is never shown: its own numbers, ids, tags, video lines and links. */
-function cleaned(text: string, news: readonly NewsLine[]): string {
-  const sameUrl = (a: string, b: string) => a.replace(/[/#?.,)।]+$/u, "") === b.replace(/[/#?.,)।]+$/u, "");
+function cleaned(text: string, web: readonly WebResult[]): string {
+  const returned = (address: string) => web.find((r) => sameUrl(r.url, address));
   return (
     text
       .replace(OWN_SOURCE_LINE, "")
@@ -218,11 +229,13 @@ function cleaned(text: string, news: readonly NewsLine[]): string {
       .replace(GUIDE_TAG, "")
       .replace(VIDEO_MARK, "")
       .replace(YOUTUBE_LINK, "")
-      // The address of a news line, written out: its id, so it becomes its number.
-      .replace(/[ \t]*\(?<?\bhttps?:\/\/[^\s<>)\]]+>?\)?/g, (all) => {
+      // The address of a page a search returned, written out or as a link: its mark, so it becomes its number.
+      .replace(MD_LINK, (all, name: string, address: string) =>
+        returned(address) ? `${name} ⟨web ${address}⟩` : all,
+      )
+      .replace(WRITTEN_URL, (all) => {
         const address = all.trim().replace(/^\(?<?|>?\)?$/g, "");
-        const i = news.findIndex((l) => sameUrl(l.url, address));
-        return i < 0 ? all : ` [NW${i + 1}]`;
+        return returned(address) ? ` ⟨web ${address}⟩` : all;
       })
   );
 }
@@ -240,7 +253,7 @@ export interface Numbered {
  */
 export function numberMarks(raw: string, from: CiteSources, lang: Lang, max = Infinity): Numbered {
   const sources: Cited[] = [];
-  const text = cleaned(raw, from.news ?? [])
+  const text = cleaned(raw, from.web ?? [])
     .replace(AFTER_STOP, (_all, stop: string, group: string) => `${group}${stop}`)
     .replace(GROUP, (group) => {
       const numbers: number[] = [];

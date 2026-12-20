@@ -66,9 +66,6 @@ export function readableDate(date: string, lang: "en" | "bn" = "bn"): string {
   return /^\d{4}$/.test(date) ? date : "";
 }
 
-/** The id the model is shown for a line: "NW1" for the first. */
-export const newsId = (i: number) => `NW${i + 1}`;
-
 /** A link written "[name](address)", maybe with a title: "[name](address "title")". */
 const NAMED_LINK = /\[([^\]\n]+)\]\((https:\/\/[^\s)]+)(?: "[^"\n]*")?\)/g;
 
