@@ -19,7 +19,7 @@ export const TOPICS = [
 
 const STRINGS = {
   en: {
-    title: "MiBot",
+    title: "Probash",
     tagline: "Safe, legal steps for working abroad",
     newChat: "New chat",
     skip: "Skip to the message box",
@@ -35,8 +35,8 @@ const STRINGS = {
     forgetCommand: "delete my data",
     confirmForget: "Delete this chat's history from our system?",
     you: "You",
-    bot: "MiBot",
-    typing: "MiBot is writing a reply",
+    bot: "Probash",
+    typing: "Probash is writing a reply",
     welcomeTitle: "Going abroad for work? Start here.",
     welcome:
       "I'm an AI assistant. Ask me about the legal steps, the real costs, the traps to avoid and where to get help. I answer from guides our team researched and sourced. Write in Bangla or English.",
@@ -111,9 +111,9 @@ const STRINGS = {
     dailyLimit:
       "You've reached today's limit for this chat. Please come back tomorrow, or call 16135 for help.",
     ipLimit: "Too many questions are coming from your network today. Please try again tomorrow.",
-    busy: "MiBot is very busy right now. Please try again later, or call 16135 for help.",
+    busy: "Probash is very busy right now. Please try again later, or call 16135 for help.",
     tooLong: "Please keep your question under {n} characters.",
-    network: "Couldn't reach MiBot. Check your internet connection and try again.",
+    network: "Couldn't reach Probash. Check your internet connection and try again.",
     server: "Something went wrong on our side. Please try again in a moment.",
     botCheck: "We couldn't confirm you're a person. Please reload the page and try again.",
     checking: "Checking your connection…",
