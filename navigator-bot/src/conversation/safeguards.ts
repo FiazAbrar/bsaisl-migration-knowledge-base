@@ -71,3 +71,26 @@ export function maskPersonal(
   }
   return { text: out + text.slice(at), masked: true };
 }
+
+/**
+ * Parts of the bot's own fixed text that only look personal: the overseas help line (10 digits, like an NID), web
+ * addresses ("…tm2lIdx=4306000000") and a sample number shown after "e.g."/"যেমন" ("যেমন 0100002344").
+ */
+const OWN_NUMBERS: readonly RegExp[] = [
+  /\+?880[ -]?9610102030|\b09610102030\b/g,
+  /https?:\/\/\S+/g,
+  /(?:\be\.g\.|\bfor example|যেমন)\s*[A-Za-z0-9-]+/g,
+];
+
+/**
+ * A bot reply as it is saved to the history: personal-looking numbers removed (a reply can repeat a number read from
+ * a file or a register), but the bot's own help line, links and sample numbers kept, so the reply reads the same after
+ * a reload and the AI still sees the help line later in the conversation.
+ */
+export function maskBotReply(text: string): string {
+  const ascii = asciiDigits(text);
+  const keep: [number, number][] = [];
+  for (const pattern of OWN_NUMBERS)
+    for (const m of ascii.matchAll(pattern)) keep.push([m.index, m.index + m[0].length]);
+  return maskPersonal(text, keep).text;
+}

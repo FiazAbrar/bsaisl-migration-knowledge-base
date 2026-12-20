@@ -1,7 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { isGreeting, parseCommand } from "../../src/conversation/commands.ts";
 import { bnDigits, detectLang } from "../../src/conversation/i18n.ts";
-import { charCount, cleanText, maskPersonal, REMOVED } from "../../src/conversation/safeguards.ts";
+import {
+  charCount,
+  cleanText,
+  maskBotReply,
+  maskPersonal,
+  REMOVED,
+} from "../../src/conversation/safeguards.ts";
 
 describe("maskPersonal", () => {
   it.each([
@@ -53,5 +59,20 @@ describe("language", () => {
     expect(detectLang("সৌদি ভিসা")).toBe("bn");
     expect(detectLang("saudi jete koto lage")).toBe("en");
     expect(bnDigits(500)).toBe("৫০০");
+  });
+});
+
+describe("maskBotReply", () => {
+  it("keeps the bot's own help line, links and sample numbers", () => {
+    const reply =
+      "সাহায্য: প্রবাসী হেল্পলাইন 16135, বিদেশ থেকে +880 9610102030। " +
+      "নম্বর (যেমন 0100002344) লিখুন: https://hometax.go.kr/x?tm2lIdx=4306000000 · Call 09610102030";
+    expect(maskBotReply(reply)).toBe(reply);
+  });
+
+  it("still removes a personal number the reply repeats", () => {
+    expect(maskBotReply("Passport A12345678, NID 1234567890, phone 01711123456, help +880 9610102030")).toBe(
+      `Passport ${REMOVED}, NID ${REMOVED}, phone ${REMOVED}, help +880 9610102030`,
+    );
   });
 });
