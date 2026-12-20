@@ -140,14 +140,9 @@ export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
  * "Tk 1,500" mixed the two in one list (19 Dec 2026).
  */
 export function banglaTaka(text: string): string {
-  return (
-    text
-      .replace(
-        /\bTk\.?\s?(\d[\d,.]*\d|\d)(\s?(?:লাখ|হাজার|কোটি))?(?:\s?টাকা)?/gu,
-        (_all, n: string, scale = "") => `${n}${scale} টাকা`,
-      )
-      // "টাকা 4 থেকে 6 লাখ" and "প্রায় টাকা 13,000" put the word before the number (20 Dec 2026): it goes after.
-      .replace(/টাকা[ \t]+(\d[\d,.]*(?:[ \t]*(?:থেকে|-|–)[ \t]*\d[\d,.]*)?(?:[ \t]*(?:লাখ|হাজার|কোটি))?)(?![ \t]*টাকা)/gu, "$1 টাকা")
+  return text.replace(
+    /\bTk\.?\s?(\d[\d,.]*\d|\d)(\s?(?:লাখ|হাজার|কোটি))?(?:\s?টাকা)?/gu,
+    (_all, n: string, scale = "") => `${n}${scale} টাকা`,
   );
 }
 
