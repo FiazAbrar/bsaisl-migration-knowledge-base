@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Probash answers with Gemini Helium · agent for Abrar
+
+- **Done:** the answering model is now google/gemini-helium (src/ai/models.ts); Sonnet 5.5 stays the fallback. Haiku 5.5 misread casual Bangla and dialect (71% in a blind understanding test); Helium scored 92% (98% on the hardest messages) against Sonnet's 94%, matched Sonnet through the whole bot on 5 real messages including a crisis line, and costs about 9 cents a reply against Sonnet's 20-28.
+- **Checked by:** npm run check (806); paid tests in bot-sessions/understanding-test/ and bot-sessions/model-e2e/ ($6.44 in all, approved).
+- **Open:** Helium is new (18 Dec); watch for empty replies (1 in 78 in the test) and over-alarm (2 in 78). Web search (#75) to be tested on it.
+
 ## 2026-12-21 · Bot: Bangla unless the message is clearly English · agent for FiazAbrar
 
 - **Done:** `navigator-bot/src/conversation/language.ts` no longer guesses English from a few English words. A message in English letters is English only when it has 3+ words and English function words ("the", "is", "what", "for"...) make up at least 30% of them (and at least two); everything else is Bangla. The Banglish word list is gone; Latin-letter words with other letters ("ãi") never count as English; words shared with Banglish ("a", "to", "pay") are not counted. "ãi mlesia zaiyum, hon agency bala?" got English replies before (the lone "i" in "ãi" made it English). Explicit choices still win as before: "English"/"Bangla" requests and the page's button (`users.reply_lang`) decide Banglish and short messages.
