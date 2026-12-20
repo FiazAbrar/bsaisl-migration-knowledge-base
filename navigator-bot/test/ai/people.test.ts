@@ -128,6 +128,7 @@ describe("people_like_you", () => {
     const bare = await makeKb();
     expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual([
       "open_source",
+      "guide_contents",
       "read_sections",
     ]);
     await bare.cleanup();

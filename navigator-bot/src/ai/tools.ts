@@ -1,7 +1,8 @@
 /**
  * What the AI can do: open sections of the guides by number, see who hires for a job (who-hires.ts) and search the web
- * (web-search.ts). All read-only. The contents of every guide are already in the system prompt
- * (src/ai/prompt.ts), so it picks the sections there. Every section text returned is also collected
+ * (web-search.ts). All read-only. The system prompt (src/ai/prompt.ts) holds the shared guides' full contents, every
+ * country guide's top-level headings, and the full contents of the countries this conversation is about; guide_contents
+ * gives any other country's, so it picks the sections there. Every section text returned is also collected
  * (`seen`), so the answer's numbers can be checked against what the AI actually read.
  */
 
@@ -22,6 +23,8 @@ import { isRare, whoHires } from "./who-hires.ts";
 export interface ToolSession {
   /** Whether the model has decided, this answer, to open a source or that what it read is enough (answerer.ts). */
   sourcesDecided?: boolean;
+  /** Whether the decision step has been asked for this answer: it is forced once at most, so it can't loop. */
+  decisionAsked?: boolean;
   /** Whether this answer has the decision step, and so the sources_enough tool. */
   decideSources?: boolean;
   /** Text of everything the tools returned for this question. */
@@ -57,6 +60,8 @@ export interface ToolSession {
   pages?: string[];
   /** When this answer was begun (ms). */
   startedAt?: number;
+  /** Country guides whose full contents the model has this answer: in the prompt, or given by a tool since. */
+  contentsShown?: string[];
 }
 
 /** Most sections one read_sections call opens (each is at most 900 words). */
@@ -88,6 +93,61 @@ export function contentsList(kb: KnowledgeBase, slug: string): string {
     lines.push(`${"  ".repeat(depth)}[${s.id}] ${headings.at(-1)}${part}`);
   }
   return lines.join("\n");
+}
+
+/**
+ * A guide's top-level headings only, one line each, as `[id] heading`. A heading with no text of its own has no id, so
+ * it shows the range of ids under it instead (`Background [2480-2524]`). Later parts of a long section are left out.
+ */
+export function topLevelContents(kb: KnowledgeBase, slug: string): string {
+  const lines: { top: string; id?: number; first?: number; last?: number }[] = [];
+  for (const s of kb.contents(slug)) {
+    const [top = "", ...below] = s.path.split(" > ");
+    const prev = lines.at(-1);
+    if (prev?.top === top) {
+      if (prev.first !== undefined) prev.last = s.id;
+      continue;
+    }
+    lines.push(below.length === 0 ? { top, id: s.id } : { top, first: s.id, last: s.id });
+  }
+  return lines
+    .map(({ top, id, first, last }) =>
+      id !== undefined ? `[${id}] ${top}` : `${top} [${first === last ? first : `${first}-${last}`}]`,
+    )
+    .join("\n");
+}
+
+/** A country guide's full contents, once an answer, for one the model hasn't seen in full yet. */
+function contentsNotShown(kb: KnowledgeBase, session: ToolSession, slugs: readonly string[]) {
+  const countries = new Set(kb.listGuides("country").map((g) => g.slug));
+  session.contentsShown ??= [];
+  const out: { guide: string; contents: string }[] = [];
+  for (const slug of new Set(slugs)) {
+    if (!countries.has(slug) || session.contentsShown.includes(slug)) continue;
+    session.contentsShown.push(slug);
+    out.push({ guide: slug, contents: contentsList(kb, slug) });
+  }
+  return out;
+}
+
+function guideContentsTool(kb: KnowledgeBase, session: ToolSession) {
+  const slugs = kb.listGuides("country").map((g) => g.slug) as [string, ...string[]];
+  return tool({
+    description:
+      "The full contents of up to 3 country guides: every section with its [id], indented under its parent. Call it " +
+      "before read_sections for a country whose full contents aren't in the system prompt (there you see only its " +
+      "top-level headings). Ask for every country you need in one call.",
+    inputSchema: z.object({ guides: z.array(z.enum(slugs)).min(1).max(3) }),
+    execute: async ({ guides }) => {
+      session.sections.push(`contents: ${guides.join(", ")}`);
+      const given = guides.map((slug) =>
+        session.contentsShown?.includes(slug)
+          ? { guide: slug, contents: contentsList(kb, slug) }
+          : (contentsNotShown(kb, session, [slug])[0] ?? { guide: slug, contents: "" }),
+      );
+      return given;
+    },
+  });
 }
 
 /**
@@ -579,6 +639,7 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
     ...(kb.clearances.rows.length > 0 ? { who_hires: whoHiresTool(kb, session, searcher) } : {}),
     ...(kb.people.length > 0 ? { people_like_you: peopleTool(kb, session) } : {}),
     open_source: sourceTool(kb, session),
+    guide_contents: guideContentsTool(kb, session),
     ...(session.decideSources ? { sources_enough: sourcesEnoughTool(session) } : {}),
     ...(searcher ? { web_search: webSearchTool(searcher, session), open_page: openPageTool(session) } : {}),
     read_sections: tool({
@@ -671,6 +732,13 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
             session.sections.push(`${s.slug} > ${s.path}${s.part > 1 ? ` (part ${s.part})` : ""}`);
             return opened;
           }),
+          // A section opened from a country whose full contents it hasn't seen: its contents come along, once, so the
+          // next sections it needs are picked from the whole list, not from the top-level headings.
+          ...contentsNotShown(
+            kb,
+            session,
+            section_ids.map((id) => kb.section(id)?.slug ?? ""),
+          ).map((c) => ({ contents_of_this_guide: c })),
           ...(starting
             ? aboutTheJob(kb, session, section_ids, case_words ?? [])
             : asked
