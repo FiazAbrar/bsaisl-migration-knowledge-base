@@ -22,7 +22,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 - **Done:** the arrow is removed from all eight logo SVGs (Bangla and English; 3D, flat, white, black), together with its cut-out in the letters, and the two 2048 px PNGs are redrawn from the new SVGs. DESIGN.md's logo rules say so. The web page uses the new files.
 - **Checked by:** every file rendered and looked at; no gap left where the arrow was.
-- **Open:** share-1200x630.png and the app icons were not redrawn; check whether they show the arrow.
+- **Also:** the link-preview picture (share-1200x630.png) redrawn: the logo alone, no arrow and no tagline. The app icons show only the globe.
 
 ## 2026-12-20 · Bot: a photo or PDF is part of the message, read by the answering model · agent for Abrar
 
