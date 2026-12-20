@@ -280,15 +280,24 @@ export class MessageHandler {
 
   /** Answer one incoming message and post the reply. Used live and when replaying after a restart. */
   async answer(thread: Pick<Thread, "post">, incoming: IncomingMessage, inboxId: string): Promise<void> {
+    let live: LiveReply | undefined;
     try {
       // A "checking…" message before a slow employer check; not on the web, where one reply streams back.
       const progress =
         incoming.channel === "web"
           ? undefined
           : async (text: string) => void (await thread.post({ markdown: text }));
-      const reply = await this.deps.conversation.handle(incoming, progress ? { progress } : {});
+      // On the web, an AI answer is shown as it is written, sentence by sentence (ai/live-gate.ts).
+      live = incoming.channel === "web" ? new LiveReply((chunks) => thread.post(chunks)) : undefined;
+      const reply = await this.deps.conversation.handle(incoming, {
+        ...(progress ? { progress } : {}),
+        ...(live
+          ? { live: { step: (step: string) => live?.step(step), text: (text: string) => live?.show(text) } }
+          : {}),
+      });
+      if (reply && live?.started) await live.finish(reply.text, reply.rate === true);
       // On the web, a factual answer carries a flag after its text, so the page can ask 👍/👎 under it.
-      if (reply) await thread.post(reply.rate ? withRateFlag(reply.text) : { markdown: reply.text });
+      else if (reply) await thread.post(reply.rate ? withRateFlag(reply.text) : { markdown: reply.text });
       await this.deps.inbox.done(inboxId);
       if (reply?.buttons && incoming.channel !== "web")
         // The answer is already sent; buttons that fail to post are only logged.
@@ -301,7 +310,8 @@ export class MessageHandler {
       // Tell the person something went wrong, if the channel still works; the inbox keeps the message
       // so it is answered again after a restart.
       const lang = this.deps.conversation.replyLang(incoming.text ?? "");
-      await thread.post({ markdown: MESSAGES[lang].error }).catch(() => undefined);
+      if (live?.started) await live.finish(MESSAGES[lang].error, false).catch(() => undefined);
+      else await thread.post({ markdown: MESSAGES[lang].error }).catch(() => undefined);
     }
   }
 }
@@ -313,3 +323,110 @@ async function* withRateFlag(text: string): AsyncGenerator<string | { type: "pla
 }
 
 export const RATE_FLAG = "rate";
+
+/** Tells the web page to drop what it has shown of a reply: the text after it is the whole reply (web/src/stream.ts). */
+export const REPLACE_FLAG = "replace";
+
+/** Starts the flag that says what the bot is doing: "step:reading" (web/src/main.ts). */
+export const STEP_FLAG = "step:";
+
+type Chunk = string | { type: "plan_update"; title: string };
+
+/** Chunks handed over one by one, read as an async iterable (what thread.post streams). */
+class ChunkQueue implements AsyncIterable<Chunk> {
+  private readonly items: Chunk[] = [];
+  private closed = false;
+  private wake: (() => void) | undefined;
+
+  push(chunk: Chunk): void {
+    this.items.push(chunk);
+    this.wake?.();
+  }
+
+  close(): void {
+    this.closed = true;
+    this.wake?.();
+  }
+
+  async *[Symbol.asyncIterator](): AsyncGenerator<Chunk> {
+    for (;;) {
+      const next = this.items.shift();
+      if (next !== undefined) yield next;
+      else if (this.closed) return;
+      else await new Promise<void>((resolve) => (this.wake = resolve));
+    }
+  }
+}
+
+/**
+ * One web reply streamed while it is written. The post starts with the first sentence shown. At the end, the finished
+ * reply either carries on from what was shown, and only the rest is sent, or it doesn't (a second try, an edit), and
+ * the page is told to replace what it showed with the whole reply.
+ */
+export class LiveReply {
+  private readonly queue = new ChunkQueue();
+  private readonly post: (chunks: AsyncIterable<Chunk>) => Promise<unknown>;
+  private sent = "";
+  private posting: Promise<unknown> | undefined;
+  private failed: unknown;
+  private readonly startedAt = Date.now();
+  private firstAt: number | undefined;
+  private lastStep: string | undefined;
+  /** Whether the finished reply replaced what was shown (for the logs and tests). */
+  replaced = false;
+
+  constructor(post: (chunks: AsyncIterable<Chunk>) => Promise<unknown>) {
+    this.post = post;
+  }
+
+  get started(): boolean {
+    return this.posting !== undefined;
+  }
+
+  /** What the bot is doing ("reading", "checking"), for the page to say until the reply's text comes. */
+  step(step: string): void {
+    if (this.sent || step === this.lastStep) return;
+    this.lastStep = step;
+    this.queue.push({ type: "plan_update", title: `${STEP_FLAG}${step}` });
+    this.begin();
+  }
+
+  /** The reply so far; only what it adds to what was sent goes out. */
+  show(text: string): void {
+    if (text.length <= this.sent.length || !text.startsWith(this.sent)) return;
+    this.queue.push(text.slice(this.sent.length));
+    this.sent = text;
+    this.firstAt ??= Date.now();
+    this.begin();
+  }
+
+  private begin(): void {
+    this.posting ??= this.post(this.queue).catch((err: unknown) => {
+      this.failed = err;
+    });
+  }
+
+  async finish(text: string, rate: boolean): Promise<void> {
+    if (text.startsWith(this.sent)) {
+      if (text.length > this.sent.length) this.queue.push(text.slice(this.sent.length));
+    } else {
+      this.replaced = true;
+      this.queue.push({ type: "plan_update", title: REPLACE_FLAG });
+      this.queue.push(text);
+    }
+    if (rate) this.queue.push({ type: "plan_update", title: RATE_FLAG });
+    this.queue.close();
+    logger.info(
+      {
+        firstTextMs: this.firstAt === undefined ? undefined : this.firstAt - this.startedAt,
+        totalMs: Date.now() - this.startedAt,
+        shown: this.sent.length,
+        final: text.length,
+        replaced: this.replaced,
+      },
+      "Live web reply",
+    );
+    await this.posting;
+    if (this.failed) throw this.failed;
+  }
+}

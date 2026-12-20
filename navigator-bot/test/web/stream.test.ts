@@ -28,4 +28,19 @@ describe("reading the reply stream", () => {
     expect(text).toBe("উত্তর।");
     expect(data).toEqual([{ type: "data-plan", id: "m", data: { title: "rate" } }]);
   });
+
+  it("drops what was shown when the server says the finished reply replaces it", async () => {
+    const seen: string[] = [];
+    const text = await readReply(
+      body([
+        JSON.stringify({ type: "text-delta", id: "a", delta: "প্রথম খসড়া।" }),
+        JSON.stringify({ type: "data-plan", id: "m", data: { title: "replace" } }),
+        JSON.stringify({ type: "text-delta", id: "a", delta: "ঠিক উত্তর।" }),
+        "[DONE]",
+      ]),
+      (t) => seen.push(t),
+    );
+    expect(text).toBe("ঠিক উত্তর।");
+    expect(seen).toEqual(["প্রথম খসড়া।", "ঠিক উত্তর।"]);
+  });
 });

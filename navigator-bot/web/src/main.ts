@@ -853,6 +853,28 @@ function showTyping(): HTMLElement {
   return row;
 }
 
+/** The steps the server names (ai/answerer.ts, TOOL_STEP), and what the page says for each. */
+const STEP_LABEL: Record<string, StrKey | undefined> = {
+  reading: "stepReading",
+  employers: "stepEmployers",
+  searching: "stepSearching",
+  people: "stepPeople",
+  writing: "stepWriting",
+  checking: "stepChecking",
+};
+
+/** What the bot is doing, beside the typing dots; screen readers hear it too (the row is a status). */
+function showStep(row: HTMLElement, label: string): void {
+  let el = row.querySelector<HTMLElement>(".typing-step");
+  if (!el) {
+    el = document.createElement("span");
+    el.className = "typing-step";
+    row.querySelector(".bubble")?.appendChild(el);
+  }
+  el.textContent = label;
+  row.setAttribute("aria-label", label);
+}
+
 function setStatus(text: string): void {
   statusEl.textContent = text || "";
 }
@@ -1237,6 +1259,7 @@ async function send(
       { instant: () => document.hidden || reducedMotion.matches },
     );
     let rate = false; // a factual answer: the server flags it, so we may ask 👍/👎 (channels/handler.ts)
+    let corrected = false; // the finished reply replaced what was shown while it was written
     const reply = await readReply(
       res.body,
       (soFar) => {
@@ -1253,6 +1276,10 @@ async function send(
       },
       (chunk) => {
         if (chunk.type === "data-plan" && chunk.data?.title === "rate") rate = true;
+        if (chunk.type === "data-plan" && chunk.data?.title === "replace") corrected = true;
+        // What the bot is doing (channels/handler.ts, LiveReply.step), said under the dots until the text comes.
+        const step = STEP_LABEL[chunk.data?.title?.replace(/^step:/, "") ?? ""];
+        if (chunk.type === "data-plan" && step && typing && !silent) showStep(typing, t(step));
       },
     );
     restore = false;
@@ -1266,6 +1293,12 @@ async function send(
       (bubble as HTMLElement).before(spoken);
     }
     if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back
+    if (meta && corrected) {
+      const note = document.createElement("span");
+      note.className = "corrected";
+      note.textContent = t("corrected");
+      (meta as HTMLElement).appendChild(note);
+    }
     if (meta && rate) addRating(meta);
   } catch (e) {
     if (!silent) {
