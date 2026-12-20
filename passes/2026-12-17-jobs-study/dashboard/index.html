@@ -34,16 +34,17 @@ input{flex:1 1 260px}
 .v a{color:inherit;font-size:17px;font-weight:500;text-underline-offset:3px}
 .v p{margin-top:4px}.v small{display:block;margin-top:5px;font-size:14px;color:var(--dim)}
 .good{color:var(--good);font-weight:600}.bad{color:var(--bad);font-weight:600}
-section[hidden]{display:none}#videos-view,#next-view{padding-block:24px 60px}
+section[hidden]{display:none}#videos-view,#next-view,#notes-view{padding-block:24px 60px}
 .k{display:grid;grid-template-columns:minmax(0,1fr) 170px 120px;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}
 .k i{display:block;height:8px;background:var(--hot);outline:1px solid light-dark(#b8a600,transparent);margin-top:7px}
 @media(max-width:820px){#pair{display:block}#list{display:none}#jump{display:block;width:100%;margin-bottom:22px}h2{font-size:28px}.say{font-size:19px}.k{grid-template-columns:minmax(0,1fr) 90px}.k .t{grid-column:1/-1;order:3}nav a{padding:12px 10px}}
 </style></head><body>
 <header><h1>What people said on YouTube about going abroad</h1><p class="dim" id="sum" style="margin-top:6px">Loading the videos…</p>
-<nav aria-label="Views"><a href="#countries">Countries and topics</a><a href="#videos">All videos</a><a href="#next">What to look for next</a></nav></header>
+<nav aria-label="Views"><a href="#countries">Countries and topics</a><a href="#videos">All videos</a><a href="#notes">What people said</a><a href="#next">What to look for next</a></nav></header>
 <main>
 <section id="countries-view"><div id="pair"><div id="list"></div><div><select id="jump" aria-label="Country"></select><div id="one"></div></div></div></section>
 <section id="videos-view" hidden><h2>All videos</h2><p class="dim">Search a word, a channel or a country.</p><div class="bar"><input id="q" type="search" placeholder="Try: iqama, refund, Malaysia" aria-label="Search videos"></div><div id="found"></div></section>
+<section id="notes-view" hidden><h2>What people said</h2><p class="dim">Every note the bot can use, one thing one person said, with the minute of the video. Own: it happened to them. Saw: they saw it happen. Heard: someone told them. Opinion: their view or advice. Official: they read out a rule. "Said by" counts separate people, and their channels, who said the same thing.</p><div class="bar"><input id="nq" type="search" placeholder="Try: iqama, salary, Riyad" aria-label="Search notes"></div><div class="bar" id="nkind"></div><div class="bar" id="nmore"></div><div id="nfound"></div></section>
 <section id="next-view" hidden><h2>What to look for next</h2><p class="dim">Sixty kinds of video and how many open questions in our guides each might answer. An AI sorted the questions, so use it to choose, not as fact.</p><div id="kinds"></div></section>
 </main>
 <script>{
@@ -51,7 +52,7 @@ const $=i=>document.getElementById(i),n=x=>Number(x).toLocaleString('en'),el=(t,
 const slug=s=>'c-'+s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const REPO='https://github.com/FiazAbrar/bsaisl-migration-knowledge-base/tree/main/';
 const G=[['Germany','countries/germany'],['Scams','global/dalal-scams'],['Getting money','global/dalal-scams'],['Skills','global/skills'],['Injury','global/services'],['Women who','global/women'],['The work','global/jobs'],['Loans','global/coming-home'],['The Bangladesh','global/faq'],['Apps and sites in','countries'],['Checking papers','countries'],['Saudi','countries/saudi-arabia'],['Singapore','countries/singapore'],['Kuwait','countries/kuwait'],['Qatar','countries/qatar'],['Jordan','countries/jordan'],['Maldives','countries/maldives'],['UAE','countries/united-arab-emirates'],['Italy','countries/italy'],['Malaysia','countries/malaysia'],['South Korea','countries/south-korea'],['Oman','countries/oman'],['Japan','countries/japan'],['Greece','countries/greece'],['United Kingdom','countries/united-kingdom'],['United States','countries/united-states'],['Lebanon','countries/lebanon'],['Brunei','countries/brunei'],['','global/other-destinations']];
-let R=[],V=[],K=[],how='all',left=40;
+let R=[],V=[],K=[],N=[],how='all',left=40,nk='all',nm='all';
 const video=(v,where)=>{const d=el('div','v'),a=el('a','',v.title);if(/^https:\/\//.test(v.url)){a.href=v.url;a.target='_blank';a.rel='noopener'}d.append(a);if(v.holds)d.append(el('p','',v.holds));
  const s=el('small'),who={worker:'Worker there now',returned:'Came home',seller:'Sells visas or courses',presenter:'Presenter',news:'News',student:'Student',agency:'Agency'}[v.speaker]||'';
  if(v.outcome==='good')s.append(el('span','good','Went well'),' · ');if(v.outcome==='bad')s.append(el('span','bad','Went badly'),' · ');
@@ -61,15 +62,24 @@ const F={all:['All',()=>1],own:['Own story',v=>v.own_story==='Yes'],good:['Went 
 const one=r=>{const o=$('one'),mine=V.filter(v=>v.road===r.road);o.replaceChildren(el('h2','',r.road),el('p','dim',(r.people?`${n(r.people)} people cleared to leave for this in 2026 · `:'')+`${mine.length} videos`),el('p','say',r.learned));
  const g=el('a','go','Open the full guide');g.href=REPO+G.find(x=>r.road.startsWith(x[0]))[1];g.target='_blank';g.rel='noopener';o.append(g,el('h3','','Who we have not heard from'),el('p','',r.missing));
  const b=el('div','bar'),box=el('div');for(const k in F){const c=mine.filter(F[k][1]).length,x=el('button','',`${F[k][0]} ${c}`);x.setAttribute('aria-pressed',k===how);x.onclick=()=>{how=k;left=40;one(r)};b.append(x)}o.append(b,box);more(box,mine.filter(F[how][1]))};
+const KIND={own:'Own',saw:'Saw',heard:'Heard',opinion:'Opinion',official:'Official'};
+const note=x=>{const d=el('div','v'),a=el('a','',x.claim);if(/^https:\/\//.test(x.url)){a.href=x.url;a.target='_blank';a.rel='noopener'}d.append(a);
+ const s=el('small');s.append(el('b','',KIND[x.kind]||'No kind'),' · ',x.sells==='yes'?el('span','bad','Seller'):'Not a seller',' · ',x.people>1?el('span','good',`Said by ${x.people} people on ${x.channels} channel${x.channels===1?'':'s'}`):'Said by 1 person',' · '+[x.who,x.country,x.channel,x.date].filter(Boolean).join(' · '));d.append(s);return d};
+const NM={all:['All',()=>1],two:['Said by 2 or more people',x=>x.people>1],seller:['Sellers',x=>x.sells==='yes'],plain:['Not sellers',x=>x.sells!=='yes']};
+const notes=()=>{const q=$('nq').value.trim().toLowerCase().split(/\s+/).filter(Boolean),hit=N.filter(x=>{const t=[x.claim,x.who,x.country,x.topic,x.channel].join(' ').toLowerCase();return q.every(w=>t.includes(w))});
+ const pick=hit.filter(NM[nm][1]),rows=pick.filter(x=>nk==='all'||x.kind===nk),btn=(t,on,f)=>{const b=el('button','',t);b.setAttribute('aria-pressed',on);b.onclick=()=>{f();left=40;notes()};return b};
+ $('nkind').replaceChildren(btn(`All kinds ${n(pick.length)}`,nk==='all',()=>nk='all'),...Object.keys(KIND).map(k=>btn(`${KIND[k]} ${n(pick.filter(x=>x.kind===k).length)}`,nk===k,()=>nk=k)));
+ $('nmore').replaceChildren(...Object.keys(NM).map(k=>btn(`${NM[k][0]} ${n(hit.filter(x=>(nk==='all'||x.kind===nk)&&NM[k][1](x)).length)}`,nm===k,()=>nm=k)));
+ const box=$('nfound');box.replaceChildren(...rows.slice(0,left).map(note));if(!rows.length)box.append(el('p','dim','No notes match.'));if(rows.length>left){const b=el('button','',`Show more (${n(rows.length-left)} left)`);b.style.marginTop='18px';b.onclick=()=>{left+=40;notes()};box.append(b)}};
 const find=()=>{const q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);more($('found'),V.filter(v=>{const t=[v.title,v.channel,v.holds,v.road,v.speaker].join(' ').toLowerCase();return q.every(w=>t.includes(w))}),true)};
-const show=()=>{const h=location.hash.slice(1),tab=h==='videos'||h==='next'?h:'countries';$('countries-view').hidden=tab!=='countries';$('videos-view').hidden=tab!=='videos';$('next-view').hidden=tab!=='next';
+const show=()=>{const h=location.hash.slice(1),tab=['videos','next','notes'].includes(h)?h:'countries';$('notes-view').hidden=tab!=='notes';$('countries-view').hidden=tab!=='countries';$('videos-view').hidden=tab!=='videos';$('next-view').hidden=tab!=='next';
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(!R.length)return;left=40;
- if(tab==='videos')find();if(tab==='countries'){const r=R.find(r=>slug(r.road)===h)||R[0];document.querySelectorAll('#list a').forEach(a=>a.hash==='#'+slug(r.road)?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$('jump').value=slug(r.road);one(r);const c=document.querySelector('#list [aria-current]');if(c)$('list').scrollTop=c.offsetTop-$('list').offsetTop-120}};
-addEventListener('hashchange',()=>{how='all';show()});$('q').addEventListener('input',()=>{left=40;find()});$('jump').addEventListener('change',e=>location.hash=e.target.value);
+ if(tab==='videos')find();if(tab==='notes')notes();if(tab==='countries'){const r=R.find(r=>slug(r.road)===h)||R[0];document.querySelectorAll('#list a').forEach(a=>a.hash==='#'+slug(r.road)?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$('jump').value=slug(r.road);one(r);const c=document.querySelector('#list [aria-current]');if(c)$('list').scrollTop=c.offsetTop-$('list').offsetTop-120}};
+addEventListener('hashchange',()=>{how='all';show()});$('q').addEventListener('input',()=>{left=40;find()});$('nq').addEventListener('input',()=>{left=40;notes()});$('jump').addEventListener('change',e=>location.hash=e.target.value);
 show();
-Promise.all(['roads','videos','totals','kinds'].map(f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([r,v,t,k])=>{
+Promise.all(['roads','videos','totals','kinds','notes'].map(f=>fetch('data/'+f+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([r,v,t,k,o])=>{N=o.sort((a,b)=>b.people-a.people||b.channels-a.channels);
  R=r.sort((a,b)=>(!a.people-!b.people)||a.road.localeCompare(b.road));V=v.filter(x=>x.transcribed==='Yes');K=k.sort((a,b)=>b.questions-a.questions);t=t[0];
- $('sum').textContent=`${n(V.length)} videos read in full, ${n(Math.round(t.hours))} hours, ${R.length} groups. Videos show what can happen, not how often. Updated 18 December 2026.`;
+ $('sum').textContent=`${n(V.length)} videos read in full, ${n(Math.round(t.hours))} hours, ${R.length} groups. Videos show what can happen, not how often.`;$('sum').after(el('p','dim',`As of ${t.as_of}: ${n(t.videos_transcribed)} videos transcribed, ${n(t.videos_with_notes)} with notes (${n(t.notes)} notes), ${n(t.videos_used)} used in a guide.`));
  $('list').replaceChildren(...R.flatMap((r,i)=>{const a=el('a');a.href='#'+slug(r.road);a.append(el('b','',r.road),el('span','',V.filter(v=>v.road===r.road).length));a.firstChild.style.fontWeight='inherit';return !r.people&&R[i-1]?.people?[Object.assign(el('b','','Topics'),{style:'display:block;padding:22px 12px 8px'}),a]:[a]}));
  $('jump').replaceChildren(...R.map(r=>new Option(r.road,slug(r.road))));
  const top=K[0].questions;$('kinds').replaceChildren(...K.map(k=>{const d=el('div','k'),a=el('div');a.append(el('b','',k.kind),el('p','dim',k.take));const c=el('div','',n(k.questions)+(k.questions===1?' question':' questions')),i=el('i');i.style.width=Math.max(1,k.questions/top*100)+'%';c.append(i);d.append(a,c,el('div','t dim',k.there+' on YouTube'));return d}));
