@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Jordan, Oman, Singapore: PR #2 fact-check and coverage fixes re-applied on current main · agent for FiazAbrar
+
+- **Done:** took every fix listed in PR #2's `verify/r*-*.md` and `coverage.md` (norms-jordan-sg-oman, 12 Nov; 349 items) and checked each against the current `doc.md`. Applied 340 (Jordan 101, Oman 146, Singapore 93), including Oman's "Sex outside marriage" jailing section, the cybercrime Need to know, employer lending (E0182), the arrival line (E0152) and Jordan's five-year border visa. Already on main: 3 (Jordan's regularisation heading, a reference to it, a Need to know). Dropped 6: Oman's farm-group count and "farm quota above" (main has newer 2026 figures and new wording), Oman's eVisa status sentence and Singapore's smart-card fee line (main rewrote both), and two Oman "Visit visa, Route A, Step 3" references (main still has Route A, so they were right). Singapore C0019: rather than widen its claim beyond its quote, added C0201 (MWC helps workers who found jobs on their own) with its own quote. PR #2's norms changes (no "Start here", heading levels) were skipped: local structure is fine.
+- **Where:** `countries/jordan/`, `countries/oman/`, `countries/singapore/` (doc.md, README.md, .docx; Singapore facts.csv).
+- **Checked by:** three verifier agents checked every changed line against the cited facts and saved sources, and against the newer text around it. They found 13 failures: splice errors, a checker note pasted in, two lost source years, Oman's ILO RO 90 wage stated as current, "Two" rules left after a third was added, SAVE's definition dropped, and a misdated Singapore group. All 13 fixed. Build passes for all three docs.
+- **Tried and dropped:** applying the fixes blind. Some of the verifier files had trailing notes that ended up in the doc text, and some fixes assumed PR #2's flattened headings.
+- **Open:** cross-references with commas in the heading (for example "If a worker dies, is injured or loses the job") still don't link in the build. That is a limit of build.py, not of these docs.
+
 ## 2026-12-21 · Bot: Bangla unless the message is clearly English · agent for FiazAbrar
 
 - **Done:** `navigator-bot/src/conversation/language.ts` no longer guesses English from a few English words. A message in English letters is English only when it has 3+ words and English function words ("the", "is", "what", "for"...) make up at least 30% of them (and at least two); everything else is Bangla. The Banglish word list is gone; Latin-letter words with other letters ("ãi") never count as English; words shared with Banglish ("a", "to", "pay") are not counted. "ãi mlesia zaiyum, hon agency bala?" got English replies before (the lone "i" in "ãi" made it English). Explicit choices still win as before: "English"/"Bangla" requests and the page's button (`users.reply_lang`) decide Banglish and short messages.
