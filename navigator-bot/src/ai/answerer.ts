@@ -15,14 +15,13 @@ import {
 import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
 import { withoutRefs } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
+import { type CiteSources, citedFacts, numberMarks, withoutSourceList, withSources } from "./cited.ts";
 import { LiveGate } from "./live-gate.ts";
-import { withNewsLinks, withNewsMarks } from "./news-line.ts";
 import { unsupportedNumbers, withoutUnconfirmed } from "./numbers.ts";
 import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
-import { withSourceNames } from "./source-line.ts";
+import { sourceLineFor } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 import { newsCountry, searchNews } from "./trusted-news.ts";
-import { withVideo } from "./video-line.ts";
 
 export const MAX_STEPS = 8;
 /**
@@ -52,7 +51,7 @@ export function stepInputTokens(usage: {
 }
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
-  "A first draft was cut off at the length limit. Write the whole answer shorter, with its source line.";
+  "A first draft was cut off at the length limit. Write the whole answer shorter, with the same source marks.";
 
 /**
  * Asks for the reply again after a failed check. The note goes in the instructions, and the draft stays out of
@@ -278,7 +277,10 @@ export class AiAnswerer implements Answerer {
     const messages: ModelMessage[] = [
       ...input.context.turns.map(
         (t): ModelMessage =>
-          t.role === "user" ? { role: "user", content: t.text } : { role: "assistant", content: t.text },
+          // An earlier reply without its list of sources and their numbers, which point at nothing in this one.
+          t.role === "user"
+            ? { role: "user", content: t.text }
+            : { role: "assistant", content: withoutSourceList(t.text) },
       ),
       userMessage(input),
     ];
@@ -343,7 +345,7 @@ export class AiAnswerer implements Answerer {
       );
     text = checked.text;
     // Amounts are only watched: the ones found in nothing read are logged and kept in the trace. Ids in square brackets
-    // are for the source and video lines, not figures. A paper they sent shows its own figures, which nothing here can
+    // are source marks, not figures. A paper they sent shows its own figures, which nothing here can
     // check, so with a file there is nothing to watch.
     const unsupported = input.file
       ? []
@@ -352,13 +354,19 @@ export class AiAnswerer implements Answerer {
           checkedAgainst(),
         );
     if (unsupported.length > 0) logger.info({ unsupported }, "Amounts not found in what was read");
+    // The marks after its sentences become sources: chips on the web page, a short list in a chat app (cited.ts). The
+    // guide facts it cites name the sections it drew on, in a line kept with the saved reply (source-line.ts).
+    const from = this.citeSources(input, session);
+    const sent = withSources(text, from, input.lang, input.channel !== "web");
+    const line = sourceLineFor(input.kb, citedFacts(text, input.kb), session.ids, input.lang);
+    const newsUsed = (session.newsGiven ?? []).filter((u) => sent.sources.some((s) => s.url === u));
     // One line for every answer, so a log shows how often a first draft stood, by who it was for.
-    const linked = withNewsLinks(text, session.newsLines ?? [], input.lang);
-    const newsUsed = (session.newsGiven ?? []).filter((u) => linked.includes(u));
-    logger.info({ redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed }, "Reply checked");
-    const withVideoLink = withVideo(linked, session.people ?? [], input.lang);
+    logger.info(
+      { redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed, sources: sent.sources.length },
+      "Reply checked",
+    );
     return {
-      text: tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang)),
+      text: tidyAnswer(line ? `${sent.text}\n\n${line}` : sent.text),
       costUsd: cost + (session.searchCost ?? 0) + newsCost,
       trace: {
         seen: session.seen,
@@ -386,9 +394,15 @@ export class AiAnswerer implements Answerer {
   ): LiveGate {
     return new LiveGate({
       emit,
+      // Numbered as the finished reply is, so it carries on from what was shown; the list comes with the end.
       tidy: (raw) =>
-        tidyAnswer(withVideo(withNewsMarks(confirmed(raw).text, session.newsLines ?? []), [], input.lang)),
+        tidyAnswer(numberMarks(confirmed(raw).text, this.citeSources(input, session), input.lang).text),
     });
+  }
+
+  /** What the marks in a reply may name: the loaded guides, and the news lines and notes given for this reply. */
+  private citeSources(input: AnswerInput, session: ToolSession): CiteSources {
+    return { kb: input.kb, news: session.newsLines ?? [], notes: session.people ?? [] };
   }
 
   /** One reply from the first model; if that fails (rate-limited, down, too slow), from the second. */

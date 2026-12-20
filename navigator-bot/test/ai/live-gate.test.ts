@@ -44,11 +44,25 @@ describe("the live gate", () => {
   it("shows each sentence with an unconfirmed phone number taken out, and amounts as written", () => {
     const { g, shown } = gate((raw) => withoutUnconfirmed(raw, ["The fee is 999 taka."]).text.trim());
     const reply = "The fee is known. It is 999 taka. Call 01711-987654 now. Keep the receipt. ";
-    feed(g, reply);
+    feed(g, `${reply}Bye`);
     expect(shown.at(-1)).toBe("The fee is known. It is 999 taka. Keep the receipt.");
     // Every update carries on from the last one, and the finished reply from them all.
     for (const [i, t] of shown.entries()) expect(t.startsWith(shown[i - 1] ?? "")).toBe(true);
     expect(withoutUnconfirmed(reply, ["The fee is 999 taka."]).text.trim()).toBe(shown.at(-1));
+  });
+
+  it("waits for a source mark written after a full stop, so the sentence keeps its number", () => {
+    expect(lastCut("Visas are suspended. ")).toBe(-1);
+    expect(lastCut("Visas are suspended. ⟨src oman/A0")).toBe(-1);
+    expect(lastCut("Visas are suspended. [PN")).toBe(-1);
+    expect(lastCut("Visas are suspended. ⟨src oman/A0001⟩ Rent")).toBe(
+      "Visas are suspended. ⟨src oman/A0001⟩".length,
+    );
+    expect(lastCut("ভিসা বন্ধ ⟨src oman/A0001⟩। ভাড়া")).toBe("ভিসা বন্ধ ⟨src oman/A0001⟩।".length);
+    const { g, shown } = gate((raw) => raw.replace(/ ?⟨[^⟩]*⟩?/g, " [1]").trim());
+    feed(g, "One. Visas are suspended. ⟨src oman/A0001⟩ Rent is high. More", 2);
+    expect(shown.at(-1)).toBe("One. Visas are suspended. [1] Rent is high.");
+    for (const [i, t] of shown.entries()) expect(t.startsWith(shown[i - 1] ?? "")).toBe(true);
   });
 
   it("doesn't cut inside bold or brackets, which the tidying changes once they close", () => {
@@ -62,10 +76,10 @@ describe("the live gate", () => {
     const a = gate();
     a.g.write("Let me look");
     a.g.newStep();
-    feed(a.g, "The answer. And more. ");
+    feed(a.g, "The answer. And more. Bye");
     expect(a.shown.at(-1)).toBe("The answer. And more.");
     const b = gate();
-    feed(b.g, "Let me look. Reading now. ");
+    feed(b.g, "Let me look. Reading now. Then");
     b.g.newStep();
     feed(b.g, "The answer. And more. ");
     expect(b.shown.at(-1)).toBe("Let me look. Reading now.");

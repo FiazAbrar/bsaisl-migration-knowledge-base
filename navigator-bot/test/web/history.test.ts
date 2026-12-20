@@ -28,6 +28,16 @@ describe("historyView (GET /api/history)", () => {
     ]);
   });
 
+  it("keeps a reply's list of sources, so the restored page shows its chips", () => {
+    const list = '📚 সূত্র:\n[1] ✓ [BMET, 1 ফেব্রুয়ারি 2026](https://bmet.gov.bd/a "Notice")';
+    const a = turn(
+      "bot",
+      `খোলা আছে [1]।\n\n${list}\n\n**সূত্র:** BRAC সৌদি আরব গাইড › Background › Is it open now?`,
+    );
+    const view = historyView([turn("user", "open?"), a], now);
+    expect(view.turns[1]).toEqual({ role: "bot", text: `খোলা আছে [1]।\n\n${list}`, id: a.id, rate: true });
+  });
+
   it("starts at a question when the cap cut one from its answer", () => {
     const view = historyView([turn("bot", "an answer"), turn("user", "next"), turn("bot", "reply")], now);
     expect(view.turns.map((t) => t.text)).toEqual(["next", "reply"]);

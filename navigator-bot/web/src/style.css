@@ -97,6 +97,8 @@ button.pb-task:disabled b { color: var(--muted); }
   text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; vertical-align: middle;
 }
 .cite.pending { color: var(--muted); }
+/* Teal means checked against an official source (design/DESIGN.md): only when every source in the chip is official. */
+.cite.official .cite-chip { color: var(--teal-text); border-color: var(--teal); }
 .cite-chip:hover, .cite.open .cite-chip { background: var(--raised); }
 .cite-card {
   display: none; position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; width: min(320px, 80vw);
@@ -108,6 +110,9 @@ button.pb-task:disabled b { color: var(--muted); }
 .cite-card .cite-item:hover { background: var(--raised); }
 .cite-card .cite-site, .cite-card .cite-date { display: block; font-size: var(--t-small); color: var(--muted); }
 .cite-card .cite-says { display: block; font-weight: 600; margin: 2px 0 4px; }
+.cite-card .cite-quote { display: block; font-style: italic; color: var(--ink); margin: 0 0 4px; }
+.cite-card .cite-official { color: var(--teal-text); font-weight: 600; }
+.cite-card span.cite-item { cursor: default; }
 @media (hover: hover) { .cite:hover .cite-card, .cite:focus-within .cite-card { display: block; } }
 .cite.open .cite-card { display: block; }
 

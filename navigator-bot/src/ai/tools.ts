@@ -45,7 +45,7 @@ export interface ToolSession {
   news?: Promise<News>;
   /** The lines handed to the model with the guide text, once. */
   newsGiven?: string[];
-  /** The lines themselves, in the order shown, so code can link the ones the reply used (news-line.ts). */
+  /** The lines themselves, in the order shown, so code can name the ones the reply used (cited.ts). */
   newsLines?: NewsLine[];
   /** Searches made and pages opened, against their limits. */
   searches?: number;
@@ -270,12 +270,12 @@ function newsIds(session: ToolSession): { news_ids: string }[] {
     {
       news_ids:
         `If a sentence says something from the newer lines (${ids}), it must end with that line's id, like "[NW1]", ` +
-        "even if the guide says it too: code turns the id into a numbered link the person can open. No id, no link.",
+        "even if the guide says it too: code turns the id into a source the person can open. No id, no source.",
     },
   ];
 }
 
-/** The notes the model is given, remembered so code can link the one it tells (video-line.ts). */
+/** The notes the model is given, remembered so code can name the one it tells as a source (cited.ts). */
 function tellOf(kb: KnowledgeBase, session: ToolSession, notes: PersonNote[]) {
   const lines = notes.map((n) => passageLine(kb.people, n));
   session.people = [...(session.people ?? []), ...notes];

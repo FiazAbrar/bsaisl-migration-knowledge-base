@@ -38,6 +38,8 @@ export interface PersonNote {
   date: string;
   /** The second of the video it is said at. */
   second: number | undefined;
+  /** The video's title (videos.csv), for the card of its source; empty if not known. */
+  title?: string;
   /** The minute of the video, if this note's video may be sent to a person. */
   link: string | undefined;
 }

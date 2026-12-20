@@ -280,7 +280,7 @@ function renderWelcome(): void {
 
 // Bold, https links, and what a phone should open with a tap (links.ts).
 const TOKEN_RE = new RegExp(
-  String.raw`(${NAMED_LINK_SOURCE}|\[\d\](?:\s*\[\d\])*|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
+  String.raw`(${NAMED_LINK_SOURCE}|\[\d{1,2}\](?:\s*\[\d{1,2}\])*|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
   "gu",
 );
 
@@ -301,39 +301,47 @@ function safeLink(raw: string): HTMLAnchorElement | null {
 
 // Bot replies use a tiny Markdown subset: **bold**, bare links and line breaks.
 /**
- * The sources a sentence used, as ChatGPT and Claude show them: a small chip after it with the first paper's name
- * ("প্রথম আলো +1"). Pointing at it (or the first tap on a phone) shows a card with each source: the paper, what it
- * says and its date, each opening the article. Before the sources have come, while the reply is written, it is a
- * plain chip.
+ * The sources a sentence used, as ChatGPT and Claude show them: a small chip after it with the first source's name
+ * ("প্রথম আলো +1"), teal when every source in it is official. Pointing at it (or the first tap on a phone) shows a
+ * card with each source: who published it, its title, the source's own words if short, its date, each opening the
+ * page (a video at its minute). Before the sources have come, while the reply is written, it is a plain chip.
  */
 function citation(tok: string, notes: Map<string, Source>): HTMLElement {
   const chip = document.createElement("span");
   chip.className = "cite";
-  const numbers = [...new Set(tok.match(/\d/g) ?? [])];
+  const numbers = [...new Set(tok.match(/\d{1,2}/g) ?? [])];
   const sources = numbers.map((n) => notes.get(n)).filter((s) => s !== undefined);
   const first = sources[0];
-  const a = first ? safeLink(first.href) : null;
-  if (!first || !a) {
+  if (!first) {
     chip.textContent = t("sourceChip");
     chip.classList.add("pending");
     return chip;
   }
-  const label = `${nameAndDate(first).name}${sources.length > 1 ? ` +${sources.length - 1}` : ""}`;
-  a.textContent = label;
+  // An old official page on http is named but not opened: the page opens only https.
+  const a: HTMLElement = safeLink(first.href) ?? document.createElement("span");
+  if (a.tagName !== "A") a.tabIndex = 0;
+  a.textContent = `${nameAndDate(first).name}${sources.length > 1 ? ` +${sources.length - 1}` : ""}`;
   a.className = "cite-chip";
+  if (sources.every((s) => s.official)) chip.classList.add("official");
   a.setAttribute("aria-label", sources.map((s) => s.text).join("; "));
   const card = document.createElement("span");
   card.className = "cite-card";
   card.setAttribute("role", "tooltip");
   for (const source of sources) {
-    const item = safeLink(source.href);
-    if (!item) continue;
+    const link = safeLink(source.href);
+    const item: HTMLElement = link ?? document.createElement("span");
     item.className = "cite-item";
     item.replaceChildren();
     const { name, date } = nameAndDate(source);
     const site = document.createElement("span");
     site.className = "cite-site";
     site.textContent = name;
+    if (source.official) {
+      const checked = document.createElement("span");
+      checked.className = "cite-official";
+      checked.textContent = `✓ ${t("officialSource")}`;
+      site.append(" ", checked);
+    }
     item.append(site);
     if (source.title) {
       const says = document.createElement("span");
@@ -341,13 +349,20 @@ function citation(tok: string, notes: Map<string, Source>): HTMLElement {
       says.textContent = source.title;
       item.append(says);
     }
+    if (source.quote) {
+      const quote = document.createElement("span");
+      quote.className = "cite-quote";
+      quote.textContent = `«${source.quote}»`;
+      item.append(quote);
+    }
     const when = document.createElement("span");
     when.className = "cite-date";
-    when.textContent = [date, `${t("openSource")} ↗`].filter(Boolean).join(" · ");
+    const open = link ? `${t(source.video ? "watchMinute" : "openSource")} ↗` : "";
+    when.textContent = [date, open].filter(Boolean).join(" · ");
     item.append(when);
     card.append(item);
   }
-  // A phone has no pointing: the first tap shows the card, a source in it opens the article.
+  // A phone has no pointing: the first tap shows the card, a source in it opens the page.
   a.addEventListener("click", (e) => {
     if (!coarsePointer.matches || chip.classList.contains("open")) return;
     e.preventDefault();
@@ -380,10 +395,10 @@ function appendInline(parent: HTMLElement, line: string, notes: Map<string, Sour
     if (at > last) parent.appendChild(document.createTextNode(line.slice(last, at)));
     const tok = m[0];
     const named = namedLink(tok);
-    if (/^\[\d\]/.test(tok)) {
+    if (/^\[\d{1,2}\]/.test(tok)) {
       parent.appendChild(listItem ? document.createTextNode(tok) : citation(tok, notes));
     } else if (named) {
-      // A news source in the list: its name opens the page; what it says shows when pointed at.
+      // A source in the list (copy and share keep it): its name opens the page; its title shows when pointed at.
       const a = safeLink(named.href);
       if (a) {
         a.textContent = named.text;
@@ -425,7 +440,7 @@ function renderRich(target: HTMLElement, text: string): void {
   // The list of sources is in the chips: the page leaves it out, copy and share keep it.
   // A chip goes after the sentence's full stop, as in ChatGPT: "…নিচ্ছে।" then the chip, not before the "।".
   const shown = (notes.size > 0 ? withoutSourceList(text) : text).replace(
-    /((?:\s*\[\d\])+)([।.!?])(?=\s|$)/gu,
+    /((?:\s*\[\d{1,2}\])+)([।.!?])(?=\s|$)/gu,
     "$2$1",
   );
   for (const line of shown.split("\n")) {
@@ -690,7 +705,7 @@ function listenButton(bubble: HTMLElement): HTMLButtonElement {
     }
     synth.cancel(); // one answer at a time
     // biome-ignore lint/performance/useDomNodeTextContent: line breaks become pauses
-    const text = bubble.innerText.replace(/\n\s*(🎥|📰|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
+    const text = bubble.innerText.replace(/\n\s*(🎥|📰|📚|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
     const say = new SpeechSynthesisUtterance(text);
     const voice = speechVoice();
     if (voice) {

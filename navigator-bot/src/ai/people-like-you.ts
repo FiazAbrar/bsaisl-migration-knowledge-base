@@ -118,7 +118,7 @@ export function tellNow(n: PersonNote): string {
   const where = n.country ? ` in ${n.country}` : "";
   return (
     `Use the one closest to them, ${n.who}${where}: in one sentence say who it was, where and what happened to ` +
-    `them, end it with [${n.id}], then go on. It is one person's word.`
+    `them, put [${n.id}] at its end, before the full stop, then go on. It is one person's word.`
   );
 }
 
@@ -134,8 +134,9 @@ export function noteLine(n: PersonNote): string {
 
 export const HOW_TO_TELL =
   "If one of these has been where this person is or wants to go, tell it: one, at most two, each in a sentence that " +
-  'says who and where in plain words ("মাসকাটে লেবার কোর্টে গিয়েছিলেন এমন এক কর্মী বলেছেন, …"), and end that sentence with ' +
-  "its id, like [PN0123]. What is in brackets around a note is what the same person says just before or after it: " +
-  "read it, because it may change what the note means. The bot takes the id out and adds the link to that minute, so never write a link. It is what " +
+  'says who and where in plain words ("মাসকাটে লেবার কোর্টে গিয়েছিলেন এমন এক কর্মী বলেছেন, …"), and put its id at ' +
+  "the end of that sentence, before the full stop, like [PN0123]. What is in brackets around a note is what the same person says just before or after it: " +
+  "read it, because it may change what the note means. The bot turns the id into a source the person can open, the video " +
+  "at that minute, so never write a link. It is what " +
   "happened to one person, said as his word: never an instruction to the person you are talking to, never the rule, the normal price or pay, and where a guide says otherwise the guide wins. " +
   "It must fit your advice: no happy story of a road you warn against. If none fits, use none.";
