@@ -75,7 +75,7 @@ describe("MemoryStore", () => {
     expect((await store.recentTurns("u1", 2)).map((t) => t.text)).toEqual(["3", "4"]);
   });
 
-  it("deletes messages after 90 days and people 12 months after their last message", async () => {
+  it("keeps messages and people however old, until the person deletes them", async () => {
     await store.touch("old");
     await store.touch("recent");
     await store.addTurn("recent", "user", "old message");
@@ -86,9 +86,12 @@ describe("MemoryStore", () => {
     await database.db.execute(
       sql`UPDATE turns SET created_at = now() - interval '91 days' WHERE text = 'old message'`,
     );
-    expect(await store.purge()).toEqual({ turns: 1, users: 1 });
-    expect(await store.get("old")).toBeUndefined();
-    expect((await store.recentTurns("recent", 10)).map((t) => t.text)).toEqual(["new message"]);
+    expect(await store.purge()).toEqual({ turns: 0, users: 0 });
+    expect(await store.get("old")).toBeDefined();
+    expect((await store.recentTurns("recent", 10)).map((t) => t.text)).toEqual([
+      "old message",
+      "new message",
+    ]);
   });
 });
 

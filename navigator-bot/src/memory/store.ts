@@ -10,8 +10,9 @@ import { and, asc, desc, eq, gt, lt, sql } from "drizzle-orm";
 import type { Db } from "../db/client.ts";
 import { feedback, turns, users, verifyLog } from "../db/schema.ts";
 
-export const TURN_RETENTION_DAYS = 90;
-export const USER_RETENTION_DAYS = 365;
+/** Kept until the person deletes them (Abrar, 20 Dec 2026): no age limit. */
+export const TURN_RETENTION_DAYS = Number.POSITIVE_INFINITY;
+export const USER_RETENTION_DAYS = Number.POSITIVE_INFINITY;
 
 export type Channel = "whatsapp" | "telegram" | "web";
 
@@ -179,6 +180,8 @@ export class MemoryStore {
 
   /** Apply the retention rules. Returns how many rows were deleted. */
   async purge(now = new Date()): Promise<{ turns: number; users: number }> {
+    if (!Number.isFinite(TURN_RETENTION_DAYS) && !Number.isFinite(USER_RETENTION_DAYS))
+      return { turns: 0, users: 0 };
     const turnCutoff = new Date(now.getTime() - TURN_RETENTION_DAYS * 86_400_000);
     const userCutoff = new Date(now.getTime() - USER_RETENTION_DAYS * 86_400_000);
     const t = await this.db.delete(turns).where(lt(turns.createdAt, turnCutoff)).returning({ id: turns.id });

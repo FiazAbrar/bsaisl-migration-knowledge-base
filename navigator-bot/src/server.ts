@@ -293,6 +293,14 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
       const sid = sessionOf(c);
       if (!sid) return c.json({ error: "no_session" }, 401);
       const key = userKey(`web:${sid}`, config.userHashSecret);
+      // The same thread, with its cookie's clock restarted: it lasts as long as the browser keeps coming back.
+      setCookie(c, COOKIE, newSessionCookie(config.webSessionSecret, undefined, sid), {
+        httpOnly: true,
+        secure: isHttps(c),
+        sameSite: "Strict",
+        path: "/",
+        maxAge: SESSION_SECONDS,
+      });
       return c.json(historyView(await store.history(key, HISTORY_MAX_TURNS)));
     });
 

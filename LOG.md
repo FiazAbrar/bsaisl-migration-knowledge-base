@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · One browser keeps its thread for good · agent for Abrar
+
+- **Done:** the web cookie lives 400 days (about the most browsers keep) and is renewed every time the page loads the conversation, so a browser keeps one thread as long as it is used. Messages and people are no longer deleted by age: only "delete my data" removes them (Abrar). The privacy page and docs/PRIVACY.md say so.
+- **Checked by:** npm run check; the retention test now checks nothing is deleted by age.
+- **Open:** the live bot must use Neon (DATABASE_URL); Abrar is getting access from Angkon.
+
 ## 2026-12-20 · Web chat keeps its conversation across a reload or a new tab · agent for Abrar
 
 - **Done:** one browser, one thread. New route `GET /api/history` (`src/web/history.ts`, `MemoryStore.history`) returns this session's last 100 saved turns as the page shows them: Probash's text without the source line, the person's as saved (a photo or PDF as its one-line note), each answer's id, and whether to ask 👍/👎 (factual, not yet rated). Same-origin and cookie checks as the other routes; reads only, nothing new stored. On load the page (`web/src/history.ts`, `main.ts`) draws that conversation with the live rendering (links, chips, read aloud, copy, 👍/👎 under the latest answer) and scrolls to the end; with none, the home screen. The page stays blank at most 1.5 s while it asks, so home doesn't flash first. `/api/rate` takes an optional `turn_id`, so a restored answer's buttons rate that answer. "New chat" and "delete my data" are unchanged: both delete the person's turns on the server, so a reload after either shows home.

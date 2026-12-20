@@ -11,15 +11,15 @@ The Migration Navigator answers questions about working abroad from Bangladesh, 
 - **On the web page:** a random session cookie, valid for 24 hours. Your internet (IP) address is used only in scrambled form, to limit how many messages one network can send.
 - **Counters** that limit how many messages one person or network can send. They are deleted after about a day.
 - **Documents you send** (a photo, screenshot or PDF): we don't keep the file. It is sent to the AI service to be read, then dropped. We keep only a one-line note of what kind of document it was and the bot's reply.
-- **Voice messages you send:** we don't keep the recording. It is sent to the AI service to be written down as text, then dropped. The text is then treated exactly like a message you typed (kept for 90 days, with ID, passport, card and phone numbers removed first).
-- **Your answer to "Was this answer useful?"** (yes or no, on WhatsApp and Telegram): kept with that answer, to improve the answers, and deleted with it (after 90 days, or when you delete your data).
-- **Employer checks:** when you use "check company", we keep a record of the country, the company name or number you sent and the result, with nothing that links it to you, to check the checker works and to spot employer names used in scams. Deleted after 12 months.
+- **Voice messages you send:** we don't keep the recording. It is sent to the AI service to be written down as text, then dropped. The text is then treated exactly like a message you typed (kept until you delete your data, with ID, passport, card and phone numbers removed first).
+- **Your answer to "Was this answer useful?"** (yes or no, on WhatsApp and Telegram): kept with that answer, to improve the answers, and deleted with it when you delete your data.
+- **Employer checks:** when you use "check company", we keep a record of the country, the company name or number you sent and the result, with nothing that links it to you, to check the checker works and to spot employer names used in scams. Kept until we remove it; it holds nothing about you.
 
 Numbers that look like a phone, national ID (NID), passport or bank card number are removed from your message before it is stored or sent to the AI service. Please never send passwords, bank or card numbers, NID or passport numbers. In a voice message, numbers can only be removed after it has been written down, so please don't say these numbers aloud.
 
 ## How long we keep it
-- Messages: deleted after **90 days**.
-- The note about your situation: deleted **12 months after your last message**.
+- Messages: kept so your conversation is there when you come back, until you delete them with **delete my data**.
+- The note about your situation: kept with your messages, until you delete your data.
 - Send **delete my data** (or **আমার তথ্য মুছে দিন**, or /delete on Telegram, or the button on the web page) at any time to delete everything at once. **reset** also deletes everything and starts a new conversation.
 
 Using the bot means you agree to this. The bot's "help" message and the web page link to this policy.
