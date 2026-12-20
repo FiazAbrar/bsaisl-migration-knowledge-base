@@ -1,12 +1,12 @@
 # Working abroad from Bangladesh
 
-When people in Bangladesh want to work abroad, much of what they hear comes from someone who earns money if they go. We are collecting what is true in one place: what it costs, what the job pays, how to tell a false visa from a real one, and what to do when something goes wrong. A bot answers from it in Bangla, by text or voice.
+When people in Bangladesh want to work abroad, much of what they hear comes from someone who earns money if they go. We are collecting what is true in one place: what it costs, what the job pays, how to tell a false visa from a real one, what to do when something goes wrong abroad, how to send money home, and how to come back. A bot called Probash (প্রবাস) answers from it in Bangla, by text or voice.
 
 This is the work of the BRAC Student AI Solutions Lab (BSAISL), where undergraduate engineers and their mentors work on real problems at BRAC. BRAC IT funds and runs it.
 
 ## What it does
 
-A man is asked for Tk 6 lakh to go to Fiji for construction work. He asks the bot whether he should go. Part of its answer, put into English:
+A man is asked for Tk 6 lakh to go to Fiji for construction work. He asks Probash whether he should go. Part of its answer, put into English:
 
 > Don't say yes today at Tk 6 lakh. The High Commission puts the whole cost of going to Fiji at Tk 2 to 2.5 lakh, and never more than Tk 2.75 lakh. You are being asked for more than double.
 >
@@ -14,7 +14,7 @@ A man is asked for Tk 6 lakh to go to Fiji for construction work. He asks the bo
 >
 > Do you know a building trade, and how many years have you done it?
 
-Those figures are in [our part on Fiji](global/other-destinations/README.md#fiji), each with a link to the page it came from. The bot has no public address yet. Its code is in [navigator-bot](navigator-bot/).
+Those figures are in [our part on Fiji](global/other-destinations/README.md#fiji), each with a link to the page it came from. Probash has no public address yet. Its code is in [navigator-bot](navigator-bot/).
 
 ## The guides
 
@@ -32,13 +32,14 @@ Each guide is also there as a Word file, in the same folder.
 
 ## Can you trust it?
 
-Every guide is built from laws, government sites, newspapers, studies and more than 800 YouTube videos, many of them people telling their own story. The small number after a sentence opens its source: **[12]** is official, **[N12]** is a newspaper, study, NGO or video. We keep a copy of each source and the exact words we relied on.
+Every guide is built from laws, government sites, newspapers, studies and about 1,100 YouTube videos, many of them people telling their own story. The small number after a sentence opens its source: **[12]** is official, **[N12]** is a newspaper, study, NGO or video. We keep a copy of each source and the exact words we relied on.
 
 What to be careful about:
 
 - AI did most of the research, writing and checking. Few people who have made the journey have read it yet.
 - We haven't rung the phone numbers to check them.
-- Videos show what can happen, not how often. Some people who make them sell visas.
+- Videos show what can happen, not how often. So a sentence that rests on videos says who is speaking (their own story, something they saw, something they heard), says "most" or "many" only with a count of the people behind it, and names anyone who sells visas, courses or services. How this is done: [METHOD-videos.md](METHOD-videos.md).
+- In December 2026, readers who had not done the work checked a random sample of about 600 of those sentences against the videos: about 3 in 100 were wrong or said more than the speaker did. Those were fixed; others like them remain.
 - Rules and prices change. Check with BMET or the embassy before anyone pays.
 - Where we don't know, the guide says **Need to know**.
 

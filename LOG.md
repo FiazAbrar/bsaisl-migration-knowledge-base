@@ -18,6 +18,11 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · README: Probash, the wider scope, how videos are used · agent for Abrar
+
+- **Done:** the front page names the bot Probash, says the guides cover life abroad, money home and coming back as well as going, gives about 1,100 videos (was "more than 800"), explains how a video sentence says who speaks, counts and names sellers (link to METHOD-videos.md), and gives the measured error of the video sentences (about 3 in 100, 20 Dec 2026).
+- **Checked by:** read through; figures from `passes/2026-12-20-video-method/measure2-*.md`.
+
 ## 2026-12-20 · Bot: the old prompt back, audited; read_transcript; no choice buttons; Probash · agent for Abrar
 
 - **Done:** the 3,650-word prompt rewrite gave bad first replies (a menu of jobs, an unasked broker warning, "glad to hear it"), so the earlier full prompt is back (Abrar), named Probash. Audited and changed: no numbered menus or option lists in questions, no praise of the wish, no default "what work" question, stories allowed for people just starting, no 120-word cap, the judgment on stories with its reasons (a story shows what can happen, not how often; "usually" needs a count; sellers named; a fee or rule from a video alone is never fact). Kept out: the notes added after each lookup, the edit pass, the choice buttons under replies (web and WhatsApp). New tool `read_transcript`: given a people_like_you note id, the transcript around that minute (`src/kb/transcripts.ts`, every timestamp form; a long untimed stretch is cut around the note's own quote); its words are not added to what figures are checked against, so a number only a transcript gives is caught.
