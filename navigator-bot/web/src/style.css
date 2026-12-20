@@ -167,19 +167,6 @@ svg { width: 1em; height: 1em; flex: none; }
 
 .topbar-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
 
-.call-pill {
-  display: inline-flex; align-items: center; gap: 8px;
-  min-height: 40px; padding: 6px 14px 6px 6px;
-  border-radius: 999px; text-decoration: none;
-  background: var(--magenta-tint); color: var(--ink-soft); font-size: 0.85rem;
-  border: 1px solid var(--magenta-tint-2);
-}
-.call-pill svg {
-  width: 28px; height: 28px; padding: 6px; border-radius: 50%;
-  background: var(--magenta); color: var(--on-magenta);
-}
-.call-pill strong { color: var(--magenta-ink); letter-spacing: 0.02em; }
-.call-pill:hover { border-color: var(--magenta); }
 
 /* Running stitch under the top bar */
 .stitch {
@@ -403,8 +390,7 @@ textarea:focus-visible { outline: none; }  /* the whole input shell shows focus 
   .topbar { gap: 8px; padding: 8px 12px; min-height: 56px; }
   .topbar-title { font-size: 0.98rem; }
   .call-label { display: none; }
-  .call-pill { padding-right: 10px; }
-  .hint { display: none; }
+    .hint { display: none; }
   .chat-inner { padding-top: 14px; }
   .home-mark { width: 52px; height: 52px; font-size: 28px; border-radius: 16px; }
   .home-title { font-size: 1.25rem; margin: 14px 0 18px; }
