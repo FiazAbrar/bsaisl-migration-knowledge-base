@@ -170,7 +170,7 @@ describe("the step-size guard", () => {
     expect(
       stepInputTokens({
         inputTokens: 500,
-        inputTokenDetails: { noCacheTokens: 500, cacheReadTokens: 80_000, cacheWriteTokens: 10_000 },
+        inputTokenDetails: { noCacheTokens: 10_500, cacheReadTokens: 80_000, cacheWriteTokens: 10_000 },
       }),
     ).toBe(90_500);
     expect(stepInputTokens({ inputTokens: 1_000 })).toBe(1_000);

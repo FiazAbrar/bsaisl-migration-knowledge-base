@@ -40,10 +40,14 @@ export function stepInputTokens(usage: {
   };
 }): number {
   const d = usage.inputTokenDetails ?? {};
-  const parts = (d.noCacheTokens ?? 0) + (d.cacheReadTokens ?? 0) + (d.cacheWriteTokens ?? 0);
-  // Through OpenRouter, inputTokens counts cache writes twice: a first step that wrote 69,487 tokens reported 138,978,
-  // and the guard stopped an answer that was well under 100k (local test, 20 Dec 2026). The parts are what is billed.
-  return parts > 0 ? parts : (usage.inputTokens ?? 0);
+  const noCache = d.noCacheTokens ?? 0;
+  const read = d.cacheReadTokens ?? 0;
+  const write = d.cacheWriteTokens ?? 0;
+  if (noCache + read + write === 0) return usage.inputTokens ?? 0;
+  // Through OpenRouter the tokens written to the cache are also counted as uncached, and inputTokens adds them a third
+  // time: a step that read 69,322 and wrote 17,943 reported 17,955 uncached and 105,220 in all, yet was billed below
+  // 100k (local test, 20 Dec 2026). Where the uncached part already holds the writes, don't add them again.
+  return noCache >= write ? noCache + read : noCache + read + write;
 }
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
