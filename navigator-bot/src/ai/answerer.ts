@@ -60,6 +60,8 @@ export interface AiAnswererOptions {
   temperature?: number;
   /** After reading guide text, the model must open a source or say why what it read is enough (factory.ts turns it on). */
   decideSources?: boolean;
+  /** Whether the answering models think before answering (a reasoning budget is set). */
+  thinks?: boolean;
 }
 
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
@@ -170,6 +172,16 @@ interface Generated {
   cutOff: boolean;
   /** What it looked up on the way: its tool calls and their results, without the reply. */
   read: ModelMessage[];
+}
+
+/**
+ * Whether a tool may be forced on this model. Anthropic refuses a forced tool choice ("required" or one named tool) when
+ * the model is thinking, and Sonnet and Opus 5.5 think by default: forced, every answer from Sonnet, the fallback
+ * model, failed (local test, 20 Dec 2026). Those get the same choice narrowed to the same tools, but not forced.
+ */
+export function canForceTools(model: LanguageModel, thinks = false): boolean {
+  const id = typeof model === "string" ? model : ((model as { modelId?: string }).modelId ?? "");
+  return !thinks && !/claude-(sonnet|opus)/i.test(id);
 }
 
 export class AiAnswerer implements Answerer {
@@ -366,6 +378,7 @@ export class AiAnswerer implements Answerer {
     mustRead = false,
     live?: Live,
   ): Promise<Generated> {
+    const forcing = canForceTools(model, this.opts.thinks);
     const options: CallOptions = {
       model,
       instructions: system,
@@ -391,7 +404,9 @@ export class AiAnswerer implements Answerer {
         ...(stepNumber >= MAX_STEPS - 1 ? { toolChoice: "none" as const } : {}),
         // A second try after a reply that opened nothing starts by opening sections: asked nicely, it didn't always.
         ...(mustRead && stepNumber === 0
-          ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
+          ? forcing
+            ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
+            : { activeTools: ["read_sections"] as never }
           : {}),
         // Once guide text has been read, the model decides out loud whether to open a source behind it: offered as a
         // choice, it never looked (20 Dec 2026). It may open one, or say in a line why what it read is enough.
@@ -400,7 +415,10 @@ export class AiAnswerer implements Answerer {
         session.ids.length > 0 &&
         stepNumber > 0 &&
         stepNumber < MAX_STEPS - 2
-          ? { activeTools: ["open_source", "sources_enough"] as never, toolChoice: "required" as const }
+          ? {
+              activeTools: ["open_source", "sources_enough"] as never,
+              toolChoice: forcing ? ("required" as const) : ("auto" as const),
+            }
           : {}),
       }),
       ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),

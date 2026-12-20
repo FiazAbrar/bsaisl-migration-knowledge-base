@@ -440,3 +440,14 @@ describe("withCachePoint", () => {
     expect(marks(next)).toEqual([false, false, false, false, false, true]);
   });
 });
+
+describe("canForceTools", () => {
+  it("never forces a tool on a model that thinks: Anthropic refuses it", async () => {
+    const { canForceTools } = await import("../../src/ai/answerer.ts");
+    const m = (modelId: string) => ({ modelId }) as never;
+    expect(canForceTools(m("anthropic/claude-haiku-5.5"))).toBe(true);
+    expect(canForceTools(m("anthropic/claude-haiku-5.5"), true)).toBe(false);
+    expect(canForceTools(m("anthropic/claude-sonnet-5.5"))).toBe(false);
+    expect(canForceTools(m("anthropic/claude-opus-5.5"))).toBe(false);
+  });
+});
