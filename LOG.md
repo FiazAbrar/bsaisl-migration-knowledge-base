@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot: one short system prompt instead of patches · agent for Abrar
+
+- **Why:** the prompt had grown to 10,883 words, one rule for each bad answer, many contradicting each other, and code added 1,000 to 2,000 more words of instructions after every guide lookup, which won over the prompt because they came last. Abrar asked for it to be audited and simple.
+- **Done:** `prompts/system.md` rewritten from scratch, about 3,300 words: who writes and why the bot exists, where knowledge comes from (guides, who_hires, people_like_you, web), six rules never broken, how to answer, reading the guides right, what the bot can do, how it looks, four example replies. Country-specific patches (huroob's days, one medical total, Oman's RO 90) are out: they belong in the guides. The note after each lookup is one short paragraph that points back to the prompt. No fixed word count: as short as fully answers them, usually one phone screen. The two hard-coded lines in `prompt.ts` are gone. The code now stops if the prompt loses a slot it fills, or has one it doesn't, instead of a test of the prompt's wording; the tests that checked the old wording are removed.
+- **Where:** `navigator-bot/prompts/system.md`, `navigator-bot/src/ai/tools.ts`, `navigator-bot/src/ai/prompt.ts`, tests in `navigator-bot/test/ai/`.
+- **Checked by:** `npm run check` (one start-up test fails at times in the full run and passes alone), `kb:check`. Abrar reads the answers on his own bot.
+
 ## 2026-12-20 · Bot: the rewrite pass, style retries and "no stories for starters" taken out · agent for Abrar
 
 - **Why:** Abrar asked for the patches out. Each bad answer of the last weeks had got a code patch on top of the prompt: a second AI call that rewrote replies, retries for style, and a rule that kept other people's stories from anyone starting out. The reply the model writes is now the reply.

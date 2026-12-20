@@ -194,14 +194,6 @@ describe("helpers", () => {
     expect(whereWeAre(context, "oman na hole saudi?")).toHaveLength(2);
     expect(whereWeAre(emptyContext, "saudi")).toEqual([]);
   });
-  it("has one way to answer: no rule that forces a question or a repeat", () => {
-    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
-    expect(prompt).toContain("Before every reply, decide three things");
-    // 18 Dec 2026 review: these made every reply end in a question and repeat the route's status.
-    expect(prompt).not.toContain("one question in each reply");
-    expect(prompt).not.toContain("never wait for a follow-up");
-    expect(prompt).not.toContain("whatever language or script the person writes in");
-  });
   it("knows from the cited sections which countries' status was already given, in any earlier reply", () => {
     const bot = (id: number, text: string) => ({ id, role: "bot" as const, text, createdAt: new Date() });
     const turns = [
@@ -259,41 +251,6 @@ describe("helpers", () => {
         "SR 800; 8,250 টাকা; 5 লাখ; 5 বছর. Don't give them again; if the new question needs one, refer back to it in a few words.",
     );
     expect(figuresIn("কোনো সংখ্যা নেই।\n*সূত্র:* 2 বছর")).toEqual([]);
-  });
-  it("holds the Phase 3 fixes in the prompt: official facts, follow-ups, warmth, plain sources, totals, dates", () => {
-    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
-    // Mixed sources: only the quoted part is reported; the Najiz rule stays official.
-    expect(prompt).toContain("only this is reported");
-    expect(prompt).toContain("Najiz route for unpaid wages is an official rule");
-    expect(prompt).not.toContain("any other figure in it is a reported one");
-    // Repetition: an offer is checked once; the debt sum isn't redone.
-    expect(prompt).toContain("The check is done once for each offer");
-    expect(prompt).toContain("unless an earlier reply already gave that sum");
-    // Warmth for hardship told as a question, never a stock line.
-    expect(prompt).toContain("Often the hardship is in the question itself");
-    expect(prompt).toContain('"I understand your concern"');
-    // No research-log wording, in any language: one rule about whose words the guides are, not a list of phrases
-    // (Phase 5). Uncertainty is still said.
-    expect(prompt).toContain('you never talk about "the guide" or what it has');
-    expect(prompt).not.toContain("UAE গাইডে");
-    expect(prompt).toContain("When something isn't known, say that plainly");
-    expect(prompt).not.toContain("say the guide doesn't cover it");
-    // Totals, day counts and fee dates.
-    expect(prompt).toContain("already has every fee in that list in it, the medical too");
-    expect(prompt).toContain("huroob's 60 days are the time to move or leave after the report");
-    expect(prompt).toContain("never as a reason to do a step sooner than the guide says");
-  });
-  it("holds the Phase 5 rules: what-ifs, a closed route said once, sections over summaries, corrections, the voice", () => {
-    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
-    expect(prompt).toContain('A "suppose" or "if" question');
-    expect(prompt).toContain(
-      "once they have been told a route is closed, say it again only if they ask to go",
-    );
-    expect(prompt).toContain("where a summary and a section differ, the section wins");
-    expect(prompt).toContain("Correct an earlier reply only when a section you opened for this reply shows");
-    expect(prompt).not.toContain("Tk 225");
-    expect(prompt).toContain("**How it sounds.**");
-    expect(prompt).toContain("Oman's resident card, রেসিডেন্ট কার্ড");
   });
   it("reads OpenRouter's reported cost", () => {
     expect(costOf({ openrouter: { usage: { cost: 0.0123 } } })).toBe(0.0123);

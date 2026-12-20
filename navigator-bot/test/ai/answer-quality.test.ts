@@ -71,69 +71,6 @@ describe("1. money sums use only figures that were read or given", () => {
       unsupportedNumbers("Visit visas cost RO 5 to RO 30.", ["Fees are RO 5 to 30 for visit visas."]),
     ).toEqual([]);
   });
-  it("tells the model to call pay pay, never to assume a living cost, and to say what a sum leaves out", () => {
-    const p = prompt();
-    expect(p).toContain("call it the pay, never what they keep or save");
-    expect(p).toContain(
-      "say in the same sentence that it is the shortest it could take, before food and rent",
-    );
-    expect(p).toContain("If the pay or the price itself is missing, say the sum can't be done without it");
-    expect(p).toContain("Never put in a living cost, deduction, exchange rate or pay of your own");
-    expect(p).toContain("never join figures from different sources into one");
-    // The replay of 19 Dec 2026 based "6 months" on one mall worker's RO 150, not the agreed RO 90 (about 10 months).
-    expect(p).toContain("one person's higher pay may follow as one case, never as the basis");
-    expect(p).toContain('3 lakh against 1,00,780 is "almost three times", not "more than three times"');
-  });
-  it("no longer tells it to take off food and phone with an assumed figure (the reminder after reading)", async () => {
-    const id = kb.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
-    const session: ToolSession = { seen: [], sections: [], ids: [] };
-    const out = JSON.stringify(
-      await guideTools(kb, session).read_sections.execute?.(
-        { they_are: "deciding", section_ids: [id], case_words: ["cleaner"] },
-        { toolCallId: "t", messages: [], context: {} as never },
-      ),
-    );
-    expect(out).toContain("do the sum on the pay alone and say it is the shortest it could take");
-    expect(out).not.toContain("if you assumed a figure");
-  });
-});
-
-describe("2. law, practice and what isn't confirmed are told apart", () => {
-  it("names an agreement as an agreement, keeps conditions with their rule, and avoids absolute words", () => {
-    const p = prompt();
-    expect(p).toContain("**Law, practice, or not known.**");
-    expect(p).toContain(
-      "An agreement between two governments, a guideline, a contract or an employer's habit is not the law",
-    );
-    expect(p).toContain('never "আইন অনুযায়ী" or "by law"');
-    expect(p).toContain(
-      "What happens in practice (what observers, news or workers report) is said as reported",
-    );
-    expect(p).toContain(
-      'Use "always", "never", "illegal", "isn\'t real" or "must" only where the section says it that firmly',
-    );
-    // The police clearance Oman asks for only if someone wants it was listed as needed (19 Dec 2026).
-    expect(p).toContain(
-      'a paper needed "only if someone asks for it" or "for some jobs" is never said as one everybody needs',
-    );
-  });
-});
-
-describe("3. a visa check online is explained with its limits", () => {
-  it("says what a found and a not-found visa mean, and never calls one fake on a lookup alone", () => {
-    const p = prompt();
-    expect(p).toContain("**Checking a visa online.**");
-    expect(p).toContain("A visa that comes up shows only that the visa exists");
-    expect(p).toContain("a failed lookup alone doesn't prove it is fake");
-    expect(p).toContain("be an application number instead of the visa number");
-    expect(p).toContain("Never say they were cheated, or that the visa is fake, on a lookup alone");
-    expect(p).toContain('A visa not found online is "not confirmed", never "fake" on that alone');
-  });
-  it("gives a worker in trouble abroad the embassy's labour wing after the local complaint", () => {
-    expect(prompt()).toContain(
-      "then the Bangladesh Embassy's labour wing with the number the country's guide gives",
-    );
-  });
 });
 
 describe("4. the conversation is built on, not repeated", () => {
@@ -176,29 +113,6 @@ describe("4. the conversation is built on, not repeated", () => {
     ]);
     expect(questionsAsked(withTurns([bot(1, "Oman is closed to new work visas.")]))).toEqual([]);
     expect(whereWeAre(withTurns([bot(1, "Oman is closed to new work visas.")]), "ok")).toEqual([]);
-  });
-  it("tells the model to put a 'considering everything' question together, and not to ask again", () => {
-    const p = prompt();
-    expect(p).toContain(
-      '"Considering everything", "ager sob kotha", "based on what I told you" asks you to put it together',
-    );
-    expect(p).toContain(
-      '"This conversation" lists the questions earlier replies asked. Don\'t ask any of them again.',
-    );
-  });
-});
-
-describe("5. sources are named the same way every time", () => {
-  it("has four kinds of source, never 'the guide', and different figures as different things, not corrections", () => {
-    const p = prompt();
-    expect(p).toContain("**Four kinds of source, said the same way every time.**");
-    expect(p).toContain('Never "the guide" as the source of anything');
-    expect(p).toContain(
-      "A figure, its date and its source, once given in this conversation, are given the same way after that",
-    );
-    expect(p).toContain('never call the other a mistake or "correct" to it');
-    // Kept from Phase 5: a correction needs a section opened for this reply.
-    expect(p).toContain("Correct an earlier reply only when a section you opened for this reply shows");
   });
 });
 

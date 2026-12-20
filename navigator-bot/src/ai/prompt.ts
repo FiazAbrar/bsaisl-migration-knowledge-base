@@ -175,6 +175,21 @@ export function systemPrompt(kb: KnowledgeBase, ctx: PromptContext, today = new 
  * every guide's contents): the answerer marks it for prompt caching so every conversation reuses it.
  * `conversation` is this person's: what the bot remembers about them.
  */
+/**
+ * Puts each value into its {{SLOT}} in prompts/system.md. Stops if the prompt lost a slot the code fills, or has one the
+ * code doesn't: either would quietly cut the guides out of what the model sees.
+ */
+export function fillSlots(template: string, slots: Record<string, string>): string {
+  const missing = Object.keys(slots).filter((s) => !template.includes(s));
+  if (missing.length > 0) throw new Error(`prompts/system.md has lost ${missing.join(", ")}`);
+  let out = template;
+  for (const [slot, value] of Object.entries(slots)) out = out.replaceAll(slot, value);
+  const left = out.match(/\{\{[A-Z_]+\}\}/g);
+  if (left)
+    throw new Error(`prompts/system.md has slots the code doesn't fill: ${[...new Set(left)].join(", ")}`);
+  return out;
+}
+
 export function systemPromptParts(
   kb: KnowledgeBase,
   ctx: PromptContext,
@@ -188,28 +203,20 @@ export function systemPromptParts(
     .listGuides("shared")
     .map((g) => `${title(g.title)} (${g.slug})`)
     .join(", ");
-  const filled = promptTemplate()
-    .replaceAll("{{TODAY}}", today.toISOString().slice(0, 10))
-    .replaceAll("{{COUNTRIES}}", countries)
-    .replaceAll("{{SHARED_GUIDES}}", shared)
-    .replaceAll("{{COUNTRY_SUMMARIES}}", countrySummaries(kb))
-    .replaceAll("{{KB_BUILT_AT}}", kb.meta.guidesUpdated)
-    .replaceAll("{{SHARED_CONTENTS}}", contentsOf(kb, "shared"))
-    .replaceAll("{{COUNTRY_CONTENTS}}", contentsOf(kb, "country"));
+  const slots: Record<string, string> = {
+    "{{TODAY}}": today.toISOString().slice(0, 10),
+    "{{COUNTRIES}}": countries,
+    "{{SHARED_GUIDES}}": shared,
+    "{{COUNTRY_SUMMARIES}}": countrySummaries(kb),
+    "{{KB_BUILT_AT}}": kb.meta.guidesUpdated,
+    "{{SHARED_CONTENTS}}": contentsOf(kb, "shared"),
+    "{{COUNTRY_CONTENTS}}": contentsOf(kb, "country"),
+  };
+  const filled = fillSlots(promptTemplate(), slots);
 
   // Here, next to the messages, because the model kept missing these two rules in the long fixed part, and a reply
   // written without opening a guide never sees the reminder in tools.ts.
-  const memory: string[] = [
-    'How to sound, every time: never use the word স্বাভাবিক (normal) about a feeling, not even to say it is not normal, and never write "বুঝতে পারছি"; say something about this person\'s own case ' +
-      "instead. Never state as known what they haven't told you: that they have an offer, where they live, who the " +
-      "sponsor is, that they were cheated. If it matters for your answer, ask. If " +
-      "their message only says thanks, that they feel better, or good night, with no question about going abroad, the " +
-      "whole reply is one or two warm lines: no advice, no reminder about money, papers or what to do tomorrow.",
-    "If they want to go and ask how, what they need or where to begin (see Lead them): as soon as they have named a " +
-      "country or a kind of work, open that guide before you answer, also when the country is shut. In those replies no " +
-      "number of people, no date, no price and no pay unless they asked; don't ask what they have just told you, and " +
-      "never write that you haven't looked at something yet: look.",
-  ];
+  const memory: string[] = [];
   memory.push(`Channel: ${ctx.channel}.`);
   memory.push(
     ctx.lang === "en"
