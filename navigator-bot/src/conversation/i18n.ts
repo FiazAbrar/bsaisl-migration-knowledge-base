@@ -4,6 +4,7 @@
  * Texts are Markdown (`**bold**`); each channel converts it to its own format.
  */
 
+import { withoutPhones } from "../ai/numbers.ts";
 import type { RefusalReason } from "../guard/guard.ts";
 import { MAX_CHARS } from "../guard/guard.ts";
 
@@ -25,17 +26,12 @@ export const HELP_LINE: Record<Lang, string> = {
 };
 
 /**
- * A fixed message as a channel shows it. The web page shows no phone number anywhere (Abrar's rule), so there
- * the urgent-help sentence is taken out; WhatsApp and Telegram keep it.
+ * A fixed message, or a check's fixed answer, as a channel shows it. The web page shows no phone number anywhere
+ * (Abrar's rule), so there every sentence that gives one is taken out: the urgent-help line, the Probashi helpline
+ * under a check's answer, an embassy's number in a check's steps. WhatsApp and Telegram keep them.
  */
-export function forChannel(text: string, lang: Lang, channel: "whatsapp" | "telegram" | "web"): string {
-  if (channel !== "web") return text;
-  return text
-    .split(HELP_LINE[lang])
-    .map((part) => part.replace(/[ \t]+$/, ""))
-    .join("")
-    .replace(/\n+$/, "")
-    .trim();
+export function forChannel(text: string, channel: "whatsapp" | "telegram" | "web"): string {
+  return channel === "web" ? withoutPhones(text) : text;
 }
 
 /** What the bot can do here, so the examples and buttons offer only what is switched on. */

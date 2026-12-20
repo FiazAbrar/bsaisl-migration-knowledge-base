@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · No phone number in check answers on the web page · agent for Abrar
+
+- **Done:** the web page now shows no phone number in the visa, employer and document check answers either (PR #84 did this for the busy and limit messages only). On the web, every sentence that gives a phone number is taken out of a fixed message or check answer: an international number (+ and 7 or more digits) or a short line after "helpline", "call", "ফোন" and the like (16135, 16768). A bullet or step left empty goes too. WhatsApp and Telegram are unchanged. Catalog lines that mixed an email and a phone in one sentence (Malaysia, Kyrgyzstan, Oman ROP, Congo ACPCE) were split so the email stays on the web; the document check's help line now reads "For questions or a problem, call the …" as one sentence. AI answers, and the numbers they cite from the guides, are not touched.
+- **Where:** `navigator-bot/src/ai/numbers.ts` (`hasPhone`, `withoutPhones`), `src/conversation/i18n.ts` (`forChannel`), `src/conversation/pipeline.ts` (applied to every check answer and saved that way in the history), `src/checks/visa/catalog.ts`, `src/checks/company/catalog.ts`, `src/checks/documents/assess.ts`; tests in `test/conversation/web-no-phone.test.ts` and the company, visa and document check tests.
+- **Checked by:** unit tests (every catalog line and every visa and employer check message, both languages, has no phone number on the web and is unchanged on WhatsApp/Telegram); `npm run check` and `kb:check` pass. No model call.
+- **Open:** the Oman embassy labour wing and Japan's immigration call centre lines are phone-only, so on the web those bullets are gone.
+
 ## 2026-12-21 · Prompt cache works again: max_tool_calls removed · agent for Abrar
 
 - **Done:** every reply missed the prompt cache and paid the fixed 70k tokens in full. Cause, found by replaying the bot's exact requests: OpenRouter's max_tool_calls (sent per step since the web search change) makes every request miss the cache; with it 0 tokens read, without it the whole prefix read. It's gone; the search cap stays in the tool (8 pages, two searches) and the model is told when an answer has used its searches. The fixed session_id stays.

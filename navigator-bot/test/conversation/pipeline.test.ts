@@ -144,11 +144,11 @@ describe("Conversation", () => {
     expect(busy?.text).toBe("প্রবাস এখন খুব ব্যস্ত। এক মিনিট পরে আবার চেষ্টা করুন।");
     for (const lang of ["bn", "en"] as const) {
       for (const text of Object.values(MESSAGES[lang].refusal)) {
-        expect(forChannel(text, lang, "web")).not.toMatch(/16135|9610102030/);
-        expect(forChannel(text, lang, "whatsapp")).toBe(text);
-        expect(forChannel(text, lang, "telegram")).toBe(text);
+        expect(forChannel(text, "web")).not.toMatch(/16135|9610102030/);
+        expect(forChannel(text, "whatsapp")).toBe(text);
+        expect(forChannel(text, "telegram")).toBe(text);
       }
-      expect(forChannel(MESSAGES[lang].refusal.budget, lang, "whatsapp")).toContain(HELP_LINE[lang]);
+      expect(forChannel(MESSAGES[lang].refusal.budget, "whatsapp")).toContain(HELP_LINE[lang]);
     }
     expect((await c.handle(msg("help", { channel: "web", userKey: `${user}-3` })))?.text).not.toMatch(
       /16135/,

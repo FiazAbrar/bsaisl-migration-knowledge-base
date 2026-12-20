@@ -818,9 +818,9 @@ export const VISA_CATALOG: readonly VisaCatalogEntry[] = [
     checks: [MY_PRA, MY_EVISA],
     fallback: LL(
       [
-        "The Malaysian High Commission's visa section in Dhaka will say whether a visa is real: dhaka@imi.gov.my, +88 02 4108 1918.",
+        "The Malaysian High Commission's visa section in Dhaka will say whether a visa is real: dhaka@imi.gov.my. Phone: +88 02 4108 1918.",
       ],
-      ["ঢাকার মালয়েশিয়ান হাইকমিশনের ভিসা শাখা ভিসা আসল কি না জানাবে: dhaka@imi.gov.my, +88 02 4108 1918।"],
+      ["ঢাকার মালয়েশিয়ান হাইকমিশনের ভিসা শাখা ভিসা আসল কি না জানাবে: dhaka@imi.gov.my। ফোন: +88 02 4108 1918।"],
     ),
     warnings: LL(
       [
@@ -889,10 +889,10 @@ export const VISA_CATALOG: readonly VisaCatalogEntry[] = [
     checks: [KG_EVISA],
     fallback: LL(
       [
-        "Ask the Foreign Ministry with your name, passport number, company and reference number: Visa Center WhatsApp +996703428865, 24-hour hotline +996999312002, e-visa@mfa.gov.kg.",
+        "Ask the Foreign Ministry with your name, passport number, company and reference number: e-visa@mfa.gov.kg. Visa Center WhatsApp +996703428865, 24-hour hotline +996999312002.",
       ],
       [
-        "আপনার নাম, পাসপোর্ট নম্বর, কোম্পানি ও রেফারেন্স নম্বর দিয়ে পররাষ্ট্র মন্ত্রণালয়ে জিজ্ঞেস করুন: ভিসা সেন্টার হোয়াটসঅ্যাপ +996703428865, ২৪ ঘণ্টার হটলাইন +996999312002, e-visa@mfa.gov.kg।",
+        "আপনার নাম, পাসপোর্ট নম্বর, কোম্পানি ও রেফারেন্স নম্বর দিয়ে পররাষ্ট্র মন্ত্রণালয়ে জিজ্ঞেস করুন: e-visa@mfa.gov.kg। ভিসা সেন্টার হোয়াটসঅ্যাপ +996703428865, ২৪ ঘণ্টার হটলাইন +996999312002।",
       ],
     ),
     warnings: LL(
@@ -991,11 +991,11 @@ export const VISA_CATALOG: readonly VisaCatalogEntry[] = [
     checks: [OM_ROP],
     fallback: LL(
       [
-        "An employment visa's status shows only in the sponsor's eVisa account: ask the employer for the visa PDF, or call the ROP eVisa centre on +968 22848200 (Info-OmaneVisa@rop.gov.om).",
+        "An employment visa's status shows only in the sponsor's eVisa account: ask the employer for the visa PDF, or ask the ROP eVisa centre (Info-OmaneVisa@rop.gov.om). Phone: +968 22848200.",
         "The Bangladesh Embassy in Muscat's labour wing confirms that a demand letter and block visa number (BEM/04/010/…) are attested: +968 24698440.",
       ],
       [
-        "চাকরির ভিসার অবস্থা শুধু স্পন্সরের ই-ভিসা অ্যাকাউন্টে দেখা যায়: নিয়োগকর্তার কাছে ভিসার PDF চান, অথবা ROP ই-ভিসা সেন্টারে +968 22848200 নম্বরে ফোন করুন (Info-OmaneVisa@rop.gov.om)।",
+        "চাকরির ভিসার অবস্থা শুধু স্পন্সরের ই-ভিসা অ্যাকাউন্টে দেখা যায়: নিয়োগকর্তার কাছে ভিসার PDF চান, অথবা ROP ই-ভিসা সেন্টারে জিজ্ঞেস করুন (Info-OmaneVisa@rop.gov.om)। ফোন: +968 22848200।",
         "মাসকটে বাংলাদেশ দূতাবাসের শ্রম উইং জানাবে ডিমান্ড লেটার ও ব্লক ভিসা নম্বর (BEM/04/010/…) সত্যায়িত কি না: +968 24698440।",
       ],
     ),

@@ -247,6 +247,16 @@ describe("employer check flow", () => {
     expect((await store.get(user))?.checkFlow ?? null).toBeNull();
   });
 
+  it("on the web, the same answer has no phone number; WhatsApp keeps the helpline", async () => {
+    const web = (text: string): IncomingMessage => ({ ...msg(text), channel: "web" });
+    const c = conversation();
+    await c.handle(web("check company"));
+    const r = await c.handle(web("Saudi Arabia"));
+    expect(r?.text).toContain("BMET checks a visa for free");
+    expect(r?.text).not.toMatch(/16135|9610102030|Help:/);
+    expect(JSON.stringify(await store.recentTurns(user, 20))).not.toContain("16135");
+  });
+
   it("asks again when the answer names no country at all", async () => {
     const c = conversation();
     await c.handle(msg("check company"));

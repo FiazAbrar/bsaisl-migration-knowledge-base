@@ -198,7 +198,7 @@ const T = {
       "A screenshot can be edited. The safest check is to search the official register yourself.",
     notProof:
       "This is a first check, not proof that the document is real or fake. Also check the BMET permission letter for your job: the employer's name and city must match.",
-    help: (h: string) => `Questions or a problem? Call the ${h}.`,
+    help: (h: string) => `For questions or a problem, call the ${h}.`,
   },
   bn: {
     read: "**যা পড়লাম:**",

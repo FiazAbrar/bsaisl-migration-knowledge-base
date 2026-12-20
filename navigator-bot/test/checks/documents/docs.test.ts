@@ -14,7 +14,7 @@ import {
   type DocReading,
   readableType,
 } from "../../../src/checks/documents/reader.ts";
-import { MESSAGES } from "../../../src/conversation/i18n.ts";
+import { forChannel, MESSAGES } from "../../../src/conversation/i18n.ts";
 import { Conversation } from "../../../src/conversation/pipeline.ts";
 import type { Database } from "../../../src/db/client.ts";
 import { Guard } from "../../../src/guard/guard.ts";
@@ -150,6 +150,9 @@ describe("document checks (assess)", () => {
     expect(a.registry?.verdict).toBe("found_active");
     expect(a.message).toContain("DBS BANK LTD. (196800306E)");
     expect(a.message).toContain("16135");
+    // The web page shows no phone number: the helpline sentence goes, the register line stays.
+    expect(forChannel(a.message, "web")).toContain("DBS BANK LTD. (196800306E)");
+    expect(forChannel(a.message, "web")).not.toMatch(/16135|9610102030|Call the/i);
   });
 
   it("a job offer naming only the Bangladeshi recruiting agency doesn't check the agency as the employer", async () => {

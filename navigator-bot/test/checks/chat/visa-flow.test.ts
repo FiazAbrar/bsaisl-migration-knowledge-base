@@ -85,6 +85,19 @@ describe("visa check flow", () => {
     expect(startsVisaCheck("check company")).toBe(false);
   });
 
+  it("on the web, a check's steps and help carry no phone number; WhatsApp keeps them", async () => {
+    const c = conversation();
+    await c.handle(msg("check visa"));
+    const chat = (await c.handle(msg("Oman")))?.text ?? "";
+    expect(chat).toContain("+968 22848200");
+    expect(chat).toContain("16135");
+    const web = (text: string): IncomingMessage => ({ ...msg(text), channel: "web" });
+    await c.handle(web("check visa"));
+    const page = (await c.handle(web("Oman")))?.text ?? "";
+    expect(page).toContain("Info-OmaneVisa@rop.gov.om");
+    expect(page).not.toMatch(/\+968|16135|9610102030/);
+  });
+
   it("pulls the fields out of one message", () => {
     expect(extractFields(myImms.manifest.fields, `${MY_EMPLOYER} ${MY_APPROVED}`)).toEqual({
       employerNumber: MY_EMPLOYER,

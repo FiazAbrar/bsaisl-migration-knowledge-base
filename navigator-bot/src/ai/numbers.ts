@@ -257,3 +257,40 @@ export function withoutUnconfirmed(
     links,
   };
 }
+
+/** An international number ("+880 9610102030", "+81 3-5796-7112"): + and at least 7 digits. */
+const INTERNATIONAL = /\+\d[\d \u00a0\-–().]{5,}\d/g;
+
+/**
+ * Whether fixed text (not an AI answer) gives a phone number: an international one, or a short line just after
+ * "hotline", "call", "ফোন" and the like ("16135"). Local numbers such as an enterprise number "0100002344" don't count.
+ */
+export function hasPhone(text: string): boolean {
+  const t = asciiDigits(text);
+  for (const [raw] of t.matchAll(INTERNATIONAL)) if (raw.replace(/\D/g, "").length >= 7) return true;
+  for (const m of t.matchAll(PHONE_WORD)) if (!/^(?:19|20)\d{2}$/.test(m[1] ?? "")) return true;
+  return false;
+}
+
+/**
+ * Fixed text without a phone number: each sentence that gives one goes, and a line left with nothing (or only its
+ * bullet or step number) goes with it. For the web page, which shows no phone number (Abrar's rule, 21 Dec 2026).
+ */
+export function withoutPhones(text: string): string {
+  const lines: string[] = [];
+  for (const line of text.split("\n")) {
+    if (!hasPhone(line)) {
+      lines.push(line);
+      continue;
+    }
+    const kept = sentences(line)
+      .filter((s) => !hasPhone(s))
+      .join("")
+      .replace(/\s+$/, "");
+    if (!/^\s*(?:[•*-]|\d+\.)?\s*$/.test(kept)) lines.push(kept);
+  }
+  return lines
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}

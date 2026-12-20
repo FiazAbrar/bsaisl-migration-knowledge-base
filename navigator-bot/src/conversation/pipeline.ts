@@ -163,7 +163,7 @@ export class Conversation {
     const decision = await this.deps.guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok)
       return decision.notify
-        ? { text: forChannel(MESSAGES[lang].refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+        ? { text: forChannel(MESSAGES[lang].refusal[decision.reason ?? "minute"], msg.channel), lang }
         : null;
     const result = await voice.transcribe({ channel: msg.channel, userKey: msg.userKey, audio });
     if (!result.ok) {
@@ -206,7 +206,7 @@ export class Conversation {
       if (!decision.ok)
         return out(
           decision.notify
-            ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+            ? { text: forChannel(m.refusal[decision.reason ?? "minute"], msg.channel), lang }
             : null,
           text,
         );
@@ -222,7 +222,7 @@ export class Conversation {
       const menu = this.menu(msg);
       const reply =
         command === "help"
-          ? forChannel(m.help(this.abilities(), this.deps.privacyLink), lang, msg.channel)
+          ? forChannel(m.help(this.abilities(), this.deps.privacyLink), msg.channel)
           : m.welcome;
       if (command === "help") {
         await store.addTurn(msg.userKey, "user", text);
@@ -236,7 +236,7 @@ export class Conversation {
       if (!decision.ok)
         return out(
           decision.notify
-            ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+            ? { text: forChannel(m.refusal[decision.reason ?? "minute"], msg.channel), lang }
             : null,
           text,
         );
@@ -254,7 +254,7 @@ export class Conversation {
       const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
       if (!decision.ok)
         return decision.notify
-          ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+          ? { text: forChannel(m.refusal[decision.reason ?? "minute"], msg.channel), lang }
           : null;
     }
 
@@ -273,10 +273,11 @@ export class Conversation {
         ...(opts.progress ? { progress: opts.progress } : {}),
       });
       if (answer !== null) {
+        const shown = forChannel(answer.text, msg.channel);
         // The visa details are never kept: the history gets a one-line note instead.
         await store.addTurn(msg.userKey, "user", answer.note ?? visaText);
-        await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-        const parts = [visaMasked ? m.personalRemoved : "", answer.text];
+        await store.addTurn(msg.userKey, "bot", maskPersonal(shown).text);
+        const parts = [visaMasked ? m.personalRemoved : "", shown];
         return out({ text: parts.filter(Boolean).join("\n\n"), lang }, visaText);
       }
       // Not an answer: the visa check has ended (its state is cleared). Carry on as usual.
@@ -296,9 +297,10 @@ export class Conversation {
         ...(opts.progress ? { progress: opts.progress } : {}),
       });
       if (answer !== null) {
+        const shown = forChannel(answer, msg.channel);
         await store.addTurn(msg.userKey, "user", safeText);
-        await store.addTurn(msg.userKey, "bot", answer);
-        const parts = [masked ? m.personalRemoved : "", answer];
+        await store.addTurn(msg.userKey, "bot", shown);
+        const parts = [masked ? m.personalRemoved : "", shown];
         return out({ text: parts.filter(Boolean).join("\n\n"), lang }, safeText);
       }
       // Not an answer to the check's question: the check has ended. Answer the message as usual below,
@@ -403,6 +405,7 @@ export class Conversation {
         logger.error({ err: describeError(err), kind: check.kind }, "Starting a check failed");
       }
       if (!started) return { text: m.error, lang };
+      started = forChannel(started, msg.channel);
       await store.addTurn(msg.userKey, "bot", maskPersonal(started).text);
       const startedParts = [masked ? m.personalRemoved : "", started];
       return { text: startedParts.filter(Boolean).join("\n\n"), lang };
@@ -474,7 +477,7 @@ export class Conversation {
     const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok)
       return decision.notify
-        ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+        ? { text: forChannel(m.refusal[decision.reason ?? "minute"], msg.channel), lang }
         : null;
 
     const { user } = await store.touch(msg.userKey);
@@ -500,8 +503,9 @@ export class Conversation {
         "user",
         [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
       );
-      await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-      return withMasked(answer.text);
+      const shown = forChannel(answer.text, msg.channel);
+      await store.addTurn(msg.userKey, "bot", maskPersonal(shown).text);
+      return withMasked(shown);
     }
     // A company check waiting for the screenshot of its register search (src/checks/documents/evidence.ts).
     const expected = openEvidence(user.checkFlow);
@@ -526,8 +530,9 @@ export class Conversation {
         "user",
         [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
       );
-      await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-      return withMasked(answer.text);
+      const shown = forChannel(answer.text, msg.channel);
+      await store.addTurn(msg.userKey, "bot", maskPersonal(shown).text);
+      return withMasked(shown);
     }
     const files = this.deps.files;
     if (!files) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
