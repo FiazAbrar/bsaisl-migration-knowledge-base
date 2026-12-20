@@ -173,7 +173,6 @@ describe("answering live on the web", () => {
     expect([...new Set(steps)]).toEqual(["reading", "writing"]);
   });
 
-
   it("stops before a number nothing read supports; the second try's reply is the one returned", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const shown: string[] = [];
