@@ -1,9 +1,9 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { AiAnswerer } from "../../src/ai/answerer.ts";
+import { numberMarks, withSources } from "../../src/ai/cited.ts";
 import { noteLine, passageLine, peopleLike } from "../../src/ai/people-like-you.ts";
 import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
-import { withVideo } from "../../src/ai/video-line.ts";
 import { headCounts } from "../../src/kb/check.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
@@ -126,7 +126,11 @@ describe("people_like_you", () => {
   it("is offered only when there are notes, and an unreadable file fails the pull-request check", async () => {
     const session: ToolSession = { seen: [], sections: [], ids: [] };
     const bare = await makeKb();
-    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual(["read_sections"]);
+    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual([
+      "open_source",
+      "guide_contents",
+      "read_sections",
+    ]);
     await bare.cleanup();
     const broken = await makeKb({
       "global/people.csv": `${HEAD}\nx,"never closed\n`,
@@ -139,29 +143,38 @@ describe("people_like_you", () => {
   });
 });
 
-describe("the link under a story", () => {
-  const link = "🎥 নিজে শুনুন: https://youtu.be/oman0000001?t=51";
-  it("goes to the minute of the first person told of, above the source line, and no id is left", () => {
-    const text = "মাসকাটের এক ক্লিনার মামলা করে টাকা পেয়েছেন [PN0001]। দোহার একজন পান QR 1200 (PN0002)।\n\n*সূত্র:* [12]";
-    expect(withVideo(text, kb.people)).toBe(
-      `মাসকাটের এক ক্লিনার মামলা করে টাকা পেয়েছেন। দোহার একজন পান QR 1200।\n\n${link}\n\n*সূত্র:* [12]`,
-    );
-    expect(withVideo("He won [PN0001].", kb.people, "en")).toContain(
-      "🎥 Hear it yourself: https://youtu.be/",
-    );
+describe("the source of a story", () => {
+  it("is the minute of the video, a chip on the web and a line in a chat, and no id is left", () => {
+    const text = "মাসকাটের এক ক্লিনার মামলা করে টাকা পেয়েছেন [PN0001]। দোহার একজন পান QR 1200 (PN0002)।";
+    const notes = [note(0), note(1)];
+    const web = withSources(text, { notes }, "bn", false);
+    expect(web.text.split("\n")[0]).toBe("মাসকাটের এক ক্লিনার মামলা করে টাকা পেয়েছেন [1]। দোহার একজন পান QR 1200 [2]।");
+    expect(web.sources.map((s) => s.url)).toEqual([
+      "https://youtu.be/oman0000001?t=51",
+      "https://youtu.be/doha0000001?t=5",
+    ]);
+    expect(web.sources[0]?.name).toBe("A");
+    expect(web.sources[0]?.video).toBe(true);
+    const chat = withSources(text, { notes }, "en", true);
+    expect(chat.text).toContain("[1] A, 1 May 2024 · https://youtu.be/oman0000001?t=51");
+    expect(chat.text).not.toMatch(/PN\d|🎥/u);
   });
   it("is left out for a seller, something against the law, no time, or a note it wasn't shown", () => {
     for (const id of ["PN0005", "PN0006", "PN0008", "PN9999"])
-      expect(withVideo(`কথা [${id}]।`, kb.people), id).toBe("কথা।");
-    expect(withVideo("কথা [PN0001]।", [])).toBe("কথা।");
+      expect(numberMarks(`কথা [${id}]।`, { notes: kb.people }, "bn").text, id).toBe("কথা।");
+    expect(numberMarks("কথা [PN0001]।", { notes: [] }, "bn").text).toBe("কথা।");
   });
-  it("strips marks, fact ids and the model's own links, and keeps ordinary brackets and licence numbers", () => {
-    expect(withVideo("ক (video, worker)। খ (YouTube video) [YT0001, YT0002]", [])).toBe("ক। খ");
+  it("strips marks, fact ids, the old video line and the model's own links, and keeps ordinary brackets", () => {
+    expect(numberMarks("ক (video, worker)। খ (YouTube video) [YT0001, YT0002]", {}, "bn").text).toBe("ক। খ");
     expect(
-      withVideo("দেখুন https://www.youtube.com/watch?v=x এখন\n\n🎥 নিজে শুনুন: https://youtu.be/a?t=1", []),
+      numberMarks(
+        "দেখুন https://www.youtube.com/watch?v=x এখন\n\n🎥 নিজে শুনুন: https://youtu.be/a?t=1",
+        {},
+        "bn",
+      ).text,
     ).toBe("দেখুন এখন");
-    const plain = "ক (BMET কার্ড) [212] (RL0579) (ভিডিও কলে কথা বলুন)";
-    expect(withVideo(plain, [])).toBe(plain);
+    const plain = "ক (BMET কার্ড) (RL0579) (ভিডিও কলে কথা বলুন)";
+    expect(numberMarks(plain, {}, "bn").text).toBe(plain);
   });
   it("sends a reply that names nobody as it is, after giving the closest note", async () => {
     const usage = {
@@ -252,6 +265,8 @@ describe("the link under a story", () => {
       kb,
       context: { profile: {}, summary: "", turns: [], overflow: undefined },
     });
-    expect(answer.text).toBe(`মাসকাটের এক ক্লিনার মামলা করে বেতন পেয়েছেন।\n\n${link}`);
+    expect(answer.text).toBe(
+      "মাসকাটের এক ক্লিনার মামলা করে বেতন পেয়েছেন [1]।\n\nসূত্র:\n[1] A, 1 মে 2024 · https://youtu.be/oman0000001?t=51",
+    );
   });
 });

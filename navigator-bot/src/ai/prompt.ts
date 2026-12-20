@@ -10,7 +10,10 @@ import type { ConversationContext } from "../conversation/context.ts";
 import { profileCard } from "../conversation/context.ts";
 import { countriesIn, DISPLAY } from "../kb/countries.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
-import { contentsList } from "./tools.ts";
+import { withoutRefs } from "../kb/parse.ts";
+import { SOURCE_LIST_LINE, withoutSourceList } from "./cited.ts";
+import { SOURCE_LINE } from "./source-line.ts";
+import { contentsList, topLevelContents } from "./tools.ts";
 
 let template: string | undefined;
 
@@ -21,7 +24,7 @@ export function promptTemplate(): string {
 
 const title = (t: string) => (t.split(":")[0] ?? t).trim();
 
-/** The contents of every guide of one kind: each section's [id] and heading. Same for everyone, so it caches. */
+/** The full contents of every shared guide: each section's [id] and heading. Same for everyone, so it caches. */
 function contentsOf(kb: KnowledgeBase, kind: "shared" | "country"): string {
   return kb
     .listGuides(kind)
@@ -30,8 +33,59 @@ function contentsOf(kb: KnowledgeBase, kind: "shared" | "country"): string {
 }
 
 /**
+ * The country guides' contents, top-level headings only, each with its [id] (a heading with no text of its own shows
+ * the range of ids under it). About 5,000 tokens for all of them, where the full lists were about 48,000 and took every
+ * request over 100,000 input tokens, the point past which Haiku 5.5 bills each token at five times the price (20 Dec
+ * 2026). The full list of a country in this conversation comes in the conversation's part (contentsHere); any other
+ * through guide_contents, or with the first section read_sections opens from it (tools.ts).
+ */
+function countryMap(kb: KnowledgeBase): string {
+  return kb
+    .listGuides("country")
+    .map((g) => `### ${title(g.title)} (${g.slug})\n${topLevelContents(kb, g.slug)}`)
+    .join("\n\n");
+}
+
+/** Most country guides whose full contents are given with a conversation (each 1,500 to 4,500 tokens). */
+export const MAX_CONTENTS_HERE = 3;
+
+/**
+ * The country guides this conversation is about, picked by code with no model: the countries the new message names,
+ * then those the last reply's source line drew on, then the one in their remembered profile, then those named earlier
+ * in the conversation, newest first. At most MAX_CONTENTS_HERE, and only countries with a guide.
+ */
+export function countriesHere(kb: KnowledgeBase, context: ConversationContext, message = ""): string[] {
+  const guides = new Set(kb.listGuides("country").map((g) => g.slug));
+  const last = context.turns.filter((t) => t.role === "bot").at(-1)?.text ?? "";
+  const profile = context.profile as { destination?: unknown };
+  const earlier = [...context.turns]
+    .reverse()
+    .flatMap((t) => countriesIn(t.role === "bot" ? (sourceOf(t.text) ?? "") : t.text));
+  const picked = [
+    ...countriesIn(message),
+    ...countriesIn(sourceOf(last) ?? ""),
+    ...countriesIn(typeof profile.destination === "string" ? profile.destination : ""),
+    ...earlier,
+  ];
+  return [...new Set(picked)].filter((s) => guides.has(s)).slice(0, MAX_CONTENTS_HERE);
+}
+
+/** The full contents of the given country guides, for the conversation's part of the prompt. */
+export function contentsHere(kb: KnowledgeBase, slugs: readonly string[]): string {
+  if (slugs.length === 0) return "";
+  const lists = slugs
+    .map((slug) => `### ${title(kb.guide(slug)?.title ?? slug)} (${slug})\n${contentsList(kb, slug)}`)
+    .join("\n\n");
+  return (
+    "Full contents of the country guides this conversation is about (every section with its [id]). For any other " +
+    `country, call guide_contents before read_sections:\n\n${lists}`
+  );
+}
+
+/**
  * Every country guide's own "In one minute" summary, side by side (about 5,700 words in all), so the bot can
- * answer "where could I go?" without opening 21 guides. Same for everyone, so it caches.
+ * answer "where could I go?" without opening 21 guides. Same for everyone, so it caches. Without the references to
+ * sources (about 7,000 characters on every answer): opening the section gives them.
  */
 export function countrySummaries(kb: KnowledgeBase): string {
   return kb
@@ -39,7 +93,7 @@ export function countrySummaries(kb: KnowledgeBase): string {
     .map((g) => {
       const text = kb.sections
         .filter((s) => s.slug === g.slug && s.heading === "In one minute")
-        .map((s) => s.text)
+        .map((s) => withoutRefs(s.text))
         .join("\n\n");
       return text && `### ${title(g.title)} (${g.slug})\n${text}`;
     })
@@ -72,9 +126,9 @@ const FIGURE = new RegExp(
  * an offer's price, pay and months to repay came back almost word for word in the follow-up (18 Dec 2026).
  */
 export function figuresIn(reply: string): string[] {
-  const body = reply
+  const body = withoutSourceList(reply)
     .split("\n")
-    .filter((line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:/u.test(line))
+    .filter((line) => !SOURCE_LINE.test(line))
     .join("\n");
   const found = [...body.matchAll(FIGURE)].map((m) => m[0].replace(/\s+/g, " ").trim());
   return [...new Set(found)].slice(0, 12);
@@ -125,9 +179,9 @@ export function whereWeAre(context: ConversationContext, message = ""): string[]
 export function questionsAsked(context: ConversationContext): string[] {
   const out: string[] = [];
   for (const turn of context.turns.filter((t) => t.role === "bot").slice(-4)) {
-    const body = turn.text
+    const body = withoutSourceList(turn.text)
       .split("\n")
-      .filter((line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:|^\s*🎥/u.test(line))
+      .filter((line) => !SOURCE_LINE.test(line) && !/^\s*🎥/u.test(line) && !SOURCE_LIST_LINE.test(line))
       .join(" ");
     const question = body
       .split(/(?<=[.!?।])\s+/u)
@@ -143,7 +197,7 @@ export function questionsAsked(context: ConversationContext): string[] {
 
 /** The source line at the bottom of a reply: guides joined by " | ", each "BRAC … guide › section; section". */
 function sourceOf(reply: string): string | undefined {
-  return reply.match(/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:?\**[ \t]*(.+)$/mu)?.[1]?.trim();
+  return SOURCE_LINE.exec(reply)?.[1]?.trim();
 }
 
 /** Every country guide answers "can I go now?" under these headings (KB-STRUCTURE.md, CLAUDE.md's Background). */
@@ -172,8 +226,10 @@ export function systemPrompt(kb: KnowledgeBase, ctx: PromptContext, today = new 
 
 /**
  * The system prompt in two parts. `fixed` is the same for everyone on a given day (rules, guide list,
- * every guide's contents): the answerer marks it for prompt caching so every conversation reuses it.
- * `conversation` is this person's: what the bot remembers about them.
+ * the shared guides' contents, the country guides' top-level headings): the answerer marks it for prompt caching so
+ * every conversation reuses it.
+ * `conversation` is this person's: what the bot remembers about them, and the full contents of the countries it is
+ * about (`contentsShown`).
  */
 /**
  * Puts each value into its {{SLOT}} in prompts/system.md. Stops if the prompt lost a slot the code fills, or has one the
@@ -194,7 +250,7 @@ export function systemPromptParts(
   kb: KnowledgeBase,
   ctx: PromptContext,
   today = new Date(),
-): { fixed: string; conversation: string } {
+): { fixed: string; conversation: string; contentsShown: string[] } {
   const countries = kb
     .listGuides("country")
     .map((g) => `${title(g.title)} (${g.slug})`)
@@ -210,7 +266,7 @@ export function systemPromptParts(
     "{{COUNTRY_SUMMARIES}}": countrySummaries(kb),
     "{{KB_BUILT_AT}}": kb.meta.guidesUpdated,
     "{{SHARED_CONTENTS}}": contentsOf(kb, "shared"),
-    "{{COUNTRY_CONTENTS}}": contentsOf(kb, "country"),
+    "{{COUNTRY_CONTENTS}}": countryMap(kb),
   };
   const filled = fillSlots(promptTemplate(), slots);
 
@@ -230,5 +286,8 @@ export function systemPromptParts(
     );
   memory.push(...whereWeAre(ctx.context, ctx.message));
   if (ctx.context.summary) memory.push(`Summary of the earlier conversation:\n${ctx.context.summary}`);
-  return { fixed: filled, conversation: `## This conversation\n\n${memory.join("\n\n")}` };
+  const contentsShown = countriesHere(kb, ctx.context, ctx.message);
+  const contents = contentsHere(kb, contentsShown);
+  if (contents) memory.push(contents);
+  return { fixed: filled, conversation: `## This conversation\n\n${memory.join("\n\n")}`, contentsShown };
 }

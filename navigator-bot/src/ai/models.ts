@@ -12,7 +12,10 @@ export const MODELS = {
   search: "anthropic/claude-haiku-5.5",
   /** The profile card and the running summary. */
   memory: "anthropic/claude-haiku-5.5",
-  /** Reads photos, screenshots and PDFs. */
+  /**
+   * Reads the screenshots the company and visa checks ask for, and documents sent to the API. A photo or PDF sent in
+   * the chat is read by the answering model with the message.
+   */
   documents: "anthropic/claude-haiku-5.5",
   /** Writes voice messages down. */
   voice: "google/gemini-3.5-flash-lite",

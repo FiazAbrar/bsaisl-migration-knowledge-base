@@ -29,7 +29,7 @@ Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
 |---|---|---|---|
 | `answer` | Answers | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `answerFallback` | Answers when the first model is rate-limited, down or too slow | `anthropic/claude-sonnet-5.5` | $2 / $10 |
-| `search` | Reads web search results (`src/ai/web-search.ts`) | `anthropic/claude-haiku-5.5` | $0.10 / $0.50, plus the search |
+| `search` | Reads web search results (`src/ai/web-search.ts`), and what trusted sites say is new (`src/ai/trusted-news.ts`, about $0.007 a search) | `anthropic/claude-haiku-5.5` | $0.10 / $0.50, plus the search |
 | `memory` | The profile card and the running summary | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `documents` | Reading photos and PDFs | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `voice` | Writing down voice notes | `google/gemini-3.5-flash-lite` (default) | $0.30 audio / $2.50 |
@@ -70,14 +70,20 @@ the same guides, the same employer and visa checks.
 
 No keyword search. The model reads the guides the way a person uses a book: contents first, then the pages.
 
-1. The system prompt holds the contents of every guide, shared and country: each section's `[id]` and heading,
-   indented under its parent (the country guides' part is about 50,000 tokens, cached). It also holds every country guide's own "In one
-   minute" summary, so the bot can compare countries without opening 21 guides.
+1. The system prompt holds the shared guides' full contents (each section's `[id]` and heading, indented under its
+   parent) and every country guide's top-level headings (about 5,000 tokens, cached), plus every country guide's own
+   "In one minute" summary, so the bot can compare countries without opening 21 guides. The full contents of up to 3
+   countries the conversation is about (named in the new message, the last reply's source line, the remembered
+   profile or earlier turns; picked by code) go in the conversation's part, after the cache point. Any other
+   country's come from `guide_contents`, or with the first section `read_sections` opens from it. The full country
+   lists (about 48,000 tokens) took every request over 100,000 input tokens, past which Haiku 5.5 bills each token at
+   5x; a step after one over 88,000 is told to write the reply (`STEP_TOKENS_GUARD`, answerer.ts).
 2. The model picks sections by their headings and opens them with `read_sections`, up to 10 a call, from any
    mix of guides (a section is at most 900 words).
 3. If what it read points elsewhere or doesn't answer the question, it opens more.
-4. It answers only from what it opened. The number check (`src/ai/numbers.ts`) then makes sure every amount,
-   phone number and year in the answer appears in that text, or is a sum of numbers shown in the answer; if not, the model is asked once to fix it.
+4. It answers only from what it opened. Code (`src/ai/numbers.ts`) then takes out any phone number (with its
+   sentence) or web address found in nothing it read or the person wrote, with no model call. Amounts and years not
+   found there, and not a sum of numbers shown in the answer, are only logged (the trace's `unsupported`).
 
 A typical answer takes 3 steps (open sections, sometimes open more, write). Each step sends the whole
 conversation again, about 20k tokens, so one answer reads about 60k input tokens in all.

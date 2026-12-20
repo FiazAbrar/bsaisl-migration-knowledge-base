@@ -35,7 +35,7 @@ describe("KnowledgeBase.build", () => {
     expect(kb.sourcesFor("saudi-arabia", ["N0002"])).toEqual([expect.objectContaining({ claim: "cap" })]);
     const step = kb.sections.find((s) => s.path === "Work visa > Step 1: Find a job");
     expect(step?.text).toContain(
-      "BMET permission letter (partly news report; only this is reported: «cap»).",
+      "BMET permission letter (partly news report; only this is reported: «cap») ⟨src saudi-arabia/A0001 N0002⟩.",
     );
   });
 

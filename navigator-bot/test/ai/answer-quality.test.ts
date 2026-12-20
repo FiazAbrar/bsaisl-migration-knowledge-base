@@ -5,11 +5,11 @@
  */
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, tidyAnswer } from "../../src/ai/answerer.ts";
+import { AiAnswerer } from "../../src/ai/answerer.ts";
 import { unsupportedNumbers } from "../../src/ai/numbers.ts";
-import { questionsAsked, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
+import { questionsAsked, whereWeAre } from "../../src/ai/prompt.ts";
 import { hasSourceLine, withoutSourceLine } from "../../src/ai/source-line.ts";
-import { alreadyAsked, guideTools, type ToolSession } from "../../src/ai/tools.ts";
+import { BEFORE_YOU_WRITE, guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import type { ConversationContext } from "../../src/conversation/context.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
@@ -28,7 +28,6 @@ beforeAll(async () => {
 });
 afterAll(() => cleanup());
 
-const prompt = () => systemPrompt(kb, { context: emptyContext(), channel: "whatsapp" });
 const emptyContext = (): ConversationContext => ({
   profile: {},
   summary: "",
@@ -170,28 +169,20 @@ describe("a reply that names nobody is not written again", () => {
 });
 
 describe("leftovers from the replay of 19 Dec 2026", () => {
-  it("puts the questions already asked at the end of the reminder the model reads last", async () => {
-    expect(alreadyAsked([])).toBe("");
-    expect(alreadyAsked(["What job did the agent offer?"])).toContain(
-      "Already asked in earlier replies: «What job did the agent offer?». Unless their messages since answered it, it " +
-        "is still open: don't ask it again, in other words or in another language.",
-    );
+  it("ends the guide text with the same short reminder every time", async () => {
     const id = kb.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
-    const session: ToolSession = {
-      seen: [],
-      sections: [],
-      ids: [],
-      askedBefore: ["What job did the agent offer?"],
-    };
-    const out = JSON.stringify(
-      await guideTools(kb, session).read_sections.execute?.(
-        { they_are: "asking_one_thing", section_ids: [id], case_words: ["papers"] },
-        { toolCallId: "t", messages: [], context: {} as never },
-      ),
-    );
-    expect(out).toContain("Already asked in earlier replies: «What job did the agent offer?»");
+    for (const they_are of ["starting", "asking_one_thing", "in_trouble"] as const) {
+      const session: ToolSession = { seen: [], sections: [], ids: [] };
+      const out = JSON.stringify(
+        await guideTools(kb, session).read_sections.execute?.(
+          { they_are, section_ids: [id], case_words: ["papers"] },
+          { toolCallId: "t", messages: [], context: {} as never },
+        ),
+      );
+      expect(out).toContain(JSON.stringify({ before_you_write: BEFORE_YOU_WRITE }));
+    }
   });
-  it("hands the answerer's reminder the question an earlier reply asked", async () => {
+  it("tells the model in the system prompt which question an earlier reply asked", async () => {
     const id = kb.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
     const usage = {
       inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
@@ -236,7 +227,7 @@ describe("leftovers from the replay of 19 Dec 2026", () => {
         bot(2, "Don't pay yet. What job did the agent offer?"),
       ]),
     });
-    expect(sent.at(-1)).toContain("Already asked in earlier replies: «What job did the agent offer?»");
+    expect(sent.at(-1)).toContain("Questions earlier replies asked: «What job did the agent offer?»");
   });
 });
 

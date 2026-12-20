@@ -104,7 +104,11 @@ describe("who_hires", () => {
     const session: ToolSession = { seen: [], sections: [], ids: [] };
     expect(Object.keys(guideTools(kb, session))).toContain("who_hires");
     const bare = await makeKb();
-    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual(["read_sections"]);
+    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual([
+      "open_source",
+      "guide_contents",
+      "read_sections",
+    ]);
     await bare.cleanup();
     const broken = await makeKb({ "global/clearances.csv": "country,job\nChad,Packer\n" });
     expect((await headCounts(broken.dir)).problems.join()).toContain("global/clearances.csv: can't be read");
@@ -235,14 +239,16 @@ describe("never down", () => {
 });
 
 describe("checks on the reply", () => {
-  it("finds an address nothing it read holds, and drops it if it comes back", async () => {
+  it("finds an address nothing it read holds, and takes it out without asking the model again", async () => {
     expect(
       unsupportedLinks("ksavisa.sa/track-application-এ দেখুন", ["see https://ksavisa.sa/track-application."]),
     ).toEqual([]);
     expect(withoutLinks("দেখুন jobs.fake.example/a এখন", ["jobs.fake.example/a"])).toBe("দেখুন  এখন");
-    const { model } = scripted(says("দেখুন https://jobs.fake.example/scrap এখানে"));
+    const { model, sent } = scripted(says("দেখুন https://jobs.fake.example/scrap এখানে"));
     const answer = await new AiAnswerer({ model, timeoutMs: 10_000 }).answer(input("কোথায়?"));
     expect(answer.text).not.toContain("fake");
-    expect(answer.trace?.retried).toBe(true);
+    expect(answer.trace?.linksRemoved).toEqual(["jobs.fake.example/scrap"]);
+    expect(answer.trace?.redone).toEqual([]);
+    expect(sent).toHaveLength(1);
   });
 });

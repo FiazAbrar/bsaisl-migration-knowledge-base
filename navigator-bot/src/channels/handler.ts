@@ -23,6 +23,7 @@ import {
   type MessageContext,
   type Thread,
 } from "chat";
+import { plainLinks } from "../ai/news-line.ts";
 import { type Buttons, MENU_WORDS, type MenuItem } from "../conversation/buttons.ts";
 import { type Lang, MESSAGES } from "../conversation/i18n.ts";
 import type { Conversation, IncomingMessage } from "../conversation/pipeline.ts";
@@ -295,9 +296,12 @@ export class MessageHandler {
           ? { live: { step: (step: string) => live?.step(step), text: (text: string) => live?.show(text) } }
           : {}),
       });
-      if (reply && live?.started) await live.finish(reply.text, reply.rate === true);
+      // The web page shows "[name](address)" as a link under the name; other chats get the address written out.
+      const text = reply ? (incoming.channel === "web" ? reply.text : plainLinks(reply.text)) : undefined;
+      if (reply && text !== undefined && live?.started) await live.finish(text, reply.rate === true);
       // On the web, a factual answer carries a flag after its text, so the page can ask 👍/👎 under it.
-      else if (reply) await thread.post(reply.rate ? withRateFlag(reply.text) : { markdown: reply.text });
+      else if (reply && text !== undefined)
+        await thread.post(reply.rate ? withRateFlag(text) : { markdown: text });
       await this.deps.inbox.done(inboxId);
       if (reply?.buttons && incoming.channel !== "web")
         // The answer is already sent; buttons that fail to post are only logged.
@@ -360,8 +364,9 @@ class ChunkQueue implements AsyncIterable<Chunk> {
 
 /**
  * One web reply streamed while it is written. The post starts with the first sentence shown. At the end, the finished
- * reply either carries on from what was shown, and only the rest is sent, or it doesn't (a second try, an edit), and
- * the page is told to replace what it showed with the whole reply.
+ * reply usually carries on from what was shown, and only the rest is sent: phone numbers and links are checked before a
+ * sentence is shown (ai/live-gate.ts). When it doesn't (text from a step that went on to call tools, a second try after
+ * a reply cut off at the length limit), the page is told to replace what it showed with the whole reply.
  */
 export class LiveReply {
   private readonly queue = new ChunkQueue();

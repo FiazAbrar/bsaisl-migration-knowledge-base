@@ -1,10 +1,10 @@
 /**
- * The source line under a factual answer. The model ends its reply with "সূত্র: [212, 230]", the ids of the
- * sections it used; this turns them into the guide's Bangla name and the section's heading path, so a
- * reviewer can find the text: "সূত্র: BRAC সৌদি আরব গাইড › Background › In one minute". Code does it because
- * the model often misquoted headings. Ids the model did not open are dropped, so a source it never read can't be
- * named. Sometimes the model copies the finished form from its earlier replies and writes the names itself: those
- * are checked too, against the sections it opened and the "In one minute" summaries in its prompt.
+ * The line naming the guide sections a reply drew on, kept with the saved reply and never shown: "*সূত্র:* BRAC সৌদি
+ * আরব গাইড › Background › Is it open now?". Code writes it from the guide facts the reply cites (cited.ts): each fact's
+ * section, one the model opened if it can be. The bot reads it back (prompt.ts: what the last reply drew on, which
+ * countries' status it already told, the country to look up news for), and it marks a factual answer, which may be
+ * asked "was this useful?" (pipeline.ts, web/history.ts). The model no longer writes it: the sources a person sees are
+ * the chips and the list (cited.ts).
  */
 import { DISPLAY } from "../kb/countries.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
@@ -68,12 +68,16 @@ function namedSections(line: string, kb: KnowledgeBase, opened: readonly number[
   });
 }
 
-/** The finished source line, "সূত্র: …" or "Source: …", bold or not. */
-const SHOWN_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)\**[ \t]*:.*$/gmu;
+/**
+ * The finished source line, "সূত্র: …" or "Source: …", bold or not, with something after the colon. The heading of the
+ * chat apps' list of sources, "সূত্র:" or "Sources:" alone on its line (cited.ts), is not one.
+ */
+export const SOURCE_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)\**[ \t]*:\**[ \t]*(\S.*)$/mu;
+const SHOWN_LINE = new RegExp(SOURCE_LINE.source, "gmu");
 
 /** The answer has a source line, so it is a factual answer from the guides. */
 export function hasSourceLine(text: string): boolean {
-  return new RegExp(SHOWN_LINE.source, "mu").test(text);
+  return SOURCE_LINE.test(text);
 }
 
 /**
@@ -89,7 +93,7 @@ export function withoutSourceLine(text: string): string {
 }
 
 /**
- * Replaces the model's source line with checked names. Sections it never read are dropped; if none is left, so is
+ * Replaces a line of section ids ("সূত্র: [212, 230]") with checked names. Sections it never read are dropped; if none is left, so is
  * the line.
  */
 export function withSourceNames(
@@ -121,4 +125,25 @@ export function withSourceNames(
   const named = [...byGuide].map(([slug, paths]) => `${guide(kb, slug)} › ${paths.join("; ")}`);
   const line = named.length > 0 ? `*${lang === "en" ? "Source" : "সূত্র"}:* ${named.join(" | ")}` : "";
   return `${text.slice(0, m.index)}${line}${text.slice(m.index + m[0].length)}`.trimEnd();
+}
+
+/**
+ * The source line for the guide facts a reply cites: the section of each, in the order first cited, one the model
+ * opened when the fact is in several, at most MAX_SOURCES. Empty when it cites none.
+ */
+export function sourceLineFor(
+  kb: KnowledgeBase,
+  facts: readonly { slug: string; id: string }[],
+  opened: readonly number[],
+  lang: "en" | "bn" = "bn",
+): string {
+  const ids: number[] = [];
+  for (const f of facts) {
+    const holding = kb.sections.filter((s) => s.slug === f.slug && s.facts.includes(f.id));
+    const section = holding.find((s) => opened.includes(s.id)) ?? holding[0];
+    if (section && !ids.includes(section.id)) ids.push(section.id);
+    if (ids.length === MAX_SOURCES) break;
+  }
+  if (ids.length === 0) return "";
+  return withSourceNames(`সূত্র: [${ids.join(", ")}]`, kb, ids, lang);
 }

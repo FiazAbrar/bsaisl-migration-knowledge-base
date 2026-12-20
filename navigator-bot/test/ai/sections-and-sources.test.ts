@@ -67,7 +67,8 @@ describe("opening a short lead-in section", () => {
   });
 
   it("returns them with the section from read_sections, and records the id opened", async () => {
-    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    // Oman's full contents already shown, so none come back with the section (see contents.test.ts).
+    const session: ToolSession = { seen: [], sections: [], ids: [], contentsShown: ["oman"] };
     const read = guideTools(kb, session).read_sections;
     const visa = idOf("oman", "Work visa");
     const out = (await read.execute?.(
@@ -283,10 +284,10 @@ describe("AiAnswerer safeguards", () => {
     const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
       input("dalal 4,50,000 taka chacche, thik ache?"),
     );
-    expect(answer.trace?.retried).toBe(false);
+    expect(answer.trace?.unsupported).toEqual([]);
   });
 
-  it("turns the model's source ids into names in the reply", async () => {
+  it("turns the model's source marks into sources, and names the sections they come from in the saved line", async () => {
     const open = idOf("saudi-arabia", "Background > Is it open now?");
     let call = 0;
     const model = new MockLanguageModelV4({
@@ -306,13 +307,23 @@ describe("AiAnswerer safeguards", () => {
             usage,
             warnings: [],
           } as never;
-        return reply(`খোলা আছে।\n\n*সূত্র:* [${open}]`) as never;
+        // An old-style source line copied from an earlier reply is dropped; the mark is what counts.
+        return reply(`খোলা আছে ⟨src saudi-arabia/A0001⟩।\n\n*সূত্র:* [${open}]`) as never;
       },
     });
-    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
-      input("open?"),
+    const ask = (channel: "whatsapp" | "web") =>
+      new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer({
+        ...input("open?"),
+        channel,
+      });
+    const line = "**সূত্র:** BRAC সৌদি আরব গাইড › Background › Is it open now?";
+    expect((await ask("whatsapp")).text).toBe(
+      `খোলা আছে [1]।\n\nসূত্র:\n[1] BMET (সরকারি), 1 ফেব্রুয়ারি 2026 · https://bmet.gov.bd/a\n\n${line}`,
     );
-    expect(answer.text).toBe("খোলা আছে।\n\n**সূত্র:** BRAC সৌদি আরব গাইড › Background › Is it open now?");
+    call = 0;
+    expect((await ask("web")).text).toBe(
+      `খোলা আছে [1]।\n\n📚 সূত্র:\n[1] ✓ [BMET, 1 ফেব্রুয়ারি 2026](https://bmet.gov.bd/a "Notice")\n\n${line}`,
+    );
   });
 });
 

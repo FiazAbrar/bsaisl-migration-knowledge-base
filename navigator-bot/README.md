@@ -37,7 +37,8 @@ The bot reads the guides from the repository it sits in and keeps its memory in 
 Every channel goes through the same steps (`src/conversation/pipeline.ts`):
 
 1. A voice note is written down (`src/voice/`, see Voice notes below) and then goes through every step below
-   as if typed; a photo or PDF goes to the document check. Anything else (sticker, video) → "please send
+   as if typed; a photo or PDF is part of the message: the answering model reads it with the caption (step 6),
+   unless a company or visa check is waiting for a screenshot of its register search. Anything else (sticker, video) → "please send
    text" in Bangla and English.
 2. Commands: `help` (examples of what to ask, with buttons for the company and visa checks on WhatsApp and
    Telegram), `reset`, `delete my data` (also in Bangla, and `/start`, `/help`, `/reset`, `/delete` on Telegram).
@@ -73,7 +74,7 @@ Set `OPENROUTER_API_KEY`: the bot refuses to start without it. The models are ch
 account and spend, models and prices, how an answer is found, prompt caching, measured cost per answer,
 limits and settings) is in [docs/AI.md](docs/AI.md). In short: the model gets the guides' contents lists in
 its prompt, opens the sections it needs (`read_sections`), asks the government's count who hires for a job
-(`who_hires`), what people who went said themselves (`people_like_you`, with a link to that minute) and searches the web for what the guides don't hold (`web_search`; only the search words leave). Every
+(`who_hires`), what people who went said themselves (`people_like_you`, with a link to that minute), opens the saved source behind any sentence or note it read (`open_source`: each cited sentence ends in a reference like ⟨src oman/A0001⟩ that only the model sees) and searches the web for what the guides don't hold (`web_search`; only the search words leave). Every
 figure and web address has to be in something it read. If the first model fails, a second one answers. About $0.01 to $0.02 an answer with Haiku 5.5 (two questions, 17 Dec 2026).
 
 ## Voice notes

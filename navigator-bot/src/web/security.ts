@@ -9,7 +9,11 @@ import { userKey } from "../memory/store.ts";
 import { logger } from "../ops/logger.ts";
 
 export const COOKIE = "nav_sid";
-export const SESSION_SECONDS = 24 * 3600;
+/**
+ * How long a browser's cookie lives: about the most browsers keep one (400 days), and renewed each time the page
+ * loads the conversation, so one browser keeps one thread as long as it is used (Abrar, 20 Dec 2026).
+ */
+export const SESSION_SECONDS = 400 * 24 * 3600;
 export const DEFAULT_TRUSTED = "127.0.0.0/8,::1/128,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,fc00::/7";
 export const TURNSTILE_VERIFY = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
@@ -18,13 +22,16 @@ function sign(secret: string, sid: string, ts: string): string {
   return createHmac("sha256", key).update(`${sid}.${ts}`).digest("hex");
 }
 
-export function newSessionCookie(secret: string, nowS = Math.floor(Date.now() / 1000)): string {
-  const sid = randomBytes(18).toString("base64url");
+export function newSessionCookie(
+  secret: string,
+  nowS = Math.floor(Date.now() / 1000),
+  sid = randomBytes(18).toString("base64url"),
+): string {
   const ts = String(nowS);
   return `${sid}.${ts}.${sign(secret, sid, ts)}`;
 }
 
-/** The session id in a cookie value, if we signed it less than a day ago. */
+/** The session id in a cookie value, if we signed it within SESSION_SECONDS. */
 export function sessionId(
   secret: string,
   value: string | undefined,

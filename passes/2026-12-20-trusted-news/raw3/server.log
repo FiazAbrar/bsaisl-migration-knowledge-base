@@ -1,0 +1,9 @@
+{"level":40,"time":"2026-12-20T14:57:09.857Z","service":"navigator-bot","msg":"The web chat is on without a bot check: set TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY before going public"}
+{"level":30,"time":"2026-12-20T14:57:12.700Z","service":"navigator-bot","guides":35,"sections":4262,"msg":"Guides loaded"}
+{"level":30,"time":"2026-12-20T14:57:12.701Z","service":"navigator-bot","component":"chat","args":[],"msg":"Initializing chat instance..."}
+{"level":30,"time":"2026-12-20T14:57:12.701Z","service":"navigator-bot","component":"chat","args":[{"adapters":["web"]}],"msg":"Chat instance initialized"}
+{"level":30,"time":"2026-12-20T14:57:12.739Z","service":"navigator-bot","port":8011,"channels":["web"],"database":"pglite","msg":"Navigator bot is listening"}
+{"level":30,"time":"2026-12-20T14:57:46.309Z","service":"navigator-bot","country":"Malaysia","returned":8,"written":3,"kept":["2026-12-13 https://www.tbsnews.net/foreign-policy/bangladesh-seeks-joint-decisions-recruiting-agencies-malaysia-bound-workers-1632231","2026-12-13 https://www.tbsnews.net/foreign-policy/bangladesh-seeks-joint-decisions-recruiting-agencies-malaysia-bound-workers-1632231","2026-10-16 https://www.thedailystar.net/news/bangladesh/news/old-worries-stay-kl-reopens-labour-market-4299971"],"costUsd":0.007958,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T14:57:56.426Z","service":"navigator-bot","steps":2,"inputTokens":253732,"cacheReadTokens":115912,"cacheWriteTokens":137814,"outputTokens":2785,"costUsd":0.14219835,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T14:57:56.433Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Malaysia","newsGiven":3,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T14:57:56.440Z","service":"navigator-bot","firstTextMs":14389,"totalMs":16366,"shown":887,"final":887,"replaced":false,"msg":"Live web reply"}

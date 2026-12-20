@@ -40,8 +40,10 @@ as rules piled up, and a short prompt beat it in A/B tests.
 Prompting alone did not stop other teams' bots from inventing phone numbers or slipping past rules.
 These belong in code:
 
-1. **Number and link check:** every amount, phone number and website in a reply must appear in the guide
-   text the tools returned for that question. If one doesn't, regenerate the reply or remove it.
+1. **Number and link check** (`src/ai/numbers.ts`): a phone number or website in a reply that appears in
+   nothing the tools returned or the person wrote is removed in code (a phone number with its sentence), on the web
+   before its sentence is shown. Amounts are only logged as a monitor: asking the model again for them was dropped on
+   20 Dec 2026 (5 retries in 61 replies, each about 7x the cost and 3x the time, 2 fixed).
 2. **ID numbers:** mask NID, passport, phone and card numbers in incoming messages before they reach
    the model or the logs, and check replies for them too.
 3. **Output check:** one cheap model call that returns which rules a reply broke (advice, agency

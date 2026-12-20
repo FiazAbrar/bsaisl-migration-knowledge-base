@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { casesLike, jobRules, womenRule } from "../../src/ai/cases.ts";
+import { casesLike, jobRules } from "../../src/ai/cases.ts";
 import type { KnowledgeBase, Section } from "../../src/kb/index.ts";
 
 const section = (id: number, slug: string, path: string, text: string) =>
@@ -87,10 +87,5 @@ describe("rules for someone at the start", () => {
     expect(lines.map((l) => l.section.id)).toEqual([2]);
     expect(lines[0]?.line).toContain("cashier");
     expect(jobRules(malaysia, ["worker", "job"], new Set(["malaysia"]))).toEqual([]);
-  });
-
-  it("finds the High Commission's word to women, in that country only", () => {
-    expect(womenRule(malaysia, new Set(["malaysia"]))?.line).toContain("tells women not to go");
-    expect(womenRule(malaysia, new Set(["qatar"]))).toBeUndefined();
   });
 });

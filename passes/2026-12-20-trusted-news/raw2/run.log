@@ -1,0 +1,9 @@
+-- N1 (spent so far 0.016)
+N1 phase4 t1: 200 15.7s
+-- N2 (spent so far 0.016)
+N2 phase4 t1: 200 15.9s
+-- N4 (spent so far 0.052)
+N4 phase4 t1: 200 13.3s
+-- N5 (spent so far 0.090)
+N5 phase4 t1: 200 21.5s
+DONE: spent 0.121

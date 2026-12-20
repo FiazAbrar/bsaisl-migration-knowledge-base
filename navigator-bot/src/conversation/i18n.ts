@@ -48,8 +48,13 @@ interface Messages {
   sendText: string;
   /** sendText when the bot can read photos and PDFs. */
   sendTextOrFile: string;
-  /** History note for a file that wasn't read. */
+  /** History note for a file sent (the file itself is never kept): a photo, or a PDF. */
   fileNote: string;
+  pdfNote: string;
+  /** A photo or PDF over the size limit (in MB). */
+  fileTooBig: (mb: number) => string;
+  /** A photo or PDF that couldn't be downloaded from the channel. */
+  fileFailed: string;
   tooLong: string;
   personalRemoved: string;
   error: string;
@@ -75,7 +80,9 @@ export const MESSAGES: Record<Lang, Messages> = {
           ? "• **check company**: I look up the foreign employer in the official company register."
           : "",
         can.visa ? "• **check visa**: I help you check that your visa is real." : "",
-        can.files ? "• Send a **photo or PDF** of a job offer, contract or visa, and I'll check it." : "",
+        can.files
+          ? "• Send a **photo or PDF** of a job offer, contract or visa, and I'll read it with you."
+          : "",
         can.voice ? "• Send your question as a **voice message**." : "",
         "Say the country, the job, and whether you are a man or a woman: the answer will fit you better.",
         "Answers in Bangla: **Bangla**. Start over: **reset**.",
@@ -93,8 +100,11 @@ export const MESSAGES: Record<Lang, Messages> = {
     langSet: "OK, I'll answer in English from now on. To switch back to Bangla, send **Bangla**.",
     sendText: "Please send your question as a text message.",
     sendTextOrFile:
-      "Please send your question as a text message. I can also check a photo, screenshot or PDF of a job offer, contract, visa or company-register result.",
-    fileNote: "[Sent a document]",
+      "Please send your question as a text message. I can also read a photo, screenshot or PDF of a job offer, contract, visa or company-register result.",
+    fileNote: "[Sent a photo]",
+    pdfNote: "[Sent a PDF]",
+    fileTooBig: (mb) => `That file is too large. Please send a photo, screenshot or PDF under ${mb} MB.`,
+    fileFailed: "Sorry, I couldn't open that file just now. Please send it again in a few minutes.",
     tooLong: `Please send a shorter question, under ${MAX_CHARS} characters.`,
     personalRemoved:
       "For your safety, I removed what looked like an ID, passport, card or phone number from your message. Never share these in a chat.",
@@ -110,8 +120,8 @@ export const MESSAGES: Record<Lang, Messages> = {
       day: `You've reached today's limit of questions. Please come back tomorrow. ${HELP_LINE.en}`,
       ip: `Too many questions are coming from your network today. Please try again tomorrow. ${HELP_LINE.en}`,
       sessions: `Too many new chats are coming from your network. Please try again in an hour. ${HELP_LINE.en}`,
-      budget: `The Navigator is very busy today. Please try again tomorrow. ${HELP_LINE.en}`,
-      busy: `The Navigator is very busy right now. Please try again in a minute. ${HELP_LINE.en}`,
+      budget: `Probash is very busy today. Please try again tomorrow. ${HELP_LINE.en}`,
+      busy: `Probash is very busy right now. Please try again in a minute. ${HELP_LINE.en}`,
     },
   },
   bn: {
@@ -124,7 +134,7 @@ export const MESSAGES: Record<Lang, Messages> = {
           ? "• **কোম্পানি যাচাই** লিখুন: বিদেশের নিয়োগকর্তার কোম্পানি সরকারি নিবন্ধন তালিকায় আছে কি না দেখব।"
           : "",
         can.visa ? "• **ভিসা যাচাই** লিখুন: আপনার ভিসা আসল কি না যাচাই করতে সাহায্য করব।" : "",
-        can.files ? "• চাকরির অফার, চুক্তি বা ভিসার **ছবি বা PDF** পাঠান, আমি সেটা যাচাই করব।" : "",
+        can.files ? "• চাকরির অফার, চুক্তি বা ভিসার **ছবি বা PDF** পাঠান, আমি পড়ে দেখব।" : "",
         can.voice ? "• **ভয়েস মেসেজে** প্রশ্ন বলতে পারেন।" : "",
         "কোন দেশ, কী কাজ, আর আপনি নারী না পুরুষ, লিখলে উত্তর আপনার সঙ্গে বেশি মিলবে।",
         "উত্তর ইংরেজিতে চাইলে: **English**। নতুন করে শুরু: **reset**।",
@@ -142,8 +152,11 @@ export const MESSAGES: Record<Lang, Messages> = {
     langSet: "ঠিক আছে, এখন থেকে বাংলায় উত্তর দেব। ইংরেজিতে চাইলে **English** লিখুন।",
     sendText: "দয়া করে আপনার প্রশ্নটি লিখে পাঠান।",
     sendTextOrFile:
-      "দয়া করে আপনার প্রশ্নটি লিখে পাঠান। চাকরির অফার, চুক্তি, ভিসা বা কোম্পানি নিবন্ধনের ফলাফলের ছবি, স্ক্রিনশট বা PDF পাঠালে আমি সেটাও যাচাই করতে পারি।",
-    fileNote: "[একটি কাগজ পাঠিয়েছেন]",
+      "দয়া করে আপনার প্রশ্নটি লিখে পাঠান। চাকরির অফার, চুক্তি, ভিসা বা কোম্পানি নিবন্ধনের ফলাফলের ছবি, স্ক্রিনশট বা PDF পাঠালে আমি সেটাও পড়ে দেখতে পারি।",
+    fileNote: "[একটি ছবি পাঠিয়েছেন]",
+    pdfNote: "[একটি PDF পাঠিয়েছেন]",
+    fileTooBig: (mb) => `ফাইলটি অনেক বড়। ${mb} MB-এর কম ছবি, স্ক্রিনশট বা PDF পাঠান।`,
+    fileFailed: "দুঃখিত, ফাইলটি এখন খোলা গেল না। কয়েক মিনিট পরে আবার পাঠান।",
     tooLong: `দয়া করে প্রশ্নটি ছোট করে পাঠান, ${MAX_CHARS} অক্ষরের কম।`,
     personalRemoved:
       "আপনার নিরাপত্তার জন্য বার্তা থেকে এনআইডি, পাসপোর্ট, কার্ড বা ফোন নম্বরের মতো নম্বরটি সরিয়ে দিয়েছি। চ্যাটে এগুলো কখনো পাঠাবেন না।",
@@ -159,8 +172,8 @@ export const MESSAGES: Record<Lang, Messages> = {
       day: `আজকের প্রশ্নের সীমা শেষ। দয়া করে আগামীকাল আবার আসুন। ${HELP_LINE.bn}`,
       ip: `আজ আপনার নেটওয়ার্ক থেকে অনেক বেশি প্রশ্ন আসছে। দয়া করে আগামীকাল আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
       sessions: `আপনার নেটওয়ার্ক থেকে অনেক নতুন চ্যাট খোলা হচ্ছে। এক ঘণ্টা পরে আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
-      budget: `নেভিগেটর আজ খুব ব্যস্ত। দয়া করে আগামীকাল আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
-      busy: `নেভিগেটর এখন খুব ব্যস্ত। এক মিনিট পরে আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
+      budget: `প্রবাস আজ খুব ব্যস্ত। দয়া করে আগামীকাল আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
+      busy: `প্রবাস এখন খুব ব্যস্ত। এক মিনিট পরে আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
     },
   },
 };
