@@ -391,12 +391,25 @@ const STORY_WORDS = 1500;
  * were too few to tell a story from (Abrar, 20 Dec 2026). Its words count as read: a figure from them is no invented
  * one, though the prompt says to tell it as theirs.
  */
+/**
+ * Whether two cuts of one transcript share half or more of the shorter one's words. The two nearest notes are often from
+ * one video a few minutes apart, and their 1,500-word cuts were then nearly the same text, sent twice (1 of 8 Sonnet
+ * answers on 20 and 21 Dec 2026: words 1-1,500 and 79-1,578 of one video, about 4,000 tokens). The second note's own line still comes with the notes.
+ */
+export function sameStretch(a: { from: number; to: number }, b: { from: number; to: number }): boolean {
+  const shared = Math.min(a.to, b.to) - Math.max(a.from, b.from) + 1;
+  return shared * 2 >= Math.min(a.to - a.from + 1, b.to - b.from + 1);
+}
+
 async function whatTheySaid(kb: KnowledgeBase, session: ToolSession, notes: PersonNote[]) {
   const stories = notes.filter((n) => n.kind === "own" || n.kind === "saw").slice(0, STORIES_WITH_WORDS);
   const out: { note_id: string; who: string; words: string }[] = [];
+  const given: { video: string; from: number; to: number }[] = [];
   for (const n of stories) {
     const found = await openTranscript(kb, n.video, n.second, n.quote, STORY_WORDS).catch(() => undefined);
     if (!found || !found.cut.text) continue;
+    if (given.some((g) => g.video === n.video && sameStretch(g, found.cut))) continue;
+    given.push({ video: n.video, from: found.cut.from, to: found.cut.to });
     session.sections.push(`transcript: ${n.id}`);
     logger.info(
       { note_id: n.id, words: Math.min(found.cut.words, STORY_WORDS) },
