@@ -6,7 +6,7 @@ How labour migration from Bangladesh works as a system: who goes and where, ever
 
 - **Who goes.** About a million people a year: 11,32,359 were cleared in 2025, two in three of them to Saudi Arabia [HC0007]. About 7 in 10 of 2026's workers had no trade on the visa [HI0001, HC0008], and about half paid their costs to a broker [HI0002].
 - **How a job becomes a visa.** An employer abroad gets its government's permission to hire a foreigner. Some take more visas than they have jobs and sell the rest [HC0022]. The visa passes through six or seven hands before it reaches a worker [HI0003], and each takes a cut: in 2017 a Qatar visa cost Tk 1.2 to 1.5 lakh at the employer and Tk 3.5 to 5 lakh from the village broker [HC0015]. (see Who takes which cut)
-- **What it costs.** Saudi rules say the employer pays [HI0004], and Bangladesh caps what an agency may take: Tk 1,65,000 for Saudi Arabia under the 2017 cap [HI0005]. People pay about Tk 4 to 5 lakh, most of them borrowing, and need about 17.6 months of earnings to pay it back [HI0006, HI0007, HI0240, HI0008].
+- **What it costs.** Saudi rules say the employer pays [HI0004], and Bangladesh caps what an agency may take: Tk 1,65,000 for Saudi Arabia, unchanged since at least 2017 [HI0005, HC0024]. People pay about Tk 4 to 5 lakh, most of them borrowing, and need about 17.6 months of earnings to pay it back [HI0006, HI0007, HI0240, HI0008].
 - **The papers.** About a dozen, from the employer's demand letter to the clearance by BMET (the Bureau of Manpower, Employment and Training); the employer and the agency make most of them. A worker can have BMET check the visa, check the agency's licence on OEP (the government's Overseas Employment Platform), read the most the agency may take on its permission letter, pay through a bank, and check the clearance online (see The moments to check) [HI0009, HI0010, HI0011, HI0012].
 - **Over there.** In Saudi Arabia, as in most destinations, the work permit ties the worker to one employer, who can report the worker absent, which makes him illegal [HI0013, HI0014]. A worker on a bought "free visa" keeps paying the sponsor [HI0015].
 - **What helped.** Workers paid far less where the employer really paid (USD 300 against USD 3,408 in a pilot by the ILO, the International Labour Organization, in Qatar) and on government routes (about USD 900 for South Korea through BOESL, the government's own recruiting company, against more than USD 4,000 privately) [HI0016, HI0017]. (see What separates people who did well)
@@ -78,10 +78,10 @@ So Bangladeshis pay more for the same job than their neighbours. In the 1980s no
 - **Qatar:** the employer applies to the labour ministry for approval by sex, number and trade, the ministry picks the nationalities, then the interior ministry issues the visa [HI0053].
 - **Oman:** the labour ministry licenses a foreign hire only if no Omani qualifies and the company meets its Omanisation ratio [HI0054].
 - **Malaysia:** the employer applies for a foreign-worker quota at the government's One Stop Centre; the quota letter comes before any visa [HI0055]. The human resources ministry said quotas are approved on the employer's eligibility, not on a checked need [HI0056].
-- **The Maldives:** the employer pays a yearly quota fee of MVR 2,000 per foreign worker plus MVR 350 a month for the permit [HI0057].
-- **Singapore:** a building firm may employ five Work Permit holders for each local employee on the qualifying salary, and pays a levy of S$500 or S$900 a month for each [HI0058, HI0059].
+- **The Maldives:** the employer pays a yearly quota fee of MVR 2,000 (Maldivian rufiyaa) per foreign worker plus MVR 350 a month for the permit [HI0057].
+- **Singapore:** a building firm may employ five Work Permit holders for each local employee on the qualifying salary, and pays a levy of S$500 or S$900 (Singapore dollars) a month for each [HI0058, HI0059].
 - **South Korea:** the government sets a yearly quota, 80,000 for the E-9 work visa in 2026 [HI0060].
-- **Italy:** the government sets yearly quota places, and applications run about five times the places [italy/N0160]; an employer names the worker it wants [HI0061].
+- **Italy:** the government sets yearly quota places, and applications run about five times the places [HI0328]; an employer names the worker it wants [HI0061].
 
 The law in Bangladesh calls a demand letter the employer's offer to employ a Bangladeshi that the destination's authority has approved by visa or otherwise [HL0002].
 
@@ -89,9 +89,9 @@ The law in Bangladesh calls a demand letter the employer's offer to employ a Ban
 
 The employer gets labour, and some get a second income from the visa itself. A Bangladeshi labour supplier in Saudi Arabia said in October 2026 that a sponsor takes two or three permits in his own name and charges Tk 1 to 1.5 lakh for each [HI0062]. Small Saudi firms sell demand letters to Bangladeshi brokers, often needing no workers at all [HI0063]. Each Saudi household could recruit up to eight household workers, and these visas were used as "free visas" (2020) [HI0064].
 
-A "free visa" means a worker sent with no specific job; it is visa trading, says Selim Reza of North South University [HI0065]. The UAE has no such visa in law: brokers sell a company work visa with no real job behind it [HI0066]. In Qatar buying or selling a visa, or working on one, carries up to 3 years in jail and a QR 50,000 fine [HI0067]. BMET's own leaflet says there is no such thing as a free visa [HI0068].
+A "free visa" means a worker sent with no specific job; it is visa trading, says Selim Reza of North South University [HI0065]. The UAE has no such visa in law: brokers sell a company work visa with no real job behind it [HI0066]. In Qatar buying or selling a visa, or working on one, carries up to 3 years in jail and a QR 50,000 (Qatari riyals) fine [HI0067]. BMET's own leaflet says there is no such thing as a free visa [HI0068].
 
-The visa's owner keeps earning after the worker arrives. On a bought Saudi visa the worker pays the sponsor an extra SR 5,000 to 6,000 when the iqama, the Saudi residence card, is renewed, a labour supplier said [HI0015]. In Qatar a free visa costs QR 5,000 to 10,000 plus QR 250 to 500 a month to the sponsor [HI0069]. In Malaysia a "free visa" worker pays an agent or company about RM 5,000 a year to renew [HI0070].
+The visa's owner keeps earning after the worker arrives. On a bought Saudi visa the worker pays the sponsor an extra SR 5,000 to 6,000 when the iqama, the Saudi residence card, is renewed, a labour supplier said [HI0015]. In Qatar a free visa costs QR 5,000 to 10,000 plus QR 250 to 500 a month to the sponsor [HI0069]. In Malaysia a "free visa" worker pays an agent or company about RM 5,000 (Malaysian ringgit) a year to renew [HI0070].
 
 ### The recruiter abroad
 
@@ -127,7 +127,7 @@ TIB put an agency's net profit in 2017 at Tk 30,000 to 50,000 per visa, after pa
 - **Syndicates.** For Malaysia, a charge sheet by the ACC (the Anti-Corruption Commission) says agency owners used posts in BAIRA to form a syndicate charging nearly five times the Tk 78,990 cap [HI0093]. Owners of four agencies outside it said they paid a "chokro fee" of Tk 1,52,000 a worker to send under a syndicate licence [HI0094]. For Singapore, a state minister said in 2026 that six companies in Singapore monopolise recruitment [HI0095].
 - **The regulator's own view.** A state minister said in 2026 that most of about 3,000 licence holders are involved in irregularities and 400 to 500 would survive if the rules were applied [HI0096]. The ministry's senior secretary said granting licences is "mainly a political decision" [HI0097].
 
-There is no public rating of agencies; a grading system was still only planned in 2026 [services/GV0193]. The agencies with the most job orders, and the cited red flags against each, are in the Agencies guide.
+There is no public rating of agencies; a grading system was still only planned in 2026 [HI0329]. The agencies with the most job orders, and the cited red flags against each, are in the Agencies guide.
 
 ### Sub-agents and village brokers
 
@@ -283,7 +283,7 @@ At the airport the Welfare Board's desk checks each worker's clearance: in 2023-
 - **Saudi Arabia:** Tk 1,65,000 for a man [HI0005], including airfare, passport and medical [HI0220].
 - **UAE:** Tk 1,07,780 (2017) [HI0221].
 - **Kuwait:** Tk 1,06,780, the embassy said in 2025 [HI0222].
-- **Oman and Qatar:** Tk 1,00,780 [HI0223, qatar/W0104].
+- **Oman and Qatar:** Tk 1,00,780 [HI0223, HI0330].
 - **Singapore:** Tk 2,62,270, the highest [HI0224].
 - **Malaysia:** Tk 78,990 from July 2022 [HI0225]; on 12 November 2026 the ministry set Tk 1,54,000 as the most a worker should pay a private agency [HI0226].
 - **Women domestic workers:** nothing [HI0085].
@@ -338,7 +338,7 @@ When the employer really pays, most of these cuts disappear. In an ILO pilot in 
 
 **Most borrow, many at moneylenders' rates, and paying it back takes about a year and a half of wages.**
 
-Of people who left in 2015-2018, 77.6% borrowed; after relatives and friends, the main lenders were family (28.2%), NGOs (20.5%), local moneylenders (15.3%) and land mortgage (14.4%) [HI0240]. 81% of men and 56% of women borrowed [HI0241]. In an IOM study of 300 migrants, 62.6% borrowed from moneylenders, at 41% a year on average, and the fee plus interest came to 18 months of wages [HC0070]. OKUP found in 2025 that 11% mortgage land and 6% sell assets [HI0242].
+Of people who left in 2015-2018, 77.6% borrowed; after relatives and friends, the main lenders were family (28.2%), NGOs, non-government organisations (20.5%), local moneylenders (15.3%) and land mortgage (14.4%) [HI0240]. 81% of men and 56% of women borrowed [HI0241]. In an IOM study of 300 migrants, 62.6% borrowed from moneylenders, at 41% a year on average, and the fee plus interest came to 18 months of wages [HC0070]. OKUP found in 2025 that 11% mortgage land and 6% sell assets [HI0242].
 
 The cost equalled 17.6 months of earnings on average and 19.7 months for Saudi Arabia [HI0008, HI0243]; skilled workers took 14.5 months, unskilled 20.2 [HI0244]. A World Bank survey of returnees found earnings abroad about 40% below what people had expected [HI0245], and 11.9% earned less in total than it cost them to go [HI0246].
 
@@ -375,7 +375,7 @@ The free-visa worker is the most exposed. Of Gulf free-visa workers OKUP surveye
 
 **In the Gulf an employer can report a worker as absent. The report makes the worker illegal, and it is also used as a threat.**
 
-In Saudi Arabia the report is called huroob. An employer may file one only if there is no Qiwa-documented contract, the worker has been absent more than 30 days in a year or 15 in a row, and the permit has at least 60 days left; the worker then has 60 days to leave or transfer [HI0014, HI0276]. False reports are used to exploit workers, with bribes demanded to withdraw them [HI0277], and some men are kept without permits until their entry visa expires, then classed as absconders [HI0278]. In the UAE, Oman and Kuwait an employer can report a worker after seven days' absence [HI0279, HI0280, HI0281]; in Oman the worker can appeal online for free [oman/C0114]. In South Korea running away or overstaying can bring removal and up to three years in prison [HI0282]. In Malaysia an IOM study of 40 undocumented workers found all had arrived through regular routes and most lost their status through exploitation [HI0283].
+In Saudi Arabia the report is called huroob. An employer may file one only if there is no Qiwa-documented contract, the worker has been absent more than 30 days in a year or 15 in a row, and the permit has at least 60 days left; the worker then has 60 days to leave or transfer [HI0014, HI0276]. False reports are used to exploit workers, with bribes demanded to withdraw them [HI0277], and some men are kept without permits until their entry visa expires, then classed as absconders [HI0278]. In the UAE, Oman and Kuwait an employer can report a worker after seven days' absence [HI0279, HI0280, HI0281]; in Oman the worker can appeal online for free [HI0331]. In South Korea running away or overstaying can bring removal and up to three years in prison [HI0282]. In Malaysia an IOM study of 40 undocumented workers found all had arrived through regular routes and most lost their status through exploitation [HI0283].
 
 ### Leaving and coming home
 
@@ -394,7 +394,7 @@ Each line points to the guide with the steps.
 - **Oman:** shut to new Bangladeshi visas since October 2023 (Oman guide) [HI0032].
 - **Malaysia:** the employer's quota, a private visa system, and agencies picked by Malaysia: BOESL, 25 private processing agencies and 312 recruiting agencies in 2026 (Malaysia guide) [HI0055, HI0297, HI0298].
 - **Singapore:** a skills test at approved centres in Bangladesh, then a sending organisation tied to one Singapore agent (Singapore guide) [HI0299, HI0300].
-- **South Korea:** government to government; only BOESL sends, after the Korean language test (EPS-TOPIK) in Dhaka, and employers pick from a roster (South Korea guide) [HI0127, south-korea/C0008, HI0301]. Being picked is the bottleneck: of 39,255 places allocated in 2021-2025, 14,829 workers were sent [HI0302].
+- **South Korea:** government to government; only BOESL sends, after the Korean language test (EPS-TOPIK) in Dhaka, and employers pick from a roster (South Korea guide) [HI0127, HI0332, HI0301]. Being picked is the bottleneck: of 39,255 places allocated in 2021-2025, 14,829 workers were sent [HI0302].
 - **Japan:** a language test is the gate, and an employer may hire a Specified Skilled Worker directly, with no agency (Japan guide) [HI0303, HI0304].
 - **Jordan:** factory quotas [HI0305], filled mostly by women (14,360 of 15,460 cleared in 2026) [HC0004, HC0012], many through BOESL at almost no cost (Jordan guide) [HI0306].
 - **Maldives and Brunei:** quota slots sold by their holders; Brunei only through BOESL since 2024 (Maldives and Brunei guides) [HI0307, HI0128].
