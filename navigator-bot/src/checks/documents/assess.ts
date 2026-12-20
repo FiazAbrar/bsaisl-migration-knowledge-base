@@ -499,10 +499,31 @@ function rowList(rows: readonly Row[], now: Date, lang: Lang): string {
   return `${shown.join("; ")}${tail}`;
 }
 
+/**
+ * The employer, else the first company named. On a paper document (a job offer, a visa) the recruiting agency
+ * is never taken for the employer: it is a Bangladeshi agency, not a company in the destination's register.
+ */
 function mainCompany(r: DocReading) {
   const named = r.companies.filter((c) => c.name.trim() || c.nameLocal.trim() || c.number.trim());
-  return named.find((c) => c.role === "employer") ?? named[0];
+  const employer = named.find((c) => c.role === "employer");
+  if (employer) return employer;
+  return r.kind === "registry_result" ? named[0] : named.find((c) => c.role !== "recruiting_agency");
 }
+
+/**
+ * The taka the worker is asked to pay, all lines together. A receipt lists its items and then their total:
+ * a line equal to the sum of all the others, or one labelled as a total, is that total and is not added again.
+ */
+export function takaAskedFor(payments: DocReading["payments"]): number {
+  const lines = payments.filter((p) => TAKA.test(p.currency.trim()) && p.amount > 0);
+  if (lines.length < 2) return lines[0]?.amount ?? 0;
+  const sum = lines.reduce((total, p) => total + p.amount, 0);
+  const isTotal = (p: DocReading["payments"][number]) =>
+    TOTAL_WORDS.test(p.purpose) || Math.abs(p.amount * 2 - sum) < 0.5;
+  const totals = lines.filter(isTotal);
+  return totals.length ? Math.max(...totals.map((p) => p.amount)) : sum;
+}
+const TOTAL_WORDS = /\b(sub-?total|total|grand total|net payable|total amount)\b|মোট|সর্বমোট/i;
 
 function payText(r: DocReading): string {
   const j = r.job;
@@ -729,9 +750,7 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     if (p.payTo === "personal_account") add("payment_to_personal_account", "red_flag", t.personalAccount);
     else if (p.payTo === "cash") add("payment_cash", "warning", t.cash);
   }
-  const takaAsked = reading.payments
-    .filter((p) => TAKA.test(p.currency.trim()) && p.amount > 0)
-    .reduce((sum, p) => sum + p.amount, 0);
+  const takaAsked = takaAskedFor(reading.payments);
   if (rules?.feeCapBdt && takaAsked > rules.feeCapBdt) {
     add(
       "fee_over_cap",

@@ -57,6 +57,31 @@ describe("Belarus (by-grp)", () => {
     expect(r.sources[0]?.outcome).toBe("none_by_number");
   });
 
+  it("any other HTTP 400 from the register is 'couldn't check', never a red flag or 'not found'", async () => {
+    const fetchFn: typeof fetch = async () =>
+      new Response('{"status":400,"error":"Bad Request","message":"Required parameter is missing"}', {
+        status: 400,
+      });
+    const r = await createVerifier({ sources: [byGrp], fetchFn }).check({
+      country: "by",
+      number: "600122611",
+    });
+    expect(r.verdict).toBe("cannot_check");
+    expect(r.reason).toBe("source_unavailable");
+    const html: typeof fetch = async () => new Response("<html>Bad Request</html>", { status: 400 });
+    const h = await createVerifier({ sources: [byGrp], fetchFn: html }).check({
+      country: "by",
+      number: "600122611",
+    });
+    expect(h.verdict).toBe("cannot_check");
+  });
+
+  it("a liquidated company is a red flag even when the name typed is completely different", async () => {
+    const r = await verifier().check({ country: "by", number: "190542043", nameLocal: "ООО Ромашка Плюс" });
+    expect(r.verdict).toBe("red_flag");
+    expect(r.reason).toBe("closed");
+  });
+
   it("shows the Russian status, and the town and region after the address, with their meaning", async () => {
     const r = await verifier().check({ country: "by", number: "600122610" });
     const bn = renderResult(r, [byGrp.manifest], "bn");

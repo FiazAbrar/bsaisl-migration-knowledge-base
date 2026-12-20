@@ -10,7 +10,7 @@ import {
   withSources,
 } from "../../src/ai/cited.ts";
 import { hasSourceLine, sourceLineFor, withoutSourceLine } from "../../src/ai/source-line.ts";
-import type { NewsLine } from "../../src/ai/trusted-news.ts";
+import type { WebResult } from "../../src/ai/web-search.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 
@@ -33,6 +33,7 @@ V0004,Pay late,salary comes two months late,v.md,https://www.youtube.com/watch?v
 A0005,Long,${"a very long quote ".repeat(20)},l.md,https://mol.gov.om/l,2026-03-01,official,verified
 A0006,Same page as A0001,another line of the same page,a.md,https://mol.gov.om/a,2026-01-01,official,verified
 A0007,Plain http page,words,h.md,http://old.gov.om/x,2019,official,verified
+A0008,Saved post,words,p.md,"https://www.facebook.com/ (verified page of the ministry, screenshot saved)",2026-10-15,official,verified
 `;
 const OMAN_SOURCES = `url,publisher,title
 https://mol.gov.om/a,Oman Ministry of Labour (MOL),Ministerial decision 1/2026
@@ -41,9 +42,9 @@ https://www.youtube.com/watch?v=abcdefghijk&t=95s,"Probashi Kotha (YouTube, a dr
 https://mol.gov.om/l,Oman Ministry of Labour (MOL),Labour Law
 `;
 
-const NEWS: NewsLine[] = [
-  { date: "2026-12-13", url: "https://www.tbsnews.net/x", says: "The MoU expires.", kind: "news" },
-  { date: "2026-12-10", url: "https://bmet.gov.bd/notice/1", says: "Clearance is paused.", kind: "official" },
+const WEB: WebResult[] = [
+  { url: "https://www.tbsnews.net/x", title: "The MoU expires.", excerpt: "" },
+  { url: "https://bmet.gov.bd/notice/1", title: "Clearance is paused.", excerpt: "" },
 ];
 
 let kb: KnowledgeBase;
@@ -59,9 +60,9 @@ beforeAll(async () => {
 });
 afterAll(() => cleanup());
 
-const from = () => ({ kb, news: NEWS, notes: [] });
+const from = () => ({ kb, web: WEB, notes: [] });
 /** Nothing a person may see holds an id, a reference or a mark. */
-const RAW = /⟨|⟩|\bsrc\b|[A-Z]{1,3}\d{3,5}|\bNW\d|\bPN\d|[a-z-]+\/[A-Z]\d/u;
+const RAW = /⟨|⟩|\bsrc\b|[A-Z]{1,3}\d{3,5}|\bweb\b|\bPN\d|[a-z-]+\/[A-Z]\d/u;
 
 describe("reading a mark", () => {
   it("reads the guide, then each fact; a slug carries to the bare ids after it", () => {
@@ -74,9 +75,11 @@ describe("reading a mark", () => {
       { kind: "fact", slug: "saudi-arabia", id: "N0002" },
     ]);
     expect(tokensIn("[PN0123]")).toEqual([{ kind: "note", id: "PN0123" }]);
-    expect(tokensIn("[NW1, NW2]")).toEqual([
-      { kind: "news", n: 1 },
-      { kind: "news", n: 2 },
+    expect(tokensIn("⟨web https://www.tbsnews.net/x 2026-12-13⟩")).toEqual([
+      { kind: "web", url: "https://www.tbsnews.net/x", date: "2026-12-13" },
+    ]);
+    expect(tokensIn("⟨web <https://bmet.gov.bd/notice/1>⟩")).toEqual([
+      { kind: "web", url: "https://bmet.gov.bd/notice/1", date: "" },
     ]);
   });
 
@@ -105,6 +108,11 @@ describe("resolving and numbering", () => {
     expect(sources[0]?.quote).toBe("the issuance of new work visas is suspended");
   });
 
+  it("links a source by its address alone, never the note written after it", () => {
+    const { sources } = numberMarks("Recruitment restarts ⟨src oman/A0008⟩.", from(), "en");
+    expect(sources[0]?.url).toBe("https://www.facebook.com/");
+  });
+
   it("moves a mark written after the full stop to before it", () => {
     expect(numberMarks("Visas are suspended. ⟨src oman/A0001⟩ Next.", from(), "en").text).toBe(
       "Visas are suspended [1]. Next.",
@@ -126,7 +134,7 @@ describe("resolving and numbering", () => {
     for (const mark of [
       "⟨src oman/A9999⟩",
       "⟨src nowhere/A0001⟩",
-      "[NW7]",
+      "⟨web https://not.returned/x 2026-12-01⟩",
       "[PN0001]",
       "⟨src oman/…⟩",
       "⟨src⟩",
@@ -150,17 +158,28 @@ describe("resolving and numbering", () => {
     expect(sources[1]?.quote).toBe("");
   });
 
-  it("resolves news ids and a news address the model wrote out", () => {
+  it("resolves a web page by its mark, or by its address written out or as a link", () => {
     const { text, sources } = numberMarks(
-      "Paused [NW2]. The MoU ends (https://www.tbsnews.net/x).",
+      "Paused ⟨web https://bmet.gov.bd/notice/1 2026-12-10⟩. The MoU ends (https://www.tbsnews.net/x). " +
+        "Again [TBS](https://www.tbsnews.net/x). Other https://other.example/y stays.",
       from(),
       "en",
     );
-    expect(text).toBe("Paused [1]. The MoU ends [2].");
-    expect(sources.map((s) => [s.name, s.official])).toEqual([
-      ["bmet.gov.bd", true],
-      ["The Business Standard", false],
+    expect(text).toBe("Paused [1]. The MoU ends [2]. Again TBS [2]. Other https://other.example/y stays.");
+    expect(sources.map((s) => [s.name, s.date, s.official])).toEqual([
+      ["bmet.gov.bd", "2026-12-10", true],
+      ["The Business Standard", "", false],
     ]);
+  });
+
+  it("shows at most three sources after one sentence, official ones first", () => {
+    const { text, sources } = numberMarks(
+      "Many [oman/N0002][oman/V0004] ⟨web https://www.tbsnews.net/x⟩ ⟨src oman/A0001⟩ ⟨web https://bmet.gov.bd/notice/1⟩.",
+      from(),
+      "en",
+    );
+    expect(text).toBe("Many [1][2][3].");
+    expect(sources.map((s) => s.official)).toEqual([true, true, false]);
   });
 
   it("drops numbers, section ids, tags and source lines the model wrote itself", () => {
@@ -175,14 +194,14 @@ describe("resolving and numbering", () => {
 
   it("never lets a raw ref reach the person, whatever the model writes", () => {
     const messy = [
-      "A ⟨src oman/A0001 N0002⟩। B [oman/A0001]. C oman/N0002. D (PN0001). E [NW1, NW9]. F ⟨src oman/A00",
-      "G [A0001, N0002]. H ⟨oman/V0004⟩ I ⟨src saudi-arabia/A0001⟩⟨src oman/A0005⟩. J [PN0001][NW2]",
+      "A ⟨src oman/A0001 N0002⟩। B [oman/A0001]. C oman/N0002. D (PN0001). E ⟨web https://www.tbsnews.net/x⟩ ⟨web https://x.example/9⟩. F ⟨src oman/A00",
+      "G [A0001, N0002]. H ⟨oman/V0004⟩ I ⟨src saudi-arabia/A0001⟩⟨src oman/A0005⟩. J [PN0001]⟨web https://bmet.gov.bd/notice/1 2026-12-10⟩",
     ].join("\n");
     for (const chat of [false, true]) {
       const { text } = withSources(messy, from(), "en", chat);
       const body = text.split("\n\n")[0] ?? "";
       expect(body, String(chat)).not.toMatch(RAW);
-      expect(text).not.toMatch(/⟨|⟩|\bsrc\b|\bPN\d|\bNW\d/u);
+      expect(text).not.toMatch(/⟨|⟩|\bsrc\b|\bPN\d|\bweb\b/u);
     }
   });
 
@@ -203,7 +222,7 @@ describe("resolving and numbering", () => {
 
 describe("two renderings of the same reply", () => {
   const reply =
-    "নতুন ভিসা বন্ধ ⟨src oman/A0001⟩। ভাড়া RO 25 ⟨src oman/N0002⟩। দেরিতে বেতন ⟨src oman/V0004⟩। আইন ⟨src oman/A0005⟩। পুরনো পাতা ⟨src oman/A0007⟩। খবর [NW1]।";
+    "নতুন ভিসা বন্ধ ⟨src oman/A0001⟩। ভাড়া RO 25 ⟨src oman/N0002⟩। দেরিতে বেতন ⟨src oman/V0004⟩। আইন ⟨src oman/A0005⟩। পুরনো পাতা ⟨src oman/A0007⟩। খবর ⟨web https://www.tbsnews.net/x 2026-12-13⟩।";
 
   it("web: every source numbered, a list the page turns into chips and cards", () => {
     const { text, sources } = withSources(reply, from(), "bn", false);

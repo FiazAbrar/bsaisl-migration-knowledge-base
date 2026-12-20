@@ -12,6 +12,7 @@ import {
   type SystemModelMessage,
   stepCountIs,
   streamText,
+  type Tool,
 } from "ai";
 import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
 import { withoutRefs } from "../kb/parse.ts";
@@ -22,14 +23,22 @@ import { unsupportedNumbers, withoutUnconfirmed } from "./numbers.ts";
 import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
 import { sourceLineFor } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
-import { newsCountry, searchNews } from "./trusted-news.ts";
+import {
+  MAX_SEARCHES_PER_ANSWER,
+  recordWeb,
+  searchesIn,
+  webSoFar,
+  withoutPastedExcerpts,
+} from "./web-search.ts";
 
 export const MAX_STEPS = 8;
 /**
- * Past 100,000 input tokens in one request Haiku 5.5 bills every token at five times the price, cached ones included.
- * A step after one this big is told to write now, leaving room for the tool results it adds.
+ * Only a safety line against running out of room: a step after one this big is told to write now. It used to sit under
+ * 100k, where Haiku 5.5 bills every token at five times the price, but that stopped the model searching or reading
+ * more once the guides were open (21 Dec 2026: 0 searches in 3 questions). A good answer comes before that price
+ * (Abrar, 21 Dec 2026).
  */
-export const STEP_TOKENS_GUARD = 88_000;
+export const STEP_TOKENS_GUARD = 170_000;
 
 /** Every input token of one step: cache reads and writes included, whichever way the provider counts them. */
 export function stepInputTokens(usage: {
@@ -50,7 +59,31 @@ export function stepInputTokens(usage: {
   // 100k (local test, 20 Dec 2026). Where the uncached part already holds the writes, don't add them again.
   return noCache >= write ? noCache + read : noCache + read + write;
 }
+/**
+ * The size of the last request in a step. A step that searched the web holds several requests (OpenRouter runs the
+ * search and asks the model again), and the usage adds them up: two requests of 76k and 100k showed as 177k (manual
+ * test, 21 Dec 2026). Each request repeats the step's first one, about `prefix` tokens, so the ones before the last
+ * are taken off.
+ */
+export function lastRequestTokens(total: number, prefix: number): number {
+  if (prefix <= 0 || total < prefix * 1.5) return total;
+  const requests = Math.round(total / prefix);
+  return total - (requests - 1) * prefix;
+}
+
+/** A step's own text this long is a reply, if the last step wrote none. */
+const REPLY_CHARS = 200;
+
 const NO_TEXT = "The model returned no text";
+
+/** No reply was written; what was looked up on the way is kept, so asking again goes on from there. */
+class NoText extends Error {
+  readonly read: ModelMessage[];
+  constructor(read: ModelMessage[]) {
+    super(NO_TEXT);
+    this.read = read;
+  }
+}
 const CUT_OFF =
   "A first draft was cut off at the length limit. Write the whole answer shorter, with the same source marks.";
 
@@ -75,10 +108,8 @@ export interface AiAnswererOptions {
   model: LanguageModel;
   /** Writes the answer when the first model fails or takes too long, so a person isn't told to try again. */
   fallback?: LanguageModel;
-  /** Searches the web (web-search.ts); without it the AI has no web_search. */
-  search?: LanguageModel;
-  /** Searches only trusted sites for what is new (trusted-news.ts); without it there is no such search. */
-  news?: LanguageModel;
+  /** The provider's web search, which the answering model runs itself (web-search.ts); without it, no web_search. */
+  webSearch?: Tool;
   /** Only for tests: the bot sets no limit (models.ts). */
   maxOutputTokens?: number;
   timeoutMs: number;
@@ -220,11 +251,13 @@ interface Generated {
 /**
  * Whether a tool may be forced on this model. Anthropic refuses a forced tool choice ("required" or one named tool) when
  * the model is thinking, and Sonnet and Opus 5.5 think by default: forced, every answer from Sonnet, the fallback
- * model, failed (local test, 20 Dec 2026). Those are left to choose for themselves (toolChoice auto).
+ * model, failed (local test, 20 Dec 2026). Gemini thinks by default too, and every Gemini Helium and 3.8 Flash answer
+ * failed the same way with a 400 at the forced step, so the fallback wrote them all (21 Dec 2026). Those are left to
+ * choose for themselves (toolChoice auto).
  */
 export function canForceTools(model: LanguageModel, thinks = false): boolean {
   const id = typeof model === "string" ? model : ((model as { modelId?: string }).modelId ?? "");
-  return !thinks && !/claude-(sonnet|opus)/i.test(id);
+  return !thinks && !/claude-(sonnet|opus)|gemini/i.test(id);
 }
 
 export class AiAnswerer implements Answerer {
@@ -249,16 +282,6 @@ export class AiAnswerer implements Answerer {
         JSON.stringify(input.context.profile),
       ].join("\n"),
     };
-    // Started now, read with the first sections the model opens, so it runs while the model thinks.
-    const lastReply = input.context.turns.filter((t) => t.role === "bot").at(-1)?.text;
-    const newsFor = this.opts.news ? newsCountry(input.text, lastReply) : undefined;
-    let newsCost = 0;
-    const newsStop = new AbortController();
-    if (this.opts.news && newsFor)
-      session.news = searchNews(this.opts.news, newsFor, new Date(), newsStop.signal).then((n) => {
-        newsCost = n.cost;
-        return n;
-      });
     const parts = systemPromptParts(input.kb, {
       lang: input.lang,
       context: input.context,
@@ -300,24 +323,30 @@ export class AiAnswerer implements Answerer {
     ];
     // A paper they sent shows its own phone numbers and figures, and nothing here can read them in it: with a file only
     // links are checked.
+    // A page's own text pasted into the reply is taken out first: only its mark says where a fact is from.
     const confirmed = (raw: string) =>
-      withoutUnconfirmed(raw, [...checkedAgainst(), promptTemplate()], !input.file);
+      withoutUnconfirmed(
+        withoutPastedExcerpts(raw, session.web),
+        [...checkedAgainst(), promptTemplate()],
+        !input.file,
+      );
     const live: Live | undefined = input.live && {
       step: input.live.step,
       ...(input.live.text ? { gate: this.liveGate(input, session, confirmed, input.live.text) } : {}),
     };
     // Now and then the model ends without writing a reply (seen once in 41 eval answers): try once more
     // before the person gets an error message.
+    // A step that searched the web and wrote nothing ends the loop too: what it found is kept, so this goes on from
+    // there instead of starting the answer again.
     const first = await this.generate(system, messages, input, session, live).catch((err: Error) => {
       if (err.message !== NO_TEXT) throw err;
-      logger.warn("The model returned no text; asking again");
-      return this.generate(system, messages, input, session, live);
+      const read = err instanceof NoText ? err.read : [];
+      logger.warn({ goesOn: read.length > 0 }, "The model returned no text; asking again");
+      return this.generate(system, [...messages, ...read], input, session, live);
     });
     live?.gate?.stop();
-    // The person wants a check: the check answers, in its own fixed words. Nothing the AI wrote is used, and the news
-    // search started with the answer is stopped: nothing will read it (its cost so far, if it had finished, counts).
+    // The person wants a check: the check answers, in its own fixed words. Nothing the AI wrote is used.
     if (session.startCheck) {
-      newsStop.abort();
       logger.info(
         { kind: session.startCheck.kind, country: session.startCheck.country },
         "AI started a check",
@@ -325,7 +354,7 @@ export class AiAnswerer implements Answerer {
       return {
         text: "",
         check: session.startCheck,
-        costUsd: first.cost + (session.searchCost ?? 0) + newsCost,
+        costUsd: first.cost,
       };
     }
     let { text, cost } = first;
@@ -377,15 +406,22 @@ export class AiAnswerer implements Answerer {
     const from = this.citeSources(input, session);
     const sent = withSources(text, from, input.lang, input.channel !== "web");
     const line = sourceLineFor(input.kb, citedFacts(text, input.kb), session.ids, input.lang);
-    const newsUsed = (session.newsGiven ?? []).filter((u) => sent.sources.some((s) => s.url === u));
-    // One line for every answer, so a log shows how often a first draft stood, by who it was for.
+    const webUsed = sent.sources.filter((s) => session.web?.some((w) => w.url === s.url)).map((s) => s.url);
+    // One line for every answer, so a log shows how often a first draft stood, and how often the web was searched.
     logger.info(
-      { redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed, sources: sent.sources.length },
+      {
+        redone,
+        searches: session.searches ?? 0,
+        webPages: session.web?.length ?? 0,
+        webUsed,
+        sources: sent.sources.length,
+      },
       "Reply checked",
     );
     return {
       text: tidyAnswer(line ? `${sent.text}\n\n${line}` : sent.text),
-      costUsd: cost + (session.searchCost ?? 0) + newsCost,
+      // The searches' cost is in the requests' own (OpenRouter's usage.cost), so the daily budget counts it.
+      costUsd: cost,
       trace: {
         seen: session.seen,
         sections: session.sections,
@@ -394,7 +430,7 @@ export class AiAnswerer implements Answerer {
         ...(checked.phones.length > 0 ? { phonesRemoved: checked.phones } : {}),
         ...(checked.links.length > 0 ? { linksRemoved: checked.links } : {}),
         redone,
-        ...(session.newsGiven?.length ? { news: session.newsGiven } : {}),
+        ...(session.web?.length ? { web: session.web.map((w) => w.url) } : {}),
         ...usage,
       },
     };
@@ -418,9 +454,9 @@ export class AiAnswerer implements Answerer {
     });
   }
 
-  /** What the marks in a reply may name: the loaded guides, and the news lines and notes given for this reply. */
+  /** What the marks in a reply may name: the loaded guides, and the web pages and notes found for this reply. */
   private citeSources(input: AnswerInput, session: ToolSession): CiteSources {
-    return { kb: input.kb, news: session.newsLines ?? [], notes: session.people ?? [] };
+    return { kb: input.kb, web: session.web ?? [], notes: session.people ?? [] };
   }
 
   /** One reply from the first model; if that fails (rate-limited, down, too slow), from the second. */
@@ -447,7 +483,7 @@ export class AiAnswerer implements Answerer {
       model,
       instructions: system,
       messages,
-      tools: guideTools(input.kb, session, this.opts.search),
+      tools: guideTools(input.kb, session, this.opts.webSearch),
       stopWhen: [
         stepCountIs(MAX_STEPS),
         // A step that writes the reply and, with it, says what it read is enough has answered: another step would
@@ -468,11 +504,16 @@ export class AiAnswerer implements Answerer {
         // The tools sent never change within an answer (no activeTools): a change to them invalidates the cached
         // system prompt. Only toolChoice changes, which invalidates just the messages' cache.
         const before = steps.at(-1);
-        const tooBig = before !== undefined && stepInputTokens(before.usage) > STEP_TOKENS_GUARD;
+        const first = steps[0];
+        const lastRequest =
+          before && first
+            ? lastRequestTokens(stepInputTokens(before.usage), stepInputTokens(first.usage))
+            : 0;
+        const tooBig = before !== undefined && lastRequest > STEP_TOKENS_GUARD;
         if (tooBig)
           logger.warn(
-            { stepNumber, inputTokens: stepInputTokens(before.usage) },
-            "The last step was near 100k input tokens: writing the reply now",
+            { stepNumber, inputTokens: stepInputTokens(before.usage), lastRequest },
+            "The last step was very large: writing the reply now",
           );
         // Once guide text has been read, the model decides out loud whether to open a source behind it: offered as a
         // choice, it never looked (20 Dec 2026). It may open one, or say in a line why what it read is enough. Asked
@@ -485,8 +526,20 @@ export class AiAnswerer implements Answerer {
           stepNumber > 0 &&
           stepNumber < MAX_STEPS - 2;
         if (decide) session.decisionAsked = true;
+        // Pages a search returned in an earlier step are said again after the cache point: the request no longer
+        // holds the results themselves (web-search.ts).
+        for (const step of steps) recordWeb(session, step.sources);
+        // Searches are capped per request by the tool itself (web-search.ts: at most 8 pages, two searches) and per
+        // answer by telling the model once none are left. Nothing in the request changes per step for this: OpenRouter's
+        // max_tool_calls made every request miss the prompt cache, a fixed 70k tokens paid in full each reply (replayed
+        // live, 21 Dec 2026: with it 0 tokens read from cache, without it 70k).
+        const left = MAX_SEARCHES_PER_ANSWER - (session.searches ?? 0) - searchesIn(steps);
+        const web = webSoFar(session.web, left <= 0);
         return {
-          messages: withCachePoint(stepMessages),
+          messages: [
+            ...withCachePoint(stepMessages),
+            ...(web ? [{ role: "user" as const, content: web }] : []),
+          ],
           // Forced only where the model allows it; a thinking model is left to choose (canForceTools).
           ...(decide && forcing ? { toolChoice: "required" as const } : {}),
           // On the last step allowed, or after a step near the price limit, no more tools: the model must write.
@@ -499,15 +552,21 @@ export class AiAnswerer implements Answerer {
       maxRetries: 1,
       ...(this.opts.providerOptions ? { providerOptions: this.opts.providerOptions as never } : {}),
     };
-    const result = live ? await streamed(options, live) : await generateText(options);
+    const result = live ? await streamed(options, live, session) : await generateText(options);
+    for (const step of result.steps) recordWeb(session, step.sources);
+    session.searches = (session.searches ?? 0) + searchesIn(result.steps);
     const cost = result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0);
     const u = result.totalUsage;
-    // Each step's input, so the logs show that no request crossed 100k (STEP_TOKENS_GUARD).
+    // Each step's input, so the logs show how large each request was (STEP_TOKENS_GUARD).
     const perStep = result.steps.map((step, i) => ({
       step: i,
       inputTokens: stepInputTokens(step.usage),
       cacheReadTokens: step.usage.inputTokenDetails?.cacheReadTokens,
       cacheWriteTokens: step.usage.inputTokenDetails?.cacheWriteTokens,
+      // Which company ran it (Anthropic, Amazon Bedrock, Google Vertex): each keeps its own cache, so a first step that
+      // reads nothing is explained by a change of company (factory.ts STICKY_ROUTE).
+      provider: (step.providerMetadata as { openrouter?: { provider?: unknown } } | undefined)?.openrouter
+        ?.provider,
     }));
     for (const s of perStep) logger.info(s, "AI step usage");
     const largestStep = Math.max(0, ...perStep.map((s) => s.inputTokens));
@@ -523,9 +582,31 @@ export class AiAnswerer implements Answerer {
       },
       "AI answer usage",
     );
-    if (!result.text.trim() && !session.startCheck) throw new Error(NO_TEXT);
+    // A last step with no text: the reply is the last step that wrote one, if any did (a search step's text came
+    // before its tool call once, and the step after it wrote nothing: manual test, 21 Dec 2026).
+    let text = result.text;
+    if (!text.trim() && !session.startCheck) {
+      const last = result.steps.at(-1);
+      logger.warn(
+        {
+          finishReason: result.finishReason,
+          lastStepTools: last?.toolCalls.map((c) => c.toolName),
+          textPerStep: result.steps.map((st) => st.text.trim().length),
+        },
+        "The last step wrote no text",
+      );
+      const wrote = result.steps.findLast((st) => st.text.trim().length >= REPLY_CHARS);
+      if (!wrote)
+        throw new NoText(
+          result.responseMessages.slice(
+            0,
+            result.responseMessages.findLastIndex((m) => m.role === "tool") + 1,
+          ),
+        );
+      text = wrote.text;
+    }
     return {
-      text: result.text,
+      text,
       cost,
       steps: result.steps.length,
       inputTokens: u.inputTokens ?? 0,
@@ -544,13 +625,15 @@ export class AiAnswerer implements Answerer {
  * through the gate as it is written. An error from the model is thrown, as generateText would, so the second model
  * still takes over.
  */
-async function streamed(options: CallOptions, { step, gate }: Live) {
+async function streamed(options: CallOptions, { step, gate }: Live, session: ToolSession) {
   const result = streamText({
     ...(options as Parameters<typeof streamText<Tools>>[0]),
     onError: () => undefined,
   });
   for await (const part of result.fullStream) {
     if (part.type === "start-step") gate?.newStep();
+    // A page a search returned: kept at once, so the live view's link check and source numbers know it.
+    else if (part.type === "source") recordWeb(session, [part]);
     // Some providers send the call whole, without "tool-input-start" first; the page shows a step once.
     else if (part.type === "tool-input-start" || part.type === "tool-call")
       step(TOOL_STEP[part.toolName] ?? "reading");

@@ -30,7 +30,7 @@ import type { Answerer, AttachedFile, CheckStart, LiveView } from "./answerer.ts
 import type { Buttons, MenuItem, RatingSampler } from "./buttons.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
-import { type Abilities, bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
+import { type Abilities, bilingual, detectLang, forChannel, type Lang, MESSAGES } from "./i18n.ts";
 import { languageAsked, onlyAsksLanguage, replyLanguage, writtenIn } from "./language.ts";
 import { charCount, cleanText, maskBotReply, maskPersonal } from "./safeguards.ts";
 
@@ -162,7 +162,9 @@ export class Conversation {
     if (charCount(typed) > MAX_CHARS) return { text: MESSAGES[lang].tooLong, lang };
     const decision = await this.deps.guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok)
-      return decision.notify ? { text: MESSAGES[lang].refusal[decision.reason ?? "minute"], lang } : null;
+      return decision.notify
+        ? { text: forChannel(MESSAGES[lang].refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+        : null;
     const result = await voice.transcribe({ channel: msg.channel, userKey: msg.userKey, audio });
     if (!result.ok) {
       if (!typed) return { text: result.text, lang: "bn" };
@@ -202,7 +204,12 @@ export class Conversation {
     if (command) {
       const decision = await guard.command(msg.channel, msg.userKey);
       if (!decision.ok)
-        return out(decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null, text);
+        return out(
+          decision.notify
+            ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+            : null,
+          text,
+        );
       if (command === "delete") {
         await store.forget(msg.userKey);
         return out({ text: m.deleted, lang }, text);
@@ -213,7 +220,10 @@ export class Conversation {
       }
       await store.touch(msg.userKey);
       const menu = this.menu(msg);
-      const reply = command === "help" ? m.help(this.abilities(), this.deps.privacyLink) : m.welcome;
+      const reply =
+        command === "help"
+          ? forChannel(m.help(this.abilities(), this.deps.privacyLink), lang, msg.channel)
+          : m.welcome;
       if (command === "help") {
         await store.addTurn(msg.userKey, "user", text);
         await store.addTurn(msg.userKey, "bot", reply);
@@ -224,7 +234,12 @@ export class Conversation {
     if (asked && onlyAsksLanguage(text)) {
       const decision = await guard.command(msg.channel, msg.userKey);
       if (!decision.ok)
-        return out(decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null, text);
+        return out(
+          decision.notify
+            ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+            : null,
+          text,
+        );
       await store.touch(msg.userKey);
       await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
       await store.addTurn(msg.userKey, "user", text);
@@ -238,7 +253,9 @@ export class Conversation {
       if (charCount(text) > MAX_CHARS) return { text: m.tooLong, lang };
       const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
       if (!decision.ok)
-        return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
+        return decision.notify
+          ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+          : null;
     }
 
     const { user } = await store.touch(msg.userKey);
@@ -455,7 +472,10 @@ export class Conversation {
     const { store, guard } = this.deps;
     if (charCount(caption) > MAX_CHARS) return { text: m.tooLong, lang };
     const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
-    if (!decision.ok) return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
+    if (!decision.ok)
+      return decision.notify
+        ? { text: forChannel(m.refusal[decision.reason ?? "minute"], lang, msg.channel), lang }
+        : null;
 
     const { user } = await store.touch(msg.userKey);
     const { text: safeCaption, masked } = maskPersonal(caption);

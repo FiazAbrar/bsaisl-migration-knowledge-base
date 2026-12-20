@@ -24,6 +24,20 @@ export const HELP_LINE: Record<Lang, string> = {
   bn: "জরুরি সাহায্যের জন্য ফোন করুন 16135 (বাংলাদেশ থেকে বিনামূল্যে), বিদেশ থেকে +880 9610102030।",
 };
 
+/**
+ * A fixed message as a channel shows it. The web page shows no phone number anywhere (Abrar's rule), so there
+ * the urgent-help sentence is taken out; WhatsApp and Telegram keep it.
+ */
+export function forChannel(text: string, lang: Lang, channel: "whatsapp" | "telegram" | "web"): string {
+  if (channel !== "web") return text;
+  return text
+    .split(HELP_LINE[lang])
+    .map((part) => part.replace(/[ \t]+$/, ""))
+    .join("")
+    .replace(/\n+$/, "")
+    .trim();
+}
+
 /** What the bot can do here, so the examples and buttons offer only what is switched on. */
 export interface Abilities {
   company: boolean;

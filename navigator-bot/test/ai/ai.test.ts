@@ -308,29 +308,6 @@ describe("AiAnswerer", () => {
     expect(answer.costUsd).toBeCloseTo(0.002);
   });
 
-  it("stops the news search when the AI hands the message to a check", async () => {
-    let stopped = false;
-    let searched = false;
-    const news = new MockLanguageModelV4({
-      doGenerate: (o) =>
-        new Promise((_, reject) => {
-          searched = true;
-          o.abortSignal?.addEventListener("abort", () => {
-            stopped = true;
-            reject(new Error("aborted"));
-          });
-        }),
-    });
-    const { model } = scripted([toolCall("start_check", { kind: "company", country: "Saudi Arabia" })]);
-    const answer = await new AiAnswerer({ model, news, timeoutMs: 10_000 }).answer({
-      ...input("Is this Saudi company real?"),
-      checks: { company: true },
-    });
-    expect(answer.check?.kind).toBe("company");
-    expect(searched).toBe(true);
-    expect(stopped).toBe(true);
-  });
-
   it("offers the check tool only for the checks switched on", async () => {
     const tools = async (checks?: { company?: boolean; visa?: boolean }) => {
       const sent: unknown[] = [];
@@ -564,5 +541,7 @@ describe("canForceTools", () => {
     expect(canForceTools(m("anthropic/claude-haiku-5.5"), true)).toBe(false);
     expect(canForceTools(m("anthropic/claude-sonnet-5.5"))).toBe(false);
     expect(canForceTools(m("anthropic/claude-opus-5.5"))).toBe(false);
+    expect(canForceTools(m("google/gemini-helium"))).toBe(false);
+    expect(canForceTools(m("google/gemini-3.8-flash"))).toBe(false);
   });
 });

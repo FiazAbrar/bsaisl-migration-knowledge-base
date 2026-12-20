@@ -1,7 +1,7 @@
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Answerer } from "../../src/conversation/answerer.ts";
 import { buildContext, estimateTokens } from "../../src/conversation/context.ts";
-import { MESSAGES } from "../../src/conversation/i18n.ts";
+import { forChannel, HELP_LINE, MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
 import type { Database } from "../../src/db/client.ts";
 import { Guard, MAX_CHARS } from "../../src/guard/guard.ts";
@@ -134,6 +134,26 @@ describe("Conversation", () => {
     await c.handle(msg("Malaysia"));
     expect((await c.handle(msg("calling visa")))?.text).toBe(MESSAGES.bn.refusal.minute);
     expect(await c.handle(msg("calling visa"))).toBeNull();
+  });
+
+  it("shows no phone number on the web: busy, budget and the other limits drop it there, chat apps keep it", async () => {
+    vi.stubEnv("GUARD_WEB_ALL_PER_MINUTE", "1");
+    const c = conversation();
+    await c.handle(msg("Malaysia", { channel: "web" }));
+    const busy = await c.handle(msg("calling visa", { channel: "web", userKey: `${user}-2` }));
+    expect(busy?.text).toBe("প্রবাস এখন খুব ব্যস্ত। এক মিনিট পরে আবার চেষ্টা করুন।");
+    for (const lang of ["bn", "en"] as const) {
+      for (const text of Object.values(MESSAGES[lang].refusal)) {
+        expect(forChannel(text, lang, "web")).not.toMatch(/16135|9610102030/);
+        expect(forChannel(text, lang, "whatsapp")).toBe(text);
+        expect(forChannel(text, lang, "telegram")).toBe(text);
+      }
+      expect(forChannel(MESSAGES[lang].refusal.budget, lang, "whatsapp")).toContain(HELP_LINE[lang]);
+    }
+    expect((await c.handle(msg("help", { channel: "web", userKey: `${user}-3` })))?.text).not.toMatch(
+      /16135/,
+    );
+    expect((await c.handle(msg("help")))?.text).toContain("16135");
   });
 
   it("answers /start with the welcome", async () => {

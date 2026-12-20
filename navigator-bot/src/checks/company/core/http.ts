@@ -27,11 +27,14 @@ export type SourceErrorKind =
 export class SourceError extends Error {
   readonly kind: SourceErrorKind;
   readonly status: number | undefined;
-  constructor(kind: SourceErrorKind, message: string, status?: number) {
+  /** The start of an error reply's body (HTTP errors only), for a source that must tell "no such record" from a fault. */
+  readonly body: string | undefined;
+  constructor(kind: SourceErrorKind, message: string, status?: number, body?: string) {
     super(message);
     this.name = "SourceError";
     this.kind = kind;
     this.status = status;
+    this.body = body;
   }
 }
 
@@ -209,7 +212,13 @@ export class HttpClient implements HttpLike {
         if (pair) init.cookies.set(pair[1] as string, pair[2] as string);
       }
     }
-    if (!res.ok) throw new SourceError("http", `HTTP ${res.status}`, res.status);
+    if (!res.ok) {
+      const start = await res.text().then(
+        (t) => t.slice(0, 2000),
+        () => undefined,
+      );
+      throw new SourceError("http", `HTTP ${res.status}`, res.status, start);
+    }
     const declared = Number(res.headers.get("content-length") ?? 0);
     if (declared > this.opts.maxBytes) throw new SourceError("bad_response", "Reply too large");
     const text = await res.text();
