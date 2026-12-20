@@ -529,20 +529,13 @@ export class AiAnswerer implements Answerer {
         // Pages a search returned in an earlier step are said again after the cache point: the request no longer
         // holds the results themselves (web-search.ts).
         for (const step of steps) recordWeb(session, step.sources);
-        // Searches are capped per request by the tool and per answer here, without touching the tool list (that would
-        // undo the prompt cache): OpenRouter's max_tool_calls bounds this request to what is left, and once none is
-        // left the model is told so.
+        // Searches are capped per request by the tool itself (web-search.ts: at most 8 pages, two searches) and per
+        // answer by telling the model once none are left. Nothing in the request changes per step for this: OpenRouter's
+        // max_tool_calls made every request miss the prompt cache, a fixed 70k tokens paid in full each reply (replayed
+        // live, 21 Dec 2026: with it 0 tokens read from cache, without it 70k).
         const left = MAX_SEARCHES_PER_ANSWER - (session.searches ?? 0) - searchesIn(steps);
         const web = webSoFar(session.web, left <= 0);
         return {
-          ...(left > 0 && this.opts.webSearch
-            ? {
-                providerOptions: {
-                  ...this.opts.providerOptions,
-                  openrouter: { ...this.opts.providerOptions?.openrouter, max_tool_calls: left },
-                } as never,
-              }
-            : {}),
           messages: [
             ...withCachePoint(stepMessages),
             ...(web ? [{ role: "user" as const, content: web }] : []),

@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Prompt cache works again: max_tool_calls removed · agent for Abrar
+
+- **Done:** every reply missed the prompt cache and paid the fixed 70k tokens in full. Cause, found by replaying the bot's exact requests: OpenRouter's max_tool_calls (sent per step since the web search change) makes every request miss the cache; with it 0 tokens read, without it the whole prefix read. It's gone; the search cap stays in the tool (8 pages, two searches) and the model is told when an answer has used its searches. The fixed session_id stays.
+- **Checked by:** npm run check (817); live on Sonnet, two answers: step 0 read 73k and 71k from cache, replies 12 and 15 cents (were 28-31).
+- **Open:** none.
+
 ## 2026-12-21 · Probash: why a Sonnet reply costs 31 cents, and two cuts · agent for Abrar
 
 - **Done:** measured offline (no model called) where each answer's input goes, from the 9 Sonnet answers logged on 20 and 21 Dec (bot-sessions/websearch-sonnet, model-e2e) and their recordings. In all 9, run one after another, the first step read nothing from the cache and wrote the whole fixed prompt again: about 70,600 tokens, 18 of the 29 cents an average reply cost. The fixed prompt is rules 24,900, country summaries 23,100, shared contents 12,500, country map 5,400, tool definitions 4,600 (tokens calibrated against the logged first steps). What the tools add is about 30,000 a reply: sections 14,600 (4,200 of them in sections the reply cited nothing from), two transcripts 7,300 (a reply used one in 1 of 8), notes, case lines and the rest under 8,000. Two changes: (1) every request now carries one fixed OpenRouter routing key (`session_id`, src/ai/factory.ts), so all go to the same company and its cache: OpenRouter otherwise keys each conversation on its first message. (2) A second story's transcript that is the same stretch of the same video as the first is no longer sent twice (src/ai/tools.ts sameStretch; 1 of 8 answers, about 4,000 tokens).

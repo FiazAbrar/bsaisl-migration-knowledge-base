@@ -186,7 +186,7 @@ describe("the model's own web search", () => {
     expect(answer.costUsd).toBeCloseTo(0.001 + 0.012);
   });
 
-  it("bounds each request to the searches left, and says when none are left", async () => {
+  it("never sends max_tool_calls (it breaks the prompt cache), and says when no searches are left", async () => {
     const pages = (p: string) => [1, 2, 3, 4].map((i) => source(`https://news.example/${p}${i}`));
     const bodies: string[] = [];
     let n = 0;
@@ -202,9 +202,7 @@ describe("the model's own web search", () => {
       },
     });
     await new AiAnswerer({ model, webSearch, timeoutMs: 10_000 }).answer(input("Is Oman open?"));
-    expect(bodies[0]).toContain('"max_tool_calls":3');
-    expect(bodies[1]).toContain('"max_tool_calls":1');
-    expect(bodies[2]).not.toContain("max_tool_calls");
+    for (const body of bodies) expect(body).not.toContain("max_tool_calls");
     expect(bodies[2]).toContain("No more web searches in this answer");
   });
 
