@@ -673,6 +673,15 @@ export const COMMON_FALLBACK = LL(
   ],
 );
 
+/**
+ * How to complain to BMET about an agency or broker, from the guides (global/dalal-scams, "Complain to BMET"): the
+ * how behind a red flag's "report it", in place of a bare "contact BMET".
+ */
+export const BMET_COMPLAINT: Record<"en" | "bn", string> = {
+  en: "To complain about the agency or a broker: it is free, online on OEP (the Overseas Employment Platform), or on BMET's paper form (Form Ka) at BMET, 89/2 Kakrail, Dhaka, or your district manpower office (DEMO). The form asks for your NID, passport and BMET smart card numbers and the agency's or broker's details; BMET is to decide within 30 working days.",
+  bn: "এজেন্সি বা দালালের বিরুদ্ধে অভিযোগ বিনামূল্যে করা যায়: অনলাইনে OEP (ওভারসিজ এমপ্লয়মেন্ট প্ল্যাটফর্ম)-এ, অথবা বিএমইটির কাগজের ফর্মে (ফরম ক) বিএমইটি, ৮৯/২ কাকরাইল, ঢাকা, বা আপনার জেলা জনশক্তি অফিসে (DEMO)। ফর্মে আপনার এনআইডি, পাসপোর্ট ও বিএমইটি স্মার্ট কার্ডের নম্বর এবং এজেন্সি বা দালালের তথ্য লাগে; ৩০ কর্মদিবসের মধ্যে বিএমইটির সিদ্ধান্ত দেওয়ার কথা।",
+};
+
 export const VISA_CATALOG: readonly VisaCatalogEntry[] = [
   {
     id: "sa",
