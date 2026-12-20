@@ -17,6 +17,7 @@ import {
   namedLink,
   plainReply,
   type Source,
+  withoutSourceList,
 } from "./links.ts";
 import { readReply } from "./stream.ts";
 import { type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
@@ -257,7 +258,7 @@ function renderWelcome(): void {
 
 // Bold, https links, and what a phone should open with a tap (links.ts).
 const TOKEN_RE = new RegExp(
-  String.raw`(${NAMED_LINK_SOURCE}|\[\d\]|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
+  String.raw`(${NAMED_LINK_SOURCE}|\[\d\](?:\s*\[\d\])*|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
   "gu",
 );
 
@@ -290,53 +291,74 @@ function safeLink(raw: string): HTMLAnchorElement | null {
 
 // Bot replies use a tiny Markdown subset: **bold**, bare links and line breaks.
 /**
- * A citation in the text, as on Wikipedia: a small raised "[1]". Pointing at it (or the first tap on a phone) shows
- * the paper, the date and what the article says; clicking it, or "open" in the card, opens the article. Before the
- * list of sources has come, it is the number alone.
+ * The sources a sentence used, as ChatGPT and Claude show them: a small chip after it with the first paper's name
+ * ("প্রথম আলো +1"). Pointing at it (or the first tap on a phone) shows a card with each source: the paper, what it
+ * says and its date, each opening the article. Before the sources have come, while the reply is written, it is a
+ * plain chip.
  */
-function citation(tok: string, source: Source | undefined): HTMLElement {
-  const sup = document.createElement("sup");
-  sup.className = "cite";
-  const a = source ? safeLink(source.href) : null;
-  if (!source || !a) {
-    sup.textContent = tok;
-    return sup;
+function citation(tok: string, notes: Map<string, Source>): HTMLElement {
+  const chip = document.createElement("span");
+  chip.className = "cite";
+  const numbers = [...new Set(tok.match(/\d/g) ?? [])];
+  const sources = numbers.map((n) => notes.get(n)).filter((s) => s !== undefined);
+  const first = sources[0];
+  const a = first ? safeLink(first.href) : null;
+  if (!first || !a) {
+    chip.textContent = t("sourceChip");
+    chip.classList.add("pending");
+    return chip;
   }
-  a.textContent = tok;
-  a.setAttribute("aria-label", `${source.text}${source.title ? `: ${source.title}` : ""}`);
+  const label = `${nameAndDate(first).name}${sources.length > 1 ? ` +${sources.length - 1}` : ""}`;
+  a.textContent = label;
+  a.className = "cite-chip";
+  a.setAttribute("aria-label", sources.map((s) => s.text).join("; "));
   const card = document.createElement("span");
   card.className = "cite-card";
   card.setAttribute("role", "tooltip");
-  const name = document.createElement("strong");
-  name.textContent = source.text;
-  card.append(name);
-  if (source.title) {
-    const says = document.createElement("span");
-    says.className = "cite-says";
-    says.textContent = source.title;
-    card.append(says);
+  for (const source of sources) {
+    const item = safeLink(source.href);
+    if (!item) continue;
+    item.className = "cite-item";
+    item.replaceChildren();
+    const { name, date } = nameAndDate(source);
+    const site = document.createElement("span");
+    site.className = "cite-site";
+    site.textContent = name;
+    item.append(site);
+    if (source.title) {
+      const says = document.createElement("span");
+      says.className = "cite-says";
+      says.textContent = source.title;
+      item.append(says);
+    }
+    const when = document.createElement("span");
+    when.className = "cite-date";
+    when.textContent = [date, `${t("openSource")} ↗`].filter(Boolean).join(" · ");
+    item.append(when);
+    card.append(item);
   }
-  const open = safeLink(source.href);
-  if (open) {
-    open.textContent = `${t("openSource")} ↗`;
-    open.className = "cite-open";
-    card.append(open);
-  }
-  // A phone has no pointing: the first tap shows the card, the link in it opens the article.
+  // A phone has no pointing: the first tap shows the card, a source in it opens the article.
   a.addEventListener("click", (e) => {
-    if (!coarsePointer.matches || sup.classList.contains("open")) return;
+    if (!coarsePointer.matches || chip.classList.contains("open")) return;
     e.preventDefault();
-    for (const other of document.querySelectorAll("sup.cite.open")) other.classList.remove("open");
-    sup.classList.add("open");
+    for (const other of document.querySelectorAll(".cite.open")) other.classList.remove("open");
+    chip.classList.add("open");
   });
-  sup.append(a, card);
-  return sup;
+  chip.append(a, card);
+  return chip;
+}
+
+/** "The Daily Star, 13 December 2026" as its name and its date. */
+function nameAndDate(source: Source): { name: string; date: string } {
+  const at = source.text.lastIndexOf(", ");
+  const date = at > 0 ? source.text.slice(at + 2) : "";
+  return /\d{4}$/.test(date) ? { name: source.text.slice(0, at), date } : { name: source.text, date: "" };
 }
 
 const coarsePointer = window.matchMedia("(hover: none)");
 document.addEventListener("click", (e) => {
-  if (!(e.target as Element | null)?.closest?.("sup.cite"))
-    for (const open of document.querySelectorAll("sup.cite.open")) open.classList.remove("open");
+  if (!(e.target as Element | null)?.closest?.(".cite"))
+    for (const open of document.querySelectorAll(".cite.open")) open.classList.remove("open");
 });
 
 function appendInline(parent: HTMLElement, line: string, notes: Map<string, Source> = new Map()): void {
@@ -348,10 +370,8 @@ function appendInline(parent: HTMLElement, line: string, notes: Map<string, Sour
     if (at > last) parent.appendChild(document.createTextNode(line.slice(last, at)));
     const tok = m[0];
     const named = namedLink(tok);
-    if (/^\[\d\]$/.test(tok)) {
-      parent.appendChild(
-        listItem ? document.createTextNode(tok) : citation(tok, notes.get(tok.slice(1, -1))),
-      );
+    if (/^\[\d\]/.test(tok)) {
+      parent.appendChild(listItem ? document.createTextNode(tok) : citation(tok, notes));
     } else if (named) {
       // A news source in the list: its name opens the page; what it says shows when pointed at.
       const a = safeLink(named.href);
@@ -392,7 +412,13 @@ function renderRich(target: HTMLElement, text: string): void {
   // What copy and share give: the addresses written out, which a named link hides.
   target.dataset.plain = plainReply(text);
   const notes = footnotes(text);
-  for (const line of text.split("\n")) {
+  // The list of sources is in the chips: the page leaves it out, copy and share keep it.
+  // A chip goes after the sentence's full stop, as in ChatGPT: "…নিচ্ছে।" then the chip, not before the "।".
+  const shown = (notes.size > 0 ? withoutSourceList(text) : text).replace(
+    /((?:\s*\[\d\])+)([।.!?])(?=\s|$)/gu,
+    "$2$1",
+  );
+  for (const line of shown.split("\n")) {
     const p = document.createElement("p");
     if (line.trim()) appendInline(p, line, notes);
     else p.className = "gap";

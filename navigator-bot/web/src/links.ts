@@ -70,6 +70,16 @@ export function footnotes(text: string): Map<string, Source> {
   return out;
 }
 
+/** The reply without the list of sources and its heading ("📰 …"), for a page that shows them in chips. */
+export function withoutSourceList(text: string): string {
+  return text
+    .split("\n")
+    .filter((line) => !FOOTNOTE.test(line) && !/^\s*📰/u.test(line))
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
 /** The reply as text to copy or share: each named link as "name: address", so the address isn't lost. */
 export function plainReply(text: string): string {
   return text

@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Web chat: news sources as chips after the sentence, like ChatGPT and Claude · agent for Angkon-Dutta-Joy
+
+- **Why:** the user showed ChatGPT's and Claude's source chips as what they wanted, in place of Wikipedia-style "[1]".
+- **Done:** on the web page, the marks after a sentence ("[1][2]") are one chip after its full stop, with the first paper's name and "+1" for more ("বাসস +1"). Pointing at it (first tap on a phone) shows a card with each source: the paper, what it says, the date, each opening the article. The list under the reply is left off the page, since the chips hold it; copy and share keep it, and WhatsApp and Telegram still get "name: address". While the reply is written, a chip reads "সূত্র" until the sources arrive.
+- **Where:** `navigator-bot/web/src/main.ts`, `web/src/links.ts`, `web/src/style.css`, `web/src/strings.ts`, `test/web/links.test.ts`.
+- **Checked by:** 717 tests, tsc, Biome, web build; in the local web chat with a made-up reply fed to the page (no model call, no cost): chips, the card with two sources, the chip after "।", and copy keeping the addresses.
+- **Open:** not committed; not seen on a phone.
+
 ## 2026-12-20 · Merge main into bot-answer-quality: main's "let the model speak" kept, news links kept · agent for Angkon-Dutta-Joy
 
 - **Done:** 9 files conflicted. Where main took code out (the edit pass, rewrites of the reply's wording, the second tries for a reply that opened nothing, left out the way or was in the wrong language, choice buttons), main's side is kept, and so is this branch's own language guard for the edit, which went with it. Kept from this branch: the trusted-news search and its numbered links, the removal of raw section numbers, the reason logged for each redo, English replies counting as showing the way, "everything at once, with the costs", and numbered lines counting as a list.

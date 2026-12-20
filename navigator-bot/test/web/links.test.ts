@@ -1,5 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { footnotes, isFootnote, LINK_SOURCE, linkFor, namedLink, plainReply } from "../../web/src/links.ts";
+import {
+  footnotes,
+  isFootnote,
+  LINK_SOURCE,
+  linkFor,
+  namedLink,
+  plainReply,
+  withoutSourceList,
+} from "../../web/src/links.ts";
 
 const found = (text: string) => [...text.matchAll(new RegExp(LINK_SOURCE, "gu"))].map((m) => linkFor(m[0]));
 
@@ -56,5 +64,13 @@ describe("news sources under a reply", () => {
     expect(plainReply(`**Note:** ${reply}`)).toBe(
       `Note: Talks are on [1].\n\n📰 News sources:\n[1] The Business Standard, 3 November 2026: ${url}`,
     );
+  });
+});
+
+describe("withoutSourceList", () => {
+  it("leaves out the list and its heading, and keeps the rest", () => {
+    const text =
+      'Italy reopened [1].\n\n📰 News sources:\n[1] [BSS, 13 December 2026](https://www.bssnews.net/a "x")\n\nসূত্র: BRAC ইতালি গাইড';
+    expect(withoutSourceList(text)).toBe("Italy reopened [1].\n\nসূত্র: BRAC ইতালি গাইড");
   });
 });
