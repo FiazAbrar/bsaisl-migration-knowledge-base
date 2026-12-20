@@ -294,7 +294,8 @@ export class MessageHandler {
           ? undefined
           : async (text: string) => void (await thread.post({ markdown: text }));
       const reply = await this.deps.conversation.handle(incoming, progress ? { progress } : {});
-      if (reply) await thread.post({ markdown: reply.text });
+      // On the web, a factual answer carries a flag after its text, so the page can ask 👍/👎 under it.
+      if (reply) await thread.post(reply.rate ? withRateFlag(reply.text) : { markdown: reply.text });
       await this.deps.inbox.done(inboxId);
       if (reply?.buttons && incoming.channel !== "web")
         // The answer is already sent; buttons that fail to post are only logged.
@@ -311,3 +312,11 @@ export class MessageHandler {
     }
   }
 }
+
+/** The web page's 👍/👎 flag (web/src/main.ts): the reply's text, then a "rate" data part. */
+async function* withRateFlag(text: string): AsyncGenerator<string | { type: "plan_update"; title: string }> {
+  yield text;
+  yield { type: "plan_update", title: RATE_FLAG };
+}
+
+export const RATE_FLAG = "rate";
