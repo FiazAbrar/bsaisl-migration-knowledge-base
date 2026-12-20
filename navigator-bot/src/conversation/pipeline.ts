@@ -22,7 +22,7 @@ import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import type { Answerer } from "./answerer.ts";
+import type { Answerer, LiveView } from "./answerer.ts";
 import { type Buttons, followUpChoices, type MenuItem, type RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
@@ -85,6 +85,8 @@ export interface ConversationDeps {
 export interface HandleOptions {
   /** Posts a message before the reply (the employer check's "checking…"). */
   progress?: (text: string) => Promise<void>;
+  /** The web page's live view of an AI answer: what the bot is doing, then the reply as it is written. */
+  live?: LiveView;
 }
 
 export class Conversation {
@@ -301,6 +303,15 @@ export class Conversation {
         lang,
         kb,
         context,
+        ...(opts.live
+          ? {
+              live: {
+                step: opts.live.step,
+                // A reply that starts with what was heard or "personal numbers removed" isn't shown live.
+                ...(opts.live.text && !voice && !masked ? { text: opts.live.text } : {}),
+              },
+            }
+          : {}),
       });
       answerText = answer.text;
       if (answer.costUsd) await guard.addCost(msg.channel, answer.costUsd);
