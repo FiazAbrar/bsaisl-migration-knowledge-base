@@ -4,7 +4,6 @@ import { AiAnswerer } from "../../src/ai/answerer.ts";
 import { noteLine, passageLine, peopleLike } from "../../src/ai/people-like-you.ts";
 import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import { withVideo } from "../../src/ai/video-line.ts";
-import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { headCounts } from "../../src/kb/check.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
@@ -143,9 +142,6 @@ describe("the link under a story", () => {
     ).toBe("দেখুন এখন");
     const plain = "ক (BMET কার্ড) [212] (RL0579) (ভিডিও কলে কথা বলুন)";
     expect(withVideo(plain, [])).toBe(plain);
-  });
-  it("doesn't hide the buttons of the numbered choices above it", () => {
-    expect(followUpChoices(`উত্তর\n\nখরচ জানতে **1**, মেডিকেল জানতে **2** লিখুন\n\n${link}`)).toHaveLength(2);
   });
   it("sends a reply that names nobody as it is, after giving the closest note", async () => {
     const usage = {

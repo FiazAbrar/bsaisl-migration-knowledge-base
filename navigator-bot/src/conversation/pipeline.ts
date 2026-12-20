@@ -23,7 +23,7 @@ import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
 import type { Answerer } from "./answerer.ts";
-import { type Buttons, followUpChoices, type MenuItem, type RatingSampler } from "./buttons.ts";
+import type { Buttons, MenuItem, RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
@@ -326,13 +326,10 @@ export class Conversation {
   }
 
   /**
-   * Buttons under an AI answer, on WhatsApp and Telegram: its numbered follow-up choices if it offers them;
-   * else, for a factual answer (one with a source line), sometimes "was this useful?".
+   * Buttons under an AI answer, on WhatsApp and Telegram: for a factual answer (one with a source line), sometimes "was this useful?".
    */
   private buttonsFor(msg: IncomingMessage, answer: string, turnId: number): Buttons | undefined {
     if (msg.channel === "web") return undefined;
-    const choices = followUpChoices(answer);
-    if (choices.length > 0) return { kind: "choices", choices };
     if (hasSourceLine(answer) && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey))
       return { kind: "rate", turnId };
     return undefined;

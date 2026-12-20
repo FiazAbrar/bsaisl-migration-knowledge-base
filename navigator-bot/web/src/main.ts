@@ -7,7 +7,6 @@
  * - Icons are fixed shapes in index.html, referenced by fixed ids from this file; nothing from the server.
  * - No keys live here: the page talks only to its own server (/api/...), which holds the secrets.
  */
-import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
 import { LINK_SOURCE, linkFor } from "./links.ts";
 import { readReply } from "./stream.ts";
@@ -578,27 +577,6 @@ function shareButton(bubble: HTMLElement): HTMLButtonElement {
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   });
   return b;
-}
-
-/**
- * The answer's numbered follow-up choices ("…reply **1** …, **2** …") as buttons under it, read the same way
- * as on WhatsApp (src/conversation/buttons.ts). A tap sends the digit. Only the latest answer has them.
- */
-function addChoices(bubble: HTMLElement, reply: string): void {
-  const choices = followUpChoices(reply);
-  if (choices.length < 2) return;
-  const box = document.createElement("div");
-  box.className = "choices";
-  for (const c of choices) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "choice-btn";
-    b.textContent = c.label;
-    b.addEventListener("click", () => void send(c.digit));
-    box.appendChild(b);
-  }
-  bubble.after(box);
-  scrollToward(bubble);
 }
 
 /** 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). */
@@ -1227,7 +1205,6 @@ async function send(
   setStatus("");
   setBusy(true);
   if (!silent) {
-    for (const old of feed.querySelectorAll(".choices")) old.remove();
     addMessage("user", text, file ? { file } : {});
   }
   if (fromInput) {
@@ -1289,7 +1266,6 @@ async function send(
       (bubble as HTMLElement).before(spoken);
     }
     if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back
-    if (bubble) addChoices(bubble, reply);
     if (meta && rate) addRating(meta);
   } catch (e) {
     if (!silent) {
