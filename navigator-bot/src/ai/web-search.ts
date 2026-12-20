@@ -1,7 +1,7 @@
 /**
  * web_search: the answering model's own search of the web, the way Claude or ChatGPT search on their sites. It is
- * OpenRouter's web search server tool with the provider's native engine (Anthropic's for Claude): the model decides
- * when to search, the search runs inside the same request, and no second model reads the results. The search costs
+ * OpenRouter's web search server tool, on Exa: the model decides when to search, OpenRouter runs the search inside the
+ * same request, and no second model reads the results. The search costs
  * are in the request's own cost, so the daily budget counts them (guard.ts). Only the model's search words leave the
  * bot. https://openrouter.ai/docs/guides/features/server-tools/web-search
  *
@@ -14,19 +14,19 @@ import { createOpenRouter } from "@openrouter/ai-sdk-provider";
 import type { Tool } from "ai";
 
 /**
- * Searches the model may make in one request. Each costs a cent (Anthropic: $10 per 1,000 searches), and its pages are
- * read as input inside the same request, where the 100k-token price step (answerer.ts STEP_TOKENS_GUARD) can't stop
- * them: two keeps a request well under it. A later step may search again.
+ * How much a search may add to a request. The pages are read inside the request, where the 100k-token price step
+ * (answerer.ts STEP_TOKENS_GUARD) can't stop them. Anthropic's native search can't be bounded: one search added about
+ * 25k tokens and requests reached 207k to 217k (manual test, 21 Dec 2026). Exa takes a cap per page and per request:
+ * at most 4 pages a search, 1,500 characters a page, 8 pages a request, so at most 12,000 characters, about 3k tokens
+ * in English and 6k in Bangla. Exa costs $0.007 a search (up to 10 pages).
  */
-export const MAX_SEARCHES = 2;
+export const SEARCH_LIMITS = { max_results: 4, max_characters: 1_500, max_total_results: 8 } as const;
 
 /** The server tool: the same object every step, so the tool list, and the cached prompt, never change. */
 export function webSearchTool(apiKey: string): Tool {
   const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Migration Navigator" });
   // OpenRouter reads the settings from "parameters"; the provider passes this key through as written.
-  return openrouter.tools.webSearch({
-    parameters: { engine: "native", max_uses: MAX_SEARCHES },
-  } as never) as Tool;
+  return openrouter.tools.webSearch({ parameters: { engine: "exa", ...SEARCH_LIMITS } } as never) as Tool;
 }
 
 /** A phone number: a plus or a zero, then nine or more digits, however they are spaced. Dates and prices stay. */
@@ -109,4 +109,21 @@ export function webSoFar(web: readonly WebResult[] | undefined): string | undefi
           `- ${w.url}${w.title ? ` | ${w.title}` : ""}${w.excerpt ? ` | ${w.excerpt.slice(0, EXCERPT_CHARS)}` : ""}`,
       ),
   ].join("\n");
+}
+
+/** Shorter than this, a stretch of page text in a reply may be the model's own words. */
+const PASTED_CHARS = 60;
+
+/**
+ * The reply without page text pasted into it whole: a search's cited text once came through in the middle of a reply
+ * (manual test, 21 Dec 2026). Only the mark and its chip say where a fact is from.
+ */
+export function withoutPastedExcerpts(text: string, web: readonly WebResult[] | undefined): string {
+  let out = text;
+  for (const w of web ?? [])
+    for (const piece of w.excerpt.split(" […] ")) {
+      const p = piece.trim();
+      if (p.length >= PASTED_CHARS && out.includes(p)) out = out.split(p).join("");
+    }
+  return out === text ? text : out.replace(/[ \t]{2,}/g, " ").replace(/[ \t]+([।.,;:!?])/gu, "$1");
 }

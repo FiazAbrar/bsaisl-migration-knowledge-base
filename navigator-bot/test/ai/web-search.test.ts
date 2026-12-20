@@ -1,8 +1,8 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer } from "../../src/ai/answerer.ts";
+import { AiAnswerer, lastRequestTokens } from "../../src/ai/answerer.ts";
 import { siteKind } from "../../src/ai/trusted-news.ts";
-import { recordWeb, webSearchTool, webSoFar } from "../../src/ai/web-search.ts";
+import { recordWeb, webSearchTool, webSoFar, withoutPastedExcerpts } from "../../src/ai/web-search.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 
@@ -85,12 +85,30 @@ describe("the model's own web search", () => {
   });
   const webSearch = webSearchTool("test-key");
 
-  it("is OpenRouter's server tool on the native engine, at most two searches a request", () => {
+  it("is OpenRouter's server tool on Exa, with page text capped per page and per request", () => {
     expect(webSearch).toMatchObject({
       type: "provider",
       id: "openrouter.web_search",
-      args: { parameters: { engine: "native", max_uses: 2 } },
+      args: { parameters: { engine: "exa", max_results: 4, max_characters: 1500, max_total_results: 8 } },
     });
+  });
+
+  it("counts only the last request of a step that searched against the 100k line", () => {
+    expect(lastRequestTokens(76_000, 76_000)).toBe(76_000);
+    expect(lastRequestTokens(102_000, 76_000)).toBe(102_000);
+    expect(lastRequestTokens(158_000, 76_000)).toBe(82_000);
+    expect(lastRequestTokens(240_000, 76_000)).toBe(88_000);
+    expect(lastRequestTokens(90_000, 0)).toBe(90_000);
+  });
+
+  it("takes a page's text out of the reply when the model pastes it whole", () => {
+    const pasted =
+      "The cost of migrating to Saudi Arabia has risen further after the fee was increased to $85 from $50.";
+    const web = [{ url: STAR, title: "t", excerpt: `${pasted} […] short bit` }];
+    expect(withoutPastedExcerpts(`Workers pay it themselves ${pasted} ⟨web ${STAR}⟩.`, web)).toBe(
+      `Workers pay it themselves ⟨web ${STAR}⟩.`,
+    );
+    expect(withoutPastedExcerpts("A short bit stays.", web)).toBe("A short bit stays.");
   });
 
   it("keeps each page once, without phone numbers, and says them again in the next step", () => {
@@ -141,5 +159,28 @@ describe("the model's own web search", () => {
       input("Is Malaysia open now?", "whatsapp"),
     );
     expect(answer.text).toContain(`Sources:\n[1] The Daily Star, 18 December 2026 · ${STAR}`);
+  });
+});
+
+describe("a last step that writes nothing", () => {
+  it("takes the reply from the last step that wrote one, without asking again", async () => {
+    const reply = "The guide's answer, long enough to be a reply. ".repeat(6);
+    const { model, sent } = scripted(calls("guide_contents", { countries: ["Oman"] }, []), says(""));
+    // The first step writes the reply and calls a tool; the second writes nothing.
+    const first = JSON.parse(JSON.stringify(calls("guide_contents", { countries: ["Oman"] })));
+    first.content.unshift({ type: "text", text: reply });
+    const twice = scripted(first as never, says(""));
+    const answer = await new AiAnswerer({ model: twice.model, timeoutMs: 10_000 }).answer({
+      channel: "web",
+      userKey: "u",
+      text: "Is Oman open?",
+      lang: "en",
+      kb,
+      context: { profile: {}, summary: "", turns: [], overflow: undefined },
+    });
+    expect(answer.text).toContain("The guide's answer");
+    expect(twice.sent).toHaveLength(2);
+    expect(sent).toHaveLength(0);
+    void model;
   });
 });

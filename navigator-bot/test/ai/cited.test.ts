@@ -166,6 +166,16 @@ describe("resolving and numbering", () => {
     ]);
   });
 
+  it("shows at most three sources after one sentence, official ones first", () => {
+    const { text, sources } = numberMarks(
+      "Many [oman/N0002][oman/V0004] ⟨web https://www.tbsnews.net/x⟩ ⟨src oman/A0001⟩ ⟨web https://bmet.gov.bd/notice/1⟩.",
+      from(),
+      "en",
+    );
+    expect(text).toBe("Many [1][2][3].");
+    expect(sources.map((s) => s.official)).toEqual([true, true, false]);
+  });
+
   it("drops numbers, section ids, tags and source lines the model wrote itself", () => {
     expect(
       numberMarks(

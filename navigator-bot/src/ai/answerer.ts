@@ -23,7 +23,7 @@ import { unsupportedNumbers, withoutUnconfirmed } from "./numbers.ts";
 import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
 import { sourceLineFor } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
-import { recordWeb, webSoFar } from "./web-search.ts";
+import { recordWeb, webSoFar, withoutPastedExcerpts } from "./web-search.ts";
 
 export const MAX_STEPS = 8;
 /**
@@ -51,6 +51,21 @@ export function stepInputTokens(usage: {
   // 100k (local test, 20 Dec 2026). Where the uncached part already holds the writes, don't add them again.
   return noCache >= write ? noCache + read : noCache + read + write;
 }
+/**
+ * The size of the last request in a step. A step that searched the web holds several requests (OpenRouter runs the
+ * search and asks the model again), and the usage adds them up: two requests of 76k and 100k showed as 177k (manual
+ * test, 21 Dec 2026). Each request repeats the step's first one, about `prefix` tokens, so the ones before the last
+ * are taken off.
+ */
+export function lastRequestTokens(total: number, prefix: number): number {
+  if (prefix <= 0 || total < prefix * 1.5) return total;
+  const requests = Math.round(total / prefix);
+  return total - (requests - 1) * prefix;
+}
+
+/** A step's own text this long is a reply, if the last step wrote none. */
+const REPLY_CHARS = 200;
+
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
   "A first draft was cut off at the length limit. Write the whole answer shorter, with the same source marks.";
@@ -289,8 +304,13 @@ export class AiAnswerer implements Answerer {
     ];
     // A paper they sent shows its own phone numbers and figures, and nothing here can read them in it: with a file only
     // links are checked.
+    // A page's own text pasted into the reply is taken out first: only its mark says where a fact is from.
     const confirmed = (raw: string) =>
-      withoutUnconfirmed(raw, [...checkedAgainst(), promptTemplate()], !input.file);
+      withoutUnconfirmed(
+        withoutPastedExcerpts(raw, session.web),
+        [...checkedAgainst(), promptTemplate()],
+        !input.file,
+      );
     const live: Live | undefined = input.live && {
       step: input.live.step,
       ...(input.live.text ? { gate: this.liveGate(input, session, confirmed, input.live.text) } : {}),
@@ -456,10 +476,15 @@ export class AiAnswerer implements Answerer {
         // The tools sent never change within an answer (no activeTools): a change to them invalidates the cached
         // system prompt. Only toolChoice changes, which invalidates just the messages' cache.
         const before = steps.at(-1);
-        const tooBig = before !== undefined && stepInputTokens(before.usage) > STEP_TOKENS_GUARD;
+        const first = steps[0];
+        const lastRequest =
+          before && first
+            ? lastRequestTokens(stepInputTokens(before.usage), stepInputTokens(first.usage))
+            : 0;
+        const tooBig = before !== undefined && lastRequest > STEP_TOKENS_GUARD;
         if (tooBig)
           logger.warn(
-            { stepNumber, inputTokens: stepInputTokens(before.usage) },
+            { stepNumber, inputTokens: stepInputTokens(before.usage), lastRequest },
             "The last step was near 100k input tokens: writing the reply now",
           );
         // Once guide text has been read, the model decides out loud whether to open a source behind it: offered as a
@@ -519,9 +544,24 @@ export class AiAnswerer implements Answerer {
       },
       "AI answer usage",
     );
-    if (!result.text.trim() && !session.startCheck) throw new Error(NO_TEXT);
+    // A last step with no text: the reply is the last step that wrote one, if any did (a search step's text came
+    // before its tool call once, and the step after it wrote nothing: manual test, 21 Dec 2026).
+    let text = result.text;
+    if (!text.trim() && !session.startCheck) {
+      const last = result.steps.at(-1);
+      logger.warn(
+        {
+          finishReason: result.finishReason,
+          lastStepTools: last?.toolCalls.map((c) => c.toolName),
+          textPerStep: result.steps.map((st) => st.text.trim().length),
+        },
+        "The last step wrote no text",
+      );
+      text = result.steps.findLast((st) => st.text.trim().length >= REPLY_CHARS)?.text ?? "";
+      if (!text.trim()) throw new Error(NO_TEXT);
+    }
     return {
-      text: result.text,
+      text,
       cost,
       steps: result.steps.length,
       inputTokens: u.inputTokens ?? 0,

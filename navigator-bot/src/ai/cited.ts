@@ -54,6 +54,8 @@ export interface CiteSources {
 
 /** WhatsApp and Telegram list at most this many sources. */
 export const CHAT_MAX = 4;
+/** One sentence shows at most this many sources: nine after one sentence were seen (manual test, 21 Dec 2026). */
+export const PER_SENTENCE = 3;
 /** A quote longer than this isn't shown on a card. */
 const SHORT_QUOTE = 180;
 
@@ -256,18 +258,25 @@ export function numberMarks(raw: string, from: CiteSources, lang: Lang, max = In
   const text = cleaned(raw, from.web ?? [])
     .replace(AFTER_STOP, (_all, stop: string, group: string) => `${group}${stop}`)
     .replace(GROUP, (group) => {
-      const numbers: number[] = [];
-      for (const mark of group.match(new RegExp(ONE, "gu")) ?? []) {
+      const found: Cited[] = [];
+      for (const mark of group.match(new RegExp(ONE, "gu")) ?? [])
         for (const token of tokensIn(mark)) {
           const source = resolve(token, from, lang);
-          if (!source) continue;
-          let at = sources.findIndex((s) => s.key === source.key);
-          if (at < 0 && sources.length < max) {
-            sources.push(source);
-            at = sources.length - 1;
-          }
-          if (at >= 0 && !numbers.includes(at + 1)) numbers.push(at + 1);
+          if (source && !found.some((f) => f.key === source.key)) found.push(source);
         }
+      // At most PER_SENTENCE after one sentence, official ones first, then in the order the model wrote them.
+      const kept = [...found.filter((f) => f.official), ...found.filter((f) => !f.official)].slice(
+        0,
+        PER_SENTENCE,
+      );
+      const numbers: number[] = [];
+      for (const source of kept) {
+        let at = sources.findIndex((s) => s.key === source.key);
+        if (at < 0 && sources.length < max) {
+          sources.push(source);
+          at = sources.length - 1;
+        }
+        if (at >= 0 && !numbers.includes(at + 1)) numbers.push(at + 1);
       }
       return numbers.length > 0 ? ` ${numbers.map((n) => `[${n}]`).join("")}` : "";
     })
