@@ -65,8 +65,8 @@ describe("document signs", () => {
       const a = await doc(reading({ signs: [{ code: "urgent_pressure", detail: "" }] }), lang);
       const t = textOf(a, "urgent_pressure");
       expect(t).toContain(lang === "en" ? "pay or decide fast" : "দ্রুত টাকা দিতে");
-      expect(t).toContain(lang === "en" ? "89/2 Kakrail" : "৮৯/২ কাকরাইল");
-      expect(t).toContain(lang === "en" ? "3 working days" : "৩ কর্মদিবস");
+      expect(t).toContain(lang === "en" ? "89/2 Kakrail" : "89/2 কাকরাইল");
+      expect(t).toContain(lang === "en" ? "3 working days" : "3 কর্মদিবস");
       noBareAdvice(a.message);
     }
   });
