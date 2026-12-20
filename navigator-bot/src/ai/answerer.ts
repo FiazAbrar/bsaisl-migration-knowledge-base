@@ -371,7 +371,20 @@ export class AiAnswerer implements Answerer {
       instructions: system,
       messages,
       tools: guideTools(input.kb, session, this.opts.search),
-      stopWhen: stepCountIs(MAX_STEPS),
+      stopWhen: [
+        stepCountIs(MAX_STEPS),
+        // A step that writes the reply and, with it, says what it read is enough has answered: another step would
+        // write the reply a second time (local test, 20 Dec 2026).
+        ({ steps }) => {
+          const last = steps.at(-1);
+          return (
+            last !== undefined &&
+            last.text.trim().length > 40 &&
+            last.toolCalls.length > 0 &&
+            last.toolCalls.every((c) => c.toolName === "sources_enough")
+          );
+        },
+      ],
       prepareStep: ({ stepNumber, messages: stepMessages }) => ({
         messages: withCachePoint(stepMessages),
         // On the last step allowed, no more tools: the model must write its reply rather than stop without one.
