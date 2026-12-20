@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot web chat on phones: start of a reply stays in view, full width, tappable numbers and links · agent for Angkon-Dutta-Joy
+
+- **Why:** four real replies from today shown at 375 px (a common phone) each filled 1.1 to 2.2 screens (26 to 53 lines). The typing followed them to the end, so people landed at the bottom of a reply and had to scroll back up; the bot icon and frame took 86 of 375 px; phone numbers, web addresses without "https" and emails couldn't be tapped; and the screen-reader copy added this morning read "**" aloud.
+- **Done:** (1) the page follows a reply down only until the question (or the reply itself, after a long question) reaches the top of the screen, never past its start; the follow-up buttons no longer jump to the bottom either. (2) Under 640 px a reply takes the whole width, without the icon, with a smaller frame: 343 px instead of 289. (3) Phone numbers (+880 …, 01…, 16135, 16699), emails and web addresses written without "https" (evisa.rop.gov.om/…, oep.gov.bd) become links to call, write or open; amounts, dates and "MoL-এর" don't. (4) The screen-reader copy is the reply as shown.
+- **Where:** `navigator-bot/web/src/main.ts`, `web/src/links.ts` (new), `web/src/style.css`, `test/web/links.test.ts`.
+- **Checked by:** 732 tests, tsc, Biome on an LF copy. At 375×812 on the local web-only copy (the help reply, no AI): the question stayed 12 px from the top with 213 px of the reply below, steady after 5 s and after a fresh load; 16135 and +880 9610102030 tappable; no "**" in the screen-reader copy. Once, right after loading, the view ended at the bottom; not seen again in three tries.
+- **Open:** replies are about twice the prompt's 120 words and list items run 3 to 5 phone lines; shortening them is a prompt change (also for WhatsApp) that needs a short paid test. Not committed.
+
 ## 2026-12-20 · Bot: replies type out word by word on the web; no source line in replies · agent for Angkon-Dutta-Joy
 
 - **Done:** the web page now shows each reply word by word at a steady pace, each word fading in, like ChatGPT or Claude, instead of all at once. The reply is laid out once and only its words are revealed, so nothing already shown moves, re-wraps or turns from "**" into bold. About 35 words a second, faster for a long reply so it never takes over 3 seconds; it keeps to time on a slow phone. The page follows the text down unless the person scrolls up, and follows again once they're back at the bottom; it scrolls without the chat's smooth scrolling, which restarted on every word and stuttered. Reduced motion or a hidden tab shows the reply at once, a tap shows the rest, and screen readers hear it once, whole. The server still sends a reply only after its figures and sources are checked, so nothing unchecked shows; if the server streams for real later, the page types on as text arrives.
