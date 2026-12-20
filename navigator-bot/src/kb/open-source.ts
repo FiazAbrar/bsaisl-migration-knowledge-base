@@ -234,6 +234,7 @@ export async function openTranscript(
   video: string,
   second: number | undefined,
   quote = "",
+  cap = SOURCE_WORDS,
 ): Promise<{ read: Read; cut: ReturnType<typeof excerptAround>; centred: boolean } | undefined> {
   const file = (await transcriptIndex(kb.meta.kbDir)).get(video);
   if (!file) return undefined;
@@ -241,7 +242,7 @@ export async function openTranscript(
   if (raw === undefined) return undefined;
   const read = readSaved(raw);
   const at = anchorOf(read, second, quote);
-  return { read, cut: excerptAround(read.body, at), centred: at !== undefined };
+  return { read, cut: excerptAround(read.body, at, cap), centred: at !== undefined };
 }
 
 async function openVideo(

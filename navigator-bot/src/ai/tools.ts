@@ -433,6 +433,8 @@ function webSearchTool(searcher: LanguageModel, session: ToolSession) {
 
 /** How many of the nearest stories come with their own words. Each comes whole, up to SOURCE_WORDS. */
 const STORIES_WITH_WORDS = 2;
+/** Words of each story's transcript given with it: whole stories cost twice as much a reply (9 cents, 20 Dec 2026). */
+const STORY_WORDS = 1500;
 
 /**
  * What the nearest one or two people actually said, from the transcript, so a story is told from their words and not
@@ -444,11 +446,11 @@ async function whatTheySaid(kb: KnowledgeBase, session: ToolSession, notes: Pers
   const stories = notes.filter((n) => n.kind === "own" || n.kind === "saw").slice(0, STORIES_WITH_WORDS);
   const out: { note_id: string; who: string; words: string }[] = [];
   for (const n of stories) {
-    const found = await openTranscript(kb, n.video, n.second, n.quote).catch(() => undefined);
+    const found = await openTranscript(kb, n.video, n.second, n.quote, STORY_WORDS).catch(() => undefined);
     if (!found || !found.cut.text) continue;
     session.sections.push(`transcript: ${n.id}`);
     logger.info(
-      { note_id: n.id, words: Math.min(found.cut.words, SOURCE_WORDS) },
+      { note_id: n.id, words: Math.min(found.cut.words, STORY_WORDS) },
       "transcript given with a story",
     );
     out.push({ note_id: n.id, who: n.who, words: found.cut.text });
