@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="bn">
+<html lang="bn" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#C4007A">
-  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#121214">
+  <meta name="color-scheme" content="dark">
   <meta name="description" content="Free answers about working abroad safely and legally, from researched guides for people in Bangladesh.">
   <title>Migration Navigator</title>
   <script src="/theme.js"></script>
@@ -54,72 +54,19 @@
   </svg>
 
   <div class="app">
-    <!-- Sidebar: always visible on wide screens, a slide-in menu on phones -->
-    <aside id="sidebar" class="sidebar" data-i18n-label="menuLabel" aria-label="Menu">
-      <div class="sb-brand">
-        <div class="brand">
-          <!-- Logo slot: the partner's approved logo goes here. No official logo is used yet. -->
-          <div class="logo-slot" aria-hidden="true"><svg><use href="#i-compass"/></svg></div>
-          <div class="brand-text">
-            <p class="title" data-i18n="title">Migration Navigator</p>
-            <p class="tagline" data-i18n="tagline">Safe, legal steps for working abroad</p>
-          </div>
-        </div>
-        <button type="button" id="menu-close" class="icon-btn on-brand sb-close" data-i18n-label="menuClose" aria-label="Close menu">
-          <svg aria-hidden="true"><use href="#i-close"/></svg>
-        </button>
-        <button type="button" id="new-chat" class="sb-new">
-          <svg aria-hidden="true"><use href="#i-plus"/></svg><span data-i18n="newChat">New chat</span>
-        </button>
-      </div>
-
-      <nav class="sb-body" aria-labelledby="sb-topics-title">
-        <h2 class="sb-label" data-i18n="checksTitle">Check before you pay</h2>
-        <div class="sb-topics sb-checks" data-checks="list"></div>
-        <h2 id="sb-topics-title" class="sb-label" data-i18n="topicsTitle">What I can help with</h2>
-        <div class="sb-topics" data-topics="list"></div>
-      </nav>
-
-      <section class="sb-help" aria-labelledby="sb-help-title">
-        <h2 id="sb-help-title" class="sb-label" data-i18n="helpTitle">Need help now?</h2>
-        <a class="help-row" href="tel:16135">
-          <span class="help-icon" aria-hidden="true"><svg><use href="#i-phone"/></svg></span>
-          <span class="help-text"><strong>16135</strong><small data-i18n="helpFree">free from Bangladesh</small></span>
-        </a>
-        <a class="help-row" href="tel:+8809610102030">
-          <span class="help-icon" aria-hidden="true"><svg><use href="#i-phone"/></svg></span>
-          <span class="help-text"><strong>+880 9610102030</strong><small data-i18n="helpAbroad">from abroad</small></span>
-        </a>
-        <p class="help-note" data-i18n="helpNote">Probashi call centre, Wage Earners' Welfare Board</p>
-      </section>
-    </aside>
-    <div id="scrim" class="scrim" hidden></div>
-
     <div class="main">
       <header class="topbar">
-        <button type="button" id="menu-btn" class="icon-btn menu-btn" aria-controls="sidebar" aria-expanded="false"
-                data-i18n-label="menuOpen" aria-label="Open menu">
-          <svg aria-hidden="true"><use href="#i-menu"/></svg>
-        </button>
         <div class="topbar-brand">
           <div class="logo-slot small" aria-hidden="true"><svg><use href="#i-compass"/></svg></div>
           <h1 class="topbar-title" data-i18n="title">Migration Navigator</h1>
         </div>
-        <button type="button" id="guide-chip" class="guide-chip">
-          <svg aria-hidden="true"><use href="#i-pin"/></svg>
-          <span class="guide-prefix" data-i18n="guide">Guide:</span>
-          <span class="guide-name" data-i18n="noCountry">Choose a country</span>
-        </button>
         <div class="topbar-actions">
           <a class="call-pill" href="tel:16135">
             <svg aria-hidden="true"><use href="#i-phone"/></svg>
-            <span><span data-i18n="callShort">Help line</span> <strong>16135</strong></span>
+            <span><span class="call-label" data-i18n="callShort">Help line</span> <strong>16135</strong></span>
           </a>
-          <button type="button" id="theme-toggle" class="icon-btn">
-            <svg aria-hidden="true"><use id="theme-icon" href="#i-auto"/></svg>
-          </button>
-          <button type="button" id="lang-toggle" class="lang-btn" lang="en">
-            <svg aria-hidden="true"><use href="#i-globe"/></svg><span id="lang-label">English</span>
+          <button type="button" id="new-chat" class="icon-btn new-chat-btn" data-i18n-label="newChat" aria-label="New chat">
+            <svg aria-hidden="true"><use href="#i-plus"/></svg>
           </button>
         </div>
       </header>
@@ -161,52 +108,16 @@
     </div>
   </div>
 
-  <!-- Welcome card, cloned by chat.js. Text is filled in with textContent. -->
+  <!-- Home screen, shown until the first message; main.ts moves the message box into [data-slot="composer"].
+       Text is filled in with textContent. -->
   <template id="tpl-welcome">
-    <section class="welcome">
-      <div class="welcome-hero">
-        <div class="welcome-text">
-          <h2 class="welcome-title" data-w="welcomeTitle"></h2>
-          <p class="welcome-body" data-w="welcome"></p>
-          <ul class="badges">
-            <li><svg aria-hidden="true"><use href="#i-book"/></svg><span data-w="badgeSourced"></span></li>
-            <li><svg aria-hidden="true"><use href="#i-shield"/></svg><span data-w="badgeLegal"></span></li>
-            <li><svg aria-hidden="true"><use href="#i-lock"/></svg><span data-w="badgeId"></span></li>
-          </ul>
-          <p class="welcome-note">
-            <svg aria-hidden="true"><use href="#i-clock"/></svg>
-            <span><span class="note-date" data-note-date></span><span data-w="note"></span></span>
-          </p>
-        </div>
-        <svg class="welcome-art" viewBox="0 0 220 140" aria-hidden="true" focusable="false">
-          <circle cx="150" cy="70" r="50" fill="currentColor" opacity="0.12"/>
-          <circle cx="150" cy="70" r="50" fill="none" stroke="currentColor" stroke-width="2" opacity="0.45"/>
-          <path d="M100 56h100M100 84h100M150 20c16 14 23 31 23 50s-7 36-23 50c-16-14-23-31-23-50s7-36 23-50z" fill="none" stroke="currentColor" stroke-width="2" opacity="0.45"/>
-          <path d="M12 122c42-6 74-34 100-66" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="8 4 8 4 8 12" stroke-linecap="round"/>
-          <path d="m110 30 16 4-10 12-3-7-7-3z" fill="currentColor"/>
-          <circle cx="12" cy="122" r="6" fill="currentColor"/>
-        </svg>
-      </div>
-      <p class="welcome-help">
-        <svg aria-hidden="true"><use href="#i-phone"/></svg>
-        <span data-w="helpShort"></span>
-        <a href="tel:16135">16135</a>
-        <span class="dot" aria-hidden="true">·</span>
-        <a href="tel:+8809610102030">+880 9610102030</a>
-        <span data-w="helpAbroadShort"></span>
-      </p>
-      <div class="welcome-section" data-section="countries">
-        <h3 class="section-label" data-w="chooseCountry"></h3>
-        <div class="country-grid" data-countries></div>
-      </div>
-      <div class="welcome-section">
-        <h3 class="section-label" data-w="checksTitle"></h3>
-        <div class="topic-grid" data-checks="grid"></div>
-      </div>
-      <div class="welcome-section welcome-topics">
-        <h3 class="section-label" data-w="orAsk"></h3>
-        <div class="topic-grid" data-topics="grid"></div>
-      </div>
+    <section class="home">
+      <div class="home-mark" aria-hidden="true"><svg><use href="#i-compass"/></svg></div>
+      <h2 class="home-title" data-w="welcomeTitle"></h2>
+      <div class="home-composer" data-slot="composer"></div>
+      <div class="home-tasks" data-tasks></div>
+      <div class="home-examples" data-examples></div>
+      <p class="home-note"><span class="note-date" data-note-date></span><span data-w="note"></span></p>
     </section>
   </template>
 </body>
