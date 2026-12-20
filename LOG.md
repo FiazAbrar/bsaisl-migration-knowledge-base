@@ -18,6 +18,41 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Web search tested on Sonnet; source links without notes · agent for Abrar
+
+- **Done:** 3 news questions through the bot on Sonnet 5.5 with Exa search (bot-sessions/websearch-sonnet/): Malaysia searched once and cited a 2026 news page on the deal's extension; Italy searched once and cited the labour ministry's 2027 click-day page; the Saudi fee question answered from the guides without searching. Every step stayed near 100-115k tokens; about 30 cents a reply. Fixed: a source saved with a note after its address ("https://www.facebook.com/ (verified page …)") linked to the address plus the note; it now links the address alone.
+- **Checked by:** npm run check (810).
+- **Open:** the Saudi question didn't search; watch how often Sonnet searches in real use.
+
+## 2026-12-21 · Step guard raised to 170k so the bot can still search · agent for Abrar
+
+- **Done:** the guard that tells the model to stop looking things up and write now moved from 88k to 170k input tokens. With the fixed prompt at ~74k and the first guide reads at ~95-99k, it was firing before any search (0 searches in 3 test questions, 11¢). Steps over 100k cost 5x; Abrar: a good answer comes first.
+- **Checked by:** npm run check (774).
+- **Open:** whether the model now searches; Abrar tries it on localhost.
+
+## 2026-12-21 · Bot web search: model-marked chips, 3 searches an answer · agent for Abrar
+
+- **Done:** after an independent check of PR #75: with Exa, the provider's url_citation annotations are every page a search returned, not the ones the reply uses, so they are no longer turned into chips. The model marks a page it used with its exact address, ⟨web https://…⟩ (and the page's date if shown); a mark resolves only to a page this answer's searches returned, with publisher and title from the annotation, else it is dropped. Searches are counted per answer (usage's web_search_requests where the response body has it, otherwise new pages / 4) and capped at 3: each step sends OpenRouter max_tool_calls = searches left, and once none are left the model is told so; the tool list never changes, so the prompt cache holds. The searches per answer are logged ("Reply checked"). Comment fixed: max_uses and max_total_results hold per request (per step), not per answer. Prompt: search once in Bangla and once in English when it helps; never put anything personal in search words.
+- **Where:** navigator-bot/src/ai/web-search.ts, answerer.ts, tools.ts, prompts/system.md, docs/AI.md; tests; PR #75.
+- **Checked by:** npm run check (774 tests), npm run kb:check. Unit tests only.
+- **Tried and dropped:** placing the provider's cited pages at the end of a paragraph (they are all returned pages, not cited ones); toolChoice "none" at the cap (it would block the guide tools too).
+- **Open:** whether OpenRouter honours max_tool_calls on chat completions (documented with the Responses API's fields); if not, the cap is only the model being told. Needs a real run.
+
+## 2026-12-21 · Bot web search: small, cited by the provider, no restart · agent for Abrar
+
+- **Done:** after the 3-question test ($0.24, run by the coordinator with Abrar's yes): web search moved from Anthropic's native engine (about 25k tokens a search; requests reached 207k to 217k) to Exa through the same OpenRouter server tool, at most 4 pages of 1,500 characters a search, 8 pages and 2 searches a request: about 1.5k tokens a search in English, 3k in Bangla, $0.007 a search. Engine is one line in models.ts (`WEB_SEARCH_ENGINE`). Web sources now come from the pages the provider says the reply cites, placed at the end of the paragraph the citation points into (or the last non-question paragraph), at most 3 a paragraph and 3 a sentence, official first; the model no longer writes web marks. Page text pasted into a reply is taken out. A step that ends without text no longer restarts the answer: an earlier step's reply is used, or it goes on from what was looked up. The 100k guard counts only the last request of a step that searched. Prompt: one line on searching whenever something may have changed or the guides don't fully answer; the lines that led to "I couldn't confirm it, check with BMET" are gone.
+- **Where:** navigator-bot/src/ai/web-search.ts, answerer.ts, cited.ts, models.ts, prompts/system.md, docs/AI.md, README.md; plans.md ("Web search: optimise later"); PR #75.
+- **Checked by:** npm run check (773 tests), npm run kb:check. Unit tests only.
+- **Tried and dropped:** native search (unbounded size); the model writing ⟨web …⟩ marks itself.
+- **Open:** needs a real run: whether Exa's cited pages come with usable offsets, and whether Q1-type questions (is a country open) now search. Chips from the provider have no page date.
+
+## 2026-12-21 · Bot: the answering model searches the web itself · agent for Abrar
+
+- **Done:** web_search is now OpenRouter's `openrouter:web_search` server tool on the native engine (Anthropic's own search), given to the answering model with the other tools: it searches inside the same request, no second model reads the results, at most 2 searches a request. Replaces the old web_search tool (a second Haiku call per search) and the automatic trusted-news search at the start of each answer (one mechanism now). Pages a search returns become source chips (publisher, date, link) on the web and numbered sources on WhatsApp/Telegram, from a `⟨web <address> <date>⟩` mark or the address written out; an address no search returned is dropped. Pages found in one step are repeated to the next (after the cache point), since a later request no longer holds the results. Phone numbers are taken out of page text the link check accepts. Search cost is in OpenRouter's usage.cost, so BUDGET_WEB_USD and the other daily budgets count it. Prompt: "Where your answers come from" now says to search whenever something can change, the guides don't fully answer, or to check a guide line is current; newer official or national-paper lines beat an older guide line, with their date. who_hires tells the model to search now for a rare trade instead of searching itself.
+- **Where:** navigator-bot/src/ai/web-search.ts, answerer.ts, tools.ts, cited.ts, trusted-news.ts (now only the site lists), factory.ts, models.ts (no `search` model), prompts/system.md, docs/AI.md, README.md; tests.
+- **Checked by:** npm run check (767 tests), npm run kb:check. Unit tests only: no model was called.
+- **Tried and dropped:** keeping the restricted Exa news search beside it (two mechanisms, and Exa only through a second model call).
+- **Open:** not yet tried against the real API (needs Abrar's yes to a 3-question run). Unverified until then: whether OpenRouter's chat-completions route returns the native search's pages as url_citation annotations (without them there are no chips), whether it keeps search results across our tool steps, and how many tokens a native search adds to a request.
 ## 2026-12-21 · Jordan, Oman, Singapore: PR #2 fact-check and coverage fixes re-applied on current main · agent for FiazAbrar
 
 - **Done:** took every fix listed in PR #2's `verify/r*-*.md` and `coverage.md` (norms-jordan-sg-oman, 12 Nov; 349 items) and checked each against the current `doc.md`. Applied 340 (Jordan 101, Oman 146, Singapore 93), including Oman's "Sex outside marriage" jailing section, the cybercrime Need to know, employer lending (E0182), the arrival line (E0152) and Jordan's five-year border visa. Already on main: 3 (Jordan's regularisation heading, a reference to it, a Need to know). Dropped 6: Oman's farm-group count and "farm quota above" (main has newer 2026 figures and new wording), Oman's eVisa status sentence and Singapore's smart-card fee line (main rewrote both), and two Oman "Visit visa, Route A, Step 3" references (main still has Route A, so they were right). Singapore C0019: rather than widen its claim beyond its quote, added C0201 (MWC helps workers who found jobs on their own) with its own quote. PR #2's norms changes (no "Start here", heading levels) were skipped: local structure is fine.
