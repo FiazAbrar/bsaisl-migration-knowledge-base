@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Bot: "typing…" stays on in WhatsApp and Telegram until the reply comes · agent for Angkon-Dutta-Joy
+
+- **Why:** the bot showed "typing…" once. WhatsApp hides it after about 25 s and Telegram after 5 s, while an answer takes 13 to 16 s and a check up to 30 s, so on Telegram the person saw nothing for most of every answer, and on WhatsApp for the end of slow ones, and could think the bot had stopped.
+- **Done:** a new `navigator-bot/src/channels/typing.ts` sends the indicator again every 20 s on WhatsApp and every 4 s on Telegram, until the reply is posted (also after a "checking…" message, which hides it), and for 3 minutes at most. It stops just before the reply goes, and waits for one already on its way, so "typing…" never shows again under an answer that has come. Not on the web (it shows its own steps) and not when a message is answered again after a restart (WhatsApp no longer knows which message to show it under; it logged a warning each time). `src/channels/handler.ts` uses it for messages and button taps.
+- **Where:** `navigator-bot/src/channels/typing.ts`, `src/channels/handler.ts`, `test/channels/typing.test.ts`.
+- **Checked by:** 780 tests (9 new, with fake timers: the refresh on each channel, stopping before the reply, the 3-minute stop, a failed indicator, none on the web or on a replay), tsc, Biome. Not yet seen on a real WhatsApp or Telegram chat.
+- **Open:** whether WhatsApp's Cloud API accepts the indicator again for the same message every 20 s isn't confirmed on a live number; if it refuses, the error is ignored and nothing else changes.
+
 ## 2026-12-20 · Visa and company checks: one folder, started from what people say, "can't check" said at once · agent for Angkon-Dutta-Joy
 
 - **Why:** the user asked for (1) both checks in one folder, (2) a better API design for speed and accuracy, (3) a check started from what the person means, not only set words, and (4) a check that first sees whether that country can be checked, and says so at once if not.

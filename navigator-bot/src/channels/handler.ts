@@ -2,7 +2,8 @@
  * The bridge between Chat SDK and the conversation: every channel's messages arrive here.
  *
  * 1. The message is written to the inbox (restart safety), unless it is already there (a repeat delivery).
- * 2. A typing indicator is shown (WhatsApp also marks the message read).
+ * 2. A typing indicator is shown (WhatsApp also marks the message read) and sent again until the reply goes
+ *    (channels/typing.ts).
  * 3. The conversation works out the reply, which is posted as Markdown; each adapter converts it.
  * 4. The inbox entry is deleted.
  *
@@ -34,6 +35,7 @@ import { type Channel, userKey } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import type { IncomingAudio } from "../voice/flow.ts";
 import { audioType } from "../voice/transcriber.ts";
+import { keepTyping } from "./typing.ts";
 
 export interface HandlerDeps {
   conversation: Conversation;
@@ -218,8 +220,7 @@ export class MessageHandler {
       text: incoming.text ?? "",
     });
     if (!fresh) return; // already being answered (a repeat delivery)
-    if (channel !== "web") void thread.startTyping().catch(() => undefined);
-    await this.answer(thread, incoming, inboxId);
+    await this.answer(thread, incoming, inboxId, () => thread.startTyping());
   }
 
   /**
@@ -252,8 +253,7 @@ export class MessageHandler {
         text: typed,
       });
       if (!fresh) return;
-      void thread.startTyping().catch(() => undefined);
-      await this.answer(thread, incoming, inboxId);
+      await this.answer(thread, incoming, inboxId, () => thread.startTyping());
       return;
     }
     const rating = /^(up|down):(\d+)$/.exec(value);
@@ -279,9 +279,19 @@ export class MessageHandler {
     if (reply) await post(reply.text);
   }
 
-  /** Answer one incoming message and post the reply. Used live and when replaying after a restart. */
-  async answer(thread: Pick<Thread, "post">, incoming: IncomingMessage, inboxId: string): Promise<void> {
+  /**
+   * Answer one incoming message and post the reply. Used live and when replaying after a restart. `typing` shows the
+   * channel's typing indicator once; it is kept on until the reply is posted. A replay has none: after a restart
+   * WhatsApp no longer knows which message to show it under.
+   */
+  async answer(
+    thread: Pick<Thread, "post">,
+    incoming: IncomingMessage,
+    inboxId: string,
+    typing?: () => Promise<unknown>,
+  ): Promise<void> {
     let live: LiveReply | undefined;
+    const typingKeeper = typing ? keepTyping(incoming.channel, typing) : undefined;
     try {
       // A "checking…" message before a slow employer check; not on the web, where one reply streams back.
       const progress =
@@ -298,6 +308,7 @@ export class MessageHandler {
       });
       // The web page shows "[name](address)" as a link under the name; other chats get the address written out.
       const text = reply ? (incoming.channel === "web" ? reply.text : plainLinks(reply.text)) : undefined;
+      await typingKeeper?.stop();
       if (reply && text !== undefined && live?.started) await live.finish(text, reply.rate === true);
       // On the web, a factual answer carries a flag after its text, so the page can ask 👍/👎 under it.
       else if (reply && text !== undefined)
@@ -314,6 +325,7 @@ export class MessageHandler {
       // Tell the person something went wrong, if the channel still works; the inbox keeps the message
       // so it is answered again after a restart.
       const lang = this.deps.conversation.replyLang(incoming.text ?? "");
+      await typingKeeper?.stop();
       if (live?.started) await live.finish(MESSAGES[lang].error, false).catch(() => undefined);
       else await thread.post({ markdown: MESSAGES[lang].error }).catch(() => undefined);
     }
