@@ -7,7 +7,8 @@
  *   GET  /api/config      what the page needs to start        POST /api/session  bot check → session cookie
  *   POST /api/chat        one web message (AI SDK stream)
  *   POST /api/lang        answers in English or Bangla, from the page's language button
- *   POST /api/rate        👍/👎 on this chat's latest answer
+ *   POST /api/rate        👍/👎 on this chat's latest answer (or the answer named by turn_id)
+ *   GET  /api/history     this browser's conversation, so a reload or a new tab shows it again
  */
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -31,6 +32,7 @@ import type { VerifyService } from "./verify/service.ts";
 import { VISA_CATALOG } from "./visa/catalog.ts";
 import { type VisaReader, visaEvidenceSecret } from "./visa/screenshot.ts";
 import type { VisaService } from "./visa/service.ts";
+import { HISTORY_MAX_TURNS, historyView } from "./web/history.ts";
 import {
   COOKIE,
   clientIp,
@@ -266,17 +268,33 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         if (forbidden(c)) return c.json({ error: "forbidden" }, 403);
         const sid = sessionOf(c);
         if (!sid) return c.json({ error: "no_session" }, 401);
-        const body = (await c.req.json().catch(() => null)) as { rating?: unknown } | null;
+        const body = (await c.req.json().catch(() => null)) as { rating?: unknown; turn_id?: unknown } | null;
         const rating = body?.rating;
         if (rating !== "up" && rating !== "down") return c.json({ error: "bad_rating" }, 400);
         const key = userKey(`web:${sid}`, config.userHashSecret);
         const decision = await guard.command("web", key);
         if (!decision.ok) return c.json({ error: "busy" }, 429);
-        const latest = (await store.recentTurns(key, 4)).filter((t) => t.role === "bot").at(-1);
-        const stored = latest ? await store.rate(key, latest.id, rating) : false;
+        // A restored answer names its turn (GET /api/history); a live one rates the latest answer.
+        const named = body?.turn_id;
+        if (named !== undefined && !(Number.isSafeInteger(named) && (named as number) > 0))
+          return c.json({ error: "bad_turn" }, 400);
+        const turnId =
+          typeof named === "number"
+            ? named
+            : (await store.recentTurns(key, 4)).filter((t) => t.role === "bot").at(-1)?.id;
+        const stored = turnId ? await store.rate(key, turnId, rating) : false;
         return c.json({ ok: stored });
       },
     );
+
+    // The conversation saved for this browser's session, shown again after a reload or in a new tab. Reads only.
+    app.get("/api/history", async (c) => {
+      if (forbidden(c)) return c.json({ error: "forbidden" }, 403);
+      const sid = sessionOf(c);
+      if (!sid) return c.json({ error: "no_session" }, 401);
+      const key = userKey(`web:${sid}`, config.userHashSecret);
+      return c.json(historyView(await store.history(key, HISTORY_MAX_TURNS)));
+    });
 
     // The page's English/বাংলা button: answers follow it, as if the person had written "English" or "Bangla".
     app.post(

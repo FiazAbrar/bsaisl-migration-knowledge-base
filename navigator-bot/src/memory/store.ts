@@ -142,6 +142,27 @@ export class MemoryStore {
     return rows.reverse();
   }
 
+  /**
+   * The newest turns (up to `limit`), oldest first, each with its 👍/👎 if it was rated: what the web page shows
+   * again after a reload (GET /api/history).
+   */
+  async history(key: string, limit: number): Promise<(Turn & { rating: "up" | "down" | null })[]> {
+    const rows = await this.db
+      .select({
+        id: turns.id,
+        role: turns.role,
+        text: turns.text,
+        createdAt: turns.createdAt,
+        rating: feedback.rating,
+      })
+      .from(turns)
+      .leftJoin(feedback, eq(feedback.turnId, turns.id))
+      .where(eq(turns.userKey, key))
+      .orderBy(desc(turns.id))
+      .limit(limit);
+    return rows.reverse();
+  }
+
   /** Turns from `fromId` (exclusive) to `toId` (inclusive), oldest first: what a summary update folds in. */
   async turnsBetween(key: string, fromId: number, toId: number): Promise<Turn[]> {
     return this.db

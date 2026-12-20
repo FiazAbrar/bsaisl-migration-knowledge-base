@@ -11,6 +11,7 @@
  * home layout from design/screens/home.html and the chat from design/screens/chat.html.
  */
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
+import { parseHistory, type Restored, type RestoredTurn, savedAnswer } from "./history.ts";
 import {
   footnotes,
   isFootnote,
@@ -618,8 +619,11 @@ function setIcon(b: HTMLElement, id: string): void {
   b.querySelector("use")?.setAttribute("href", `#${id}`);
 }
 
-/** 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). */
-function addRating(meta: HTMLElement): void {
+/**
+ * 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). A restored answer
+ * names its turn; a live one is the latest answer.
+ */
+function addRating(meta: HTMLElement, turnId?: number): void {
   for (const old of feed.querySelectorAll(".rate")) old.remove();
   const box = document.createElement("span");
   box.className = "rate";
@@ -635,7 +639,7 @@ function addRating(meta: HTMLElement): void {
     b.addEventListener("click", async () => {
       for (const x of box.querySelectorAll("button")) x.disabled = true;
       try {
-        const res = await post("/api/rate", { rating });
+        const res = await post("/api/rate", turnId === undefined ? { rating } : { rating, turn_id: turnId });
         const data = res.ok ? await readJson(res) : null;
         if (data?.ok !== true) throw new Error("not stored");
         const thanks = document.createElement("span");
@@ -1229,6 +1233,7 @@ async function send(
     file: recorded,
   }: { fromInput?: boolean; silent?: boolean; noNewSession?: boolean; file?: PendingFile } = {},
 ): Promise<void> {
+  await restoring; // the saved conversation first, so a new message goes under it
   const text = cleanText(raw);
   const file = recorded ?? (fromInput ? pendingFile : null);
   if ((!text && !file) || busy) return;
@@ -1421,9 +1426,81 @@ function renderOnline(): void {
 window.addEventListener("online", renderOnline);
 window.addEventListener("offline", renderOnline);
 
+// ---------- the saved conversation: a reload or a new tab in this browser shows it again ----------
+
+const HISTORY_POLL_MS = 3000;
+const RESTORE_WAIT_MS = 1500; // the longest the page stays blank waiting for the saved conversation
+let restoring: Promise<void> = Promise.resolve();
+
+/** This browser's saved conversation (GET /api/history); null with no session yet (401) or on any failure. */
+async function fetchHistory(): Promise<Restored | null> {
+  try {
+    const res = await fetch("/api/history", {
+      credentials: "same-origin",
+      cache: "no-store",
+      signal: AbortSignal.timeout(15_000),
+    });
+    return res.ok ? parseHistory(await readJson(res)) : null;
+  } catch {
+    return null;
+  }
+}
+
+/** One saved turn, drawn as a live one is: links, chips, read aloud, copy, and 👍/👎 under the latest answer. */
+function showTurn(turn: RestoredTurn): void {
+  if (turn.role === "user") {
+    addMessage("user", turn.text);
+    return;
+  }
+  const { meta } = addMessage("bot", turn.text);
+  if (turn.rate && turn.id !== undefined) addRating(meta, turn.id);
+}
+
+/** On load: the saved conversation in place of the home screen, if there is one. */
+async function restore(): Promise<void> {
+  const saved = await fetchHistory();
+  if (!saved || saved.turns.length === 0 || !atHome() || busy) return;
+  leaveHome();
+  feed.setAttribute("aria-busy", "true"); // screen readers aren't read the whole conversation again
+  for (const turn of saved.turns) showTurn(turn);
+  feed.removeAttribute("aria-busy");
+  scrollToEnd();
+  if (saved.pending) void awaitAnswer();
+}
+
+/**
+ * The page was reloaded while an answer was being written. The server finishes it and saves it whole (nothing of
+ * a half-written answer is saved), so show the working line and look again every few seconds until it is there.
+ */
+async function awaitAnswer(): Promise<void> {
+  setBusy(true);
+  const typing = showTyping(t("stepWriting"));
+  const until = Date.now() + REQUEST_TIMEOUT_MS;
+  try {
+    while (Date.now() < until) {
+      await new Promise((r) => setTimeout(r, HISTORY_POLL_MS));
+      const now = await fetchHistory();
+      if (now && now.turns.length === 0) return; // cleared from another tab
+      const answer = now ? savedAnswer(now) : null;
+      if (answer) {
+        typing.remove();
+        for (const turn of answer) showTurn(turn);
+        return;
+      }
+    }
+  } finally {
+    typing.remove();
+    setBusy(false);
+  }
+}
+
 // ---------- start ----------
 
 applyLang();
+document.body.classList.add("restoring");
+restoring = Promise.race([restore(), new Promise<void>((r) => setTimeout(r, RESTORE_WAIT_MS))]).finally(() =>
+  document.body.classList.remove("restoring"),
+);
 renderOnline();
 refreshInput();
 void loadConfig();

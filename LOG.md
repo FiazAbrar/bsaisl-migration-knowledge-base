@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Web chat keeps its conversation across a reload or a new tab · agent for Abrar
+
+- **Done:** one browser, one thread. New route `GET /api/history` (`src/web/history.ts`, `MemoryStore.history`) returns this session's last 100 saved turns as the page shows them: Probash's text without the source line, the person's as saved (a photo or PDF as its one-line note), each answer's id, and whether to ask 👍/👎 (factual, not yet rated). Same-origin and cookie checks as the other routes; reads only, nothing new stored. On load the page (`web/src/history.ts`, `main.ts`) draws that conversation with the live rendering (links, chips, read aloud, copy, 👍/👎 under the latest answer) and scrolls to the end; with none, the home screen. The page stays blank at most 1.5 s while it asks, so home doesn't flash first. `/api/rate` takes an optional `turn_id`, so a restored answer's buttons rate that answer. "New chat" and "delete my data" are unchanged: both delete the person's turns on the server, so a reload after either shows home.
+- **Reload mid-answer:** an AI answer is saved only when finished, and the server keeps writing it after the page goes away (tested by aborting the stream). History then shows the question with `pending`; the page shows "writing" and looks again every 3 s for up to 90 s, then draws the saved answer.
+- **Where:** `navigator-bot/src/server.ts`, `src/web/history.ts`, `src/memory/store.ts`, `web/src/history.ts`, `web/src/main.ts`, `web/src/style.css`; tests in `test/web/history.test.ts`, `test/integration/history.test.ts`, `test/memory/store.test.ts`.
+- **Checked by:** `npm run check` (753 tests, typecheck, lint), `npm run build:web`. Unit tests only; the model was never called. Not yet tried by hand in a browser.
+- **Open:** the session cookie lasts 24 hours (`SESSION_SECONDS`); after that the browser gets a new session and the old thread is no longer shown. Lengthening it is a separate decision. Deployment: the repository has no render.yaml; README says Render + Neon with `DATABASE_URL` required, and earlier entries load registers "into Neon" from the bot, but whether `DATABASE_URL` is set on Render can only be confirmed from Render's settings or `/health` (`"database": "postgres"`).
+
 ## 2026-12-20 · Probash logo without the arrow · agent for Abrar
 
 - **Done:** the arrow is removed from all eight logo SVGs (Bangla and English; 3D, flat, white, black), together with its cut-out in the letters, and the two 2048 px PNGs are redrawn from the new SVGs. DESIGN.md's logo rules say so. The web page uses the new files.

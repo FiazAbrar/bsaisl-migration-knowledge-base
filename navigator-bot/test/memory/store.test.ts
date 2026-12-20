@@ -26,6 +26,27 @@ describe("userKey", () => {
 });
 
 describe("MemoryStore", () => {
+  it("gives the newest turns for the web page's history, oldest first, with any rating", async () => {
+    await store.touch("u1");
+    await store.touch("u2");
+    await store.addTurn("u1", "user", "q1");
+    const a1 = await store.addTurn("u1", "bot", "a1");
+    await store.addTurn("u2", "user", "someone else's");
+    await store.addTurn("u1", "user", "q2");
+    await store.addTurn("u1", "bot", "a2");
+    await store.rate("u1", a1, "down");
+    const all = await store.history("u1", 10);
+    expect(all.map((t) => [t.role, t.text, t.rating])).toEqual([
+      ["user", "q1", null],
+      ["bot", "a1", "down"],
+      ["user", "q2", null],
+      ["bot", "a2", null],
+    ]);
+    expect((await store.history("u1", 2)).map((t) => t.text)).toEqual(["q2", "a2"]);
+    await store.forget("u1");
+    expect(await store.history("u1", 10)).toEqual([]);
+  });
+
   it("creates a person on first contact and remembers them after", async () => {
     expect((await store.touch("u1")).isNew).toBe(true);
     expect((await store.touch("u1")).isNew).toBe(false);

@@ -28,6 +28,8 @@ body.is-home .pb-log { padding-block: 0; }
 body.is-home .composer-meta { display: none; }
 .home-foot { display: flex; flex-wrap: wrap; gap: 0 var(--s5); padding-bottom: 0; }
 .home-foot .pb-row { gap: var(--s5); }
+/* While the saved conversation loads (at most 1.5 s), the home screen isn't flashed before it. */
+body.restoring #feed { visibility: hidden; }
 .checks { display: grid; gap: var(--s5); }
 .checks h2 { font-size: var(--t-2); }
 .home .pb-note .note-date { display: block; margin-top: var(--s1); }
