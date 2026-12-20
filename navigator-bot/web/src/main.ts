@@ -77,7 +77,7 @@ let lastSend = 0;
 let sessionPromise: Promise<void> | null = null;
 let turnstileWidget: string | null = null;
 let turnstileWaiter: { resolve: (t: string) => void; reject: (e: Error) => void } | null = null;
-let conversationId = newId();
+const conversationId = newId();
 let fileMaxBytes = 0; // the largest photo or PDF the server reads (0: none), from /api/config
 let voiceMaxSeconds = 0; // the longest voice message the server writes down (0: voice off), from /api/config
 

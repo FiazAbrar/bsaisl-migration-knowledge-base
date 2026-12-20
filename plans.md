@@ -20,6 +20,16 @@ What the bot knows is now ahead of how it answers. Three pieces of work, in this
 
 Also wanted, not started: better memory of each person, with an existing framework, not our own.
 
+## Web search: optimise later (noted 21 Dec 2026, options, not decisions)
+
+The bot's web search is OpenRouter's server tool on Exa, capped small so requests stay under 100k tokens (`navigator-bot/src/ai/web-search.ts`). Things to weigh once there are more real answers:
+
+- **Engine.** Exa (capped pages, $0.007 a search) or Anthropic's native search ($0.01, page dates, better citations, but about 25k tokens a search in the 21 Dec test, which pushed requests past 200k). One switch in `models.ts`.
+- **Our own search tool.** A client tool whose results get ids in our own citation system (like guide facts), so each web fact is marked by the model at its sentence, with a date, instead of placed at the paragraph the provider points to.
+- **Coverage.** How well each engine finds Bangla pages and .gov.bd sites (some block automated access); whether to steer queries to official sites and national papers.
+- **When to search.** Every question that touches something that can change, or only some; whether code should start a search for status and ban questions.
+- **Result size against cost.** Pages and characters a search, searches a request, and what that does to tokens, price and answer quality.
+
 ## Write each Bangladesh-side step once
 
 The same Bangladesh-side procedures appear in every country doc, written separately each time: OEP registration, TTC training, the medical check, police clearance, pre-departure orientation (PDO), BMET clearance and the smart card, PKB loans, the Wage Earners' Welfare Board, complaints to BMET and the Ministry, and coming home. They have already drifted apart: the Saudi doc said the smart card is free while Malaysia gave Tk 250 from BMET's newer charter. Every new country multiplies the risk.

@@ -82,8 +82,8 @@ export interface AnswerTrace {
    * each is a model call the person waited for. Empty when the first draft was sent.
    */
   redone: string[];
-  /** Web addresses of what trusted sites said is new, handed to the model (ai/trusted-news.ts). */
-  news?: string[];
+  /** The pages the model's own web searches returned (ai/web-search.ts). */
+  web?: string[];
   /** Who the reply was for, as the bot took it ("starting", "asking", or the model's own label). */
   theyAre?: string;
 }

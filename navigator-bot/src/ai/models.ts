@@ -15,8 +15,6 @@ export const MODELS = {
   answer: process.env.TEST_MODEL ?? "anthropic/claude-sonnet-5.5", // TEST_MODEL: for comparing models on a PC only
   /** Answers when the one above is rate-limited or down: a different model, so one outage doesn't stop both. */
   answerFallback: "anthropic/claude-haiku-5.5",
-  /** Reads web search results and notes down what they say. */
-  search: "anthropic/claude-haiku-5.5",
   /** The profile card and the running summary. */
   memory: "anthropic/claude-haiku-5.5",
   /**
@@ -27,6 +25,13 @@ export const MODELS = {
   /** Writes voice messages down. */
   voice: "google/gemini-3.5-flash-lite",
 } as const;
+
+/**
+ * The engine behind the answering model's web search (web-search.ts): "exa", whose page text can be capped, or
+ * "native" (Anthropic's own search), which added about 25k tokens a search and pushed requests past 200k (manual test,
+ * 21 Dec 2026). Switch back here once native search can be kept small.
+ */
+export const WEB_SEARCH_ENGINE: "exa" | "native" = "exa";
 
 /**
  * No limit is set on how long the AI may think or write. Haiku 5.5 thinks before it answers, about 2,000 tokens

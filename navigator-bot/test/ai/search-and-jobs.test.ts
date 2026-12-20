@@ -4,7 +4,7 @@ import { AiAnswerer } from "../../src/ai/answerer.ts";
 import { unsupportedLinks, withoutLinks } from "../../src/ai/numbers.ts";
 import { isPublicIp, openableUrl, pageText, readPage } from "../../src/ai/open-page.ts";
 import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
-import { searchWeb } from "../../src/ai/web-search.ts";
+import { webSearchTool, withoutPhones } from "../../src/ai/web-search.ts";
 import { whoHires } from "../../src/ai/who-hires.ts";
 import { headCounts } from "../../src/kb/check.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
@@ -38,13 +38,6 @@ const says = (text: string, cost = 0.001) =>
     providerMetadata: { openrouter: { usage: { cost } } },
     warnings: [],
   }) as never;
-const calls = (toolName: string, input: object) =>
-  ({
-    content: [{ type: "tool-call" as const, toolCallId: "c", toolName, input: JSON.stringify(input) }],
-    finishReason: { unified: "tool-calls" as const, raw: "tool_calls" },
-    usage,
-    warnings: [],
-  }) as never;
 /** A model that gives these results one after another, and keeps what it was sent. */
 function scripted(...results: never[]) {
   const sent: string[] = [];
@@ -74,21 +67,20 @@ describe("who_hires", () => {
     expect(out.indexOf("Collector Scrap")).toBeLessThan(out.indexOf('This kind of work, "Warehouse"'));
     expect(out).toContain("Saudi Arabia: 705 (5 women); Feb 200, Mar 0, Apr (to the 16th) 0");
   });
-  it("searches the web by itself when hardly anyone goes under the trade's own name", async () => {
+  it("says to search the web now when hardly anyone goes under the trade's own name", async () => {
     const ask = async (words: string[]) => {
-      const search = scripted(says("Yards call it a sorter."));
       const session: ToolSession = { seen: [], sections: [], ids: [] };
-      const tool = guideTools(kb, session, search.model).who_hires;
+      const tool = guideTools(kb, session, webSearchTool("k")).who_hires;
       const out = await tool?.execute?.(
         { kinds_of_work: ["Warehouse"], exact_job_words: words, first_searches: ["scrap yard work"] },
         { toolCallId: "t", messages: [], context: {} as never },
       );
-      return { searched: search.sent.length, out: JSON.stringify(out) };
+      return JSON.stringify(out);
     };
     const rare = await ask(["scrap"]);
-    expect(rare.searched).toBe(1);
-    expect(rare.out).toContain("Yards call it a sorter.");
-    expect((await ask(["product sorter"])).searched).toBe(0);
+    expect(rare).toContain("search_now");
+    expect(rare).toContain("scrap yard work");
+    expect(await ask(["product sorter"])).not.toContain("search_now");
   });
   it("points to the section that says whether the country is open", () => {
     const open = kb.sections.find((s) => s.path.includes("Is it open now"));
@@ -117,35 +109,10 @@ describe("who_hires", () => {
 });
 
 describe("web_search", () => {
-  it("sends only the search words, without a number that looks personal", async () => {
-    const search = scripted(says("A yard hires sorters (https://yard.example/jobs).", 0.004));
-    const { model, sent } = scripted(
-      calls("web_search", { search_words: "scrap yard jobs Serbia 01711123456" }),
-      says("ইন্টারনেটে পেলাম, ভুলও হতে পারে: https://yard.example/jobs"),
-    );
-    const answer = await new AiAnswerer({ model, search: search.model, timeoutMs: 10_000 }).answer(
-      input("আমি রহিম, আমার বাড়ি পটিয়া, ভাঙারির ব্যবসা করি"),
-    );
-    expect(search.sent.join()).toContain("scrap yard jobs Serbia");
-    expect(search.sent.join()).not.toMatch(/রহিম|পটিয়া|01711123456/);
-    expect(sent).toHaveLength(2);
-    expect(answer.text).toContain("https://yard.example/jobs");
-    expect(answer.costUsd).toBeCloseTo(0.005);
-  });
-  it("takes phone numbers out of what comes back, and keeps dates and prices", async () => {
-    const { model } = scripted(says("Call +880 1711-123456 or 02-9357972. Pay EUR 1,200 since 2026-09-12."));
-    const { text } = await searchWeb(model, "x y z");
-    expect(text).toBe(
+  it("takes phone numbers out of what a page says, and keeps dates and prices", () => {
+    expect(withoutPhones("Call +880 1711-123456 or 02-9357972. Pay EUR 1,200 since 2026-09-12.")).toBe(
       "Call [phone number left out] or [phone number left out]. Pay EUR 1,200 since 2026-09-12.",
     );
-  });
-  it("a search that fails doesn't stop the answer", async () => {
-    const broken = new MockLanguageModelV4({
-      doGenerate: async () => {
-        throw new Error("down");
-      },
-    });
-    expect((await searchWeb(broken, "x y z")).text).toContain("didn't work");
   });
 });
 
@@ -164,7 +131,7 @@ describe("open_page", () => {
       ids: [],
       pages: ["https://127.0.0.1/a", "https://127.0.0.1/b"],
     };
-    const tool = guideTools(kb, session, scripted(says("x")).model).open_page;
+    const tool = guideTools(kb, session, webSearchTool("k")).open_page;
     const open = async (address: string) =>
       JSON.stringify(
         await tool?.execute?.({ address }, { toolCallId: "t", messages: [], context: {} as never }),
