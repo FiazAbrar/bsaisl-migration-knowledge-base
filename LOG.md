@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Step guard raised to 170k so the bot can still search · agent for Abrar
+
+- **Done:** the guard that tells the model to stop looking things up and write now moved from 88k to 170k input tokens. With the fixed prompt at ~74k and the first guide reads at ~95-99k, it was firing before any search (0 searches in 3 test questions, 11¢). Steps over 100k cost 5x; Abrar: a good answer comes first.
+- **Checked by:** npm run check (774).
+- **Open:** whether the model now searches; Abrar tries it on localhost.
+
 ## 2026-12-21 · Bot web search: model-marked chips, 3 searches an answer · agent for Abrar
 
 - **Done:** after an independent check of PR #75: with Exa, the provider's url_citation annotations are every page a search returned, not the ones the reply uses, so they are no longer turned into chips. The model marks a page it used with its exact address, ⟨web https://…⟩ (and the page's date if shown); a mark resolves only to a page this answer's searches returned, with publisher and title from the annotation, else it is dropped. Searches are counted per answer (usage's web_search_requests where the response body has it, otherwise new pages / 4) and capped at 3: each step sends OpenRouter max_tool_calls = searches left, and once none are left the model is told so; the tool list never changes, so the prompt cache holds. The searches per answer are logged ("Reply checked"). Comment fixed: max_uses and max_total_results hold per request (per step), not per answer. Prompt: search once in Bangla and once in English when it helps; never put anything personal in search words.

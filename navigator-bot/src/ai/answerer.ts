@@ -33,10 +33,12 @@ import {
 
 export const MAX_STEPS = 8;
 /**
- * Past 100,000 input tokens in one request Haiku 5.5 bills every token at five times the price, cached ones included.
- * A step after one this big is told to write now, leaving room for the tool results it adds.
+ * Only a safety line against running out of room: a step after one this big is told to write now. It used to sit under
+ * 100k, where Haiku 5.5 bills every token at five times the price, but that stopped the model searching or reading
+ * more once the guides were open (21 Dec 2026: 0 searches in 3 questions). A good answer comes before that price
+ * (Abrar, 21 Dec 2026).
  */
-export const STEP_TOKENS_GUARD = 88_000;
+export const STEP_TOKENS_GUARD = 170_000;
 
 /** Every input token of one step: cache reads and writes included, whichever way the provider counts them. */
 export function stepInputTokens(usage: {
@@ -509,7 +511,7 @@ export class AiAnswerer implements Answerer {
         if (tooBig)
           logger.warn(
             { stepNumber, inputTokens: stepInputTokens(before.usage), lastRequest },
-            "The last step was near 100k input tokens: writing the reply now",
+            "The last step was very large: writing the reply now",
           );
         // Once guide text has been read, the model decides out loud whether to open a source behind it: offered as a
         // choice, it never looked (20 Dec 2026). It may open one, or say in a line why what it read is enough. Asked
@@ -560,7 +562,7 @@ export class AiAnswerer implements Answerer {
     session.searches = (session.searches ?? 0) + searchesIn(result.steps);
     const cost = result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0);
     const u = result.totalUsage;
-    // Each step's input, so the logs show that no request crossed 100k (STEP_TOKENS_GUARD).
+    // Each step's input, so the logs show how large each request was (STEP_TOKENS_GUARD).
     const perStep = result.steps.map((step, i) => ({
       step: i,
       inputTokens: stepInputTokens(step.usage),
