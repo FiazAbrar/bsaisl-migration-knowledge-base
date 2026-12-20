@@ -564,5 +564,7 @@ describe("canForceTools", () => {
     expect(canForceTools(m("anthropic/claude-haiku-5.5"), true)).toBe(false);
     expect(canForceTools(m("anthropic/claude-sonnet-5.5"))).toBe(false);
     expect(canForceTools(m("anthropic/claude-opus-5.5"))).toBe(false);
+    expect(canForceTools(m("google/gemini-helium"))).toBe(false);
+    expect(canForceTools(m("google/gemini-3.8-flash"))).toBe(false);
   });
 });

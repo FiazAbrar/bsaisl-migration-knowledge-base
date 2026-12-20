@@ -22,7 +22,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 - **Done:** the answering model is now anthropic/claude-sonnet-5.5 (src/ai/models.ts). Haiku 5.5 misread casual Bangla and dialect (71% in a blind understanding test of 26 real-style messages x 3); Sonnet scored 98% and answered well through the whole bot on 5 real messages, the crisis line included.
 - **Checked by:** npm run check; paid tests in bot-sessions/understanding-test/ and bot-sessions/model-e2e/ (approved).
-- **Tried and dropped:** Gemini Helium and Gemini 3.8 Flash: every call through the tool loop failed with a 400 and Sonnet (the fallback) wrote the replies, so the first read of the full-bot test credited Sonnet's answers to them. Helium read messages well on its own (92%); worth another look once the 400 is understood. GPT-6.2 Sol misread a message; Luna Pro fell back twice and glitched once.
+- **Tried and dropped:** Gemini Helium. Its first full-bot run failed every call with a 400 at our forced tool step (Gemini, like Sonnet, refuses a forced tool while thinking), so Sonnet wrote those replies; canForceTools now never forces Gemini. Run again for real (6 replies, no fallback): answers about twice Sonnet's length, statistics nobody asked for, one figure cited to a source that doesn't give it, about 24 cents a reply, so no saving over Sonnet. GPT-6.2 Sol misread a message; Luna Pro fell back twice and glitched once.
 - **Open:** Sonnet costs ~20-28 cents a reply against Haiku's ~4. The fallback is now Haiku 5.5, so a Sonnet outage still gets an answer.
 
 ## 2026-12-21 · Bot: Bangla unless the message is clearly English · agent for FiazAbrar
