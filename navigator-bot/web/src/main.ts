@@ -202,8 +202,7 @@ function renderTasks(container: HTMLElement): void {
     label.textContent = t(task.label);
     b.append(icon(task.icon), label);
     b.addEventListener("click", () => {
-      if (task.id === "photo") fileInput.click();
-      else void send(t(`check_${task.id}_cmd` as StrKey));
+      void send(t(`check_${task.id}_cmd` as StrKey));
     });
     li.appendChild(b);
     container.appendChild(li);
