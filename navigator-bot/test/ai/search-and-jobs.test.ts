@@ -1,7 +1,7 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, notInBangla } from "../../src/ai/answerer.ts";
-import { turnedRatios, unsupportedLinks, withoutLinks } from "../../src/ai/numbers.ts";
+import { AiAnswerer } from "../../src/ai/answerer.ts";
+import { unsupportedLinks, withoutLinks } from "../../src/ai/numbers.ts";
 import { isPublicIp, openableUrl, pageText, readPage } from "../../src/ai/open-page.ts";
 import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import { searchWeb } from "../../src/ai/web-search.ts";
@@ -235,21 +235,6 @@ describe("never down", () => {
 });
 
 describe("checks on the reply", () => {
-  it("asks again when the reply isn't in Bangla", async () => {
-    const { model, sent } = scripted(
-      says("Private agencies are the other legal route."),
-      says("এজেন্সিও বৈধ পথ।"),
-    );
-    const answer = await new AiAnswerer({ model, timeoutMs: 10_000 }).answer(input("boesl chara ar ki ase?"));
-    expect(answer.text).toBe("এজেন্সিও বৈধ পথ।");
-    expect(sent.at(-1)).toContain("in Bangla script");
-    expect(notInBangla("BMET কার্ড দেখুন: https://www.oep.gov.bd/agencies?status=active")).toBe(false);
-  });
-  it("catches a ratio turned over", () => {
-    const guide = ["about 17 of every 100 who took the course", "1 in 5 came home"];
-    expect(turnedRatios("প্লাম্বিংয়ে প্রায় ১৭ জনে ১ জন", guide)).toEqual(["17"]);
-    expect(turnedRatios("প্রতি 100 জনে 17 জন, আর 5 জনে 1 জন ফেরত", guide)).toEqual([]);
-  });
   it("finds an address nothing it read holds, and drops it if it comes back", async () => {
     expect(
       unsupportedLinks("ksavisa.sa/track-application-এ দেখুন", ["see https://ksavisa.sa/track-application."]),

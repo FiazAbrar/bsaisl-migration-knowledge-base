@@ -15,11 +15,19 @@ export interface PersonNote {
   video: string;
   who: string;
   claim: string;
+  /** The words in the transcript the note rests on. */
+  quote: string;
   country: string;
   job: string;
   /** The kind of work, as in the government's count (clearances.ts); empty when the note names none. */
   group: string;
   topic: string;
+  /** own: it happened to him; saw: he saw it happen to others; heard, opinion, official. Empty in an older file. */
+  kind: string;
+  /** How many separate people, and channels, said the same thing, him included; how many of those people sell. */
+  people: number;
+  channels: number;
+  sellers: number;
   /** 3: would change what someone does or pays; 1: colour. */
   use: number;
   /** He, or whoever made the video, sells visas, courses or agency services. */
@@ -59,10 +67,15 @@ export async function loadPeople(kbDir: string): Promise<PersonNote[]> {
       video: r.video,
       who: r.who ?? "",
       claim: r.claim,
+      quote: r.quote ?? "",
       country: r.country ?? "",
       job: r.job ?? "",
       group: r.group ?? "",
       topic: r.topic ?? "",
+      kind: r.kind ?? "",
+      people: Number(r.people) || 1,
+      channels: Number(r.channels) || 1,
+      sellers: Number(r.sellers) || 0,
       use: Number(r.use) || 1,
       sells,
       irregular,

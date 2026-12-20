@@ -641,6 +641,9 @@ If an employer wants you now, ask him two things in writing. Who pays the fee? C
 3. **You apply for the visa in Dhaka.** Malta takes workers' papers there now [CQ0070]. You book at VFS with the letter, and must hand in your papers within 60 days of it [CQ0044]. You need insurance for EUR 30,000, flight details and proof of where you will live [CQ0048]. The visa costs EUR 150 plus Tk 13,935 for VFS, or EUR 250 plus Tk 20,900 for the "extended" service [CQ0045]. Nothing comes back if you are refused [CQ0046]. It takes at least 6 to 8 weeks [CQ0047].
 4. **In Malta you give your fingerprints.** Don't start work until you have the interim receipt that allows it, or the card [CQ0039].
 
+> **Need to know**
+> - Does Identità or VFS Dhaka ask a Bangladeshi worker for a police clearance or a medical report? Ranga Lifestyle says the visa needs both (December 2025) [HW0010]; VFS Dhaka's work checklist asks only for medical insurance [CQ0048].
+
 A permit usually lasts one year [CQ0036]. If the permit is refused, you have only 3 days to appeal. For a visa you have 15 days [CQ0037, CQ0038].
 
 **Students** may work only part-time, and only with a licence from Jobsplus, the state job office [CQ0056]. A man who speaks about students in Malta says work without it can end in deportation (The Hasibur, July 2024) [CQ0142].
@@ -1242,6 +1245,16 @@ In October 2025 a Bangladeshi in Mauritius said on his channel Mauritius Bangla 
 The Prime Minister's office also checks each new application for a Bangladeshi [IQ0009].
 
 **Who sends you.** On 8 June 2026 the two governments said they would soon sign an agreement [GO0221]. After it, Bangladesh's public bodies would choose the workers [IQ0008]. We found no report that it has been signed, so for now an agency may offer you the job. In those talks Mauritius asked for skilled workers, above all for textiles. Bangladesh offered doctors, engineers and nurses too [GO0222, GO0223]. They had also talked about hiring more Bangladeshis in April 2024 [GO0005].
+
+**How the hiring runs,** in the order the man who runs the channel Mauritius Bd gives it (April 2026). He lives there and in February 2025 offered to arrange for his followers to come [VF0015].
+
+1. A company interviews you and selects you [HW0001].
+2. The medical. The report usually comes in two to five days; if it shows a problem, you take the test again [HW0002, HW0003].
+3. You hand in your passport, police clearance and medical report [HW0004].
+4. The employer applies for the work permit, which needs the Mauritius government's permission [HW0005, IQ0011].
+5. The visa, then the ticket [HW0006].
+
+He says companies take many people at once and get visas in batches, that a construction visa takes 30 to 60 days, and that a promise of a visa in 10 to 15 days is false in most cases [HW0007, HW0009, HW0008].
 
 ### What it costs and pays
 

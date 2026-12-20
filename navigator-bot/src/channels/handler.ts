@@ -121,13 +121,6 @@ export function buttonsCard(buttons: Buttons, lang: Lang) {
       ],
     });
   }
-  if (buttons.kind === "choices")
-    return Card({
-      children: [
-        CardText(m.choose),
-        Actions(buttons.choices.map((c) => Button({ id: "choice", label: c.label, value: c.digit }))),
-      ],
-    });
   return Card({
     children: [
       CardText(m.rateAsk),

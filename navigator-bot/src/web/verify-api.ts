@@ -407,7 +407,7 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
 const OPENAPI = {
   openapi: "3.1.0",
   info: {
-    title: "Migration Navigator employer check",
+    title: "Probash employer check",
     version: "1.0.0",
     description:
       "Checks whether an employer abroad is in that country's official company register. Never proves a job offer is real.",

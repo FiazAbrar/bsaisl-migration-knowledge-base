@@ -1,7 +1,7 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { buttonsCard, MessageHandler } from "../../src/channels/handler.ts";
 import type { Answerer } from "../../src/conversation/answerer.ts";
-import { choiceLabel, followUpChoices, MAX_LABEL, RatingSampler } from "../../src/conversation/buttons.ts";
+import { RatingSampler } from "../../src/conversation/buttons.ts";
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
 import type { Database } from "../../src/db/client.ts";
@@ -11,89 +11,6 @@ import { Inbox } from "../../src/memory/inbox.ts";
 import { MemoryStore, userKey } from "../../src/memory/store.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
-
-describe("followUpChoices", () => {
-  it("reads the choices at the end of a real answer, ignoring the source line after them", () => {
-    const answer =
-      "কিছু কথা।\n\n" +
-      'নিয়োগকর্তা বদলের ধাপ জানতে **1** লিখুন, "পালিয়েছে" রিপোর্ট হলে কী করবেন জানতে **2**।\n\n' +
-      "**সূত্র:** BRAC কাতার গাইড › Work visa";
-    expect(followUpChoices(answer)).toEqual([
-      { digit: "1", label: "1. নিয়োগকর্তা বদলের" },
-      { digit: "2", label: "2. পালিয়েছে রিপোর্ট" },
-    ]);
-  });
-
-  it("takes the words after the digit when none come before it", () => {
-    expect(followUpChoices("আরও জানতে লিখুন: **1** মেডিকেল, **2** ভিসা").map((c) => c.label)).toEqual([
-      "1. মেডিকেল",
-      "2. ভিসা",
-    ]);
-    expect(followUpChoices("Reply *1* for the medical, *2* for the visa.").map((c) => c.label)).toEqual([
-      "1. medical",
-      "2. visa",
-    ]);
-  });
-
-  it("reads '**1** লিখলে মেডিকেল' after a question, and choices joined by 'আর'", () => {
-    const live = "কোন ধাপ বিস্তারিত জানতে চান? **1** লিখলে মেডিকেল, **2** লিখলে ভিসা যাচাই।";
-    expect(followUpChoices(live).map((c) => c.label)).toEqual(["1. মেডিকেল", "2. ভিসা যাচাই"]);
-    const joined = "মেডিকেল জানতে **1** লিখুন আর ভিসা জানতে **2** লিখুন।";
-    expect(followUpChoices(joined).map((c) => c.label)).toEqual(["1. মেডিকেল", "2. ভিসা"]);
-    const unfit = "আনফিট বা বাড়তি টাকা চাইলে কী করবেন জানতে **1** লিখুন, পরের ধাপ (ভিসা যাচাই) জানতে **2**।";
-    expect(followUpChoices(unfit).map((c) => c.label)).toEqual(["1. আনফিট বা বাড়তি", "2. পরের ধাপ"]);
-  });
-
-  it("doesn't take the next choice's words for a choice offered with 'বা'", () => {
-    expect(followUpChoices("মেডিকেল জানতে **1** বা ভিসা জানতে **2** লিখুন।").map((c) => c.label)).toEqual([
-      "1. মেডিকেল",
-      "2. ভিসা",
-    ]);
-  });
-
-  it("reads choices named in brackets, or before 'তা', and shows the digit alone when nothing names it", () => {
-    const labels = (t: string) => followUpChoices(t).map((c) => c.label);
-    expect(labels("উত্তরে লিখুন **1** (কোম্পানির কাজ) বা **2** (বাসার কাজ)।")).toEqual(["1. কোম্পানির কাজ", "2. বাসার কাজ"]);
-    expect(labels("আরও জানতে **1** লিখুন (কোম্পানি বদলানোর ধাপ), অথবা **2** (পলাতক রিপোর্ট হলে কী করবেন)।")).toEqual([
-      "1. কোম্পানি বদলানোর",
-      "2. পলাতক রিপোর্ট হলে",
-    ]);
-    expect(labels("ঘটনাটা কীভাবে চলে, তা জানতে **1** লিখুন। আপনার খরচ কত পড়বে, তা জানতে **2** লিখুন।")).toEqual([
-      "1. ঘটনাটা কীভাবে চলে",
-      "2. আপনার খরচ কত",
-    ]);
-    expect(labels("সমস্যা কি বেতনের? তাহলে **1** লিখুন। দেশে ফেরার উপায় জানতে **2** লিখুন।")).toEqual([
-      "1",
-      "2. দেশে ফেরার উপায়",
-    ]);
-  });
-
-  it("reads choices in an English answer, each ending at its full stop", () => {
-    const labels = (t: string) => followUpChoices(t).map((c) => c.label);
-    expect(
-      labels(
-        "Reply **1** for the fees you pay in Bangladesh, step by step. Reply **2** to learn how to check an agency.",
-      ),
-    ).toEqual(["1. fees you pay in", "2. how to check an"]);
-    expect(
-      labels("Reply **1** to see the legal fees step by step. Reply **2** to see how to check an offer."),
-    ).toEqual(["1. legal fees step", "2. how to check an"]);
-  });
-
-  it("finds no choices in one offer, a numbered step list, or digits out of order", () => {
-    expect(followUpChoices("অনুমতিপত্র কীভাবে খুঁজবেন জানতে **1** লিখুন।")).toEqual([]);
-    expect(followUpChoices("1. প্রথম ধাপ\n2. দ্বিতীয় ধাপ")).toEqual([]);
-    expect(followUpChoices("**2** বা **1** লিখুন")).toEqual([]);
-    expect(followUpChoices("Bold **1** here.\n\nNothing offered at the end.")).toEqual([]);
-  });
-
-  it("keeps every label within WhatsApp's 20 characters, on whole words, or the digit alone", () => {
-    expect(choiceLabel("1", "বাসার কাজের অধিকার জানতে")).toBe("1. বাসার কাজের");
-    expect(choiceLabel("2", "অতিদীর্ঘশব্দযাসাধারণতকখনোআসেনা")).toBe("2");
-    for (const c of followUpChoices("খুব লম্বা একটা বিষয় যেটা জানতে চান **1**, আরেকটা লম্বা বিষয় **2**"))
-      expect(c.label.length).toBeLessThanOrEqual(MAX_LABEL);
-  });
-});
 
 describe("RatingSampler", () => {
   it("asks about the first answer, then one in every n, per person", () => {
@@ -114,19 +31,6 @@ describe("RatingSampler", () => {
 });
 
 describe("buttonsCard", () => {
-  it("sends the digit back for a choice, and up/down with the answer's turn for a rating", () => {
-    const choices = JSON.stringify(
-      buttonsCard({ kind: "choices", choices: [{ digit: "1", label: "1. মেডিকেল" }] }, "bn"),
-    );
-    expect(choices).toContain('"id":"choice"');
-    expect(choices).toContain('"value":"1"');
-    expect(choices).toContain(MESSAGES.bn.choose);
-    const rate = JSON.stringify(buttonsCard({ kind: "rate", turnId: 42 }, "bn"));
-    expect(rate).toContain('"value":"up:42"');
-    expect(rate).toContain('"value":"down:42"');
-    expect(rate).toContain(MESSAGES.bn.rateAsk);
-  });
-
   it("sends a menu item's name back, under labels that fit WhatsApp's 20 characters", () => {
     const menu = JSON.stringify(buttonsCard({ kind: "menu", items: ["company", "visa", "help"] }, "bn"));
     expect(menu).toContain('"id":"menu"');
@@ -205,17 +109,6 @@ const msg = (
 });
 
 describe("Conversation buttons", () => {
-  it("offers an answer's choices as buttons", async () => {
-    const reply = await conversation(ai(CHOICES)).handle(msg(`c${n}`, "saudi medical"));
-    expect(reply?.buttons).toEqual({
-      kind: "choices",
-      choices: [
-        { digit: "1", label: "1. মেডিকেল" },
-        { digit: "2", label: "2. ভিসা" },
-      ],
-    });
-  });
-
   it("asks 'was this useful?' about a factual answer, with its stored turn", async () => {
     const key = `r${n}`;
     const reply = await conversation(ai(FACTUAL)).handle(msg(key, "saudi cost"));
@@ -313,15 +206,14 @@ describe("MessageHandler", () => {
       thread,
     }) as never;
 
-  it("posts the buttons after the answer, as a second message", async () => {
+  it("posts an answer that offers numbered choices without buttons under it", async () => {
     const { handler, posted, thread } = setup(ai(CHOICES));
     await handler.answer(thread as never, msg(`h${n}`, "saudi"), `whatsapp:in-${n}`);
-    expect(posted).toHaveLength(2);
+    expect(JSON.stringify(posted)).not.toContain('"id":"choice"');
     // Sent without its source line (the heading path means nothing to the person); saved with it.
     expect((posted[0] as { markdown: string }).markdown).toBe(
       "উত্তর।\n\nমেডিকেল জানতে **1** লিখুন, ভিসা জানতে **2**।",
     );
-    expect(JSON.stringify(posted[1])).toContain('"value":"2"');
   });
 
   it("on the web, sends a factual answer's text and then the 👍/👎 flag", async () => {

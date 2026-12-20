@@ -1,15 +1,7 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { z } from "zod";
-import {
-  AiAnswerer,
-  costOf,
-  englishDigits,
-  tidyAnswer,
-  toMarkdownBold,
-  withCachePoint,
-  withoutGarbledSympathy,
-} from "../../src/ai/answerer.ts";
+import { AiAnswerer, costOf, tidyAnswer, toMarkdownBold, withCachePoint } from "../../src/ai/answerer.ts";
 import { createMemoryUpdater, fitProfile, profileOutput } from "../../src/ai/memory.ts";
 import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { figuresIn, statusToldFor, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
@@ -139,33 +131,6 @@ describe("helpers", () => {
     expect(toMarkdownBold("* a list item")).toBe("* a list item");
     expect(toMarkdownBold("already **bold** here")).toBe("already **bold** here");
   });
-  it("writes every digit in English and tidies the reply", () => {
-    expect(englishDigits("১৫ নভেম্বর 2026, ১,৫৪,০০০ টাকা")).toBe("15 নভেম্বর 2026, 1,54,000 টাকা");
-    expect(tidyAnswer(["  *খরচ* ১৬৫০০০", "", "", "", "সূত্র: গাইড  "].join("\n"))).toBe(
-      ["**খরচ** 165000", "", "সূত্র: গাইড"].join("\n"),
-    );
-  });
-  it("turns a leaked news marker into Bangla", () => {
-    expect(tidyAnswer("ফেরত পাঠানো হয় (news report)। আগে (news report, 2021)")).toBe(
-      "ফেরত পাঠানো হয় (খবর অনুযায়ী)। আগে (2021 সালের খবর অনুযায়ী)",
-    );
-  });
-  it("turns a leaked 'partly' marker into Bangla too", () => {
-    expect(tidyAnswer("খরচ 9,000 টাকার বেশি নয় (partly news report)। আগে (partly news report, 2023)")).toBe(
-      "খরচ 9,000 টাকার বেশি নয় (আংশিক খবর অনুযায়ী)। আগে (আংশিক 2023 সালের খবর অনুযায়ী)",
-    );
-  });
-  it("keeps the news marker in English in a reply in English", () => {
-    expect(tidyAnswer("Brokers charge more (news report).", "en")).toBe("Brokers charge more (news report).");
-  });
-  it("drops the claim a copied 'partly' marker names, in either language", () => {
-    const leaked =
-      "Najiz-এ আবেদন করা যায় (partly news report; only this is reported: «The ministry (June 2026): no lawsuit»)।";
-    expect(tidyAnswer(leaked)).toBe("Najiz-এ আবেদন করা যায় (আংশিক খবর অনুযায়ী)।");
-    expect(
-      tidyAnswer("Apply on Najiz (partly news report, 2023; only this is reported: «a»; «b»).", "en"),
-    ).toBe("Apply on Najiz (partly news report, 2023).");
-  });
   it("tells the AI the reply language every time", () => {
     const ctx = { context: emptyContext, channel: "whatsapp" };
     expect(systemPrompt(kb, { ...ctx, lang: "en" })).toContain("Reply language: English.");
@@ -193,14 +158,6 @@ describe("helpers", () => {
     );
     expect(whereWeAre(context, "oman na hole saudi?")).toHaveLength(2);
     expect(whereWeAre(emptyContext, "saudi")).toEqual([]);
-  });
-  it("has one way to answer: no rule that forces a question or a repeat", () => {
-    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
-    expect(prompt).toContain("Before every reply, decide three things");
-    // 18 Dec 2026 review: these made every reply end in a question and repeat the route's status.
-    expect(prompt).not.toContain("one question in each reply");
-    expect(prompt).not.toContain("never wait for a follow-up");
-    expect(prompt).not.toContain("whatever language or script the person writes in");
   });
   it("knows from the cited sections which countries' status was already given, in any earlier reply", () => {
     const bot = (id: number, text: string) => ({ id, role: "bot" as const, text, createdAt: new Date() });
@@ -259,41 +216,6 @@ describe("helpers", () => {
         "SR 800; 8,250 টাকা; 5 লাখ; 5 বছর. Don't give them again; if the new question needs one, refer back to it in a few words.",
     );
     expect(figuresIn("কোনো সংখ্যা নেই।\n*সূত্র:* 2 বছর")).toEqual([]);
-  });
-  it("holds the Phase 3 fixes in the prompt: official facts, follow-ups, warmth, plain sources, totals, dates", () => {
-    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
-    // Mixed sources: only the quoted part is reported; the Najiz rule stays official.
-    expect(prompt).toContain("only this is reported");
-    expect(prompt).toContain("Najiz route for unpaid wages is an official rule");
-    expect(prompt).not.toContain("any other figure in it is a reported one");
-    // Repetition: an offer is checked once; the debt sum isn't redone.
-    expect(prompt).toContain("The check is done once for each offer");
-    expect(prompt).toContain("unless an earlier reply already gave that sum");
-    // Warmth for hardship told as a question, never a stock line.
-    expect(prompt).toContain("Often the hardship is in the question itself");
-    expect(prompt).toContain('"I understand your concern"');
-    // No research-log wording, in any language: one rule about whose words the guides are, not a list of phrases
-    // (Phase 5). Uncertainty is still said.
-    expect(prompt).toContain('you never talk about "the guide" or what it has');
-    expect(prompt).not.toContain("UAE গাইডে");
-    expect(prompt).toContain("When something isn't known, say that plainly");
-    expect(prompt).not.toContain("say the guide doesn't cover it");
-    // Totals, day counts and fee dates.
-    expect(prompt).toContain("already has every fee in that list in it, the medical too");
-    expect(prompt).toContain("huroob's 60 days are the time to move or leave after the report");
-    expect(prompt).toContain("never as a reason to do a step sooner than the guide says");
-  });
-  it("holds the Phase 5 rules: what-ifs, a closed route said once, sections over summaries, corrections, the voice", () => {
-    const prompt = systemPrompt(kb, { context: emptyContext, channel: "whatsapp" });
-    expect(prompt).toContain('A "suppose" or "if" question');
-    expect(prompt).toContain(
-      "once they have been told a route is closed, say it again only if they ask to go",
-    );
-    expect(prompt).toContain("where a summary and a section differ, the section wins");
-    expect(prompt).toContain("Correct an earlier reply only when a section you opened for this reply shows");
-    expect(prompt).not.toContain("Tk 225");
-    expect(prompt).toContain("**How it sounds.**");
-    expect(prompt).toContain("Oman's resident card, রেসিডেন্ট কার্ড");
   });
   it("reads OpenRouter's reported cost", () => {
     expect(costOf({ openrouter: { usage: { cost: 0.0123 } } })).toBe(0.0123);
@@ -357,24 +279,6 @@ describe("AiAnswerer", () => {
     expect(answer.trace?.redone).toEqual([]);
   });
 
-  // 20 Dec 2026: an English question came back in Bangla after the edit.
-  it("sends the draft when the edit changes the reply's language", async () => {
-    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
-    const draft =
-      "Yes, you can go.\n\n- First your name goes on OEP.\n- Then a job, the medical and the visa, then BMET " +
-      "clearance and your flight.\n\nWhat work do you do?";
-    const { model } = scripted([
-      toolCall("read_sections", { they_are: "starting", case_words: [], section_ids: [section?.id] }),
-      text(draft),
-      text("হ্যাঁ, যেতে পারেন। প্রথমে OEP-তে নাম, তারপর চাকরি, মেডিকেল, ভিসা, BMET ছাড়পত্র আর ফ্লাইট। আপনি কী কাজ করেন?"),
-    ]);
-    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
-      input("I want to work in Qatar. What do I do?"),
-    );
-    expect(answer.text).toBe(draft);
-    expect(answer.trace?.redone[0]).toContain("edit: Write the bullets");
-  });
-
   it("asks again when the answer has a number the guides don't contain", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([
@@ -405,42 +309,8 @@ describe("AiAnswerer", () => {
     expect(answer.trace?.unsupported).toEqual([]);
   });
 
-  it("asks again when a question about money was answered without opening a guide", async () => {
-    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
-    const { model, prompts } = scripted([
-      text("Don't pay until it is checked."),
-      toolCall(
-        "read_sections",
-        { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] },
-        "c1",
-      ),
-      text("Reports say fees are capped at 165,000 taka."),
-    ]);
-    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
-      input("dalal wants 500,000 taka, ok?"),
-    );
-    expect(answer.text).toBe("Reports say fees are capped at 165,000 taka.");
-    expect(JSON.stringify(prompts.at(-1))).toContain("without opening any guide section");
-    expect(answer.trace?.sections).toHaveLength(1);
-  });
-
   // Manual test, 18 Dec 2026: "based on everything I've told you" was answered twice without opening a section,
   // from the one-minute summaries alone, and announced a wrong "correction" of an earlier cost range.
-  it("makes the second try open sections first, and sends the answer temperature on every call", async () => {
-    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
-    const { model, calls } = scripted([
-      text("Don't pay until it is checked."),
-      toolCall("read_sections", { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] }),
-      text("The cap is 165,000 taka."),
-    ]);
-    await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000, temperature: 0.3 }).answer(
-      input("dalal wants 500,000 taka, ok?"),
-    );
-    expect(calls[0]?.toolChoice).toEqual({ type: "auto" });
-    expect(calls[1]?.toolChoice).toEqual({ type: "tool", toolName: "read_sections" });
-    expect(calls[2]?.toolChoice).toEqual({ type: "auto" });
-    expect(calls.map((c) => c.temperature)).toEqual([0.3, 0.3, 0.3]);
-  });
 
   it("leaves a reply without figures alone when no guide was needed", async () => {
     const { model } = scripted([text("You're welcome.")]);
@@ -570,29 +440,5 @@ describe("withCachePoint", () => {
     const first = withCachePoint([{ role: "user", content: "hi" }, results("a", "b", "c")]);
     const next = withCachePoint([...first, results("d", "e")]);
     expect(marks(next)).toEqual([false, false, false, false, false, true]);
-  });
-});
-
-describe("withoutGarbledSympathy", () => {
-  it("drops an opening that repeats how long it has been", () => {
-    expect(withoutGarbledSympathy("দুই বছর খবর না পেয়ে থাকা খুব কষ্টের। আজই ফোন করুন।")).toBe("আজই ফোন করুন।");
-    expect(withoutGarbledSympathy("সাত মাস এভাবে থাকা খুব কঠিন। তবু পথ আছে।")).toBe("পথ আছে।");
-  });
-
-  it("keeps sympathy without a time, and openings that say more", () => {
-    for (const t of [
-      "খবর না পেয়ে অপেক্ষা করা খুব কঠিন। আজই ফোন করুন।",
-      "দুই বছর ধরে চাপ, তাই আজই 16699 নম্বরে ফোন করুন। এটা ফ্রি।",
-      "সাত মাস পার হলে জরিমানা হয়, এটা ভয়ের। ফোন করুন।",
-      "আপনার ভয়টা ঠিক: কৃষি ভিসায় 9 মাস পরে ফিরতে হয়। কাগজ দেখুন।",
-      "দুই বছর খবর না পেয়ে থাকা খুব কষ্টের।",
-    ])
-      expect(withoutGarbledSympathy(t)).toBe(t);
-  });
-
-  it("keeps a warm opening that goes on to the first step (Phase 3, a brother unpaid for three months)", () => {
-    const t =
-      "তিন মাস বেতন বন্ধ থাকা খুব কষ্টের, আর ভাইয়ের প্রথম কাজ হলো কাজ ছেড়ে না যাওয়া এবং প্রমাণ জমানো। কাজে যাওয়া বন্ধ করবেন না।";
-    expect(withoutGarbledSympathy(t)).toBe(t);
   });
 });

@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Merge main into bot-answer-quality: main's "let the model speak" kept, news links kept · agent for Angkon-Dutta-Joy
+
+- **Done:** 9 files conflicted. Where main took code out (the edit pass, rewrites of the reply's wording, the second tries for a reply that opened nothing, left out the way or was in the wrong language, choice buttons), main's side is kept, and so is this branch's own language guard for the edit, which went with it. Kept from this branch: the trusted-news search and its numbered links, the removal of raw section numbers, the reason logged for each redo, English replies counting as showing the way, "everything at once, with the costs", and numbered lines counting as a list.
+- **Checked by:** tsc, Biome, full test suite, web build.
+- **Open:** not tried live after the merge.
+
 ## 2026-12-20 · Bot: raw section numbers no longer show in a reply; links to the guides' official sources tried and taken out · agent for Angkon-Dutta-Joy
 
 - **Done:** `news-line.ts` takes section ids the model writes inside a sentence ("[2526, 2505]") out of the reply; they mean nothing to a reader. The "সূত্র:" line at the end keeps its ids, which `source-line.ts` turns into guide names. Only news from the web search is linked.
@@ -53,6 +59,57 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Tried and dropped:** getting first drafts through by telling the model what code checks. It removed some edits (police clearance, the way left out) and not the rate.
 - **Then:** an edit that comes back in another language than the reply's is thrown away and the draft is sent (`inLanguage` in `answerer.ts`, logged as "The edit changed the reply's language"); 753 tests (2 new), tsc, Biome on an LF copy. Both runs' 20 replies sorted by why they were edited (`sort-edits.mjs`, no model calls): 5 sent as written, 6 edits needed (prices to a beginner, the way or registering left out, registering called free, a police clearance too early, a rule for women, a list given twice), 9 cosmetic only (dates or news words, length, orders, two questions, bullets).
 - **Open:** live text stays off for people starting out. Letting cosmetic misses through would cut edits from 15 of 20 replies to 6, but it would let a single "as of" date or a reply 20 words over reach a beginner: the user's call. The prompt's two opposite rules on dates and "reported". Not committed. One edit with four changes left a 191-word reply in broken Bangla. Not committed.
+## 2026-12-20 · README: a plain description and the list of guides · agent for Abrar
+
+- **Done:** the front page now only says what this is, names Probash and BSAISL, and lists every guide as nested bullets. The trust, feedback and contributing sections are removed (Abrar).
+- **Checked by:** every link points to an existing folder.
+
+## 2026-12-20 · README: Probash, the wider scope, how videos are used · agent for Abrar
+
+- **Done:** the front page names the bot Probash, says the guides cover life abroad, money home and coming back as well as going, gives about 1,100 videos (was "more than 800"), explains how a video sentence says who speaks, counts and names sellers (link to METHOD-videos.md), and gives the measured error of the video sentences (about 3 in 100, 20 Dec 2026).
+- **Checked by:** read through; figures from `passes/2026-12-20-video-method/measure2-*.md`.
+
+## 2026-12-20 · Bot: the old prompt back, audited; read_transcript; no choice buttons; Probash · agent for Abrar
+
+- **Done:** the 3,650-word prompt rewrite gave bad first replies (a menu of jobs, an unasked broker warning, "glad to hear it"), so the earlier full prompt is back (Abrar), named Probash. Audited and changed: no numbered menus or option lists in questions, no praise of the wish, no default "what work" question, stories allowed for people just starting, no 120-word cap, the judgment on stories with its reasons (a story shows what can happen, not how often; "usually" needs a count; sellers named; a fee or rule from a video alone is never fact). Kept out: the notes added after each lookup, the edit pass, the choice buttons under replies (web and WhatsApp). New tool `read_transcript`: given a people_like_you note id, the transcript around that minute (`src/kb/transcripts.ts`, every timestamp form; a long untimed stretch is cut around the note's own quote); its words are not added to what figures are checked against, so a number only a transcript gives is caught.
+- **Where:** `navigator-bot/prompts/system.md`, `src/ai/tools.ts`, `src/kb/transcripts.ts`, `src/kb/people.ts`, `src/ai/answerer.ts` (Angkon's live streaming from #58 kept, the edit pass left out), `web/src/main.ts`, `src/conversation/pipeline.ts`, tests.
+- **Checked by:** `npm run check` (713 tests), `kb:check`; read_transcript finds a passage for all 3,781 notes (local script). First reply tried by hand on localhost.
+- **Tried and dropped:** the short rewrite (bad first replies); Jev, a decision model, to pick guides before the answer (75% right on 95 labelled messages, $0.003; speed isn't the problem; `bot-sessions/decision-model/`).
+- **Let the model speak (Abrar):** code that rewrote or redid replies for wording is removed: Bangla digits to English, news markers into Bangla, the dropped sympathy line, • lists numbered, Tk to টাকা, and the second tries for a reply that opened nothing, a turned ratio or the wrong script. Kept: the second try when a number or web address is in nothing the bot read (the one guard against an invented fee or a fake link), the source and video lines, and bold for WhatsApp.
+- **Open:** Abrar to chat with it and edit the prompt; then push and merge.
+
+## 2026-12-20 · people_like_you: who each speaker is and how many said the same · agent for Abrar
+
+- **Why:** a note on its own doesn't show whether it happened to the speaker or is hearsay, whether he sells, or whether he is one voice or one of many. The model needs that to judge a story (prompts/system.md already says how).
+- **Done:** `global/people.csv` rebuilt from the corrected harvest notes (branch harvest-rest, copied into `passes/2026-12-17-jobs-study/harvest/`): 1,298 rows before, 3,781 after, from 1,008 videos; 100 notes flagged private left out (flags.csv and flags-rest.csv); seller and irregular flags kept as marks. New columns: `kind` (own, saw, heard, opinion, official), `people`, `channels`, `sellers`; `sells` is now yes/no and also yes when the note's gain is "sells" (410). people_like_you offers only own or saw notes as a person like them, and shows each as e.g. "(Kuwait, 2025-08, own story; 5 people on 3 channels said the same)" or "nobody else found saying it", with the seller mark as before. Added JOBS lines for trainees, stalls, barista and the like.
+- **How "the same" was counted:** `repeats` in the notes is a yes/no (he repeats someone else's claim), not a count, and word overlap between claims found almost nothing (49 pairs over 0.35 cosine, mostly same topic, different claim). So Claude subagents read every note, country by country, and grouped notes from different videos that say the same specific thing (329 groups); two more subagents checked every group strictly and dropped 74 notes. Result: `harvest/same.csv`, 312 groups, 773 notes. The build then counts, per group, separate people (the channel when `who` shares a name with it, else the name in `who`, else the channel for a presenter or news report, else one per `who` per video: a guest may be counted with his host, never one man as two) and separate channels. 760 notes are said by more than one person; the largest group is 9 people on 9 channels.
+- **Where:** `tools/build_people.py`, `global/people.csv`, `passes/2026-12-17-jobs-study/harvest/` (notes, flags-rest.csv, check-rest.md, same.csv), `navigator-bot/src/kb/people.ts`, `navigator-bot/src/ai/people-like-you.ts`, `navigator-bot/test/ai/people.test.ts`.
+- **Checked by:** `npm run check` and `npm run kb:check`; group precision by a second subagent read (8.7% of grouped notes dropped). Not run against the paid API.
+- **Open:** grouping misses paraphrases across countries and is a judgment, so "nobody else found saying it" means none found, not none exist. Rerun the grouping when notes change: same.csv keys are file:line.
+
+## 2026-12-20 · Bot: one short system prompt instead of patches · agent for Abrar
+
+- **Why:** the prompt had grown to 10,883 words, one rule for each bad answer, many contradicting each other, and code added 1,000 to 2,000 more words of instructions after every guide lookup, which won over the prompt because they came last. Abrar asked for it to be audited and simple.
+- **Done:** `prompts/system.md` rewritten from scratch, about 3,300 words: who writes and why the bot exists, where knowledge comes from (guides, who_hires, people_like_you, web), six rules never broken, how to answer, reading the guides right, what the bot can do, how it looks, four example replies. Country-specific patches (huroob's days, one medical total, Oman's RO 90) are out: they belong in the guides. The note after each lookup is one short paragraph that points back to the prompt. No fixed word count: as short as fully answers them, usually one phone screen. The two hard-coded lines in `prompt.ts` are gone. The code now stops if the prompt loses a slot it fills, or has one it doesn't, instead of a test of the prompt's wording; the tests that checked the old wording are removed.
+- **Where:** `navigator-bot/prompts/system.md`, `navigator-bot/src/ai/tools.ts`, `navigator-bot/src/ai/prompt.ts`, tests in `navigator-bot/test/ai/`.
+- **Checked by:** `npm run check` (one start-up test fails at times in the full run and passes alone), `kb:check`. Abrar reads the answers on his own bot.
+
+## 2026-12-20 · Bot: the rewrite pass, style retries and "no stories for starters" taken out · agent for Abrar
+
+- **Why:** Abrar asked for the patches out. Each bad answer of the last weeks had got a code patch on top of the prompt: a second AI call that rewrote replies, retries for style, and a rule that kept other people's stories from anyone starting out. The reply the model writes is now the reply.
+- **Done:** removed the edit pass (`edit`, `EDITOR`, `editRequest` in `answerer.ts`; `notAskedFor`, `listChanges`, `chargeLeftOut`, `registeringLeftOut`, `oneQuestion`, `keepsTheList`, `womenTold`, `NO_ROAD` and their patterns in `leading.ts`, about 190 lines). Removed the retries for a first reply that "left out the way" and for one that named nobody from the videos. Everyone now gets `people_like_them` after a guide is read, starting and asking too. Dead session fields went (`theyAre`, `tellNow`, `askedForPeople`, `agencyCharge`, `howToRegister`, `womenRule`). Three phrases in `prompts/system.md` that kept stories from someone starting were taken out; the prompt is otherwise untouched, its review comes next.
+- **Kept:** the retries that protect facts (numbers or web addresses in nothing it read, a turned-over ratio, not in Bangla, empty or cut off, figures with nothing opened); `leading.ts`'s detectors for who is being led or asked for something, and `papers.ts`, which feed the reminders after reading (papers in every step, costs, how to register).
+- **Where:** `navigator-bot/src/ai/` (answerer, leading, tools), `navigator-bot/prompts/system.md`, `navigator-bot/test/ai/`.
+- **Checked by:** `npm run check` (lint, types, 706 tests), `npm run kb:check`. No model calls.
+- **Open:** not tried by hand yet; the system prompt review is next.
+
+## 2026-12-20 · Video how-tos: portal and process steps from 84 little-used videos · agent for Abrar
+
+- **Done:** 11 extractors read all 84 transcripts in `passes/2026-12-20-video-howto/videos.txt` in full; about 71 held something usable, but most was already in the guides. 32 videos gave new or more exact steps, applied with facts HW* (one official: Oman MD 602/2025 art. 8; one news: Gulf News on Kuwait's licence stop) in 12 guides: Saudi Arabia (interview, medical and Tasheer papers, agency handovers, MOFA cancel price, BMET finger, ticket duties, demand-letter questions, a free-visa man's living costs, Tawakkalna/Qiwa/Takamol), FAQ (PDO booking and payment, enrolment card, password login), Departure (police clearance challan check), Dalal scams (cheque-case stages, legal aid in jail), Jobs, Other destinations (Mauritius steps, Malta), Oman, Qatar (Public Prosecution case check), Kuwait (licence stop), Germany, Italy, UAE.
+- **Where:** those guides' doc.md, README.md, .docx, facts.csv, sources; `passes/2026-12-20-video-howto/` (extract.md with what was applied and left out, briefs, batches, helper scripts).
+- **Checked by:** builds, `facts.py cited` shows no MISSING, `video_counts.py` passes (no counts changed). Not read by a second reader.
+- **Tried and dropped:** ALTE's member page (list loads by script, so PTE stays on the seller's word).
+- **Open:** given as what the video says, not confirmed: MOFA cancel price (Tk 2,500 to 5,000), police clearance not needed for MOFA, PDO before the visa, PDO photo within 3 months, fingerprints cancelled if given outside a DEMO/TTC, no dollars for a cleared worker, PTE, Malta police clearance and medical, demand letter when the company holds other visas.
 
 ## 2026-12-20 · Germany and Dalal scams: 35 sentence fixes from a strict check · agent for Abrar
 

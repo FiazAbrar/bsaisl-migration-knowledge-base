@@ -13,30 +13,11 @@ import {
   streamText,
 } from "ai";
 import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
-import { withoutNamedParts } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
-import {
-  answersUs,
-  asksForIt,
-  chargeLeftOut,
-  EDITOR,
-  editRequest,
-  hasTheList,
-  keepsTheList,
-  listChanges,
-  NO_ROAD,
-  notAskedFor,
-  oneQuestion,
-  registeringLeftOut,
-  roadShown,
-  showsRoad,
-  wantsAll,
-  wantsToGo,
-  womenTold,
-} from "./leading.ts";
+import { answersUs, asksForIt, hasTheList, roadShown, wantsAll, wantsToGo } from "./leading.ts";
 import { LiveGate } from "./live-gate.ts";
 import { withNewsLinks, withNewsMarks } from "./news-line.ts";
-import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
+import { hasAmount, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
 import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
@@ -47,10 +28,6 @@ export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
   "A first draft was cut off at the length limit. Write the whole answer shorter, with its source line.";
-
-const NOTHING_OPENED =
-  "A first draft answered without opening any guide section, so it could only say what anyone could. Call " +
-  "read_sections first, with the sections that hold what this person doesn't know, then write.";
 
 /**
  * Asks for the reply again after a failed check. The note goes in the instructions, and the draft stays out of
@@ -91,106 +68,9 @@ export function toMarkdownBold(text: string): string {
   return text.replace(/(?<![*\w])\*(?![\s*])([^*\n]+?)(?<!\s)\*(?![*\w])/g, "**$1**");
 }
 
-const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
-
-/**
- * The guides write numbers in English digits, and the prompt asks for the same, so a reply never mixes
- * "১৫ নভেম্বর 2026". Bangla digits the model still writes are turned into English ones: phone numbers stay
- * tappable and every figure reads the same as in the guide.
- */
-export function englishDigits(text: string): string {
-  return text.replace(/[০-৯]/g, (d) => String(BN_DIGITS.indexOf(d)));
-}
-
-/**
- * The guides' marker for a news-only claim, "(news report)" or "(news report, 2021)", in Bangla: the reply keeps
- * it where the guide doesn't name the paper, so the claim still reads as a report.
- */
-export function banglaNewsMarkers(text: string): string {
-  return text
-    .replace(/\(partly news report, (\d{4})\)/gi, "(আংশিক $1 সালের খবর অনুযায়ী)")
-    .replace(/\(partly news report\)/gi, "(আংশিক খবর অনুযায়ী)")
-    .replace(/\(news report, (\d{4})\)/gi, "($1 সালের খবর অনুযায়ী)")
-    .replace(/\(news report\)/gi, "(খবর অনুযায়ী)");
-}
-
-const HOW_LONG = /(?:[0-9০-৯]+|এক|দুই|তিন|চার|পাঁচ|ছয়|ছয়|সাত|আট|নয়|নয়|দশ|কয়েক|কয়েক)\s*(?:বছর|মাস|সপ্তাহ|দিন)/;
-const FEELING = /কষ্ট|কঠিন|দুশ্চিন্তা|চাপ|ভয়|ভয়|ভয়ের|আশায়|আশায়|অপেক্ষা|একা/;
-/**
- * A first sentence that also tells them to do something, or gives a fact, stays. "তিন মাস বেতন বন্ধ থাকা খুব
- * কষ্টের, আর ভাইয়ের প্রথম কাজ হলো … প্রমাণ জমানো" was dropped whole, warmth and first step together (18 Dec 2026).
- */
-const SAYS_MORE = /:|করুন|দেবেন|যাবেন|নেবেন|টাকা|জরিমানা|প্রথম কাজ|প্রথমে|আজই|জমা|[A-Za-z]{2}|[0-9]{3}/;
-
-/**
- * Drops an opening line of sympathy that repeats a length of time ("two years without news is hard"). The model
- * often ties the time to the wrong thing (he was undocumented for two years, not missing), in spite of being told
- * not to, and the person knows how long it has been.
- */
-export function withoutGarbledSympathy(text: string): string {
-  const first = /^\s*([^।\n]+।)\s*(?=\S)/.exec(text);
-  const line = first?.[1];
-  if (!first || !line || !HOW_LONG.test(line) || !FEELING.test(line) || SAYS_MORE.test(line)) return text;
-  return text.slice(first[0].length).replace(/^(?:তবুও|তবু|তবে|কিন্তু|তাই),?\s+/, "");
-}
-
-/**
- * Whether a reply that should be in Bangla isn't: more Latin letters than Bangla ones, web addresses aside. The
- * rule sits far up in the instructions and the guides are in English, so now and then the model answers a Banglish
- * message in English (a real tester's second question, 18 Dec 2026).
- */
-export function notInBangla(text: string): boolean {
-  const words = text.replace(/\S*\w\.\w\S*/g, "");
-  return (words.match(/[a-z]/gi) ?? []).length > (words.match(/[\u0980-\u09FF]/g) ?? []).length;
-}
-
-/**
- * Whether a reply is in the language it should be. The edit call is told to keep the reply's language, yet once turned an
- * English reply into Bangla (first-draft test, 20 Dec 2026); such an edit is thrown away and the draft is sent.
- */
-export function inLanguage(text: string, lang: "en" | "bn"): boolean {
-  return notInBangla(text) === (lang === "en");
-}
-
-/**
- * The final reply: English digits, news markers in Bangla (an English reply keeps "(news report)"), WhatsApp
- * bold as Markdown bold, no stray blank lines.
- */
-export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
-  // A marker copied whole loses the claims it names: the reply has said them already.
-  const digits = numberedBullets(englishDigits(withoutNamedParts(text.trim())));
-  return toMarkdownBold(lang === "en" ? digits : banglaTaka(banglaNewsMarkers(digits))).replace(
-    /\n{3,}/g,
-    "\n\n",
-  );
-}
-
-/**
- * Taka in a Bangla reply is the word after the number ("1,500 টাকা"), as the prompt asks; a reply copying the guides'
- * "Tk 1,500" mixed the two in one list (19 Dec 2026).
- */
-export function banglaTaka(text: string): string {
-  return text.replace(
-    /\bTk\.?\s?(\d[\d,.]*\d|\d)(\s?(?:লাখ|হাজার|কোটি))?(?:\s?টাকা)?/gu,
-    (_all, n: string, scale = "") => `${n}${scale} টাকা`,
-  );
-}
-
-/** A list written with "•" (which WhatsApp doesn't treat as one) is numbered: the prompt's lists are steps or papers. */
-export function numberedBullets(text: string): string {
-  let n = 0;
-  return text
-    .split("\n")
-    .map((line) => {
-      const item = /^\s*•\s+(.*)$/u.exec(line);
-      if (!item) {
-        if (line.trim() !== "") n = 0;
-        return line;
-      }
-      n += 1;
-      return `${n}. ${item[1]}`;
-    })
-    .join("\n");
+/** The final reply: WhatsApp bold as Markdown bold, no stray blank lines. The model's words are left as written. */
+export function tidyAnswer(text: string): string {
+  return toMarkdownBold(text.trim()).replace(/\n{3,}/g, "\n\n");
 }
 
 const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };
@@ -402,17 +282,6 @@ export class AiAnswerer implements Answerer {
       logger.warn("The answer was cut off at the length limit; asking again");
       await again("cut-off", CUT_OFF);
     }
-    // A price, a pay or any other figure, in the question or the reply, is something to look up: a reply written
-    // without opening a guide came from the short country summaries alone, and said nothing new.
-    if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
-      logger.warn("The answer used figures but looked nothing up; asking again");
-      // Asked again without being made to, it wrote from the summaries once more (manual test, 18 Dec 2026).
-      await again("nothing-opened", NOTHING_OPENED, true);
-    }
-    if (session.theyAre === "starting" && !session.roadShown && session.ids.length > 0 && !showsRoad(text)) {
-      logger.info("A first reply left out the way; asking again");
-      await again("no-road", NO_ROAD);
-    }
     // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
     // didn't open was taken for an invented figure, which cost a whole second try.
     const badNumbers = () =>
@@ -423,31 +292,14 @@ export class AiAnswerer implements Answerer {
     const badLinks = () => unsupportedLinks(text, [...checkedAgainst(), promptTemplate()]);
     let unsupported = badNumbers();
     const links = badLinks();
-    const turned = turnedRatios(text, checkedAgainst());
-    const wrongScript = input.lang === "bn" && notInBangla(text);
-    // Someone finding their way asked for the way, not for other people's stories.
-    const finding = session.theyAre === "starting" || session.theyAre === "asking";
-    // A story is asked for again only where it helps decide: when the model looked for people itself, or the person is
-    // weighing an offer. Forced on every reply, it took a second try in 7 of 11 replies and put a stranger's case into
-    // answers on the law and on what to do (manual test, 19 Dec 2026).
-    const wantsStory = session.askedForPeople === true || session.theyAre === "deciding";
-    const nobody = !finding && wantsStory && session.tellNow !== undefined && !/PN\d{4}/.test(text);
-    const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript || nobody;
+    const retried = unsupported.length > 0 || links.length > 0;
     if (retried) {
       logger.warn(
-        { numbers: unsupported.length, links: links.length, turned: turned.length, wrongScript, nobody },
+        { numbers: unsupported.length, links: links.length },
         "Answer failed a check; asking again",
       );
       await again(
-        [
-          unsupported.length > 0 && "numbers",
-          links.length > 0 && "links",
-          turned.length > 0 && "ratio",
-          nobody && "nobody",
-          wrongScript && "script",
-        ]
-          .filter(Boolean)
-          .join("+"),
+        [unsupported.length > 0 && "numbers", links.length > 0 && "links"].filter(Boolean).join("+"),
         [
           unsupported.length > 0 &&
             `A first draft used numbers that are in nothing it read: ${unsupported.join(", ")}. Open the ` +
@@ -456,11 +308,6 @@ export class AiAnswerer implements Answerer {
           links.length > 0 &&
             `A first draft gave web addresses that are in nothing it read: ${links.join(", ")}. Give only an ` +
               "address you find in a guide or a search result.",
-          turned.length > 0 &&
-            `A first draft turned a ratio over: what you read says ${turned.map((n) => `${n} of every 100`).join(", ")}. ` +
-              'Write it as "প্রতি 100 জনে … জন".',
-          nobody && session.tellNow,
-          wrongScript && "A first draft wasn't in Bangla. Write it in Bangla, in Bangla script.",
         ]
           .filter(Boolean)
           .join("\n\n"),
@@ -470,65 +317,13 @@ export class AiAnswerer implements Answerer {
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = withoutLinks(text, badLinks());
     }
-    const asking = session.theyAre === "asking";
-    if (asking || session.theyAre === "starting") {
-      text = oneQuestion(text);
-      const changes = asking
-        ? listChanges(text, session.hasTheList, session.seen.join("\n"))
-        : notAskedFor(
-            text,
-            input.text,
-            session.roadShown ?? false,
-            womenTold(input.context.turns) ? undefined : session.womenRule,
-          );
-      const how = asking
-        ? chargeLeftOut(text, session.agencyCharge)
-        : registeringLeftOut(text, input.text, input.context.turns, session.howToRegister);
-      if (how) changes.push(how);
-      if (changes.length > 0) {
-        logger.info({ changes: changes.length }, "Editing a reply to someone finding their way");
-        input.live?.step("checking");
-        // With the sentences a change quotes, so a log shows what the first draft said.
-        redone.push(...changes.map((c) => `edit: ${c.slice(0, 400)}`));
-        const edited = await this.edit(editRequest(text, input.text, changes)).catch(() => undefined);
-        // An edit that brings in a number the guides don't have, loses a paper from the list, or changes the reply's
-        // language, is not used.
-        const lostLanguage = edited !== undefined && !inLanguage(edited.text, input.lang);
-        if (lostLanguage)
-          logger.warn({ lang: input.lang }, "The edit changed the reply's language; the draft is sent");
-        if (
-          edited &&
-          !lostLanguage &&
-          unsupportedNumbers(edited.text, checkedAgainst()).length === 0 &&
-          (!asking || session.hasTheList || keepsTheList(text, edited.text))
-        )
-          text = edited.text;
-        if (edited) {
-          cost += edited.cost;
-          usage.steps += 1;
-          usage.inputTokens += edited.inputTokens;
-          usage.outputTokens += edited.outputTokens;
-        }
-      }
-    }
     // One line for every answer, so a log shows how often a first draft stood, by who it was for.
     const linked = withNewsLinks(text, session.newsLines ?? [], input.lang);
     const newsUsed = (session.newsGiven ?? []).filter((u) => linked.includes(u));
-    logger.info(
-      {
-        theyAre: session.theyAre,
-        redone,
-        newsFor,
-        newsGiven: session.newsGiven?.length ?? 0,
-        newsUsed,
-      },
-      "Reply checked",
-    );
+    logger.info({ redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed }, "Reply checked");
     const withVideoLink = withVideo(linked, session.people ?? [], input.lang);
     return {
-      text: withoutGarbledSympathy(
-        tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang), input.lang),
-      ),
+      text: tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang)),
       costUsd: cost + (session.searchCost ?? 0) + newsCost,
       trace: {
         seen: session.seen,
@@ -538,7 +333,6 @@ export class AiAnswerer implements Answerer {
         unsupported,
         redone,
         ...(session.newsGiven?.length ? { news: session.newsGiven } : {}),
-        ...(session.theyAre ? { theyAre: session.theyAre } : {}),
         ...usage,
       },
     };
@@ -547,9 +341,7 @@ export class AiAnswerer implements Answerer {
   /**
    * The web page's live view: a sentence is shown once its numbers, links and ratios are found in what was read, and
    * tidied as the finished reply is. A reply that will be asked for again (figures without opening a guide, the
-   * wrong language) isn't shown at all, nor one to someone starting out or asking what they need: those are usually
-   * asked for again or edited, and text that changes while someone reads it is worse than a wait (1 of 3 replaced in
-   * the local test, 20 Dec 2026). They see what the bot is doing instead.
+   * wrong language) isn't shown at all,. They see what the bot is doing instead.
    */
   private liveGate(
     input: AnswerInput,
@@ -560,45 +352,15 @@ export class AiAnswerer implements Answerer {
     return new LiveGate({
       emit,
       passes: (raw) => {
-        if (session.theyAre === "asking" || session.theyAre === "starting") return false;
         if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(raw))) return false;
-        if (input.lang === "bn" && notInBangla(raw)) return false;
         const against = checkedAgainst();
         return (
           unsupportedNumbers(raw.replace(/\[[^\]\n]*\]/g, " "), against).length === 0 &&
-          unsupportedLinks(raw, [...against, promptTemplate()]).length === 0 &&
-          turnedRatios(raw, against).length === 0
+          unsupportedLinks(raw, [...against, promptTemplate()]).length === 0
         );
       },
-      tidy: (raw) =>
-        withoutGarbledSympathy(
-          tidyAnswer(withVideo(withNewsMarks(raw, session.newsLines ?? []), [], input.lang), input.lang),
-        ),
+      tidy: (raw) => tidyAnswer(withVideo(withNewsMarks(raw, session.newsLines ?? []), [], input.lang)),
     });
-  }
-
-  /** One short call with none of the guides: it rewords the reply it is given. */
-  private async edit(
-    request: string,
-  ): Promise<{ text: string; cost: number; inputTokens: number; outputTokens: number } | undefined> {
-    const result = await generateText({
-      model: this.opts.model,
-      instructions: EDITOR,
-      messages: [{ role: "user", content: request }],
-      ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),
-      ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
-      abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
-      maxRetries: 1,
-      ...(this.opts.providerOptions ? { providerOptions: this.opts.providerOptions as never } : {}),
-    });
-    const text = result.text.trim();
-    if (!text || result.finishReason === "length") return undefined;
-    return {
-      text,
-      cost: result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0),
-      inputTokens: result.totalUsage.inputTokens ?? 0,
-      outputTokens: result.totalUsage.outputTokens ?? 0,
-    };
   }
 
   /** One reply from the first model; if that fails (rate-limited, down, too slow), from the second. */

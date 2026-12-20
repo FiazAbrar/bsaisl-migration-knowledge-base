@@ -1185,6 +1185,16 @@ The law on bounced cheques is the Negotiable Instruments Act. Its dates are stri
 
 **What it brings.** The court can give up to a year in prison or a fine of up to three times the cheque [MR0047]. From the fine that is collected, you are paid up to the amount on the cheque, and you can still sue for the rest [MR0048]. The High Court said in July 2026 that such a case is meant to get the money paid, a lawyer reports [MR0073]. It is slow: at least a year and a half, and often three or four years, another lawyer said in 2022 [MR0070].
 
+**How the case runs, and how long each stage takes,** as that lawyer, Advocate Azadia Akash of the channel Legal Voice BD, gave it in July 2022, before the 2026 change of court:
+
+1. **Summons.** Once the court takes the case up, it usually sends the broker a summons and gives about a month [HW0001, HW0002]. If he doesn't come, the court can issue a warrant, attach his property and advertise in a newspaper [HW0003].
+2. **To the trial court:** about four to five months [HW0004]. The first hearing there comes about six or seven months later [HW0005].
+3. **Your evidence.** After the charge, you give your evidence and his lawyer cross-examines you [HW0006]. In the Dhaka judge court, the dates at this stage can be seven or eight months apart, even a year [HW0007].
+4. **Arguments,** with dates 15 days to two months apart [HW0008].
+5. **Judgment,** usually within 7 to 10 days of the arguments, at most a month [HW0009].
+
+His side can appeal or seek revision of an order to the sessions judge, and the main case waits meanwhile [HW0010, HW0011]. If the two of you settle, the case ends there [HW0012].
+
 **What makes it fail:** a missed date, or a notice with no proof of posting. If the cheque is from someone else's account, the notice and the case go to the person who signed it, and not to the broker. Ask 16699.
 
 > **Need to know**
@@ -1228,6 +1238,7 @@ The village court (গ্রাম আদালত) sits at the Union Parishad. 
   - **Advice and mediation are free for anyone,** rich or poor [MR0056]. The office calls both sides and tries to settle any dispute before a case [MR0054]. Bring your NID and the papers of the dispute; it takes 1 to 7 days to accept the request [MR0058].
   - **The settlement is as strong as a court order** once both sides have signed it and the Chief Legal Aid Officer has certified it: a court can enforce it (section 21C) [MR0055]. A gazette notice put this in force in every district from 18 September 2025, and the 2026 law keeps such notices alive [MR0120, MR0121]. The law's own page doesn't show the notice, so ask the office: "Will you certify it under section 21C?" Get the amounts, the dates and his signature in the paper in any case. With that you can also sue [MR0063].
   - **A free lawyer, with the costs of the case,** if your yearly income is below the tax-free limit (Tk 4 lakh a year for most people since the budget of June 2026), if you have no work, if you are a victim of trafficking, or if you can't go to court for lack of money [MR0057, MR0113]. It takes 7 to 15 days. Bring a certificate of your income; a trafficking victim doesn't need one [MR0059]. The form is LA-01, at the office or online. The committee names three lawyers and you choose one [MR0084].
+  - **If someone is in jail** and can't get bail or a lawyer for lack of money, legal aid also helps, Jamuna TV reported in June 2026 [HW0013].
   - **What can go wrong:** the state pays these lawyers little, and experienced ones often don't want the work [MR0085]. If nothing moves, ask the office for another lawyer.
   - **How well mediation works:** over 90% of the disputes taken to it up to November 2024 were settled [MR0094]. These are all kinds of dispute. Nobody has counted those about going abroad.
 - **Special courts for migrants** were still a draft in October 2026 [MR0062].
