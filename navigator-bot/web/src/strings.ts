@@ -19,7 +19,7 @@ export const TOPICS = [
 
 const STRINGS = {
   en: {
-    title: "Migration Navigator",
+    title: "MiBot",
     tagline: "Safe, legal steps for working abroad",
     newChat: "New chat",
     skip: "Skip to the message box",
@@ -119,7 +119,7 @@ const STRINGS = {
     checking: "Checking your connection…",
   },
   bn: {
-    title: "মাইগ্রেশন নেভিগেটর",
+    title: "মাইবট",
     tagline: "বিদেশে কাজের নিরাপদ ও বৈধ পথ",
     newChat: "নতুন চ্যাট",
     skip: "বার্তা লেখার জায়গায় যান",
