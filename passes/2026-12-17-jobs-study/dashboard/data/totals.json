@@ -4,9 +4,14 @@
   "listed": 3278,
   "transcribed": 1092,
   "minutes": 8436,
-  "used": 840,
+  "used": 884,
   "hours": 140.6,
   "roads": 43,
-  "cost_usd": 14.22
+  "cost_usd": 14.22,
+  "as_of": "20 December 2026",
+  "videos_transcribed": 1103,
+  "videos_with_notes": 1008,
+  "videos_used": 894,
+  "notes": 3781
  }
 ]

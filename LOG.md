@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Video dashboard: what people said, and counts as of today · agent for Abrar
+
+- **Done:** new tab "What people said" with the 3,781 notes the bot uses (from 1,008 videos), each with its kind (own, saw, heard, opinion, official), seller or not, and how many separate people on how many channels said the same thing; filters by kind, sellers, and "said by 2 or more people" (760 notes). The header now says, as of 20 December 2026: 1,103 videos transcribed, 1,008 with notes, 894 used in a guide (cited in a doc.md of the guides on main, including the how-to steps from `passes/2026-12-20-video-howto/`). "Used" now matches a fact id as a whole word, and no longer counts the Qatar comments file as a video. "Riyad Islam" (not "Red Islam") is now fixed in the source notes too, so rebuilding `global/people.csv` keeps it.
+- **Where:** `passes/2026-12-17-jobs-study/dashboard/` (index.html, data/notes.json, data/totals.json), `scripts/dashboard_data.py` (now also writes notes.json from `global/people.csv`), `dashboard/one_file.py`, `harvest/notes/pack02*.jsonl`.
+- **Checked by:** `tools/build_people.py` rebuilds `global/people.csv` byte for byte; every data file is valid JSON; the single-file page renders in headless Chromium with no console errors, and its filter counts add up (kinds 1,251 + 259 + 450 + 1,633 + 188 = 3,781).
+- **Open:** the single-file copy is not committed (2.5 MB); make it with `python3 dashboard/one_file.py <file>`. Six transcribed videos (Italy 1, Greece 5) are missing from their road's videos.csv, so the per-road counts leave them out.
+
 ## 2026-12-20 · README: a plain description and the list of guides · agent for Abrar
 
 - **Done:** the front page now only says what this is, names Probash and BSAISL, and lists every guide as nested bullets. The trust, feedback and contributing sections are removed (Abrar).
