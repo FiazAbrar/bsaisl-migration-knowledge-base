@@ -48,6 +48,43 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Tried and dropped:** keeping the restricted Exa news search beside it (two mechanisms, and Exa only through a second model call).
 - **Open:** not yet tried against the real API (needs Abrar's yes to a 3-question run). Unverified until then: whether OpenRouter's chat-completions route returns the native search's pages as url_citation annotations (without them there are no chips), whether it keeps search results across our tool steps, and how many tokens a native search adds to a request.
 
+## 2026-12-21 · Bot: Bangla unless the message is clearly English · agent for FiazAbrar
+
+- **Done:** `navigator-bot/src/conversation/language.ts` no longer guesses English from a few English words. A message in English letters is English only when it has 3+ words and English function words ("the", "is", "what", "for"...) make up at least 30% of them (and at least two); everything else is Bangla. The Banglish word list is gone; Latin-letter words with other letters ("ãi") never count as English; words shared with Banglish ("a", "to", "pay") are not counted. "ãi mlesia zaiyum, hon agency bala?" got English replies before (the lone "i" in "ãi" made it English). Explicit choices still win as before: "English"/"Bangla" requests and the page's button (`users.reply_lang`) decide Banglish and short messages.
+- **Where:** `navigator-bot/src/conversation/language.ts`, `navigator-bot/test/conversation/language.test.ts`.
+- **Checked by:** unit tests: 26 Bangla messages (Banglish, Chittagonian, Sylheti, Noakhali, misspellings) all get Bangla; 6 plain English questions get English. `npm run check` and `kb:check` pass. No model called.
+- **Tried and dropped:** handing the choice to the model alone; the code's choice also sets the language of the bot's own texts (privacy notice, menus), so a guess is still needed.
+- **Open:** choosing Bangla is stored as "no choice" (`setReplyLang(null)`), so a person who picked Bangla and then writes a clearly English sentence gets English; fixing it means storing "bn" in `src/memory/` and `src/server.ts`, left to the backend owner.
+
+## 2026-12-21 · Check text: English digits · agent for Abrar
+
+- **Done:** the Bangla check text people read now uses English digits (89/2 Kakrail, 3 and 30 working days, 2,000 dinar, 3,75,000 riyal), as the page rule says. Digit handling in parsing code is untouched.
+- **Checked by:** npm run check (803).
+- **Open:** none.
+
+## 2026-12-21 · Bot checks: advice lines say how, or go · agent for Abrar Fiaz
+
+- **Done:** advice in the checks' fixed text (English and Bangla), as Abrar approved: "take your time" (urgent pressure) became "don't pay before the visa is checked" plus BMET's free visa check (where, what to bring, 3 working days); "check the original with the issuer" (looks edited) is gone, and for a visa the country's official visa check from the catalogue is named; "unusual promise" keeps only the fact; "ask the embassy or issuing office" on work permits became the country's official visa or permit check from the catalogue, or is dropped (the nulla osta keeps its catalogue how); "contact BMET / helpline / embassy labour wing" on red flags (employer result, visa result, visa screenshot) became "don't pay, don't hand over your passport" plus how to complain to BMET (OEP or Form Ka at BMET or the DEMO, free, 30 working days; from the Dalal scams guide, "Complain to BMET") and the helpline; the "labour wing" lines at the country question (employer and visa checks) became the agency's papers and BMET's letter, and BMET's free visa check. Verdicts, the "not proof" line, fee, cash, receipt, visit-visa, passport and hours lines, COMMON_FALLBACK and country warnings are unchanged. Angkon's Bangla endings and not-covered reply kept.
+- **Where:** `navigator-bot/src/checks/` (visa/catalog.ts `BMET_COMPLAINT`, company/answer.ts, visa/answer.ts, visa/screenshot.ts, documents/assess.ts, chat/company-flow.ts, chat/visa-flow.ts, README.md rule); tests `test/checks/advice-lines.test.ts` (10).
+- **Checked by:** 803 tests, tsc, Biome, kb:check. No model was called.
+- **Tried and dropped:** a model-written follow-up after each result with a contradiction rule: no code built; Abrar narrowed the job to the text cleanup.
+- **Open:** whether the BMET complaint line is too long for a chat reply; Abrar's read.
+
+## 2026-12-21 · Bot checks: correct Bangla country endings; a fuller "can't check employers here" reply · agent for Angkon-Dutta-Joy
+
+- **Why:** a live test of the "can't check" replies (Qatar employer, Germany visa, Canada employer; one AI step each, 2 to 3 s, $0.020 in all, news search stopped each time) worked, but showed two faults. The fixed Bangla replies stuck the ending on with a hyphen ("কাতার-এ", "জার্মানি-এর", "কানাডা-এ") instead of writing it as Bangla does ("কাতারে", "জার্মানির", "কানাডায়"). And the reply for a country no employer check covers was one line that sent people to "the Bangladesh embassy's labour wing there", which Bangladesh has in some countries only.
+- **Done:** `navigator-bot/src/checks/bangla.ts` gives a country's name its "in" and "of" ending from how the name ends (consonant: কাতারে, কাতারের; া: কানাডায়, কানাডার; ি: জার্মানিতে, জার্মানির; ই: ব্রুনাইয়ে, ব্রুনাইয়ের); a name not in Bangla keeps the hyphen. Used in all 8 such replies (company: no register, coming soon, not covered, number only; visa: no online check, not covered; document check: passport kept, fee above the cap). The not-covered employer reply now lists steps that work anywhere, all already in the bot's checked texts: ask the agency for the registration number and licence, BMET's permission letter, BMET's free visa check, don't pay first, and the 16135 helpline. The labour wing line is gone.
+- **Where:** `navigator-bot/src/checks/bangla.ts`, `src/checks/company/lookup.ts`, `answer.ts`, `catalog.ts`, `src/checks/visa/answer.ts`, `src/checks/documents/assess.ts`, `src/checks/chat/company-flow.ts`; tests in `test/checks/bangla.test.ts`, `test/checks/chat/company-flow.test.ts`.
+- **Checked by:** 793 tests (13 new: each ending kind, every destination name in the catalogues and on the web page gets an ending with no hyphen, the Qatar, Canada and Germany replies), tsc, Biome; the start-up test that times out in full runs passes alone, as before. Not re-tested live (it would cost about $0.02 again).
+- **Open:** Canada publishes an official list of employers approved to hire foreign workers (positive LMIA); adding it as a check for Canada is separate research.
+
+## 2026-12-21 · Bot: "typing…" stays on in WhatsApp and Telegram until the reply comes · agent for Angkon-Dutta-Joy
+
+- **Why:** the bot showed "typing…" once. WhatsApp hides it after about 25 s and Telegram after 5 s, while an answer takes 13 to 16 s and a check up to 30 s, so on Telegram the person saw nothing for most of every answer, and on WhatsApp for the end of slow ones, and could think the bot had stopped.
+- **Done:** a new `navigator-bot/src/channels/typing.ts` sends the indicator again every 20 s on WhatsApp and every 4 s on Telegram, until the reply is posted (also after a "checking…" message, which hides it), and for 3 minutes at most. It stops just before the reply goes, and waits for one already on its way, so "typing…" never shows again under an answer that has come. Not on the web (it shows its own steps) and not when a message is answered again after a restart (WhatsApp no longer knows which message to show it under; it logged a warning each time). `src/channels/handler.ts` uses it for messages and button taps.
+- **Where:** `navigator-bot/src/channels/typing.ts`, `src/channels/handler.ts`, `test/channels/typing.test.ts`.
+- **Checked by:** 780 tests (9 new, with fake timers: the refresh on each channel, stopping before the reply, the 3-minute stop, a failed indicator, none on the web or on a replay), tsc, Biome. Not yet seen on a real WhatsApp or Telegram chat.
+- **Open:** whether WhatsApp's Cloud API accepts the indicator again for the same message every 20 s isn't confirmed on a live number; if it refuses, the error is ignored and nothing else changes.
 
 ## 2026-12-20 · Web page: no new-chat button · agent for Abrar
 

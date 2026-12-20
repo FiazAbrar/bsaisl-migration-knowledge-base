@@ -6,7 +6,8 @@
  * and says what the check does not prove. It never says "safe" or "the job is real".
  */
 
-import { COMMON_FALLBACK } from "./catalog.ts";
+import { bnIn, bnOf } from "../bangla.ts";
+import { BMET_COMPLAINT, COMMON_FALLBACK } from "./catalog.ts";
 import type { VisaCatalogEntry, VisaOfficialCheck } from "./catalog-types.ts";
 import { STATUS_MEANING } from "./sources/my-imms.ts";
 import { plain } from "./sources/read.ts";
@@ -39,7 +40,7 @@ const T = {
     notProof:
       "This shows only what the official check holds. It doesn't prove the job is real: also match the employer, job and salary with your BMET permission letter and contract.",
     redNext: (help: string) =>
-      `**Don't pay anyone and don't hand over your passport.** Contact BMET, the ${help}, or the Bangladesh embassy's labour wing.`,
+      `**Don't pay anyone and don't hand over your passport.** ${BMET_COMPLAINT.en} Help: the ${help}.`,
     guided: (country: string) =>
       `${country}: only a person can use the official visa check. Check it yourself:`,
     notReady: (country: string) =>
@@ -76,15 +77,14 @@ const T = {
     checked: (name: string, url: string, date: string) => `যাচাই করা হয়েছে: ${name} (${url}), ${date}।`,
     notProof:
       "এতে শুধু সরকারি যাচাইয়ে যা আছে তা দেখা যায়। চাকরি সত্যি কি না তা প্রমাণ হয় না: বিএমইটি অনুমতিপত্র ও চুক্তির সঙ্গে নিয়োগকর্তা, কাজ ও বেতনও মিলিয়ে নিন।",
-    redNext: (help: string) =>
-      `**কাউকে টাকা দেবেন না, পাসপোর্টও দেবেন না।** বিএমইটি, ${help}, অথবা বাংলাদেশ দূতাবাসের শ্রম উইংয়ে যোগাযোগ করুন।`,
+    redNext: (help: string) => `**কাউকে টাকা দেবেন না, পাসপোর্টও দেবেন না।** ${BMET_COMPLAINT.bn} সাহায্য: ${help}।`,
     guided: (country: string) => `${country}: সরকারি ভিসা যাচাই শুধু মানুষ নিজে ব্যবহার করতে পারেন। নিজেই যাচাই করুন:`,
     notReady: (country: string) =>
       `${country}: স্বয়ংক্রিয় যাচাই তৈরি হয়েছে, কিন্তু এখনো চালু হয়নি। একই সরকারি পেজে নিজে যাচাই করুন:`,
     fallback: (country: string) =>
-      `${country}-এ কর্মী ব্যবহার করতে পারেন এমন কোনো সরকারি অনলাইন ভিসা যাচাই নেই। এর বদলে যা করতে পারেন:`,
+      `${bnIn(country)} কর্মী ব্যবহার করতে পারেন এমন কোনো সরকারি অনলাইন ভিসা যাচাই নেই। এর বদলে যা করতে পারেন:`,
     notResearched: (country: string) =>
-      `${country}-এর ভিসা যাচাইয়ের কোনো সরকারি অনলাইন ব্যবস্থা আমরা এখনো পাইনি। এর বদলে যা করতে পারেন:`,
+      `${bnOf(country)} ভিসা যাচাইয়ের কোনো সরকারি অনলাইন ব্যবস্থা আমরা এখনো পাইনি। এর বদলে যা করতে পারেন:`,
     afterArrival: "দেশে পৌঁছানোর পর:",
     need: "যা লাগবে:",
     good: "ঠিক থাকলে যা দেখবেন:",

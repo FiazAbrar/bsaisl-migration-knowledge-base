@@ -18,7 +18,7 @@ import type { Channel, MemoryStore, UserRecord } from "../../memory/store.ts";
 import { describeError, logger } from "../../ops/logger.ts";
 import type { IncomingFile } from "../documents/flow.ts";
 import { HELP, notCoveredMessage } from "../visa/answer.ts";
-import { detectVisaCountry, findVisaCountry } from "../visa/catalog.ts";
+import { COMMON_FALLBACK, detectVisaCountry, findVisaCountry } from "../visa/catalog.ts";
 import type { VisaCatalogEntry } from "../visa/catalog-types.ts";
 import { visaLookup, visaMode } from "../visa/lookup.ts";
 import {
@@ -151,7 +151,7 @@ const T = {
         .filter(Boolean)
         .join("\n"),
     notCovered: (list: string) =>
-      `I don't have visa checks for that country. I cover: ${list}.\nAsk the Bangladesh embassy's labour wing in that country, or BMET, to confirm the visa. Send a country name, or **cancel**.`,
+      `I don't have visa checks for that country. I cover: ${list}.\n${COMMON_FALLBACK.en[0]}\nSend a country name, or **cancel**.`,
     askFields: (country: string, fields: string) =>
       `${country}: I'll check it on the official site. Send these together in ONE message, exactly as on the papers:\n${fields}\n(I don't keep them: they go only to the official site. Send **cancel** to stop.)`,
     badFields: (need: string) =>
@@ -179,7 +179,7 @@ const T = {
         .filter(Boolean)
         .join("\n"),
     notCovered: (list: string) =>
-      `ওই দেশের ভিসা যাচাইয়ের তথ্য আমার কাছে নেই। যেসব দেশ পারি: ${list}।\nভিসা নিশ্চিত করতে ওই দেশে বাংলাদেশ দূতাবাসের শ্রম উইং বা বিএমইটিকে জিজ্ঞেস করুন। একটি দেশের নাম লিখুন, অথবা **বাতিল** লিখুন।`,
+      `ওই দেশের ভিসা যাচাইয়ের তথ্য আমার কাছে নেই। যেসব দেশ পারি: ${list}।\n${COMMON_FALLBACK.bn[0]}\nএকটি দেশের নাম লিখুন, অথবা **বাতিল** লিখুন।`,
     askFields: (country: string, fields: string) =>
       `${country}: সরকারি সাইটে যাচাই করে দেব। কাগজে যেভাবে আছে হুবহু সেভাবে এগুলো একসঙ্গে একটি মেসেজে পাঠান:\n${fields}\n(এগুলো আমি রাখি না: শুধু সরকারি সাইটে যায়। থামাতে **বাতিল** লিখুন।)`,
     badFields: (need: string) => `আপনার মেসেজে এগুলো সব পাইনি: ${need}। একটি মেসেজে আবার পাঠান।`,

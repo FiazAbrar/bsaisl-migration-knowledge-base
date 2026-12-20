@@ -11,7 +11,11 @@
  * - not_researched: nobody has looked yet.
  * Never says a company or job is safe; only what was checked and where.
  */
-import { renderResult } from "./answer.ts";
+
+import { bnIn, bnOf } from "../bangla.ts";
+import { COMMON_FALLBACK } from "../visa/catalog.ts";
+import { HELP, renderResult } from "./answer.ts";
+import { BMET_LETTER } from "./catalog.ts";
 import type { CheckMode, CountryCatalogEntry, OfficialCheck } from "./catalog-types.ts";
 import { findNumber } from "./core/ids.ts";
 import type { VerifyService } from "./service.ts";
@@ -91,7 +95,8 @@ const T = {
     comingSoon: (country: string) =>
       `An automatic check for ${country} is being set up and isn't on yet. Until then, ask the agency for the employer's registration number and a copy of its licence, and check that the employer's name and city match your BMET permission letter.`,
     notResearched: (country: string) =>
-      `We haven't yet found how to check employers in ${country}. Ask the agency for the employer's registration number and licence, and check them with the Bangladesh embassy's labour wing there.`,
+      `We haven't yet found how to check employers in ${country}. What you can do instead:`,
+    askPapers: "Ask the agency for the employer's registration number and a copy of its licence.",
     invalidNumber: (labels: string) =>
       `This doesn't look like a valid registration number here (${labels}). Check it against the letter, or send the company's name instead.`,
     also: "Also:",
@@ -105,11 +110,12 @@ const T = {
     good: "ঠিক থাকলে যা দেখবেন:",
     why: "কেন আমরা যাচাই করে দিতে পারি না:",
     fallback: (country: string) =>
-      `${country}-এ কোম্পানি খোঁজার এমন কোনো সরকারি ওয়েবসাইট নেই যা আমরা ব্যবহার করতে পারি। এর বদলে যা করতে পারেন:`,
+      `${bnIn(country)} কোম্পানি খোঁজার এমন কোনো সরকারি ওয়েবসাইট নেই যা আমরা ব্যবহার করতে পারি। এর বদলে যা করতে পারেন:`,
     comingSoon: (country: string) =>
-      `${country}-এর জন্য স্বয়ংক্রিয় যাচাই তৈরি হচ্ছে, এখনো চালু হয়নি। ততদিন এজেন্সির কাছে নিয়োগকর্তার নিবন্ধন নম্বর ও লাইসেন্সের কপি চান, আর আপনার BMET অনুমতিপত্রে নিয়োগকর্তার নাম ও শহর মিলিয়ে দেখুন।`,
+      `${bnOf(country)} জন্য স্বয়ংক্রিয় যাচাই তৈরি হচ্ছে, এখনো চালু হয়নি। ততদিন এজেন্সির কাছে নিয়োগকর্তার নিবন্ধন নম্বর ও লাইসেন্সের কপি চান, আর আপনার BMET অনুমতিপত্রে নিয়োগকর্তার নাম ও শহর মিলিয়ে দেখুন।`,
     notResearched: (country: string) =>
-      `${country}-এ নিয়োগকর্তা কীভাবে যাচাই করা যায়, তা আমরা এখনো খুঁজে বের করিনি। এজেন্সির কাছে নিয়োগকর্তার নিবন্ধন নম্বর ও লাইসেন্সের কপি চান, আর সেখানে বাংলাদেশ দূতাবাসের শ্রম শাখায় যাচাই করুন।`,
+      `${bnIn(country)} নিয়োগকর্তা কীভাবে যাচাই করা যায়, তা আমরা এখনো খুঁজে বের করিনি। এর বদলে যা করতে পারেন:`,
+    askPapers: "এজেন্সির কাছে নিয়োগকর্তার নিবন্ধন নম্বর ও লাইসেন্সের কপি চান।",
     invalidNumber: (labels: string) =>
       `এটি এখানে সঠিক নিবন্ধন নম্বর মনে হচ্ছে না (${labels})। চিঠির সঙ্গে মিলিয়ে দেখুন, অথবা কোম্পানির নাম পাঠান।`,
     also: "আরও:",
@@ -118,10 +124,21 @@ const T = {
   },
 };
 
-/** A country the employer check doesn't cover: say so at once, with what to do instead. */
+/**
+ * A country the employer check doesn't cover: say so at once, with what to do instead. Only steps that work for any
+ * destination: the agency's papers, BMET's permission letter, BMET's free visa check, not paying first, the helpline.
+ * Not the embassy's labour wing: Bangladesh has one in some countries only.
+ */
 export function notCoveredMessage(country: string, lang: Lang): string {
-  return T[lang].notResearched(country);
+  const t = T[lang];
+  const steps = bullets([t.askPapers, BMET_LETTER[lang], ...COMMON_FALLBACK[lang]]);
+  return `${t.notResearched(country)}\n${steps}\n\n${HELP_LINE[lang](HELP[lang])}`;
 }
+
+const HELP_LINE: Record<Lang, (help: string) => string> = {
+  en: (help) => `Help: ${help}.`,
+  bn: (help) => `সাহায্য: ${help}।`,
+};
 
 function officialText(checks: OfficialCheck[], lang: Lang, withWhy: boolean): string {
   const t = T[lang];

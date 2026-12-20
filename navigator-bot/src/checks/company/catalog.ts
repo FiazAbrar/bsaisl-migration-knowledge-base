@@ -16,7 +16,7 @@ const SECOND_CHECK: Text = {
 };
 
 /** The BMET permission letter: names the employer and city, never a registration number. */
-const BMET_LETTER: Text = {
+export const BMET_LETTER: Text = {
   en: "Ask the agency to show you BMET's permission letter for your job. The employer's name and city on it should be the same as on your visa and contract.",
   bn: "আপনার চাকরির জন্য BMET-এর নিয়োগানুমতি পত্রটি এজেন্সির কাছে দেখতে চান। সেখানে নিয়োগকর্তার নাম ও শহর আপনার ভিসা ও চুক্তিপত্রের সাথে একই হওয়া উচিত।",
 };
@@ -95,7 +95,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         },
         goodResult: {
           en: '"Validated successfully", "Registered with VAT: Yes", and the name (in Arabic) is your employer\'s. Not found? A business earning under SAR 375,000 a year doesn\'t have to register for VAT: use the QR code instead.',
-          bn: '"Validated successfully", "Registered with VAT: Yes", আর নামটি (আরবিতে) আপনার নিয়োগকর্তার। না পেলে: বছরে ৩,৭৫,০০০ রিয়ালের কম আয়ের ব্যবসার ভ্যাট নিবন্ধন বাধ্যতামূলক নয়, তাই QR কোড দিয়ে যাচাই করুন।',
+          bn: '"Validated successfully", "Registered with VAT: Yes", আর নামটি (আরবিতে) আপনার নিয়োগকর্তার। না পেলে: বছরে 3,75,000 রিয়ালের কম আয়ের ব্যবসার ভ্যাট নিবন্ধন বাধ্যতামূলক নয়, তাই QR কোড দিয়ে যাচাই করুন।',
         },
         whyManual: {
           en: "The page is protected by Google reCAPTCHA, which stops programs.",
@@ -168,7 +168,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
       ],
       bn: [
         "বাণিজ্য মন্ত্রণালয়ের নিজস্ব কোম্পানি খোঁজার পেজে কোম্পানির নম্বর লিখবেন না: সেখানে সৌদি আইডি বা ইকামা আর নাফাথ লগইন চায়।",
-        "ভিসা ও পাসপোর্টের ভিসার পাতার কপি নিয়ে বিএমইটি (৮৯/২ কাকরাইল, ঢাকা) বা আপনার জেলার DEMO অফিসে যান: তারা বিনা খরচে ৩ কর্মদিবসের মধ্যে ভিসা অনলাইনে যাচাই করে।",
+        "ভিসা ও পাসপোর্টের ভিসার পাতার কপি নিয়ে বিএমইটি (89/2 কাকরাইল, ঢাকা) বা আপনার জেলার DEMO অফিসে যান: তারা বিনা খরচে 3 কর্মদিবসের মধ্যে ভিসা অনলাইনে যাচাই করে।",
         BMET_LETTER.bn,
       ],
     },

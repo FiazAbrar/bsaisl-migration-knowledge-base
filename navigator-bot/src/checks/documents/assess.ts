@@ -19,6 +19,7 @@
  * Free text the model wrote (its "detail" notes) is never shown: it may hold a person's name. Only company
  * names, numbers, status words and the job title are shown, cleaned like any registry text.
  */
+import { bnIn, bnOf } from "../bangla.ts";
 import { safeText } from "../company/answer.ts";
 import type { CountryCatalogEntry, WorkPermitRules } from "../company/catalog-types.ts";
 import {
@@ -30,6 +31,7 @@ import {
 } from "../company/lookup.ts";
 import type { VerifyService } from "../company/service.ts";
 import type { Lang } from "../company/types.ts";
+import { COMMON_FALLBACK, findVisaCountry } from "../visa/catalog.ts";
 import {
   type Comparison,
   canonNumber,
@@ -162,11 +164,9 @@ const T = {
         "The employer's details (full name, address, number) are missing or incomplete.",
       names_do_not_match:
         "The employer's name is written differently in different places. Compare it word by word with your BMET permission letter.",
-      looks_edited:
-        "Parts of it may have been changed (different fonts or edits on names or numbers). Check the original with the issuer.",
-      urgent_pressure: "It pushes you to pay or decide fast. Real employers don't need that; take your time.",
-      unrealistic_promise:
-        "It promises something unusual (guaranteed visa, very high pay). Don't pay anything because of a promise.",
+      looks_edited: "Parts of it may have been changed (different fonts or edits on names or numbers).",
+      urgent_pressure: `It pushes you to pay or decide fast. Don't pay before the visa is checked. ${COMMON_FALLBACK.en[0]}`,
+      unrealistic_promise: "It promises something unusual (guaranteed visa, very high pay).",
       passport_kept_by_employer:
         "It says the employer or agency will keep your passport. Your passport stays with you: don't sign until this is taken out.",
       no_receipt:
@@ -179,13 +179,15 @@ const T = {
     feeOverCap: (paid: string, cap: string, country: string) =>
       `It asks for Tk ${paid}. The government's maximum cost for ${country} is Tk ${cap}, everything included, and your BMET permission letter may set it lower.`,
     permitTooLong: (permit: string, months: number, max: number) =>
-      `It says it is valid for ${months} months, but a ${permit} is valid for at most ${max} months from the day it is issued. Don't pay anyone until the issuing office or the embassy has confirmed it.`,
+      `It says it is valid for ${months} months, but a ${permit} is valid for at most ${max} months from the day it is issued. Don't pay anyone until it is confirmed (how: below).`,
     permitOld: (permit: string, date: string, max: number, olderOk: string) =>
       `It was issued on ${date}. A ${permit} is valid for at most ${max} months, so it may have expired. ${olderOk}`,
-    permitEnded: (date: string) =>
-      `The date on it passed on ${date}. Ask the issuing office if it is still valid.`,
-    permitCheck:
-      "I can't confirm a foreign work permit from a photo. Ask the country's embassy or the office that issued it before you pay.",
+    permitEnded: (date: string) => `The date on it passed on ${date}.`,
+    permitCheck: (official: string | undefined) =>
+      official
+        ? `I can't confirm a foreign work permit from a photo. Check it yourself on the country's official visa or permit check: ${official}.`
+        : "I can't confirm a foreign work permit from a photo, and I know of no official online check for one in this country.",
+    editedCheck: (official: string) => `Check the visa yourself on the official page: ${official}.`,
     hoursOver: (hours: number, max: number, domestic: number | undefined) =>
       `It says ${hours} hours a day. Normal hours are at most ${max} a day${domestic ? ` (${domestic} for house workers)` : ""}; any more is overtime and must be paid extra.`,
     hoursOverDomestic: (hours: number, max: number) =>
@@ -272,11 +274,9 @@ const T = {
       missing_employer_details: "নিয়োগকর্তার তথ্য (পুরো নাম, ঠিকানা, নম্বর) নেই বা অসম্পূর্ণ।",
       names_do_not_match:
         "নিয়োগকর্তার নাম বিভিন্ন জায়গায় ভিন্নভাবে লেখা। আপনার বিএমইটি অনুমতিপত্রের সঙ্গে প্রতিটি শব্দ মিলিয়ে দেখুন।",
-      looks_edited:
-        "এর কিছু অংশ বদলানো হয়ে থাকতে পারে (নাম বা নম্বরে ভিন্ন ফন্ট বা কাটাকাটি)। যে প্রতিষ্ঠান দিয়েছে, তাদের কাছে আসলটি যাচাই করুন।",
-      urgent_pressure: "দ্রুত টাকা দিতে বা সিদ্ধান্ত নিতে চাপ দেওয়া হচ্ছে। আসল নিয়োগকর্তার এর দরকার হয় না; সময় নিন।",
-      unrealistic_promise:
-        "অস্বাভাবিক প্রতিশ্রুতি দেওয়া হয়েছে (নিশ্চিত ভিসা, অনেক বেশি বেতন)। শুধু প্রতিশ্রুতির কারণে কোনো টাকা দেবেন না।",
+      looks_edited: "এর কিছু অংশ বদলানো হয়ে থাকতে পারে (নাম বা নম্বরে ভিন্ন ফন্ট বা কাটাকাটি)।",
+      urgent_pressure: `দ্রুত টাকা দিতে বা সিদ্ধান্ত নিতে চাপ দেওয়া হচ্ছে। ভিসা যাচাইয়ের আগে টাকা দেবেন না। ${COMMON_FALLBACK.bn[0]}`,
+      unrealistic_promise: "অস্বাভাবিক প্রতিশ্রুতি দেওয়া হয়েছে (নিশ্চিত ভিসা, অনেক বেশি বেতন)।",
       passport_kept_by_employer:
         "এতে লেখা আছে, নিয়োগকর্তা বা এজেন্সি আপনার পাসপোর্ট রেখে দেবে। পাসপোর্ট আপনার কাছেই থাকবে: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।",
       no_receipt:
@@ -285,17 +285,19 @@ const T = {
         'নিবন্ধন তালিকায় এই কোম্পানির ওপর আদালতের একটি আদেশ লেখা আছে (যেমন "Execution Seizure": দেনা শোধের জন্য এর টাকা বা সম্পদ আটকে রাখা হয়েছে)। টাকা দেওয়ার আগে এজেন্সির কাছে এ বিষয়ে জানতে চান।',
     },
     passportBanned: (country: string) =>
-      `এতে লেখা আছে, নিয়োগকর্তা আপনার পাসপোর্ট রেখে দেবে। ${country}-এ আইন কখনোই এটি করতে দেয় না: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।`,
+      `এতে লেখা আছে, নিয়োগকর্তা আপনার পাসপোর্ট রেখে দেবে। ${bnIn(country)} আইন কখনোই এটি করতে দেয় না: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।`,
     feeOverCap: (paid: string, cap: string, country: string) =>
-      `এতে ${paid} টাকা চাওয়া হয়েছে। ${country}-এর জন্য সরকার-নির্ধারিত সর্বোচ্চ খরচ সব মিলিয়ে ${cap} টাকা, আর আপনার বিএমইটি অনুমতিপত্রে এর চেয়েও কম লেখা থাকতে পারে।`,
+      `এতে ${paid} টাকা চাওয়া হয়েছে। ${bnOf(country)} জন্য সরকার-নির্ধারিত সর্বোচ্চ খরচ সব মিলিয়ে ${cap} টাকা, আর আপনার বিএমইটি অনুমতিপত্রে এর চেয়েও কম লেখা থাকতে পারে।`,
     permitTooLong: (permit: string, months: number, max: number) =>
-      `এতে মেয়াদ ${months} মাস লেখা, কিন্তু ${permit} ইস্যুর দিন থেকে সর্বোচ্চ ${max} মাস বৈধ থাকে। যে অফিস এটি দিয়েছে তারা বা দূতাবাস নিশ্চিত না করা পর্যন্ত কাউকে টাকা দেবেন না।`,
+      `এতে মেয়াদ ${months} মাস লেখা, কিন্তু ${permit} ইস্যুর দিন থেকে সর্বোচ্চ ${max} মাস বৈধ থাকে। নিশ্চিত না হওয়া পর্যন্ত কাউকে টাকা দেবেন না (কীভাবে: নিচে দেখুন)।`,
     permitOld: (permit: string, date: string, max: number, olderOk: string) =>
       `এটি ইস্যু হয়েছে ${date} তারিখে। ${permit} সর্বোচ্চ ${max} মাস বৈধ থাকে, তাই এর মেয়াদ শেষ হয়ে থাকতে পারে। ${olderOk}`,
-    permitEnded: (date: string) =>
-      `এতে লেখা মেয়াদ ${date} তারিখে শেষ হয়েছে। এখনো বৈধ কি না, যে অফিস দিয়েছে তাদের কাছে জানুন।`,
-    permitCheck:
-      "ছবি দেখে বিদেশের কাজের অনুমতিপত্র নিশ্চিত করা যায় না। টাকা দেওয়ার আগে ওই দেশের দূতাবাস বা যে অফিস এটি দিয়েছে, তাদের কাছে যাচাই করুন।",
+    permitEnded: (date: string) => `এতে লেখা মেয়াদ ${date} তারিখে শেষ হয়েছে।`,
+    permitCheck: (official: string | undefined) =>
+      official
+        ? `ছবি দেখে বিদেশের কাজের অনুমতিপত্র নিশ্চিত করা যায় না। ওই দেশের সরকারি ভিসা বা পারমিট যাচাইয়ে নিজে দেখুন: ${official}।`
+        : "ছবি দেখে বিদেশের কাজের অনুমতিপত্র নিশ্চিত করা যায় না, আর এই দেশে এর কোনো সরকারি অনলাইন যাচাই আমাদের জানা নেই।",
+    editedCheck: (official: string) => `ভিসাটি সরকারি পেজে নিজে যাচাই করুন: ${official}।`,
     hoursOver: (hours: number, max: number, domestic: number | undefined) =>
       `এতে দিনে ${hours} ঘণ্টা কাজের কথা আছে। স্বাভাবিক কাজের সময় দিনে সর্বোচ্চ ${max} ঘণ্টা${domestic ? ` (গৃহকর্মীদের ${domestic} ঘণ্টা)` : ""}; এর বেশি হলে তা ওভারটাইম, আর তার জন্য বাড়তি টাকা দিতে হবে।`,
     hoursOverDomestic: (hours: number, max: number) =>
@@ -670,7 +672,15 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     add("expired", "red_flag", t.expired(expiry));
   }
 
-  if (reading.kind === "work_permit") checkPermit(reading.permit, entry?.rules?.workPermit, now(), lang, add);
+  if (reading.kind === "work_permit")
+    checkPermit(
+      reading.permit,
+      entry?.rules?.workPermit,
+      now(),
+      lang,
+      add,
+      officialVisaCheck(entry?.id, lang),
+    );
 
   // The employer: in the official register?
   let registry: LookupResponse | undefined;
@@ -746,7 +756,14 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
       s.code === "passport_kept_by_employer" && rules?.passportKeepingBanned
         ? t.passportBanned(countryName)
         : t.sign[s.code];
-    add(s.code, RED_SIGNS.has(s.code) ? "red_flag" : "warning", text);
+    // An edited-looking visa: the country's official visa check, when the catalogue has one.
+    const official =
+      s.code === "looks_edited" && reading.kind === "visa" ? officialVisaCheck(entry?.id, lang) : undefined;
+    add(
+      s.code,
+      RED_SIGNS.has(s.code) ? "red_flag" : "warning",
+      official ? `${text} ${t.editedCheck(official)}` : text,
+    );
   }
 
   // Several licences with the number and none chosen: show only the number they share.
@@ -781,6 +798,7 @@ function checkPermit(
   now: Date,
   lang: Lang,
   add: (id: string, outcome: CheckOutcome, text: string) => void,
+  official?: string,
 ): void {
   const t = T[lang];
   const day = (s: string) =>
@@ -801,12 +819,19 @@ function checkPermit(
     const known = rules.codes?.find((c) => c.code === code.replace(/^\/|\/$/g, ""));
     if (known) add("permit_code", "warning", known.text[lang]);
     add("permit_check", "could_not_check", rules.check[lang]);
-  } else add("permit_check", "could_not_check", t.permitCheck);
+  } else add("permit_check", "could_not_check", t.permitCheck(official));
   if (until && Date.parse(until) < now.getTime() - DAY_MS)
     add("permit_ended", "warning", t.permitEnded(until));
 }
 
 const DAY_MS = 24 * 60 * 60 * 1000;
+
+/** The country's official visa or permit check from the visa catalogue ("authority, url"), if it has one. */
+function officialVisaCheck(countryId: string | undefined, lang: Lang): string | undefined {
+  const v = countryId ? findVisaCountry(countryId) : undefined;
+  const c = v?.checks.find((x) => x.when === "before_travel" && x.url) ?? v?.checks.find((x) => x.url);
+  return c?.url ? `${c.authority[lang]}, ${c.url}` : undefined;
+}
 
 function finish(
   reading: DocReading,
