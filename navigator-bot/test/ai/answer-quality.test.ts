@@ -202,7 +202,7 @@ describe("5. sources are named the same way every time", () => {
   });
 });
 
-describe("a stranger's story is pressed for only where it helps decide", () => {
+describe("a reply that names nobody is not written again", () => {
   /** How many times the model was called for one answer, after it read the Saudi guide as `theyAre`. */
   async function calls(theyAre: "asking_one_thing" | "in_trouble" | "deciding", text: string) {
     const id = kb.sections.find((s) => s.slug === "saudi-arabia")?.id ?? 0;
@@ -247,12 +247,10 @@ describe("a stranger's story is pressed for only where it helps decide", () => {
     return n;
   }
 
-  it("answers a question on the law or on what to do in one go, with no second try for a story", async () => {
+  it("never asks again for a story: the reply the model writes is the reply (20 Dec 2026)", async () => {
     expect(await calls("asking_one_thing", "Can I change employer when my contract ends?")).toBe(2);
     expect(await calls("in_trouble", "My employer has not paid me for four months.")).toBe(2);
-  });
-  it("still asks once more for the story when the person is weighing an offer", async () => {
-    expect(await calls("deciding", "I have an offer as a cleaner in Riyadh. Should I take it?")).toBe(3);
+    expect(await calls("deciding", "I have an offer as a cleaner in Riyadh. Should I take it?")).toBe(2);
   });
 });
 

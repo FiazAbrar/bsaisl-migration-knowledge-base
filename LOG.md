@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot: the rewrite pass, style retries and "no stories for starters" taken out · agent for Abrar
+
+- **Why:** Abrar asked for the patches out. Each bad answer of the last weeks had got a code patch on top of the prompt: a second AI call that rewrote replies, retries for style, and a rule that kept other people's stories from anyone starting out. The reply the model writes is now the reply.
+- **Done:** removed the edit pass (`edit`, `EDITOR`, `editRequest` in `answerer.ts`; `notAskedFor`, `listChanges`, `chargeLeftOut`, `registeringLeftOut`, `oneQuestion`, `keepsTheList`, `womenTold`, `NO_ROAD` and their patterns in `leading.ts`, about 190 lines). Removed the retries for a first reply that "left out the way" and for one that named nobody from the videos. Everyone now gets `people_like_them` after a guide is read, starting and asking too. Dead session fields went (`theyAre`, `tellNow`, `askedForPeople`, `agencyCharge`, `howToRegister`, `womenRule`). Three phrases in `prompts/system.md` that kept stories from someone starting were taken out; the prompt is otherwise untouched, its review comes next.
+- **Kept:** the retries that protect facts (numbers or web addresses in nothing it read, a turned-over ratio, not in Bangla, empty or cut off, figures with nothing opened); `leading.ts`'s detectors for who is being led or asked for something, and `papers.ts`, which feed the reminders after reading (papers in every step, costs, how to register).
+- **Where:** `navigator-bot/src/ai/` (answerer, leading, tools), `navigator-bot/prompts/system.md`, `navigator-bot/test/ai/`.
+- **Checked by:** `npm run check` (lint, types, 706 tests), `npm run kb:check`. No model calls.
+- **Open:** not tried by hand yet; the system prompt review is next.
+
 ## 2026-12-19 · Bot: money sums, legal certainty, visa checks, questions asked, sources; faster replies · agent for Angkon-Dutta-Joy
 
 - **Why:** an 11-question manual test of the merged bot (Oman and Saudi, English, Bangla, Banglish) gave invented salary ranges, an agreement called "the law", a police clearance said to be needed when Oman asks for it only if someone wants it, a visa said to be fake on a failed lookup, the same question asked three times, and 7 of 11 replies took a second try.

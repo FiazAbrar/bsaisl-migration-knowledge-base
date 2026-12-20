@@ -85,6 +85,12 @@ describe("people_like_you", () => {
     expect(JSON.stringify(await guideTools(own, alone).read_sections.execute?.(read, options))).toContain(
       "[PN0001]",
     );
+    // Someone just starting hears about a person like them too (20 Dec 2026).
+    for (const they_are of ["starting", "asking_one_thing"] as const) {
+      const fresh: ToolSession = { seen: [], sections: [], ids: [] };
+      const got = await guideTools(own, fresh).read_sections.execute?.({ ...read, they_are }, options);
+      expect(JSON.stringify(got)).toContain("[PN0001]");
+    }
     const both: ToolSession = { seen: [], sections: [], ids: [] };
     const tools = guideTools(own, both);
     const [sections, asked] = await Promise.all([
@@ -141,7 +147,7 @@ describe("the link under a story", () => {
   it("doesn't hide the buttons of the numbered choices above it", () => {
     expect(followUpChoices(`উত্তর\n\nখরচ জানতে **1**, মেডিকেল জানতে **2** লিখুন\n\n${link}`)).toHaveLength(2);
   });
-  it("asks once more when a very useful note was given and the reply names nobody", async () => {
+  it("sends a reply that names nobody as it is, after giving the closest note", async () => {
     const usage = {
       inputTokens: { total: 1, noCache: 1, cacheRead: 0, cacheWrite: 0 },
       outputTokens: { total: 1, text: 1, reasoning: 0 },
@@ -187,9 +193,9 @@ describe("the link under a story", () => {
       kb,
       context: { profile: {}, summary: "", turns: [], overflow: undefined },
     });
+    expect(sent).toHaveLength(2);
     expect(sent.at(-1)).toContain("Use the one closest to them, Cleaner in Muscat, man in Oman");
-    expect(answer.text).toContain("মাসকাটের এক ক্লিনার");
-    expect(answer.text).toContain("https://youtu.be/oman0000001?t=51");
+    expect(answer.text).toBe("আইনে দুই মাস পরে চাকরি ছাড়া যায়।");
   });
   it("comes out of a whole answer", async () => {
     const usage = {

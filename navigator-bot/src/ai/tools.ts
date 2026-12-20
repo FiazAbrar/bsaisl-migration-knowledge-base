@@ -23,36 +23,24 @@ export interface ToolSession {
   sections: string[];
   /** Ids of the sections opened, for the source line. */
   ids: number[];
-  /** What kind of help the model said this person needs. */
-  theyAre?: string;
   /** They want to go, or answer our question on the way, with no offer or trouble in it (leading.ts). */
   wantsToGo?: boolean;
-  /** The guide's step for registering on OEP, when that is likely their next one. */
-  howToRegister?: string;
   /** They asked for something in particular, such as the list of papers (leading.ts). */
   asksForIt?: boolean;
   /** Everything they have written, and what is remembered about them: a district has to come from here. */
   theySaid?: string;
   /** They want everything at once, the cost too. */
   wantsAll?: boolean;
-  /** The guide on what an agency may take and what people pay. */
-  agencyCharge?: string;
   /** They have the list of papers from an earlier reply, and want the rest. */
   hasTheList?: boolean;
   /** The steps were laid out in an earlier reply (leading.ts). */
   roadShown?: boolean;
   /** For someone starting: the guide's rule on what their job's permit allows. */
   aboutJob?: string[];
-  /** The embassy's word to women not to go there, given once they know the road. */
-  womenRule?: string;
   /** The notes of people it was given (people-like-you.ts). */
   people?: PersonNote[];
-  /** What to tell, when a very useful note was given: asked again with it if the reply names nobody. */
-  tellNow?: string;
   /** The questions earlier replies ended on (prompt.ts), told again with the reminder that is read last. */
   askedBefore?: string[];
-  /** The model looked for people itself (people_like_you), rather than being given them with a guide. */
-  askedForPeople?: boolean;
   /** What the web searches cost. */
   searchCost?: number;
   /** Searches made and pages opened, against their limits. */
@@ -186,7 +174,7 @@ The money, when they want everything, is in "what_it_costs" above, and has two p
 
 If they asked something else: the full answer in ordinary sentences, with the place, the fee and the time it takes, at most 130 words.
 
-If flights to a city are stopped, say which way people go instead, if the text has it. A fee that changes on a date is given with both amounts and the date, never as a reason to do that step sooner. Leave out other people's stories, news, and prices they didn't ask about. End with the next step, or with one question only if its answer would change your advice. In the source line put only the one to three sections it came from.`;
+If flights to a city are stopped, say which way people go instead, if the text has it. A fee that changes on a date is given with both amounts and the date, never as a reason to do that step sooner. Leave out news, and prices they didn't ask about. End with the next step, or with one question only if its answer would change your advice. In the source line put only the one to three sections it came from.`;
 
 const guideThem = (
   shown: boolean,
@@ -195,7 +183,7 @@ const guideThem = (
 
 ${VOICE}
 
-Leave all of this out unless they asked for it: what other people paid, borrowed, earned or suffered; prices, pay, debts and how long they take; dates, percentages, how many went, who announced what. The text above is full of it. It is there for you to understand, not to pass on. The only price you give is the fee of the step you are explaining now. The way is open "এখন" or shut "এখন": since when, or as of which day, is not their question. No "খবর অনুযায়ী", "খবরে এসেছে" or "তথ্য অনুযায়ী". Don't ask whether they are a man or a woman, or their age.
+Leave all of this out unless they asked for it: what other people paid, borrowed or earned; prices, pay, debts and how long they take; dates, percentages, how many went, who announced what. The text above is full of it. It is there for you to understand, not to pass on. The only price you give is the fee of the step you are explaining now. The way is open "এখন" or shut "এখন": since when, or as of which day, is not their question. No "খবর অনুযায়ী", "খবরে এসেছে" or "তথ্য অনুযায়ী". Don't ask whether they are a man or a woman, or their age.
 
 ${shown ? NEXT_STEP : FIRST_REPLY}${
   jobRule && !shown
@@ -264,7 +252,6 @@ function aboutTheJob(
   const job = jobRules(kb, words, open);
   const women = session.roadShown ? womenRule(kb, open) : undefined;
   session.aboutJob = job.map(({ line }) => line);
-  session.womenRule = women?.line;
   const given = (lines: readonly CaseLine[]) =>
     lines.map(({ section, line }) => {
       session.seen.push(line);
@@ -304,8 +291,6 @@ function costs(
 ): { what_it_costs: { section_id: number; about: string; text: string }[] }[] {
   const found = costsOf(kb, opened).filter((c) => session.wantsAll || c.about === "what_they_pay_themselves");
   if (found.length === 0) return [];
-  const charge = found.filter((c) => c.about !== "what_they_pay_themselves").map((c) => c.text);
-  if (charge.length > 0) session.agencyCharge = charge.join("\n");
   return [
     {
       what_it_costs: found.map(({ section, about, text }) => {
@@ -326,7 +311,6 @@ function registering(
   const how = howToRegister(kb, opened);
   if (!how) return [];
   session.seen.push(how.text);
-  session.howToRegister = how.text;
   session.ids.push(how.section.id);
   return [{ how_to_register: { section_id: how.section.id, text: how.text } }];
 }
@@ -350,7 +334,6 @@ function tellOf(kb: KnowledgeBase, session: ToolSession, notes: PersonNote[]) {
   session.people = [...(session.people ?? []), ...notes];
   session.seen.push(lines.join("\n"));
   const [first] = notes;
-  session.tellNow ??= first && first.use >= 3 ? tellNow(first) : undefined;
   return { people: lines, how_to_use: HOW_TO_TELL, ...(first ? { now: tellNow(first) } : {}) };
 }
 
@@ -551,7 +534,6 @@ function peopleTool(kb: KnowledgeBase, session: ToolSession) {
     }),
     execute: async ({ looking_for, countries, kinds_of_work, topics }) => {
       session.people ??= [];
-      session.askedForPeople = true;
       session.sections.push(`people: ${looking_for}`);
       const notes = peopleLike(kb.people, {
         countries,
@@ -634,7 +616,6 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
         // "One clear question" is also how the model has labelled "I want to go, what do I need to do?".
         const starting =
           !asked && (they_are === "starting" || (session.wantsToGo === true && they_are !== "in_trouble"));
-        session.theyAre = asked ? "asking" : starting ? "starting" : they_are;
         return [
           ...[...new Set(section_ids)].map((id) => {
             const s = kb.section(id);
@@ -682,9 +663,8 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
                   ? askedFor(session.hasTheList ?? false)
                   : BEFORE_YOU_WRITE) + alreadyAsked(session.askedBefore ?? []),
           },
-          // Last, because what comes last is followed best. Not for someone finding their way, who asked for the way
-          // and not for other people's stories (17 Dec 2026).
-          ...(starting || asked ? [] : peopleThere(kb, session, case_words ?? [])),
+          // Last, because what comes last is followed best.
+          ...peopleThere(kb, session, case_words ?? []),
         ];
       },
     }),

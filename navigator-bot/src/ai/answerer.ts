@@ -14,25 +14,7 @@ import {
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
 import { withoutNamedParts } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
-import {
-  answersUs,
-  asksForIt,
-  chargeLeftOut,
-  EDITOR,
-  editRequest,
-  hasTheList,
-  keepsTheList,
-  listChanges,
-  NO_ROAD,
-  notAskedFor,
-  oneQuestion,
-  registeringLeftOut,
-  roadShown,
-  showsRoad,
-  wantsAll,
-  wantsToGo,
-  womenTold,
-} from "./leading.ts";
+import { answersUs, asksForIt, hasTheList, roadShown, wantsAll, wantsToGo } from "./leading.ts";
 import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
 import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
@@ -351,10 +333,6 @@ export class AiAnswerer implements Answerer {
       // Asked again without being made to, it wrote from the summaries once more (manual test, 18 Dec 2026).
       await again(NOTHING_OPENED, true);
     }
-    if (session.theyAre === "starting" && !session.roadShown && session.ids.length > 0 && !showsRoad(text)) {
-      logger.info("A first reply left out the way; asking again");
-      await again(NO_ROAD);
-    }
     // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
     // conversation so far.
     const checkedAgainst = () => [
@@ -375,17 +353,10 @@ export class AiAnswerer implements Answerer {
     const links = badLinks();
     const turned = turnedRatios(text, checkedAgainst());
     const wrongScript = input.lang === "bn" && notInBangla(text);
-    // Someone finding their way asked for the way, not for other people's stories.
-    const finding = session.theyAre === "starting" || session.theyAre === "asking";
-    // A story is asked for again only where it helps decide: when the model looked for people itself, or the person is
-    // weighing an offer. Forced on every reply, it took a second try in 7 of 11 replies and put a stranger's case into
-    // answers on the law and on what to do (manual test, 19 Dec 2026).
-    const wantsStory = session.askedForPeople === true || session.theyAre === "deciding";
-    const nobody = !finding && wantsStory && session.tellNow !== undefined && !/PN\d{4}/.test(text);
-    const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript || nobody;
+    const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript;
     if (retried) {
       logger.warn(
-        { numbers: unsupported.length, links: links.length, turned: turned.length, wrongScript, nobody },
+        { numbers: unsupported.length, links: links.length, turned: turned.length, wrongScript },
         "Answer failed a check; asking again",
       );
       await again(
@@ -400,7 +371,6 @@ export class AiAnswerer implements Answerer {
           turned.length > 0 &&
             `A first draft turned a ratio over: what you read says ${turned.map((n) => `${n} of every 100`).join(", ")}. ` +
               'Write it as "প্রতি 100 জনে … জন".',
-          nobody && session.tellNow,
           wrongScript && "A first draft wasn't in Bangla. Write it in Bangla, in Bangla script.",
         ]
           .filter(Boolean)
@@ -410,39 +380,6 @@ export class AiAnswerer implements Answerer {
       if (unsupported.length > 0)
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = withoutLinks(text, badLinks());
-    }
-    const asking = session.theyAre === "asking";
-    if (asking || session.theyAre === "starting") {
-      text = oneQuestion(text);
-      const changes = asking
-        ? listChanges(text, session.hasTheList, session.seen.join("\n"))
-        : notAskedFor(
-            text,
-            input.text,
-            session.roadShown ?? false,
-            womenTold(input.context.turns) ? undefined : session.womenRule,
-          );
-      const how = asking
-        ? chargeLeftOut(text, session.agencyCharge)
-        : registeringLeftOut(text, input.text, input.context.turns, session.howToRegister);
-      if (how) changes.push(how);
-      if (changes.length > 0) {
-        logger.info({ changes: changes.length }, "Editing a reply to someone finding their way");
-        const edited = await this.edit(editRequest(text, input.text, changes)).catch(() => undefined);
-        // An edit that brings in a number the guides don't have, or loses a paper from the list, is not used.
-        if (
-          edited &&
-          unsupportedNumbers(edited.text, checkedAgainst()).length === 0 &&
-          (!asking || session.hasTheList || keepsTheList(text, edited.text))
-        )
-          text = edited.text;
-        if (edited) {
-          cost += edited.cost;
-          usage.steps += 1;
-          usage.inputTokens += edited.inputTokens;
-          usage.outputTokens += edited.outputTokens;
-        }
-      }
     }
     const withVideoLink = withVideo(text, session.people ?? [], input.lang);
     return {
@@ -458,30 +395,6 @@ export class AiAnswerer implements Answerer {
         unsupported,
         ...usage,
       },
-    };
-  }
-
-  /** One short call with none of the guides: it rewords the reply it is given. */
-  private async edit(
-    request: string,
-  ): Promise<{ text: string; cost: number; inputTokens: number; outputTokens: number } | undefined> {
-    const result = await generateText({
-      model: this.opts.model,
-      instructions: EDITOR,
-      messages: [{ role: "user", content: request }],
-      ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),
-      ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
-      abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
-      maxRetries: 1,
-      ...(this.opts.providerOptions ? { providerOptions: this.opts.providerOptions as never } : {}),
-    });
-    const text = result.text.trim();
-    if (!text || result.finishReason === "length") return undefined;
-    return {
-      text,
-      cost: result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0),
-      inputTokens: result.totalUsage.inputTokens ?? 0,
-      outputTokens: result.totalUsage.outputTokens ?? 0,
     };
   }
 
