@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Germany and Dalal scams: 35 sentence fixes from a strict check · agent for Abrar
+
+- **Done:** helpers of the stopped third pass read 145 changed sentences in Germany and Dalal scams under the strictest rule and wrote 34 corrections (plus the same Rokon fix in a second place): dropped hedges restored ("about", "many", "some", "probably"), citations corrected or added (GW0001, GC0003, GC0045, GF0107, GC0171, S0043, SC0033-34, SC0082, VM0006), "paid" corrected to "spent", a seller tie added, an upload date no longer called a filming date. Platinum Overseas' licence number dropped (no saved source). Applied as written, at Abrar's request.
+- **Checked by:** builds, `facts.py cited` shows no MISSING, `video_counts.py` passes. The corrections were not read again.
+- **Open:** the same strict reading would likely find similar dropped hedges in the other 28 guides.
+
 ## 2026-12-20 · Video method: full check, two fix passes, two measurements · agent for Abrar
 
 - **Done:** every changed sentence in all 30 guides checked against its transcript (about 2,500; 179 errors fixed, about 8% before fixing); a second pass for lost details, claims stronger than the source, a seller's word told as fact and citations that don't support their sentence (about 60 details restored, about 330 sentences fixed); Other destinations' flagged uncited lines cited or cut; the UAE Careem rider corrected to Pakistani (Yasir, Equidem note 319).
