@@ -266,3 +266,11 @@ describe("the source line people don't see", () => {
     expect(withoutSourceLine(plain)).toBe(plain);
   });
 });
+
+describe("taka after the number", () => {
+  it("moves the word টাকা after a number or range written after it", () => {
+    expect(banglaTaka("যা দিয়েছেন তা টাকা 4 থেকে 6 লাখ।")).toBe("যা দিয়েছেন তা 4 থেকে 6 লাখ টাকা।");
+    expect(banglaTaka("মানে প্রায় টাকা 13,000 থেকে 16,500।")).toBe("মানে প্রায় 13,000 থেকে 16,500 টাকা।");
+    expect(banglaTaka("কত টাকা লাগে?")).toBe("কত টাকা লাগে?");
+  });
+});
