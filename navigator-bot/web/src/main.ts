@@ -9,6 +9,7 @@
  */
 import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
+import { LINK_SOURCE, linkFor } from "./links.ts";
 import { readReply } from "./stream.ts";
 import { CHECKS, type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
 import { type TypedView, typewriter } from "./typewriter.ts";
@@ -342,7 +343,11 @@ function renderWelcome(): void {
   else feed.prepend(node);
 }
 
-const TOKEN_RE = /(\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'`]+)/g;
+// Bold, https links, and what a phone should open with a tap (links.ts).
+const TOKEN_RE = new RegExp(
+  String.raw`(\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
+  "gu",
+);
 
 function formatTime(d: Date): string {
   try {
@@ -382,10 +387,23 @@ function appendInline(parent: HTMLElement, line: string): void {
       const trimmed = tok.replace(/[.,;:!?)\]]+$/, "");
       parent.appendChild(safeLink(trimmed) ?? document.createTextNode(trimmed));
       if (trimmed.length < tok.length) parent.appendChild(document.createTextNode(tok.slice(trimmed.length)));
-    } else {
+    } else if (tok.startsWith("*")) {
       const strong = document.createElement("strong");
       strong.textContent = tok.replace(/^\*{1,2}|\*{1,2}$/g, "");
       parent.appendChild(strong);
+    } else {
+      const link = linkFor(tok);
+      if (link) {
+        const a = document.createElement("a");
+        a.href = link.href;
+        a.textContent = link.text;
+        if (link.href.startsWith("https:")) {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer nofollow";
+        }
+        parent.appendChild(a);
+        if (link.rest) parent.appendChild(document.createTextNode(link.rest));
+      } else parent.appendChild(document.createTextNode(tok));
     }
     last = at + tok.length;
   }
@@ -406,9 +424,23 @@ function scrollToEnd(): void {
   chatEl.scrollTop = chatEl.scrollHeight;
 }
 
-/** To the bottom at once: a smooth scroll started on every typed word restarts itself and stutters. */
-function jumpToEnd(): void {
-  chatEl.scrollTo({ top: chatEl.scrollHeight, behavior: "instant" });
+/**
+ * Down toward the end of a reply, but never past its start: on a phone most replies are longer than the screen,
+ * and following them to the end left people at the bottom of a reply they had to scroll back up to read. The page
+ * stops once the question (or the reply, after a long question) reaches the top. Never scrolls up, and at once:
+ * a smooth scroll started on every typed word restarts itself and stutters.
+ */
+function scrollToward(bubble: HTMLElement): void {
+  const row = bubble.closest(".msg") as HTMLElement | null;
+  const question = row?.previousElementSibling as HTMLElement | null;
+  const anchor =
+    question?.classList.contains("msg-user") && question.offsetHeight < chatEl.clientHeight * 0.4
+      ? question
+      : row;
+  const chatTop = chatEl.getBoundingClientRect().top;
+  const limit = anchor ? anchor.getBoundingClientRect().top - chatTop + chatEl.scrollTop - 12 : Infinity;
+  const to = Math.min(chatEl.scrollHeight - chatEl.clientHeight, limit);
+  if (to > chatEl.scrollTop + 1) chatEl.scrollTo({ top: to, behavior: "instant" });
 }
 
 /**
@@ -471,7 +503,8 @@ function typedView(target: () => HTMLElement | null): TypedView {
         const p = unit.closest("p");
         if (p && p.dataset.tw === "0") p.dataset.tw = "";
       }
-      if (follow) jumpToEnd();
+      const bubble = target();
+      if (follow && bubble) scrollToward(bubble);
       if (shown >= units.length) {
         chatEl.removeEventListener("wheel", wheel);
         chatEl.removeEventListener("touchstart", touchStart);
@@ -565,7 +598,7 @@ function addChoices(bubble: HTMLElement, reply: string): void {
     box.appendChild(b);
   }
   bubble.after(box);
-  scrollToEnd();
+  scrollToward(bubble);
 }
 
 /** 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). */
@@ -1250,7 +1283,9 @@ async function send(
       await typer.finish();
       const spoken = document.createElement("span");
       spoken.className = "sr-only";
-      spoken.textContent = reply;
+      // innerText, not textContent: the reply as shown, with its paragraph breaks, no "**", links as their text.
+      // biome-ignore lint/performance/useDomNodeTextContent: the line breaks between paragraphs are wanted
+      spoken.textContent = (bubble as HTMLElement).innerText;
       (bubble as HTMLElement).before(spoken);
     }
     if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back

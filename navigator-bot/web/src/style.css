@@ -619,6 +619,10 @@ textarea:focus-visible { outline: none; }  /* the whole input shell shows focus 
   .topic-grid { grid-template-columns: 1fr 1fr; }
   .msg { max-width: 96%; }
   .avatar { width: 30px; height: 30px; font-size: 16px; }
+  /* A reply on a phone takes the whole width: the icon and a wide frame cost it a fifth of every line. */
+  .msg-bot { max-width: 100%; }
+  .msg-bot .avatar { display: none; }
+  .msg-bot .bubble { padding: 10px 12px; }
 }
 
 @media (max-width: 380px) {
