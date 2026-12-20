@@ -40,10 +40,10 @@ In the government statistics bureau's 2023 survey, 52.03% of migrants paid their
 A country can close to Bangladeshis overnight, and the reason given is often the trade in visas or workers arriving with no job. The law lets Bangladesh's government ban migration to a country, or stop it for a time, to protect workers [HL0004].
 
 - **Saudi Arabia** stopped hiring Bangladeshis for housing and agriculture in 2008, and yearly hiring fell from about 1,50,000 to about 10,000 [HI0028]. Women domestic workers were taken again from early 2015 and men from mid-2016 [HI0029].
-- **Kuwait** banned work visas for Bangladeshis in March 2018, citing an illegal trade in work and residence permits [HI0030]; a community leader in Kuwait said in July 2025 that since May every category is open again [HI0031].
+- **Kuwait** banned work visas for Bangladeshis in March 2018, citing an illegal trade in work and residence permits [HI0030]; a community leader in Kuwait said in July 2025 that since May every category is open again [HI0031]. Since a June 2026 circular Kuwait takes new domestic workers from 10 countries only, and Bangladesh is not one of them [HF0004, HF0005].
 - **Oman** suspended all new visas for Bangladeshis from 31 October 2023 [HI0032]. A source told reporters that each young Omani could employ five foreigners, and traffickers used those approvals to send Bangladeshis with no job [HI0033].
 - **The UAE** has restricted visa applications from Bangladeshis since 22 July 2024 [HI0034]; clearances fell from 98,201 in 2023 to 13,750 in 2025 [HC0001, HC0003].
-- **Malaysia** took 3,50,633 in 2023 and 93,562 in 2024 [HC0001, HC0002], and few since: between 65 and 305 a month for most of 2026 [HI0035]; 17,777 people who already had BMET clearance could not go when it closed in 2024 [HI0036].
+- **Malaysia** took 3,50,633 in 2023 and 93,562 in 2024 [HC0001, HC0002], and few since: between 65 and 305 a month for most of 2026 [HI0035]; 17,777 people who already had BMET clearance could not go when it closed in 2024 [HI0036]. In October 2026 the ministry said Malaysia had agreed to list 338 Bangladeshi agencies: BOESL, 25 processing agencies and 312 recruiting agencies [HF0006].
 - **The Maldives** banned new unskilled Bangladeshis in September 2019 over undocumented workers [HI0037], reopened, and stopped again on 30 March 2024 after mass arrivals and trafficking flags [HI0038].
 - **On the Bangladesh side,** on 4 November 2026 the ministry told BMET to clear no one for 12 countries, among them Russia, Cambodia, Libya, Serbia and Japan, without its approval [HI0039].
 
@@ -57,7 +57,7 @@ The rules say the employer abroad pays to recruit: Saudi Arabia, the UAE, Qatar 
 
 The mechanism:
 
-1. **The visa costs the employer little.** A Saudi sponsor pays about SR 2,000 (Saudi riyals) for a work visa, and some take out permits for workers they don't need [HI0044]. A Kuwaiti work visa that costs KD 6 (Kuwaiti dinars) to obtain sells through brokers for KD 2,000 to 2,200, about Tk 8 to 9 lakh [HI0045].
+1. **The visa costs the employer little.** A Saudi sponsor pays about SR 2,000 (Saudi riyals) for a work visa, and some take out permits for workers they don't need [HI0044]. A Kuwaiti work visa costs the employer a KD 150 (Kuwaiti dinars) first work-permit fee and a KD 10 entry visa [HF0003, HF0007], and sells through brokers for KD 2,000 to 2,200, about Tk 8 to 9 lakh [HI0045].
 2. **More visas are issued than there are jobs.** Some employers put more workers in their demand letters than they need, to sell the extra visas, TIB (Transparency International Bangladesh) found [HC0022]. A state minister told parliament in 2026 that nominal companies abroad bring in 100 people where there is work for 10 [HI0046].
 3. **The visa passes through hands.** TIB found that a visa passes through six or seven stages before it reaches the worker [HI0003], and that 90% of men going abroad have to buy one [HC0020]. Its prices at each hand are under Who takes which cut.
 4. **Many sellers chase few visas.** Bangladesh has about 2,646 licensed agencies, against 192 in India, 464 in Pakistan, 416 in Nepal and 248 in Sri Lanka, RMMRU says [HI0047]; OEP listed 2,863 in November 2026 [HI0010].
@@ -262,7 +262,7 @@ Both are paid before clearance. The insurance, from Jiban Bima Corporation, cost
 
 ### BMET clearance and the smart card
 
-**Who:** the agency applies after the visa; BMET's emigration branch clears within three working days [HI0203]. **What comes out:** a seal on the passport with the registration number and an electronic card holding the worker's fingerprints [HL0023]. **Papers:** the agency's application, the visa copy, the attested contract, the registration card, the Tk 300 undertaking, pay orders and the tax challan [HI0204]. **Fees:** Tk 250 for clearance and a source tax of Tk 250 to 1,200 depending on the visa [HI0205]. A district manpower officer said in 2024 that a bank account is now needed [HI0206].
+**Who:** the agency applies after the visa; BMET's emigration branch clears within three working days [HI0203]. **What comes out:** a seal on the passport with the registration number and an electronic card holding the worker's fingerprints [HL0023]. **Papers:** the agency's application, the visa copy, the attested contract, the registration card, the Tk 300 undertaking, pay orders and the tax challan [HI0204]. **Fees:** the Tk 250 clearance (smart card) fee was abolished on 1 December 2024 and reported free in September 2026, though BMET's charter still lists it [HF0001, HF0002, HI0205]; a source tax of Tk 250 to 1,200 depending on the visa [HI0205]. A district manpower officer said in 2024 that a bank account is now needed [HI0206].
 
 **What goes wrong:** in 2022 an inquiry found BMET issued 6,938 UAE smart cards against permissions for 2,960 workers [HI0207], and the extra cards were sold through brokers for Tk 3 to 4.5 lakh each [HI0208]. A real clearance doesn't prove a real job: RTV, a Bangladeshi TV channel, found 19 fake visas, each with a real BMET clearance [HI0209]. One worker says in a video that OEP keeps showing "approved" even after a clearance is cancelled [HI0210].
 
