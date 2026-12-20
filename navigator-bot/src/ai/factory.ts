@@ -30,8 +30,19 @@ export function openRouterModel(apiKey: string, model: string, reasoningTokens =
     cache_control: { type: "ephemeral" },
     // A fixed thinking budget, if one is set; otherwise the model thinks as much as it needs.
     ...(reasoningTokens > 0 ? { reasoning: { max_tokens: reasoningTokens } } : {}),
+    extraBody: { session_id: STICKY_ROUTE },
   });
 }
+
+/**
+ * One routing key for every request, so OpenRouter sends them all to the same company and the fixed part of the prompt
+ * (about 70,000 tokens) is read from that company's cache. Without it OpenRouter keys a conversation on its first
+ * message, so each new conversation could land on a company (Anthropic, Bedrock, Vertex) whose cache is cold: in every
+ * Sonnet answer logged on 20 and 21 Dec 2026 (9 of 9, run one after another) the first step read nothing from the
+ * cache and wrote the whole fixed part again, about 18 of the 31 cents a reply. It names no person or conversation.
+ * https://openrouter.ai/docs/features/prompt-caching (provider sticky routing)
+ */
+export const STICKY_ROUTE = "navigator-answers";
 
 /** The same, with OpenRouter's web plugin: each call searches once and the model reads what came back. */
 export function openRouterSearchModel(apiKey: string, model: string): LanguageModel {
