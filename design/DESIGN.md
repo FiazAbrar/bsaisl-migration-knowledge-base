@@ -61,8 +61,8 @@ Everything else stays quiet: no gradients, no glow, no soft shadows, no glass, n
 
 - Leave clear space around it equal to the width of the globe.
 - It sits on `--ground`, `--surface`, white or a plain photo area. On pink, use the white file.
-- The arrow is cream, the same as the land in the globe. Never make it orange: it then looks like the Amazon logo. On white letters it is a cut-out.
-- Do not redraw, respell, stretch, tilt, outline or animate it. Do not use the arrow by itself. Do not type the name in a font and call it the logo.
+- The logo has no arrow (Abrar dropped it on 20 Dec 2026). Never add one back.
+- Do not redraw, respell, stretch, tilt, outline or animate it. Do not type the name in a font and call it the logo.
 - `alt` text is প্রবাস for the Bangla files and Probash for the English ones.
 
 ## 4. Colour

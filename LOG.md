@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Probash logo without the arrow · agent for Abrar
+
+- **Done:** the arrow is removed from all eight logo SVGs (Bangla and English; 3D, flat, white, black), together with its cut-out in the letters, and the two 2048 px PNGs are redrawn from the new SVGs. DESIGN.md's logo rules say so. The web page uses the new files.
+- **Checked by:** every file rendered and looked at; no gap left where the arrow was.
+- **Open:** share-1200x630.png and the app icons were not redrawn; check whether they show the arrow.
+
 ## 2026-12-20 · Bot: a photo or PDF is part of the message, read by the answering model · agent for Abrar
 
 - **Done:** a photo, screenshot or PDF sent on the web page, WhatsApp or Telegram now goes to the normal answering model as a file part of the person's message, with their caption, the conversation and all its tools (`src/ai/answerer.ts` userMessage, `src/conversation/pipeline.ts`). The separate document check is gone from the message path, with its own replies and its daily-limit counting; the file is never stored or logged, and the history keeps "[Sent a photo]" or "[Sent a PDF]" plus the caption. Size and type limits unchanged (DOC_MAX_MB). With a file attached the number check is off (the paper's own figures can't be checked against the guides); links are still checked. Prompt: the "separate document check" lines replaced by a short "When someone sends a paper" rule. Web strings: "Read with your message, never stored".
