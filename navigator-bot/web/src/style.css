@@ -23,7 +23,6 @@ body.is-home .pb-log { padding-block: 0; }
 .home { display: grid; gap: var(--s7); padding-block: clamp(20px, 3vw, 40px) var(--s7); }
 .home-logo { width: min(100%, 520px); height: auto; margin-inline: -1.5%; }
 .start { display: grid; gap: var(--s6) clamp(32px, 6vw, 88px); margin-top: clamp(16px, 3vw, 36px); align-items: start; }
-.start h1 { font-size: var(--t-hero); }
 .home-composer { width: 100%; }
 .home .composer { width: 100%; margin: 0; }
 body.is-home .composer-meta { display: none; }
@@ -33,7 +32,7 @@ body.is-home .composer-meta { display: none; }
 .checks h2 { font-size: var(--t-2); }
 .home .pb-note .note-date { display: block; margin-top: var(--s1); }
 @media (min-width: 900px) {
-  .start { grid-template-columns: 1fr 1fr; }
+  .start { max-width: var(--read); }
   .checks { grid-template-columns: 2fr 3fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
 }
 
