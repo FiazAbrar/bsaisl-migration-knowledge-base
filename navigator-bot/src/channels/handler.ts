@@ -364,8 +364,9 @@ class ChunkQueue implements AsyncIterable<Chunk> {
 
 /**
  * One web reply streamed while it is written. The post starts with the first sentence shown. At the end, the finished
- * reply either carries on from what was shown, and only the rest is sent, or it doesn't (a second try, an edit), and
- * the page is told to replace what it showed with the whole reply.
+ * reply usually carries on from what was shown, and only the rest is sent: phone numbers and links are checked before a
+ * sentence is shown (ai/live-gate.ts). When it doesn't (text from a step that went on to call tools, a second try after
+ * a reply cut off at the length limit), the page is told to replace what it showed with the whole reply.
  */
 export class LiveReply {
   private readonly queue = new ChunkQueue();

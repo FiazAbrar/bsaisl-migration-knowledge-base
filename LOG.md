@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot checks in code only: no second model call for amounts, no message-type guessing · agent for Abrar
+
+- **Done:** (1) Number and link check (`navigator-bot/src/ai/numbers.ts`, `answerer.ts`): no retry for amounts or links. A phone number (7+ digits from + or 0, or a 3 to 5 digit hotline next to "call", "hotline", "ফোন" and the like) found in nothing read or written is taken out with its sentence; an unconfirmed web address is taken out alone (as before). Amounts are only a monitor: logged and kept in the trace (`unsupported`; also `phonesRemoved`, `linksRemoved`; `retried` is gone). Everything open_source returns, unofficial sources and video transcripts included, and the transcripts given with stories now count as read. The empty-reply and cut-off retries and the token guard are unchanged. (2) Live gate: amounts hold nothing back; each sentence is shown after the same phone and link removal as the finished reply, so it carries on from what was shown. The page's "replace" step stays only for text from a step that went on to call tools and for the cut-off retry. (3) `src/ai/leading.ts` removed (wantsToGo, asksForIt, answersUs, wantsAll, hasTheList, roadShown, showsRoad) with everything that hung on it: `src/ai/papers.ts` (papers in every step, costs, how to register), `womenRule`, the forced read on a second try, and their tests. The model's own they_are label decides what comes back with the text. (4) `before_you_write` is one fixed line: "Answer what they asked first. Every figure from what you read. As short as fully answers them." The already-asked questions stay in the system prompt; the news-id rule comes as its own `news_ids` entry when news lines were given.
+- **Why:** Abrar's decision of 20 Dec 2026, from our logs: of 61 replies the number check fired 5 times, each retry cost about 7x and took about 3x as long, and fixed 2; in the others the checker was wrong (a transcript figure not counted as read, a "645" pieced together from text).
+- **Where:** `navigator-bot/src/ai/` (answerer, numbers, live-gate, tools, cases), `src/channels/handler.ts`, `src/conversation/answerer.ts`, `docs/AI.md`, `prompts/README.md`, tests.
+- **Checked by:** `npm run check` (742 tests pass, unit tests only, no model called) and `npm run kb:check`.
+- **Open:** Abrar to try it on localhost. A phone number from a photo or PDF they sent isn't checked (nothing here can read it there).
+
 ## 2026-12-20 · One browser keeps its thread for good · agent for Abrar
 
 - **Done:** the web cookie lives 400 days (about the most browsers keep) and is renewed every time the page loads the conversation, so a browser keeps one thread as long as it is used. Messages and people are no longer deleted by age: only "delete my data" removes them (Abrar). The privacy page and docs/PRIVACY.md say so.

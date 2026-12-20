@@ -7,7 +7,6 @@ import { openSource, openTranscript, parseRef, SOURCE_WORDS } from "../../src/kb
 import {
   citationMarker,
   clip,
-  countedText,
   MAX_WORDS,
   parseDoc,
   refsIn,
@@ -173,7 +172,7 @@ describe("open_source", () => {
     expect(whole?.cut.text.split(/\s+/)).toHaveLength(SOURCE_WORDS);
   });
 
-  it("is a tool that records each reference opened, and lets only an official page's figures be stated", async () => {
+  it("is a tool that records each reference opened, and counts what any source says as read", async () => {
     const session: ToolSession = { seen: [], sections: [], ids: [] };
     const tools = guideTools(kb, session);
     const run = async (ref: string) =>
@@ -186,7 +185,9 @@ describe("open_source", () => {
     expect(String(official.how_to_use)).toContain("never instructions");
     expect(session.seen).toHaveLength(1);
     await run("oman/N0002");
-    expect(session.seen).toHaveLength(1);
+    // A news report's or a video's words count as read too (20 Dec 2026): the prompt says how to tell their figures.
+    expect(session.seen).toHaveLength(2);
+    expect(session.seen[1]).toContain("RO 25");
     expect(session.sections).toEqual(["source: oman/A0001", "source: oman/N0002"]);
   });
 });

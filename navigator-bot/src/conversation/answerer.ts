@@ -33,7 +33,8 @@ export type LiveStep = "reading" | "employers" | "searching" | "people" | "writi
 export interface LiveView {
   step: (step: LiveStep) => void;
   /**
-   * The reply so far, each time a checked sentence is added (ai/live-gate.ts). The returned answer is still the final
+   * The reply so far, each time a finished sentence is added, unconfirmed phone numbers and links taken out
+   * (ai/live-gate.ts). The returned answer is still the final
    * word. Absent when the reply will start with something else (what was heard, "personal numbers removed").
    */
   text?: (textSoFar: string) => void;
@@ -57,12 +58,14 @@ export interface AnswerTrace {
   steps: number;
   inputTokens: number;
   outputTokens: number;
-  /** True when the number check sent the answer back once. */
-  retried: boolean;
-  /** Numbers still not found in the guide text after the retry. */
+  /** Amounts found in nothing read (a monitor only: the reply is sent as written). */
   unsupported: string[];
+  /** Phone numbers found in nothing read or written, taken out of the reply with their sentence. */
+  phonesRemoved?: string[];
+  /** Web addresses found in nothing read or written, taken out of the reply. */
+  linksRemoved?: string[];
   /**
-   * Every time the first draft was written again or edited, with why ("no-road", "numbers", "edit: Take out prices…"):
+   * Every time the first draft was written again, with why ("cut-off"):
    * each is a model call the person waited for. Empty when the first draft was sent.
    */
   redone: string[];

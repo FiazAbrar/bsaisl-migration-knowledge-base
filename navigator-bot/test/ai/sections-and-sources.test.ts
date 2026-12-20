@@ -284,7 +284,7 @@ describe("AiAnswerer safeguards", () => {
     const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
       input("dalal 4,50,000 taka chacche, thik ache?"),
     );
-    expect(answer.trace?.retried).toBe(false);
+    expect(answer.trace?.unsupported).toEqual([]);
   });
 
   it("turns the model's source ids into names in the reply", async () => {

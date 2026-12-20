@@ -1,17 +1,17 @@
 import { simulateReadableStream } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, tidyAnswer } from "../../src/ai/answerer.ts";
+import { AiAnswerer } from "../../src/ai/answerer.ts";
 import { LiveGate, lastCut } from "../../src/ai/live-gate.ts";
-import { withVideo } from "../../src/ai/video-line.ts";
+import { withoutUnconfirmed } from "../../src/ai/numbers.ts";
 import { LiveReply } from "../../src/channels/handler.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 
-/** A gate that shows everything it is allowed to, and records it. */
-function gate(passes: (raw: string) => boolean = () => true, tidy = (t: string) => t.trim()) {
+/** A gate that shows everything it is given, tidied, and records it. */
+function gate(tidy = (t: string) => t.trim()) {
   const shown: string[] = [];
-  const g = new LiveGate({ emit: (t) => shown.push(t), passes, tidy });
+  const g = new LiveGate({ emit: (t) => shown.push(t), tidy });
   return { g, shown };
 }
 
@@ -41,10 +41,14 @@ describe("the live gate", () => {
     expect(shown.at(-1)).toBe("One thing. Two things.");
   });
 
-  it("stops at the first sentence that fails a check", () => {
-    const { g, shown } = gate((raw) => !raw.includes("999"));
-    feed(g, "The fee is known. It is set by law. It is 999 taka. Pay by cheque. Keep the receipt. ");
-    expect(shown.at(-1)).toBe("The fee is known. It is set by law.");
+  it("shows each sentence with an unconfirmed phone number taken out, and amounts as written", () => {
+    const { g, shown } = gate((raw) => withoutUnconfirmed(raw, ["The fee is 999 taka."]).text.trim());
+    const reply = "The fee is known. It is 999 taka. Call 01711-987654 now. Keep the receipt. ";
+    feed(g, reply);
+    expect(shown.at(-1)).toBe("The fee is known. It is 999 taka. Keep the receipt.");
+    // Every update carries on from the last one, and the finished reply from them all.
+    for (const [i, t] of shown.entries()) expect(t.startsWith(shown[i - 1] ?? "")).toBe(true);
+    expect(withoutUnconfirmed(reply, ["The fee is 999 taka."]).text.trim()).toBe(shown.at(-1));
   });
 
   it("doesn't cut inside bold or brackets, which the tidying changes once they close", () => {
@@ -100,14 +104,6 @@ const readStream = (sectionId: number | undefined, theyAre = "asking_one_thing")
     },
     finish("tool-calls"),
   ]);
-const generated = (text: string) => ({
-  content: [{ type: "text" as const, text }],
-  finishReason: { unified: "stop" as const, raw: "stop" },
-  usage,
-  providerMetadata: { openrouter: { usage: { cost: 0.001 } } },
-  warnings: [],
-});
-
 describe("answering live on the web", () => {
   let kb: KnowledgeBase;
   let cleanup: () => Promise<void>;
@@ -154,22 +150,21 @@ describe("answering live on the web", () => {
     expect([...new Set(steps)]).toEqual(["reading", "writing"]);
   });
 
-  it("stops before a number nothing read supports; the second try's reply is the one returned", async () => {
+  it("shows an amount nothing read holds, never a made-up phone number, and needs no replacing", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const shown: string[] = [];
     const answer = await new AiAnswerer({
-      model: model(
-        [
-          readStream(section?.id),
-          textStream("The corridor is open. It is busy. The fee is 999,999 taka. Go."),
-        ],
-        [generated("The corridor is open, and fees are capped at 165,000 taka.")],
-      ),
+      model: model([
+        readStream(section?.id),
+        textStream("The corridor is open. The fee is 999,999 taka. Call 01711-987654 today. Go."),
+      ]),
       timeoutMs: 10_000,
     }).answer(input("fee?", (t) => shown.push(t)));
-    expect(shown.join("\n")).not.toContain("999");
-    expect(answer.text).toBe("The corridor is open, and fees are capped at 165,000 taka.");
-    expect(answer.text.startsWith(shown.at(-1) ?? "")).toBe(false);
+    expect(shown.join("\n")).not.toContain("01711");
+    expect(shown.at(-1)).toBe("The corridor is open. The fee is 999,999 taka.");
+    expect(answer.text).toBe("The corridor is open. The fee is 999,999 taka. Go.");
+    expect(answer.text.startsWith(shown.at(-1) ?? "-")).toBe(true);
+    expect(answer.trace?.unsupported).toEqual(["999999"]);
   });
 });
 
@@ -227,7 +222,7 @@ describe("the web reply streamed while it is written", () => {
     expect(live.replaced).toBe(false);
   });
 
-  it("tells the page to replace what it showed when the finished reply doesn't carry on from it", async () => {
+  it("tells the page to replace what it showed when the finished reply doesn't carry on from it (a second try after a cut-off)", async () => {
     const { chunks, post } = collect();
     const live = new LiveReply(post);
     live.show("The fee is high.");

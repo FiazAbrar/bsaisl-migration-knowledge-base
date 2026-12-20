@@ -1,17 +1,16 @@
 /**
- * Lets the web page show a reply while the model is still writing it, one finished sentence at a time, and only
- * sentences that pass the same code checks as the whole reply: every number, link and ratio found in what the bot
- * read. The source line and the ids in square brackets are never shown. The checks that need the whole reply (the
- * second tries, the edit) still run at the end; if the finished reply doesn't carry on from what was shown, the web
- * handler replaces it (channels/handler.ts).
+ * Lets the web page show a reply while the model is still writing it, one finished sentence at a time, tidied as the
+ * finished reply is: a phone number or web address that nothing read holds is taken out before its sentence is shown
+ * (numbers.ts withoutUnconfirmed), so the finished reply carries on from what was shown. Amounts hold nothing back.
+ * The source line and the ids in square brackets are never shown. Only when the finished reply doesn't carry on (text
+ * from a step that went on to call tools, a second try after a reply cut off at the length limit) does the web handler
+ * replace what was shown (channels/handler.ts).
  */
 
 export interface LiveGateOptions {
   /** Called with the reply so far, tidied, each time it grows. */
   emit: (text: string) => void;
-  /** Whether the reply so far, as the model wrote it, may be shown. */
-  passes: (raw: string) => boolean;
-  /** The reply so far as people see it: the same tidying as the finished reply. */
+  /** The reply so far as people see it: the same tidying and the same phone and link check as the finished reply. */
   tidy: (raw: string) => string;
 }
 
@@ -64,7 +63,7 @@ export class LiveGate {
     return this.sent;
   }
 
-  /** Nothing more is shown: a sentence failed a check, or the model went on to another step. */
+  /** Nothing more is shown: the reply is finished, or the model went on to another step. */
   stop(): void {
     this.stopped = true;
   }
@@ -95,10 +94,6 @@ export class LiveGate {
     // Wait for a second sentence before the first is shown.
     if (!this.sent && ONE_SENTENCE.test(text)) return;
     this.cut = at;
-    if (!this.opts.passes(raw)) {
-      this.stopped = true;
-      return;
-    }
     if (text.length <= this.sent.length) return;
     if (!text.startsWith(this.sent)) {
       this.stopped = true;
