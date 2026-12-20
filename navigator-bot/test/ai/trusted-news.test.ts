@@ -121,13 +121,18 @@ describe("what is new, in an answer", () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, sent } = scripted(
       calls("read_sections", { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] }),
-      says("The guide's answer. The Daily Star reported a reopening: thedailystar.net"),
+      says("The guide's answer. The Daily Star reported a reopening [NW1]."),
     );
     const answer = await new AiAnswerer({ model, news: news.model, timeoutMs: 10_000 }).answer(
       input("Is Malaysia open now?"),
     );
     expect(sent[1]).toContain("newer_than_the_guides");
+    expect(sent[1]).toContain("[NW1]");
     expect(sent[1]).toContain("Malaysia reopened to Bangladeshi workers");
+    expect(sent[1]).not.toContain(STAR);
+    expect(answer.text).toContain("reported a reopening [1].");
+    expect(answer.text).toContain(`📰 News sources:\n[1] [The Daily Star, `);
+    expect(answer.text).toContain(STAR);
     expect(answer.trace?.news).toEqual([STAR]);
     expect(answer.costUsd).toBeCloseTo(0.001 + 0.008);
   });

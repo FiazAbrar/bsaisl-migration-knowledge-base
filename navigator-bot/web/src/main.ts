@@ -9,7 +9,16 @@
  */
 import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
-import { LINK_SOURCE, linkFor } from "./links.ts";
+import {
+  footnotes,
+  isFootnote,
+  LINK_SOURCE,
+  linkFor,
+  NAMED_LINK_SOURCE,
+  namedLink,
+  plainReply,
+  type Source,
+} from "./links.ts";
 import { readReply } from "./stream.ts";
 import { CHECKS, type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
 import { type TypedView, typewriter } from "./typewriter.ts";
@@ -345,7 +354,7 @@ function renderWelcome(): void {
 
 // Bold, https links, and what a phone should open with a tap (links.ts).
 const TOKEN_RE = new RegExp(
-  String.raw`(\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
+  String.raw`(${NAMED_LINK_SOURCE}|\[\d\]|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
   "gu",
 );
 
@@ -377,13 +386,78 @@ function safeLink(raw: string): HTMLAnchorElement | null {
 }
 
 // Bot replies use a tiny Markdown subset: **bold**, bare links and line breaks.
-function appendInline(parent: HTMLElement, line: string): void {
+/**
+ * A citation in the text, as on Wikipedia: a small raised "[1]". Pointing at it (or the first tap on a phone) shows
+ * the paper, the date and what the article says; clicking it, or "open" in the card, opens the article. Before the
+ * list of sources has come, it is the number alone.
+ */
+function citation(tok: string, source: Source | undefined): HTMLElement {
+  const sup = document.createElement("sup");
+  sup.className = "cite";
+  const a = source ? safeLink(source.href) : null;
+  if (!source || !a) {
+    sup.textContent = tok;
+    return sup;
+  }
+  a.textContent = tok;
+  a.setAttribute("aria-label", `${source.text}${source.title ? `: ${source.title}` : ""}`);
+  const card = document.createElement("span");
+  card.className = "cite-card";
+  card.setAttribute("role", "tooltip");
+  const name = document.createElement("strong");
+  name.textContent = source.text;
+  card.append(name);
+  if (source.title) {
+    const says = document.createElement("span");
+    says.className = "cite-says";
+    says.textContent = source.title;
+    card.append(says);
+  }
+  const open = safeLink(source.href);
+  if (open) {
+    open.textContent = `${t("openSource")} ↗`;
+    open.className = "cite-open";
+    card.append(open);
+  }
+  // A phone has no pointing: the first tap shows the card, the link in it opens the article.
+  a.addEventListener("click", (e) => {
+    if (!coarsePointer.matches || sup.classList.contains("open")) return;
+    e.preventDefault();
+    for (const other of document.querySelectorAll("sup.cite.open")) other.classList.remove("open");
+    sup.classList.add("open");
+  });
+  sup.append(a, card);
+  return sup;
+}
+
+const coarsePointer = window.matchMedia("(hover: none)");
+document.addEventListener("click", (e) => {
+  if (!(e.target as Element | null)?.closest?.("sup.cite"))
+    for (const open of document.querySelectorAll("sup.cite.open")) open.classList.remove("open");
+});
+
+function appendInline(parent: HTMLElement, line: string, notes: Map<string, Source> = new Map()): void {
+  // In the list itself, "[1]" is the item's number, not a citation.
+  const listItem = isFootnote(line);
   let last = 0;
   for (const m of line.matchAll(TOKEN_RE)) {
     const at = m.index ?? 0;
     if (at > last) parent.appendChild(document.createTextNode(line.slice(last, at)));
     const tok = m[0];
-    if (tok.startsWith("http")) {
+    const named = namedLink(tok);
+    if (/^\[\d\]$/.test(tok)) {
+      parent.appendChild(
+        listItem ? document.createTextNode(tok) : citation(tok, notes.get(tok.slice(1, -1))),
+      );
+    } else if (named) {
+      // A news source in the list: its name opens the page; what it says shows when pointed at.
+      const a = safeLink(named.href);
+      if (a) {
+        a.textContent = named.text;
+        if (named.title) a.title = named.title;
+      }
+      parent.appendChild(a ?? document.createTextNode(named.text));
+    } else if (tok.startsWith("http")) {
       const trimmed = tok.replace(/[.,;:!?)\]]+$/, "");
       parent.appendChild(safeLink(trimmed) ?? document.createTextNode(trimmed));
       if (trimmed.length < tok.length) parent.appendChild(document.createTextNode(tok.slice(trimmed.length)));
@@ -412,9 +486,12 @@ function appendInline(parent: HTMLElement, line: string): void {
 
 function renderRich(target: HTMLElement, text: string): void {
   target.replaceChildren();
+  // What copy and share give: the addresses written out, which a named link hides.
+  target.dataset.plain = plainReply(text);
+  const notes = footnotes(text);
   for (const line of text.split("\n")) {
     const p = document.createElement("p");
-    if (line.trim()) appendInline(p, line);
+    if (line.trim()) appendInline(p, line, notes);
     else p.className = "gap";
     target.appendChild(p);
   }
@@ -574,7 +651,7 @@ function shareButton(bubble: HTMLElement): HTMLButtonElement {
   b.append(icon("i-share"), label);
   b.addEventListener("click", () => {
     // biome-ignore lint/performance/useDomNodeTextContent: line breaks matter in the shared text
-    const text = `${bubble.innerText.slice(0, 1800)}\n\n${location.origin}`;
+    const text = `${(bubble.dataset.plain ?? bubble.innerText).slice(0, 1800)}\n\n${location.origin}`;
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   });
   return b;
@@ -673,7 +750,7 @@ function listenButton(bubble: HTMLElement): HTMLButtonElement {
     }
     synth.cancel(); // one answer at a time
     // biome-ignore lint/performance/useDomNodeTextContent: line breaks become pauses
-    const text = bubble.innerText.replace(/\n\s*(🎥|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
+    const text = bubble.innerText.replace(/\n\s*(🎥|📰|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
     const say = new SpeechSynthesisUtterance(text);
     const voice = speechVoice();
     if (voice) {
@@ -844,7 +921,7 @@ function copyButton(bubble: HTMLElement): HTMLButtonElement {
     try {
       // innerText, not textContent: it keeps the line breaks between paragraphs.
       // biome-ignore lint/performance/useDomNodeTextContent: line breaks matter when copying
-      await navigator.clipboard.writeText(bubble.innerText);
+      await navigator.clipboard.writeText(bubble.dataset.plain ?? bubble.innerText);
       label.textContent = t("copied");
       ic.firstElementChild?.setAttribute("href", "#i-check");
       setTimeout(() => {

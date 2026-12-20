@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { LINK_SOURCE, linkFor } from "../../web/src/links.ts";
+import { footnotes, isFootnote, LINK_SOURCE, linkFor, namedLink, plainReply } from "../../web/src/links.ts";
 
 const found = (text: string) => [...text.matchAll(new RegExp(LINK_SOURCE, "gu"))].map((m) => linkFor(m[0]));
 
@@ -26,5 +26,35 @@ describe("what a phone opens with a tap", () => {
     expect(
       found("Tk 16000, RO 201 থেকে 301, 1,00,780 টাকা, 1.8 লাখ, MoL-এর, 31 অক্টোবর 2023, e.g. this"),
     ).toEqual([]);
+  });
+});
+
+describe("news sources under a reply", () => {
+  const url = "https://www.tbsnews.net/foreign-policy/italy-1591771";
+  const reply = `Talks are on [1].\n\n📰 News sources:\n[1] [The Business Standard, 3 November 2026](${url} "Italy offers a route.")`;
+
+  it("shows a source by its name and opens the page", () => {
+    expect(namedLink(`[The Business Standard, 3 November 2026](${url})`)).toEqual({
+      text: "The Business Standard, 3 November 2026",
+      href: url,
+    });
+    expect(namedLink("[x](http://insecure.example)")).toBeNull();
+  });
+
+  it("knows which page each number in the text opens", () => {
+    expect(footnotes(reply).get("1")).toEqual({
+      text: "The Business Standard, 3 November 2026",
+      href: url,
+      title: "Italy offers a route.",
+    });
+    expect(isFootnote("[1] [The Business Standard, 3 November 2026](https://x.com/a)")).toBe(true);
+    expect(isFootnote("Talks are on [1].")).toBe(false);
+    expect(footnotes("Step [1] do this.").size).toBe(0);
+  });
+
+  it("copies and shares the address written out", () => {
+    expect(plainReply(`**Note:** ${reply}`)).toBe(
+      `Note: Talks are on [1].\n\n📰 News sources:\n[1] The Business Standard, 3 November 2026: ${url}`,
+    );
   });
 });

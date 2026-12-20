@@ -445,6 +445,41 @@ html:lang(bn) .section-label { text-transform: none; letter-spacing: 0; font-siz
 .msg-bot .bubble strong { font-weight: 700; }
 .msg-bot .bubble a { color: var(--magenta-ink); text-decoration: underline; text-underline-offset: 2px; }
 
+/* News citations, as on Wikipedia: a raised [1]; pointing at it shows the source (main.ts citation). */
+.msg-bot .bubble sup.cite { position: relative; font-size: 0.72em; line-height: 0; vertical-align: super; margin-left: 1px; }
+.msg-bot .bubble sup.cite > a { text-decoration: none; font-weight: 600; }
+.msg-bot .bubble sup.cite > a:hover { text-decoration: underline; }
+.cite-card {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  width: min(280px, 78vw);
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line, rgba(127, 127, 127, 0.3));
+  background: var(--surface, #fff);
+  color: inherit;
+  box-shadow: var(--shadow);
+  font-size: 13.5px;
+  line-height: 1.45;
+  font-weight: 400;
+  text-align: left;
+  white-space: normal;
+}
+.cite-card strong { display: block; margin-bottom: 4px; }
+/* Fills the gap to the number, so the card stays open while the pointer moves up to its link. */
+.cite-card::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 8px; }
+.cite-card .cite-says { display: block; margin-bottom: 6px; opacity: 0.85; }
+.cite-card .cite-open { font-weight: 600; }
+@media (hover: hover) {
+  sup.cite:hover .cite-card,
+  sup.cite:focus-within .cite-card { display: block; }
+}
+sup.cite.open .cite-card { display: block; }
+
 .msg-error .bubble { background: var(--danger-tint); border-color: var(--danger-line); color: var(--danger); }
 .msg-error .avatar { background: var(--danger); box-shadow: none; }
 

@@ -35,6 +35,7 @@ import {
   womenTold,
 } from "./leading.ts";
 import { LiveGate } from "./live-gate.ts";
+import { withNewsLinks, withNewsMarks } from "./news-line.ts";
 import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
 import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
@@ -511,14 +512,19 @@ export class AiAnswerer implements Answerer {
       }
     }
     // One line for every answer, so a log shows how often a first draft stood, by who it was for.
-    const newsUsed = (session.newsGiven ?? []).filter((u) =>
-      text.includes(new URL(u).hostname.replace(/^www\./, "")),
-    );
+    const linked = withNewsLinks(text, session.newsLines ?? [], input.lang);
+    const newsUsed = (session.newsGiven ?? []).filter((u) => linked.includes(u));
     logger.info(
-      { theyAre: session.theyAre, redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed },
+      {
+        theyAre: session.theyAre,
+        redone,
+        newsFor,
+        newsGiven: session.newsGiven?.length ?? 0,
+        newsUsed,
+      },
       "Reply checked",
     );
-    const withVideoLink = withVideo(text, session.people ?? [], input.lang);
+    const withVideoLink = withVideo(linked, session.people ?? [], input.lang);
     return {
       text: withoutGarbledSympathy(
         tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang), input.lang),
@@ -564,7 +570,10 @@ export class AiAnswerer implements Answerer {
           turnedRatios(raw, against).length === 0
         );
       },
-      tidy: (raw) => withoutGarbledSympathy(tidyAnswer(withVideo(raw, [], input.lang), input.lang)),
+      tidy: (raw) =>
+        withoutGarbledSympathy(
+          tidyAnswer(withVideo(withNewsMarks(raw, session.newsLines ?? []), [], input.lang), input.lang),
+        ),
     });
   }
 

@@ -13,6 +13,7 @@ import { generateText, type LanguageModel } from "ai";
 import { countriesIn, DISPLAY } from "../kb/countries.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { costOf } from "./answerer.ts";
+import { newsId, publisher } from "./news-line.ts";
 import { withoutPhones } from "./web-search.ts";
 
 /** Official sites: what they say may be given as the rule, with who says it. */
@@ -114,6 +115,7 @@ export function keptLines(text: string, returned: readonly string[], today = new
     const kind = siteKind(url);
     if (!kind || date < oldest || date > tomorrow) continue;
     if (returned.length > 0 && !returned.some((r) => sameUrl(r, url))) continue;
+    if (out.some((l) => sameUrl(l.url, url))) continue;
     out.push({ date, url, says: withoutPhones(says), kind });
   }
   return out.slice(0, 5);
@@ -176,15 +178,19 @@ export const NEWS_HOW_TO_USE =
   "The guide is still the answer: write it first. Use a line only if it changes what this person should do now (a " +
   "ban, a closure or reopening, a new rule or date, an amnesty) and is about what they asked or where they want to " +
   "go; otherwise say nothing about any of them. When you use one, give it after the guide's answer, in one or two " +
-  'sentences: who says it and when ("BMET, 12 December:", "The Daily Star reported on 12 December that"), and its web ' +
-  "address. If it is from a newspaper, say it is reported, and how to confirm it (the official contact the guide " +
+  'sentences: who says it and when ("BMET, 12 December:", "The Daily Star reported on 12 December that"), and end ' +
+  'that sentence with the line\'s id, like "[NW1]": code turns it into a numbered link under the reply. Never write a ' +
+  "web address for these lines yourself. If it is from a newspaper, say it is reported, and how to confirm it (the official contact the guide " +
   "gives). Never take a fee, pay or visa requirement from a newspaper line. If a line contradicts the guide, give " +
   "both plainly and say to confirm before paying anything.";
 
 /** The block handed to the model with the guide text. */
 export function newsBlock(news: News): Record<string, unknown> {
   return {
-    newer_than_the_guides: news.lines.map((l) => `${l.date} (${l.kind}) ${l.url}: ${l.says}`),
+    newer_than_the_guides: news.lines.map(
+      (l, i) =>
+        `[${newsId(i)}] ${l.date}, ${publisher(l.url, "en")} (${l.kind === "official" ? "official" : "newspaper"}): ${l.says}`,
+    ),
     how_to_use: NEWS_HOW_TO_USE,
   };
 }

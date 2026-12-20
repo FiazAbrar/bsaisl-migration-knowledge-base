@@ -18,6 +18,22 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot: raw section numbers no longer show in a reply; links to the guides' official sources tried and taken out · agent for Angkon-Dutta-Joy
+
+- **Done:** `news-line.ts` takes section ids the model writes inside a sentence ("[2526, 2505]") out of the reply; they mean nothing to a reader. The "সূত্র:" line at the end keeps its ids, which `source-line.ts` turns into guide names. Only news from the web search is linked.
+- **Where:** `navigator-bot/src/ai/news-line.ts`, `test/ai/news-line.test.ts`; `passes/2026-12-20-trusted-news/README.md`.
+- **Checked by:** 771 tests, tsc, Biome; two flaky slow tests (start-up, Dhaka midnight) pass alone.
+- **Tried and dropped:** linking the official source behind a guide fact (fee, ban, rule, complaint route), "[GS1]" ids, at most 3 a reply, only official sources and only facts worth checking. Live, about $0.12 for 3 questions: Qatar linked Labour Law Art. 10 to a sentence it doesn't support; Saudi twice linked nothing, because the model cited section numbers instead of the ids, and those numbers showed in the reply. Taken out on the user's word for now; the design and results are in the pass write-up.
+- **Open:** not committed.
+
+## 2026-12-20 · Bot: news in a reply comes with numbered links to the article, like ChatGPT or Claude · agent for Angkon-Dutta-Joy
+
+- **Why:** the user wanted news shown with a reference and link, not as plain text.
+- **Done:** `src/ai/news-line.ts`. The model is shown each news line with an id ("[NW1]"), not its address, and ends a sentence that uses it with the id. Code turns ids into "[1]", "[2]" and writes "📰 খবরের সূত্র:" under the reply: on the web "[1]" is a raised number, as on Wikipedia, that shows the paper, date and what the article says when pointed at (first tap on a phone) and opens it when clicked, and the paper and date in the list are the link; copy and share keep the address; WhatsApp and Telegram, which can't put a link under a name, get "name: address"; ids it wasn't given, and made-up tags like "[গাইড]", are dropped; an address the model writes itself becomes its number. The web page shows the numbers while the reply is written. A closing reminder asks for the id; a repeated article is kept once. Earlier replies read back as context, and the answer buttons, leave the list out.
+- **Where:** `navigator-bot/src/ai/news-line.ts` (new), `trusted-news.ts`, `tools.ts`, `answerer.ts`, `prompt.ts`, `src/conversation/buttons.ts`, `src/channels/handler.ts`, `web/src/links.ts`, `web/src/main.ts`, `web/src/style.css`, `web/src/strings.ts`, tests; `passes/2026-12-20-trusted-news/` (run 3).
+- **Checked by:** 772 tests (14 new), tsc, Biome on an LF copy. Live in the local web chat, about $0.26: Malaysia, Saudi Arabia and Italy got 1 to 2 numbered links each, which open in a new tab; Kuwait's only news wasn't relevant and nothing was linked. After the change to named links, and again after the citation cards, the Italy question: names and "[n]" marks open the right articles, and the cards show the right paper, date and summary. Vercel's AI Elements `InlineCitation` is similar but React-only, so not used.
+- **Open:** checked on 4 questions only; not committed.
+
 ## 2026-12-20 · Bot: looks for news newer than the guides on government sites and national newspapers only · agent for Angkon-Dutta-Joy
 
 - **Why:** the user asked for something like Claude or ChatGPT checking the web for newer data, with the guides weighted higher. Narrow, because the people asking can't tell a dalal's post or an old report from a real change.
