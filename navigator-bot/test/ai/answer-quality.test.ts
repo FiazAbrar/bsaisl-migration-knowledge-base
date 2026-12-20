@@ -5,7 +5,7 @@
  */
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, banglaTaka, numberedBullets, tidyAnswer } from "../../src/ai/answerer.ts";
+import { AiAnswerer, tidyAnswer } from "../../src/ai/answerer.ts";
 import { unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { questionsAsked, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
 import { hasSourceLine, withoutSourceLine } from "../../src/ai/source-line.ts";
@@ -170,19 +170,6 @@ describe("a reply that names nobody is not written again", () => {
 });
 
 describe("leftovers from the replay of 19 Dec 2026", () => {
-  it("writes taka as the word after the number in a Bangla reply, and leaves English alone", () => {
-    expect(banglaTaka("সরকারি ফি Tk 200, এখন Tk 1,500, তারপর Tk 1,725।")).toBe(
-      "সরকারি ফি 200 টাকা, এখন 1,500 টাকা, তারপর 1,725 টাকা।",
-    );
-    expect(banglaTaka("Tk 1.8 লাখ টাকা থেকে Tk 3.5 লাখ")).toBe("1.8 লাখ টাকা থেকে 3.5 লাখ টাকা");
-    expect(tidyAnswer("Fee Tk 200.", "en")).toBe("Fee Tk 200.");
-  });
-  it("numbers a list written with • , one run at a time", () => {
-    expect(numberedBullets("যা লাগবে:\n• NID\n• পাসপোর্ট\n\nআর:\n• মেডিকেল")).toBe(
-      "যা লাগবে:\n1. NID\n2. পাসপোর্ট\n\nআর:\n1. মেডিকেল",
-    );
-    expect(tidyAnswer("যা লাগবে:\n• OEP, Tk 200\n• পাসপোর্ট")).toBe("যা লাগবে:\n1. OEP, 200 টাকা\n2. পাসপোর্ট");
-  });
   it("puts the questions already asked at the end of the reminder the model reads last", async () => {
     expect(alreadyAsked([])).toBe("");
     expect(alreadyAsked(["What job did the agent offer?"])).toContain(

@@ -1,7 +1,7 @@
 import { simulateReadableStream } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, tidyAnswer, withoutGarbledSympathy } from "../../src/ai/answerer.ts";
+import { AiAnswerer, tidyAnswer } from "../../src/ai/answerer.ts";
 import { LiveGate, lastCut } from "../../src/ai/live-gate.ts";
 import { withVideo } from "../../src/ai/video-line.ts";
 import { LiveReply } from "../../src/channels/handler.ts";
@@ -65,25 +65,6 @@ describe("the live gate", () => {
     b.g.newStep();
     feed(b.g, "The answer. And more. ");
     expect(b.shown.at(-1)).toBe("Let me look. Reading now.");
-  });
-
-  it("shows only what the finished reply begins with, tidied the same way", () => {
-    const tidy = (raw: string) => withoutGarbledSympathy(tidyAnswer(withVideo(raw, [], "bn"), "bn"));
-    const reply = [
-      "দুই বছর খবর না পাওয়া খুব কষ্টের। প্রথমে দূতাবাসে লিখিত অভিযোগ দিন।",
-      "",
-      "• *পাসপোর্টের কপি* রাখুন, খরচ Tk 1,500 (news report).",
-      "• একজন কর্মীর কথা শুনুন [PN0123]।",
-      "",
-      "আর কী জানতে চান?",
-      "সূত্র: [212, 230]",
-    ].join("\n");
-    const { g, shown } = gate(() => true, tidy);
-    feed(g, reply, 2);
-    expect(shown.length).toBeGreaterThan(1);
-    const final = tidy(reply);
-    for (const s of shown) expect(final.startsWith(s)).toBe(true);
-    expect(shown.join("")).not.toMatch(/PN0123|সূত্র|Tk|কষ্টের/);
   });
 });
 

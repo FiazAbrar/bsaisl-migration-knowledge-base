@@ -24,6 +24,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `navigator-bot/prompts/system.md`, `src/ai/tools.ts`, `src/kb/transcripts.ts`, `src/kb/people.ts`, `src/ai/answerer.ts` (Angkon's live streaming from #58 kept, the edit pass left out), `web/src/main.ts`, `src/conversation/pipeline.ts`, tests.
 - **Checked by:** `npm run check` (713 tests), `kb:check`; read_transcript finds a passage for all 3,781 notes (local script). First reply tried by hand on localhost.
 - **Tried and dropped:** the short rewrite (bad first replies); Jev, a decision model, to pick guides before the answer (75% right on 95 labelled messages, $0.003; speed isn't the problem; `bot-sessions/decision-model/`).
+- **Let the model speak (Abrar):** code that rewrote or redid replies for wording is removed: Bangla digits to English, news markers into Bangla, the dropped sympathy line, • lists numbered, Tk to টাকা, and the second tries for a reply that opened nothing, a turned ratio or the wrong script. Kept: the second try when a number or web address is in nothing the bot read (the one guard against an invented fee or a fake link), the source and video lines, and bold for WhatsApp.
 - **Open:** Abrar to chat with it and edit the prompt; then push and merge.
 
 ## 2026-12-20 · people_like_you: who each speaker is and how many said the same · agent for Abrar

@@ -13,11 +13,10 @@ import {
   streamText,
 } from "ai";
 import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
-import { withoutNamedParts } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { answersUs, asksForIt, hasTheList, roadShown, wantsAll, wantsToGo } from "./leading.ts";
 import { LiveGate } from "./live-gate.ts";
-import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
+import { hasAmount, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
 import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
@@ -27,10 +26,6 @@ export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
   "A first draft was cut off at the length limit. Write the whole answer shorter, with its source line.";
-
-const NOTHING_OPENED =
-  "A first draft answered without opening any guide section, so it could only say what anyone could. Call " +
-  "read_sections first, with the sections that hold what this person doesn't know, then write.";
 
 /**
  * Asks for the reply again after a failed check. The note goes in the instructions, and the draft stays out of
@@ -69,98 +64,9 @@ export function toMarkdownBold(text: string): string {
   return text.replace(/(?<![*\w])\*(?![\s*])([^*\n]+?)(?<!\s)\*(?![*\w])/g, "**$1**");
 }
 
-const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
-
-/**
- * The guides write numbers in English digits, and the prompt asks for the same, so a reply never mixes
- * "১৫ নভেম্বর 2026". Bangla digits the model still writes are turned into English ones: phone numbers stay
- * tappable and every figure reads the same as in the guide.
- */
-export function englishDigits(text: string): string {
-  return text.replace(/[০-৯]/g, (d) => String(BN_DIGITS.indexOf(d)));
-}
-
-/**
- * The guides' marker for a news-only claim, "(news report)" or "(news report, 2021)", in Bangla: the reply keeps
- * it where the guide doesn't name the paper, so the claim still reads as a report.
- */
-export function banglaNewsMarkers(text: string): string {
-  return text
-    .replace(/\(partly news report, (\d{4})\)/gi, "(আংশিক $1 সালের খবর অনুযায়ী)")
-    .replace(/\(partly news report\)/gi, "(আংশিক খবর অনুযায়ী)")
-    .replace(/\(news report, (\d{4})\)/gi, "($1 সালের খবর অনুযায়ী)")
-    .replace(/\(news report\)/gi, "(খবর অনুযায়ী)");
-}
-
-const HOW_LONG = /(?:[0-9০-৯]+|এক|দুই|তিন|চার|পাঁচ|ছয়|ছয়|সাত|আট|নয়|নয়|দশ|কয়েক|কয়েক)\s*(?:বছর|মাস|সপ্তাহ|দিন)/;
-const FEELING = /কষ্ট|কঠিন|দুশ্চিন্তা|চাপ|ভয়|ভয়|ভয়ের|আশায়|আশায়|অপেক্ষা|একা/;
-/**
- * A first sentence that also tells them to do something, or gives a fact, stays. "তিন মাস বেতন বন্ধ থাকা খুব
- * কষ্টের, আর ভাইয়ের প্রথম কাজ হলো … প্রমাণ জমানো" was dropped whole, warmth and first step together (18 Dec 2026).
- */
-const SAYS_MORE = /:|করুন|দেবেন|যাবেন|নেবেন|টাকা|জরিমানা|প্রথম কাজ|প্রথমে|আজই|জমা|[A-Za-z]{2}|[0-9]{3}/;
-
-/**
- * Drops an opening line of sympathy that repeats a length of time ("two years without news is hard"). The model
- * often ties the time to the wrong thing (he was undocumented for two years, not missing), in spite of being told
- * not to, and the person knows how long it has been.
- */
-export function withoutGarbledSympathy(text: string): string {
-  const first = /^\s*([^।\n]+।)\s*(?=\S)/.exec(text);
-  const line = first?.[1];
-  if (!first || !line || !HOW_LONG.test(line) || !FEELING.test(line) || SAYS_MORE.test(line)) return text;
-  return text.slice(first[0].length).replace(/^(?:তবুও|তবু|তবে|কিন্তু|তাই),?\s+/, "");
-}
-
-/**
- * Whether a reply that should be in Bangla isn't: more Latin letters than Bangla ones, web addresses aside. The
- * rule sits far up in the instructions and the guides are in English, so now and then the model answers a Banglish
- * message in English (a real tester's second question, 18 Dec 2026).
- */
-export function notInBangla(text: string): boolean {
-  const words = text.replace(/\S*\w\.\w\S*/g, "");
-  return (words.match(/[a-z]/gi) ?? []).length > (words.match(/[\u0980-\u09FF]/g) ?? []).length;
-}
-
-/**
- * The final reply: English digits, news markers in Bangla (an English reply keeps "(news report)"), WhatsApp
- * bold as Markdown bold, no stray blank lines.
- */
-export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
-  // A marker copied whole loses the claims it names: the reply has said them already.
-  const digits = numberedBullets(englishDigits(withoutNamedParts(text.trim())));
-  return toMarkdownBold(lang === "en" ? digits : banglaTaka(banglaNewsMarkers(digits))).replace(
-    /\n{3,}/g,
-    "\n\n",
-  );
-}
-
-/**
- * Taka in a Bangla reply is the word after the number ("1,500 টাকা"), as the prompt asks; a reply copying the guides'
- * "Tk 1,500" mixed the two in one list (19 Dec 2026).
- */
-export function banglaTaka(text: string): string {
-  return text.replace(
-    /\bTk\.?\s?(\d[\d,.]*\d|\d)(\s?(?:লাখ|হাজার|কোটি))?(?:\s?টাকা)?/gu,
-    (_all, n: string, scale = "") => `${n}${scale} টাকা`,
-  );
-}
-
-/** A list written with "•" (which WhatsApp doesn't treat as one) is numbered: the prompt's lists are steps or papers. */
-export function numberedBullets(text: string): string {
-  let n = 0;
-  return text
-    .split("\n")
-    .map((line) => {
-      const item = /^\s*•\s+(.*)$/u.exec(line);
-      if (!item) {
-        if (line.trim() !== "") n = 0;
-        return line;
-      }
-      n += 1;
-      return `${n}. ${item[1]}`;
-    })
-    .join("\n");
+/** The final reply: WhatsApp bold as Markdown bold, no stray blank lines. The model's words are left as written. */
+export function tidyAnswer(text: string): string {
+  return toMarkdownBold(text.trim()).replace(/\n{3,}/g, "\n\n");
 }
 
 const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };
@@ -361,13 +267,6 @@ export class AiAnswerer implements Answerer {
       logger.warn("The answer was cut off at the length limit; asking again");
       await again(CUT_OFF);
     }
-    // A price, a pay or any other figure, in the question or the reply, is something to look up: a reply written
-    // without opening a guide came from the short country summaries alone, and said nothing new.
-    if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
-      logger.warn("The answer used figures but looked nothing up; asking again");
-      // Asked again without being made to, it wrote from the summaries once more (manual test, 18 Dec 2026).
-      await again(NOTHING_OPENED, true);
-    }
     // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
     // didn't open was taken for an invented figure, which cost a whole second try.
     const badNumbers = () =>
@@ -378,12 +277,10 @@ export class AiAnswerer implements Answerer {
     const badLinks = () => unsupportedLinks(text, [...checkedAgainst(), promptTemplate()]);
     let unsupported = badNumbers();
     const links = badLinks();
-    const turned = turnedRatios(text, checkedAgainst());
-    const wrongScript = input.lang === "bn" && notInBangla(text);
-    const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript;
+    const retried = unsupported.length > 0 || links.length > 0;
     if (retried) {
       logger.warn(
-        { numbers: unsupported.length, links: links.length, turned: turned.length, wrongScript },
+        { numbers: unsupported.length, links: links.length },
         "Answer failed a check; asking again",
       );
       await again(
@@ -395,10 +292,6 @@ export class AiAnswerer implements Answerer {
           links.length > 0 &&
             `A first draft gave web addresses that are in nothing it read: ${links.join(", ")}. Give only an ` +
               "address you find in a guide or a search result.",
-          turned.length > 0 &&
-            `A first draft turned a ratio over: what you read says ${turned.map((n) => `${n} of every 100`).join(", ")}. ` +
-              'Write it as "প্রতি 100 জনে … জন".',
-          wrongScript && "A first draft wasn't in Bangla. Write it in Bangla, in Bangla script.",
         ]
           .filter(Boolean)
           .join("\n\n"),
@@ -410,9 +303,7 @@ export class AiAnswerer implements Answerer {
     }
     const withVideoLink = withVideo(text, session.people ?? [], input.lang);
     return {
-      text: withoutGarbledSympathy(
-        tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang), input.lang),
-      ),
+      text: tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang)),
       costUsd: cost + (session.searchCost ?? 0),
       trace: {
         seen: session.seen,
@@ -440,15 +331,13 @@ export class AiAnswerer implements Answerer {
       emit,
       passes: (raw) => {
         if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(raw))) return false;
-        if (input.lang === "bn" && notInBangla(raw)) return false;
         const against = checkedAgainst();
         return (
           unsupportedNumbers(raw.replace(/\[[^\]\n]*\]/g, " "), against).length === 0 &&
-          unsupportedLinks(raw, [...against, promptTemplate()]).length === 0 &&
-          turnedRatios(raw, against).length === 0
+          unsupportedLinks(raw, [...against, promptTemplate()]).length === 0
         );
       },
-      tidy: (raw) => withoutGarbledSympathy(tidyAnswer(withVideo(raw, [], input.lang), input.lang)),
+      tidy: (raw) => tidyAnswer(withVideo(raw, [], input.lang)),
     });
   }
 

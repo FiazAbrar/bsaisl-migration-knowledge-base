@@ -1,15 +1,7 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { z } from "zod";
-import {
-  AiAnswerer,
-  costOf,
-  englishDigits,
-  tidyAnswer,
-  toMarkdownBold,
-  withCachePoint,
-  withoutGarbledSympathy,
-} from "../../src/ai/answerer.ts";
+import { AiAnswerer, costOf, tidyAnswer, toMarkdownBold, withCachePoint } from "../../src/ai/answerer.ts";
 import { createMemoryUpdater, fitProfile, profileOutput } from "../../src/ai/memory.ts";
 import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { figuresIn, statusToldFor, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
@@ -138,33 +130,6 @@ describe("helpers", () => {
     expect(toMarkdownBold("Send *delete my data* now")).toBe("Send **delete my data** now");
     expect(toMarkdownBold("* a list item")).toBe("* a list item");
     expect(toMarkdownBold("already **bold** here")).toBe("already **bold** here");
-  });
-  it("writes every digit in English and tidies the reply", () => {
-    expect(englishDigits("১৫ নভেম্বর 2026, ১,৫৪,০০০ টাকা")).toBe("15 নভেম্বর 2026, 1,54,000 টাকা");
-    expect(tidyAnswer(["  *খরচ* ১৬৫০০০", "", "", "", "সূত্র: গাইড  "].join("\n"))).toBe(
-      ["**খরচ** 165000", "", "সূত্র: গাইড"].join("\n"),
-    );
-  });
-  it("turns a leaked news marker into Bangla", () => {
-    expect(tidyAnswer("ফেরত পাঠানো হয় (news report)। আগে (news report, 2021)")).toBe(
-      "ফেরত পাঠানো হয় (খবর অনুযায়ী)। আগে (2021 সালের খবর অনুযায়ী)",
-    );
-  });
-  it("turns a leaked 'partly' marker into Bangla too", () => {
-    expect(tidyAnswer("খরচ 9,000 টাকার বেশি নয় (partly news report)। আগে (partly news report, 2023)")).toBe(
-      "খরচ 9,000 টাকার বেশি নয় (আংশিক খবর অনুযায়ী)। আগে (আংশিক 2023 সালের খবর অনুযায়ী)",
-    );
-  });
-  it("keeps the news marker in English in a reply in English", () => {
-    expect(tidyAnswer("Brokers charge more (news report).", "en")).toBe("Brokers charge more (news report).");
-  });
-  it("drops the claim a copied 'partly' marker names, in either language", () => {
-    const leaked =
-      "Najiz-এ আবেদন করা যায় (partly news report; only this is reported: «The ministry (June 2026): no lawsuit»)।";
-    expect(tidyAnswer(leaked)).toBe("Najiz-এ আবেদন করা যায় (আংশিক খবর অনুযায়ী)।");
-    expect(
-      tidyAnswer("Apply on Najiz (partly news report, 2023; only this is reported: «a»; «b»).", "en"),
-    ).toBe("Apply on Najiz (partly news report, 2023).");
   });
   it("tells the AI the reply language every time", () => {
     const ctx = { context: emptyContext, channel: "whatsapp" };
@@ -342,42 +307,8 @@ describe("AiAnswerer", () => {
     expect(answer.trace?.unsupported).toEqual([]);
   });
 
-  it("asks again when a question about money was answered without opening a guide", async () => {
-    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
-    const { model, prompts } = scripted([
-      text("Don't pay until it is checked."),
-      toolCall(
-        "read_sections",
-        { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] },
-        "c1",
-      ),
-      text("Reports say fees are capped at 165,000 taka."),
-    ]);
-    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
-      input("dalal wants 500,000 taka, ok?"),
-    );
-    expect(answer.text).toBe("Reports say fees are capped at 165,000 taka.");
-    expect(JSON.stringify(prompts.at(-1))).toContain("without opening any guide section");
-    expect(answer.trace?.sections).toHaveLength(1);
-  });
-
   // Manual test, 18 Dec 2026: "based on everything I've told you" was answered twice without opening a section,
   // from the one-minute summaries alone, and announced a wrong "correction" of an earlier cost range.
-  it("makes the second try open sections first, and sends the answer temperature on every call", async () => {
-    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
-    const { model, calls } = scripted([
-      text("Don't pay until it is checked."),
-      toolCall("read_sections", { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] }),
-      text("The cap is 165,000 taka."),
-    ]);
-    await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000, temperature: 0.3 }).answer(
-      input("dalal wants 500,000 taka, ok?"),
-    );
-    expect(calls[0]?.toolChoice).toEqual({ type: "auto" });
-    expect(calls[1]?.toolChoice).toEqual({ type: "tool", toolName: "read_sections" });
-    expect(calls[2]?.toolChoice).toEqual({ type: "auto" });
-    expect(calls.map((c) => c.temperature)).toEqual([0.3, 0.3, 0.3]);
-  });
 
   it("leaves a reply without figures alone when no guide was needed", async () => {
     const { model } = scripted([text("You're welcome.")]);
@@ -507,29 +438,5 @@ describe("withCachePoint", () => {
     const first = withCachePoint([{ role: "user", content: "hi" }, results("a", "b", "c")]);
     const next = withCachePoint([...first, results("d", "e")]);
     expect(marks(next)).toEqual([false, false, false, false, false, true]);
-  });
-});
-
-describe("withoutGarbledSympathy", () => {
-  it("drops an opening that repeats how long it has been", () => {
-    expect(withoutGarbledSympathy("দুই বছর খবর না পেয়ে থাকা খুব কষ্টের। আজই ফোন করুন।")).toBe("আজই ফোন করুন।");
-    expect(withoutGarbledSympathy("সাত মাস এভাবে থাকা খুব কঠিন। তবু পথ আছে।")).toBe("পথ আছে।");
-  });
-
-  it("keeps sympathy without a time, and openings that say more", () => {
-    for (const t of [
-      "খবর না পেয়ে অপেক্ষা করা খুব কঠিন। আজই ফোন করুন।",
-      "দুই বছর ধরে চাপ, তাই আজই 16699 নম্বরে ফোন করুন। এটা ফ্রি।",
-      "সাত মাস পার হলে জরিমানা হয়, এটা ভয়ের। ফোন করুন।",
-      "আপনার ভয়টা ঠিক: কৃষি ভিসায় 9 মাস পরে ফিরতে হয়। কাগজ দেখুন।",
-      "দুই বছর খবর না পেয়ে থাকা খুব কষ্টের।",
-    ])
-      expect(withoutGarbledSympathy(t)).toBe(t);
-  });
-
-  it("keeps a warm opening that goes on to the first step (Phase 3, a brother unpaid for three months)", () => {
-    const t =
-      "তিন মাস বেতন বন্ধ থাকা খুব কষ্টের, আর ভাইয়ের প্রথম কাজ হলো কাজ ছেড়ে না যাওয়া এবং প্রমাণ জমানো। কাজে যাওয়া বন্ধ করবেন না।";
-    expect(withoutGarbledSympathy(t)).toBe(t);
   });
 });
