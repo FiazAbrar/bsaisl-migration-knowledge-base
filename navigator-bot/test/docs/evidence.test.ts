@@ -706,19 +706,34 @@ describe("the whole workflow in the chat", () => {
     expect(await state()).toBeFalsy();
   });
 
-  it("job offer → session for its employer; screenshot of another company → red flag", async () => {
+  it("outside a company check, a job offer goes to the answering model, not to the register check", async () => {
     const reader = new Reader();
-    const c = chat(reader);
-    reader.next = reading({ kind: "job_offer", websiteShown: "", companies: [company()] });
+    let read = 0;
+    reader.read = async () => {
+      read++;
+      return {
+        reading: reading({ kind: "job_offer", websiteShown: "", companies: [company()] }),
+        costUsd: 0,
+      };
+    };
+    const answerer = new StandInAnswerer("An offer from Al Faisal Trading.");
+    const guard = new Guard(database.db);
+    const v = verifier();
+    const c = new Conversation({
+      kb: () => kb,
+      store,
+      guard,
+      answerer,
+      contextTokenBudget: 3000,
+      files: { maxBytes: 1024 },
+      checkFlow: new CheckFlow({ verifier: v, store, guard, catalog: CATALOG, readsScreenshots: true }),
+      docFlow: new DocFlow({ reader, verifier: v, catalog: CATALOG, guard, maxBytes: 1024 }),
+    });
     const offer = await send(c);
-    expect(offer?.text).toContain(EVIDENCE_ASK.en);
-    expect(openEvidence(await state())).toMatchObject({ country: "sa", number: "1010123456" });
-
-    reader.next = reading({ companies: [company({ number: "2050777777", name: "Other Co" })] });
-    const shot = await send(c);
-    expect(shot?.text).toContain("🚩");
-    expect(shot?.text).toContain("2050777777");
-    expect(await state()).toBeNull();
+    expect(offer?.text).toBe("An offer from Al Faisal Trading.");
+    expect(read).toBe(0);
+    expect(answerer.inputs[0]?.file?.mediaType).toBe("image/png");
+    expect(await state()).toBeFalsy();
   });
 });
 

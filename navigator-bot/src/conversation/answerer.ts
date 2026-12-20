@@ -1,4 +1,5 @@
 /** What turns a question into an answer. The bot's is AiAnswerer (src/ai/answerer.ts); tests use a stand-in. */
+import type { ReadableType } from "../docs/reader.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel } from "../memory/store.ts";
 import type { ConversationContext } from "./context.ts";
@@ -12,8 +13,18 @@ export interface AnswerInput {
   lang: Lang;
   kb: KnowledgeBase;
   context: ConversationContext;
+  /**
+   * A photo, screenshot or PDF sent with the message (`text` is then its caption, maybe empty): the answering model
+   * reads it with the text, as part of the person's message. Held in memory for this answer only, never stored.
+   */
+  file?: AttachedFile;
   /** The web page's live view while the reply is worked out. */
   live?: LiveView;
+}
+
+export interface AttachedFile {
+  data: Uint8Array;
+  mediaType: ReadableType;
 }
 
 /** What the bot is doing while it works out a reply, shown on the web page until the reply's text comes. */

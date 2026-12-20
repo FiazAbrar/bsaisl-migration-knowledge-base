@@ -279,6 +279,33 @@ describe("AiAnswerer", () => {
     expect(answer.trace?.redone).toEqual([]);
   });
 
+  it("a photo sent with the message reaches the model as a file part of the last user message, after the cache points", async () => {
+    const { model, prompts } = scripted([text("The offer says SR 1,200 a month for a cleaner.")]);
+    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer({
+      ...input("is this ok?"),
+      file: { data: new Uint8Array([1, 2, 3]), mediaType: "image/jpeg" },
+    });
+    // The paper's own figures are said back without a retry: nothing here can check them against it.
+    expect(answer.text).toBe("The offer says SR 1,200 a month for a cleaner.");
+    expect(answer.trace?.redone).toEqual([]);
+    expect(prompts).toHaveLength(1);
+    const sent = prompts[0] as { role: string; content: unknown; providerOptions?: unknown }[];
+    const last = sent.at(-1) as {
+      role: string;
+      content: { type: string; mediaType?: string; text?: string }[];
+    };
+    expect(last.role).toBe("user");
+    expect(last.content.map((p) => p.type)).toEqual(["file", "text"]);
+    expect(last.content[0]?.mediaType).toBe("image/jpeg");
+    expect(last.content[1]?.text).toBe("is this ok?");
+    // The system part keeps its two cache points, both before the file.
+    const systems = sent.filter((m) => m.role === "system");
+    expect(systems.every((m) => JSON.stringify(m.providerOptions ?? {}).includes("cacheControl"))).toBe(true);
+    expect(sent.findIndex((m) => m.role === "user")).toBeGreaterThan(
+      sent.findLastIndex((m) => m.role === "system"),
+    );
+  });
+
   it("asks again when the answer has a number the guides don't contain", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([

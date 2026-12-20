@@ -104,7 +104,7 @@ export async function buildApp({
           timeoutMs: Math.max(config.ai.timeoutMs, 60_000),
         })
       : undefined;
-  // One checker for the chat's "check company" flow, the document check and the API, so they share limits.
+  // One checker for the chat's "check company" flow (with its screenshot step) and the API, so they share limits.
   // Registers published only as one big file (Serbia, Mongolia) are kept in the database and searched there.
   const registers = new PgRegisterStore(database.db);
   const verifier =
@@ -163,6 +163,8 @@ export async function buildApp({
     defer: waitUntil,
     ...(afterAnswer ? { afterAnswer } : {}),
     ...(checkFlow ? { checkFlow } : {}),
+    // A photo or PDF sent in the chat goes to the answering model with the message (same switch and size limit).
+    ...(docReader ? { files: { maxBytes: config.docs.maxBytes } } : {}),
     ...(docFlow ? { docFlow } : {}),
     ...(visaFlow ? { visaFlow } : {}),
     ...(voiceFlow ? { voiceFlow } : {}),

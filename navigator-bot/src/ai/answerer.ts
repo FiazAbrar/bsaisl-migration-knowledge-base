@@ -93,6 +93,21 @@ export interface AiAnswererOptions {
   thinks?: boolean;
 }
 
+/**
+ * The person's new message. A photo or PDF they sent is part of it, as in any chat app: the model reads the file with
+ * their caption. It comes last, after every cache point but the step's own (withCachePoint), and is never stored.
+ */
+export function userMessage(input: Pick<AnswerInput, "text" | "file">): ModelMessage {
+  if (!input.file) return { role: "user", content: input.text };
+  return {
+    role: "user",
+    content: [
+      { type: "file", data: input.file.data, mediaType: input.file.mediaType },
+      ...(input.text.trim() ? [{ type: "text" as const, text: input.text }] : []),
+    ],
+  };
+}
+
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
 export function toMarkdownBold(text: string): string {
   return text.replace(/(?<![*\w])\*(?![\s*])([^*\n]+?)(?<!\s)\*(?![*\w])/g, "**$1**");
@@ -274,7 +289,7 @@ export class AiAnswerer implements Answerer {
         (t): ModelMessage =>
           t.role === "user" ? { role: "user", content: t.text } : { role: "assistant", content: t.text },
       ),
-      { role: "user", content: input.text },
+      userMessage(input),
     ];
 
     // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
@@ -328,11 +343,15 @@ export class AiAnswerer implements Answerer {
     }
     // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
     // didn't open was taken for an invented figure, which cost a whole second try.
+    // A paper they sent shows its own figures (a salary, a fee), and nothing here can check those against it: with a
+    // file the number check is off, so the reply can say what the paper says. Links are still checked.
     const badNumbers = () =>
-      unsupportedNumbers(
-        text.replace(/\[[^\]\n]*\]|(?:সূত্র|Source)[:* \t]+[\d, ]+$/gm, " "),
-        checkedAgainst(),
-      );
+      input.file
+        ? []
+        : unsupportedNumbers(
+            text.replace(/\[[^\]\n]*\]|(?:সূত্র|Source)[:* \t]+[\d, ]+$/gm, " "),
+            checkedAgainst(),
+          );
     const badLinks = () => unsupportedLinks(text, [...checkedAgainst(), promptTemplate()]);
     let unsupported = badNumbers();
     const links = badLinks();
@@ -396,10 +415,12 @@ export class AiAnswerer implements Answerer {
     return new LiveGate({
       emit,
       passes: (raw) => {
-        if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(raw))) return false;
+        if (session.seen.length === 0 && !input.file && (hasAmount(input.text) || hasAmount(raw)))
+          return false;
         const against = checkedAgainst();
         return (
-          unsupportedNumbers(raw.replace(/\[[^\]\n]*\]/g, " "), against).length === 0 &&
+          (input.file !== undefined ||
+            unsupportedNumbers(raw.replace(/\[[^\]\n]*\]/g, " "), against).length === 0) &&
           unsupportedLinks(raw, [...against, promptTemplate()]).length === 0
         );
       },
