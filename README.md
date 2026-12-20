@@ -1,4 +1,4 @@
-# Working abroad from Bangladesh
+# BSAISL migration knowledge base
 
 A knowledge base about working abroad from Bangladesh: how to go, what it costs, what the work pays, how to spot a fake visa or a cheating broker, what to do when something goes wrong abroad, how to send money home, and how to come back. It is built from laws, government sites, newspapers, studies and the stories of people who went.
 
