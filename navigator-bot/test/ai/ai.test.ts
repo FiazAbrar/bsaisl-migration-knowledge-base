@@ -357,6 +357,24 @@ describe("AiAnswerer", () => {
     expect(answer.trace?.redone).toEqual([]);
   });
 
+  // 20 Dec 2026: an English question came back in Bangla after the edit.
+  it("sends the draft when the edit changes the reply's language", async () => {
+    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
+    const draft =
+      "Yes, you can go.\n\n- First your name goes on OEP.\n- Then a job, the medical and the visa, then BMET " +
+      "clearance and your flight.\n\nWhat work do you do?";
+    const { model } = scripted([
+      toolCall("read_sections", { they_are: "starting", case_words: [], section_ids: [section?.id] }),
+      text(draft),
+      text("হ্যাঁ, যেতে পারেন। প্রথমে OEP-তে নাম, তারপর চাকরি, মেডিকেল, ভিসা, BMET ছাড়পত্র আর ফ্লাইট। আপনি কী কাজ করেন?"),
+    ]);
+    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
+      input("I want to work in Qatar. What do I do?"),
+    );
+    expect(answer.text).toBe(draft);
+    expect(answer.trace?.redone[0]).toContain("edit: Write the bullets");
+  });
+
   it("asks again when the answer has a number the guides don't contain", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([

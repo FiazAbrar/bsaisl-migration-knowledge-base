@@ -5,7 +5,7 @@
  */
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, banglaTaka, numberedBullets, tidyAnswer } from "../../src/ai/answerer.ts";
+import { AiAnswerer, banglaTaka, inLanguage, numberedBullets, tidyAnswer } from "../../src/ai/answerer.ts";
 import { unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { questionsAsked, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
 import { hasSourceLine, withoutSourceLine } from "../../src/ai/source-line.ts";
@@ -352,5 +352,14 @@ describe("the source line people don't see", () => {
     const plain = "The source of the money is your employer: say so if asked.";
     expect(hasSourceLine(plain)).toBe(false);
     expect(withoutSourceLine(plain)).toBe(plain);
+  });
+});
+
+describe("reply language", () => {
+  it("tells an English reply from a Bangla one, web addresses aside", () => {
+    expect(inLanguage("Register on OEP at employee.oep.gov.bd first.", "en")).toBe(true);
+    expect(inLanguage("OEP-তে নাম তুলে নিতে পারেন, employee.oep.gov.bd ঠিকানায়।", "bn")).toBe(true);
+    expect(inLanguage("OEP-তে নাম তুলে নিতে পারেন।", "en")).toBe(false);
+    expect(inLanguage("Register on OEP first.", "bn")).toBe(false);
   });
 });

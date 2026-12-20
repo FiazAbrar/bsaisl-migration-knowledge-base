@@ -23,3 +23,23 @@ Seen in the replies:
 - B1 t2 still has a count of people and a date after the edit.
 
 The log kept only the first 48 letters of each change, so it doesn't show which sentences of the first drafts were caught; it now keeps 400.
+
+## Result (run 2, 20 Dec, $0.31, same 10 messages, after the "everything at once" fix; `raw2/`)
+
+10 replies: 8 edited, none written again, 2 sent as first written. No better than run 1 (7 of 10): telling the model what is checked does not get its first drafts through.
+
+The log now shows the sentences caught. Dates and news words (4 replies) were the model's own doing, not a strict check: "9 নভেম্বর 2026-এর তথ্য অনুযায়ী … খোলা", "বন্ধ বলে খবরে এসেছে", "নভেম্বরের তথ্য অনুযায়ী", "তথ্য 18 ডিসেম্বর 2026 পর্যন্ত যাচাই করা", "2020 সালের 1,65,000 টাকা". The prompt asks for exactly these everywhere else (news said as reported, an "as of" date as তথ্য অনুযায়ী) and forbids them only for someone starting out; the model follows the general rule. Too long: 3; orders: 2; one each for two questions, the rule for women, the police clearance, a list given twice, a price.
+
+Seen in the replies:
+- B4 t2 ("shob eksathe bolen, khoroch shoho") is now taken as a request: no list again, the order, their own costs and the agency's charge. It took 47.7 s and says "গাইডে তা লেখা নেই" twice.
+- B3 t1, asked in English, came out of the edit in Bangla, 166 words, with a raw "**উৎস:**" line: the editor changed the language. The change it was given has a Bangla word in it ("এখন").
+- B2 t2: the edit was asked to add the rule for women and the reply has none; it also keeps a count of people and a date.
+- B3 t2: the model is told 130 words, but the check asks for 110 once another change is needed.
+
+## Which edits were needed (both runs, no model calls; `sort-edits.mjs`)
+
+Each redone reply is sorted by its reasons. Needed: a reason whose miss could cost the person money, a step or the whole way (prices to a beginner, the way or registering left out, registering called free, a police clearance too early, a rule for women, the agency's charge, a missing paper, a list given twice). Cosmetic: wording, length or form (a date or news word, too long, orders, two questions, bullets, "the guide has nothing").
+
+20 replies: 5 sent as written, 6 edits needed, 9 cosmetic only. So 9 of the 15 edits (60%) only polished a reply that was usable as written.
+
+Limits: the sort is by the reason code fired, not by reading each first draft, and run 1's log kept only the start of each reason. "A date or news word" is counted cosmetic, but one such edit (B1 t2) left a count of people and a date in anyway. In one needed edit (run 2, Kuwait) the rule for women was asked for and not added.

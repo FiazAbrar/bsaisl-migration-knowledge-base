@@ -141,6 +141,14 @@ export function notInBangla(text: string): boolean {
 }
 
 /**
+ * Whether a reply is in the language it should be. The edit call is told to keep the reply's language, yet once turned an
+ * English reply into Bangla (first-draft test, 20 Dec 2026); such an edit is thrown away and the draft is sent.
+ */
+export function inLanguage(text: string, lang: "en" | "bn"): boolean {
+  return notInBangla(text) === (lang === "en");
+}
+
+/**
  * The final reply: English digits, news markers in Bangla (an English reply keeps "(news report)"), WhatsApp
  * bold as Markdown bold, no stray blank lines.
  */
@@ -470,9 +478,14 @@ export class AiAnswerer implements Answerer {
         // With the sentences a change quotes, so a log shows what the first draft said.
         redone.push(...changes.map((c) => `edit: ${c.slice(0, 400)}`));
         const edited = await this.edit(editRequest(text, input.text, changes)).catch(() => undefined);
-        // An edit that brings in a number the guides don't have, or loses a paper from the list, is not used.
+        // An edit that brings in a number the guides don't have, loses a paper from the list, or changes the reply's
+        // language, is not used.
+        const lostLanguage = edited !== undefined && !inLanguage(edited.text, input.lang);
+        if (lostLanguage)
+          logger.warn({ lang: input.lang }, "The edit changed the reply's language; the draft is sent");
         if (
           edited &&
+          !lostLanguage &&
           unsupportedNumbers(edited.text, checkedAgainst()).length === 0 &&
           (!asking || session.hasTheList || keepsTheList(text, edited.text))
         )
