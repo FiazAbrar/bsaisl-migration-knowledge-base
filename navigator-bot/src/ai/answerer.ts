@@ -23,7 +23,7 @@ import { unsupportedNumbers, withoutUnconfirmed } from "./numbers.ts";
 import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
 import { sourceLineFor } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
-import { recordWeb, webSoFar, withoutPastedExcerpts } from "./web-search.ts";
+import { recordWeb, webSoFar, withCitedPages, withoutPastedExcerpts } from "./web-search.ts";
 
 export const MAX_STEPS = 8;
 /**
@@ -67,6 +67,15 @@ export function lastRequestTokens(total: number, prefix: number): number {
 const REPLY_CHARS = 200;
 
 const NO_TEXT = "The model returned no text";
+
+/** No reply was written; what was looked up on the way is kept, so asking again goes on from there. */
+class NoText extends Error {
+  readonly read: ModelMessage[];
+  constructor(read: ModelMessage[]) {
+    super(NO_TEXT);
+    this.read = read;
+  }
+}
 const CUT_OFF =
   "A first draft was cut off at the length limit. Write the whole answer shorter, with the same source marks.";
 
@@ -317,10 +326,13 @@ export class AiAnswerer implements Answerer {
     };
     // Now and then the model ends without writing a reply (seen once in 41 eval answers): try once more
     // before the person gets an error message.
+    // A step that searched the web and wrote nothing ends the loop too: what it found is kept, so this goes on from
+    // there instead of starting the answer again.
     const first = await this.generate(system, messages, input, session, live).catch((err: Error) => {
       if (err.message !== NO_TEXT) throw err;
-      logger.warn("The model returned no text; asking again");
-      return this.generate(system, messages, input, session, live);
+      const read = err instanceof NoText ? err.read : [];
+      logger.warn({ goesOn: read.length > 0 }, "The model returned no text; asking again");
+      return this.generate(system, [...messages, ...read], input, session, live);
     });
     live?.gate?.stop();
     // The person wants a check: the check answers, in its own fixed words. Nothing the AI wrote is used.
@@ -557,9 +569,16 @@ export class AiAnswerer implements Answerer {
         },
         "The last step wrote no text",
       );
-      text = result.steps.findLast((st) => st.text.trim().length >= REPLY_CHARS)?.text ?? "";
-      if (!text.trim()) throw new Error(NO_TEXT);
-    }
+      const wrote = result.steps.findLast((st) => st.text.trim().length >= REPLY_CHARS);
+      if (!wrote)
+        throw new NoText(
+          result.responseMessages.slice(
+            0,
+            result.responseMessages.findLastIndex((m) => m.role === "tool") + 1,
+          ),
+        );
+      text = withCitedPages(wrote.text, wrote.sources);
+    } else text = withCitedPages(text, result.steps.at(-1)?.sources);
     return {
       text,
       cost,

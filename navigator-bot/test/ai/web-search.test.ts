@@ -2,7 +2,13 @@ import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { AiAnswerer, lastRequestTokens } from "../../src/ai/answerer.ts";
 import { siteKind } from "../../src/ai/trusted-news.ts";
-import { recordWeb, webSearchTool, webSoFar, withoutPastedExcerpts } from "../../src/ai/web-search.ts";
+import {
+  recordWeb,
+  webSearchTool,
+  webSoFar,
+  withCitedPages,
+  withoutPastedExcerpts,
+} from "../../src/ai/web-search.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 
@@ -20,13 +26,13 @@ const usage = {
   outputTokens: { total: 5, text: 5, reasoning: 0 },
 };
 /** A page a search returned, as the provider gives it (an OpenRouter url_citation). */
-const source = (url: string, title = "", content = "") => ({
+const source = (url: string, title = "", content = "", endIndex = 0) => ({
   type: "source" as const,
   sourceType: "url" as const,
   id: url,
   url,
   title,
-  providerMetadata: { openrouter: { content } },
+  providerMetadata: { openrouter: { content, startIndex: 0, endIndex } },
 });
 const says = (text: string, cost = 0.001, urls: string[] = []) =>
   ({
@@ -85,12 +91,34 @@ describe("the model's own web search", () => {
   });
   const webSearch = webSearchTool("test-key");
 
-  it("is OpenRouter's server tool on Exa, with page text capped per page and per request", () => {
+  it("is OpenRouter's server tool on Exa, capped per page, per search and per request; native is one switch away", () => {
     expect(webSearch).toMatchObject({
       type: "provider",
       id: "openrouter.web_search",
-      args: { parameters: { engine: "exa", max_results: 4, max_characters: 1500, max_total_results: 8 } },
+      args: {
+        parameters: {
+          engine: "exa",
+          max_results: 4,
+          max_characters: 1500,
+          max_total_results: 8,
+          max_uses: 2,
+        },
+      },
     });
+    expect(webSearchTool("k", "native")).toMatchObject({ args: { parameters: { engine: "native" } } });
+  });
+
+  it("puts the cited pages at the end of the paragraph the citation points into, three at most, official first", () => {
+    const text = "First paragraph, about the ban.\n\nSecond paragraph, about fees.\n\nWhere are you going?";
+    const at = text.indexOf("fees") + 2;
+    const pages = ["a", "b", "c", "d"].map((x) => source(`https://news.example/${x}`, x, "", at));
+    expect(withCitedPages(text, [...pages, source(BMET, "BMET", "", at), source(STAR, "Star", "", 5)])).toBe(
+      `First paragraph, about the ban. ⟨web ${STAR}⟩\n\nSecond paragraph, about fees. ⟨web ${BMET}⟩ ` +
+        "⟨web https://news.example/a⟩ ⟨web https://news.example/b⟩\n\nWhere are you going?",
+    );
+    // No usable offset: the last paragraph that isn't a question. One already written out is left alone.
+    expect(withCitedPages(text, [source(STAR)])).toBe(text.replace("fees.", `fees. ⟨web ${STAR}⟩`));
+    expect(withCitedPages(`See ${STAR}.`, [source(STAR)])).toBe(`See ${STAR}.`);
   });
 
   it("counts only the last request of a step that searched against the 100k line", () => {
@@ -123,18 +151,21 @@ describe("the model's own web search", () => {
     expect(webSoFar([])).toBeUndefined();
   });
 
-  it("searches in the same step as reading the guides, and its pages become dated source chips", async () => {
+  it("searches in the same step as reading the guides, and the pages it cites become source chips", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
+    const reply = "The guide's answer. The Daily Star reported a reopening.\n\nBMET has a notice.";
     const { model, sent, tools } = scripted(
       calls("read_sections", { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] }, [
         source(STAR, "Malaysia reopens", "Malaysia reopened to Bangladeshi workers."),
       ]),
-      says(
-        `The guide's answer. The Daily Star reported a reopening ⟨web ${STAR} 2026-12-18⟩. A made-up page ` +
-          "⟨web https://fake.example/x 2026-12-01⟩. BMET's notice (https://bmet.gov.bd/notice/123).",
-        0.012,
-        [BMET],
-      ),
+      {
+        ...(says(reply, 0.012) as object),
+        content: [
+          { type: "text", text: reply },
+          source(STAR, "Malaysia reopens", "", reply.indexOf("reopening")),
+          source(BMET, "Notice", "", reply.length),
+        ],
+      } as never,
     );
     const answer = await new AiAnswerer({ model, webSearch, timeoutMs: 10_000 }).answer(
       input("Is Malaysia open now?"),
@@ -145,32 +176,25 @@ describe("the model's own web search", () => {
     expect(tools[0]).toBe(tools[1]);
     expect(tools[0]).toContain("openrouter.web_search");
     expect(answer.text).toContain("reported a reopening [1].");
-    expect(answer.text).toContain("BMET's notice [2].");
-    expect(answer.text).not.toContain("fake.example");
-    expect(answer.text).toContain("[1] [The Daily Star, 18 December 2026](");
+    expect(answer.text).toContain("BMET has a notice [2].");
+    expect(answer.text).toContain("[1] [The Daily Star](");
     expect(answer.text).toContain("[2] ✓ [bmet.gov.bd](");
     expect(answer.trace?.web).toEqual([STAR, BMET]);
     expect(answer.costUsd).toBeCloseTo(0.001 + 0.012);
   });
 
   it("lists the pages as numbered sources on WhatsApp", async () => {
-    const { model } = scripted(says(`Reported ⟨web ${STAR} 2026-12-18⟩.`, 0.01, [STAR]));
+    const { model } = scripted(says("Reported.", 0.01, [STAR]));
     const answer = await new AiAnswerer({ model, webSearch, timeoutMs: 10_000 }).answer(
       input("Is Malaysia open now?", "whatsapp"),
     );
-    expect(answer.text).toContain(`Sources:\n[1] The Daily Star, 18 December 2026 · ${STAR}`);
+    expect(answer.text).toContain(`Reported [1].\n\nSources:\n[1] The Daily Star · ${STAR}`);
   });
 });
 
 describe("a last step that writes nothing", () => {
-  it("takes the reply from the last step that wrote one, without asking again", async () => {
-    const reply = "The guide's answer, long enough to be a reply. ".repeat(6);
-    const { model, sent } = scripted(calls("guide_contents", { countries: ["Oman"] }, []), says(""));
-    // The first step writes the reply and calls a tool; the second writes nothing.
-    const first = JSON.parse(JSON.stringify(calls("guide_contents", { countries: ["Oman"] })));
-    first.content.unshift({ type: "text", text: reply });
-    const twice = scripted(first as never, says(""));
-    const answer = await new AiAnswerer({ model: twice.model, timeoutMs: 10_000 }).answer({
+  const ask = (model: MockLanguageModelV4) =>
+    new AiAnswerer({ model, timeoutMs: 10_000 }).answer({
       channel: "web",
       userKey: "u",
       text: "Is Oman open?",
@@ -178,9 +202,27 @@ describe("a last step that writes nothing", () => {
       kb,
       context: { profile: {}, summary: "", turns: [], overflow: undefined },
     });
-    expect(answer.text).toContain("The guide's answer");
+
+  it("takes the reply from the last step that wrote one, without asking again", async () => {
+    const first = JSON.parse(JSON.stringify(calls("guide_contents", { countries: ["Oman"] })));
+    first.content.unshift({
+      type: "text",
+      text: "The guide's answer, long enough to be a reply. ".repeat(6),
+    });
+    const twice = scripted(first as never, says(""));
+    expect((await ask(twice.model)).text).toContain("The guide's answer");
     expect(twice.sent).toHaveLength(2);
-    expect(sent).toHaveLength(0);
-    void model;
+  });
+
+  it("goes on from what it looked up, instead of starting the answer again", async () => {
+    const { model, sent } = scripted(
+      calls("guide_contents", { countries: ["Oman"] }),
+      says(""),
+      says("Written at last."),
+    );
+    expect((await ask(model)).text).toContain("Written at last.");
+    // The third request already holds the first step's tool result.
+    expect(sent).toHaveLength(3);
+    expect(sent[2]).toContain("guide_contents");
   });
 });

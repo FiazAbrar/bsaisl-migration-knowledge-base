@@ -36,9 +36,10 @@ Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
 Prices are OpenRouter's list prices on 3 Dec 2026 (voice: 8 Dec 2026)
 (`https://openrouter.ai/api/v1/models`). Model ids are OpenRouter's; that same address lists them all.
 
-Web search is the answering model's own: Anthropic's search, through OpenRouter's `openrouter:web_search` server tool
-with the native engine (`src/ai/web-search.ts`), at most 2 searches a request. Anthropic charges $10 per 1,000 searches,
-and the pages it reads count as input tokens. Both are in the request's own cost, so the daily budget counts them.
+Web search is the answering model's own: OpenRouter's `openrouter:web_search` server tool on Exa
+(`src/ai/web-search.ts`; the engine is set in `src/ai/models.ts`, `WEB_SEARCH_ENGINE`). At most 4 pages of 1,500
+characters a search and 8 pages a request, so a search adds about 1.5k tokens in English and 3k in Bangla. Exa costs
+$0.007 a search. Both are in the request's own cost, so the daily budget counts them.
 
 ## Voice notes
 

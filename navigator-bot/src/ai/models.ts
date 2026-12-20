@@ -20,6 +20,13 @@ export const MODELS = {
 } as const;
 
 /**
+ * The engine behind the answering model's web search (web-search.ts): "exa", whose page text can be capped, or
+ * "native" (Anthropic's own search), which added about 25k tokens a search and pushed requests past 200k (manual test,
+ * 21 Dec 2026). Switch back here once native search can be kept small.
+ */
+export const WEB_SEARCH_ENGINE: "exa" | "native" = "exa";
+
+/**
  * No limit is set on how long the AI may think or write. Haiku 5.5 thinks before it answers, about 2,000 tokens
  * on a hard question, and any limit counts that too: at 3,000, answers stopped mid-sentence, and at 300 the
  * bot couldn't save what it had learned about a person. How long an answer should be is said in the prompt.
