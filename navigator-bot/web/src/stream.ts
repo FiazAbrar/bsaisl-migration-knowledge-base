@@ -7,6 +7,7 @@ export interface StreamChunk {
   type: string;
   delta?: string;
   errorText?: string;
+  data?: { title?: string };
 }
 
 /** Parse one SSE `data:` payload; undefined for comments, keep-alives and the final [DONE]. */
@@ -28,6 +29,7 @@ export function parseLine(line: string): StreamChunk | undefined {
 export async function readReply(
   body: ReadableStream<Uint8Array>,
   onText: (text: string) => void,
+  onData: (chunk: StreamChunk) => void = () => undefined,
 ): Promise<string> {
   const reader = body.getReader();
   const decoder = new TextDecoder();
@@ -44,6 +46,8 @@ export async function readReply(
       if (chunk?.type === "text-delta" && typeof chunk.delta === "string") {
         text += chunk.delta;
         onText(text);
+      } else if (chunk?.type.startsWith("data-")) {
+        onData(chunk);
       } else if (chunk?.type === "error") {
         throw new Error(chunk.errorText || "stream error");
       }

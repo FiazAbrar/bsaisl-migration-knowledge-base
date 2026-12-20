@@ -626,6 +626,11 @@ textarea:focus-visible { outline: none; }  /* the whole input shell shows focus 
   .topbar-brand .logo-slot { display: none; }
 }
 
+/* A reply typed out word by word (typewriter.ts): hidden until its turn, then fading in. */
+.bubble [data-tw="0"] { display: none; }
+.bubble span[data-tw="1"] { animation: tw-in 0.22s ease-out both; }
+@keyframes tw-in { from { opacity: 0; } to { opacity: 1; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .chat { scroll-behavior: auto; }
