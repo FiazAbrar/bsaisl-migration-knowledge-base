@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Bot: saved check replies keep the overseas help line · agent for Angkon-Dutta-Joy
+
+- **Why:** found in the 21 Dec live test. A check reply's copy in the chat history went through the filter that hides people's numbers, and the help line +880 9610102030 has 10 digits, like an NID, so after a reload the web chat showed "+[number removed]" and the AI no longer saw the number later in the conversation. The same filter cut links that carry a long number (Korea's Hometax link) and sample numbers ("যেমন 0100002344"). It affected the visa check (since 6 Dec), the company and document checks, and the check hand-over.
+- **Done:** new `maskBotReply` in `navigator-bot/src/conversation/safeguards.ts`: still removes a personal number a reply repeats (from a file or a register), but keeps the help line, web addresses and a number after "e.g."/"for example"/"যেমন". Used for the four places the pipeline saves a check reply. The Maldives sample work permit number changed from WP12345678 to WP01234567, so it no longer equals the number the tests send as a person's.
+- **Where:** `navigator-bot/src/conversation/` (safeguards, pipeline), `src/checks/visa/sources/mv-xpat.ts`, `test/conversation/safeguards.test.ts` (2 new tests).
+- **Checked by:** typecheck, Biome, all 810 tests (the start-up test that times out in full runs passes alone).
+- **Open:** company register numbers in a found result (a 10- or 13-digit company number, e.g. Japan's) are still hidden in the saved copy; they aren't personal, but the reply's live copy is right. Also seen in the same test: "bad" typed in English isn't taken as the skip word, and a first message that already gives the company number is still asked for it.
+
 ## 2026-12-21 · How going abroad really works: four lines brought in line with the Departure, Kuwait and Malaysia docs · agent for Angkon-Dutta-Joy
 
 - **Why:** the bot answers from this guide, and four of its lines contradicted the docs that had settled the same point (CLAUDE.md: global and country docs must not contradict each other). Found in the PR 57 review on 20 Dec; it was never posted, and the guide was merged as it was.

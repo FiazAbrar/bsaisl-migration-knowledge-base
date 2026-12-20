@@ -46,8 +46,8 @@ export const manifest: VisaSourceManifest = {
       id: "permitNumber",
       label: { en: "work permit number (WP and 8 digits)", bn: "ওয়ার্ক পারমিট নম্বর (WP এবং ৮টি সংখ্যা)" },
       where: {
-        en: "It is on the work permit and the entry papers the employer sends, and starts with WP (for example WP12345678).",
-        bn: "এটি ওয়ার্ক পারমিটে এবং নিয়োগকর্তার পাঠানো প্রবেশের কাগজে থাকে, শুরু হয় WP দিয়ে (যেমন WP12345678)।",
+        en: "It is on the work permit and the entry papers the employer sends, and starts with WP (for example WP01234567).",
+        bn: "এটি ওয়ার্ক পারমিটে এবং নিয়োগকর্তার পাঠানো প্রবেশের কাগজে থাকে, শুরু হয় WP দিয়ে (যেমন WP01234567)।",
       },
       find: /(?<![A-Za-z0-9])WP\s?-?\s?\d{8}(?!\d)/i,
       normalise: (raw) => {

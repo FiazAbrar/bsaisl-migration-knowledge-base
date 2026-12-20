@@ -32,7 +32,7 @@ import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { type Abilities, bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
 import { languageAsked, onlyAsksLanguage, replyLanguage, writtenIn } from "./language.ts";
-import { charCount, cleanText, maskPersonal } from "./safeguards.ts";
+import { charCount, cleanText, maskBotReply, maskPersonal } from "./safeguards.ts";
 
 export interface IncomingMessage {
   channel: Channel;
@@ -258,7 +258,7 @@ export class Conversation {
       if (answer !== null) {
         // The visa details are never kept: the history gets a one-line note instead.
         await store.addTurn(msg.userKey, "user", answer.note ?? visaText);
-        await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+        await store.addTurn(msg.userKey, "bot", maskBotReply(answer.text));
         const parts = [visaMasked ? m.personalRemoved : "", answer.text];
         return out({ text: parts.filter(Boolean).join("\n\n"), lang }, visaText);
       }
@@ -386,7 +386,7 @@ export class Conversation {
         logger.error({ err: describeError(err), kind: check.kind }, "Starting a check failed");
       }
       if (!started) return { text: m.error, lang };
-      await store.addTurn(msg.userKey, "bot", maskPersonal(started).text);
+      await store.addTurn(msg.userKey, "bot", maskBotReply(started));
       const startedParts = [masked ? m.personalRemoved : "", started];
       return { text: startedParts.filter(Boolean).join("\n\n"), lang };
     }
@@ -480,7 +480,7 @@ export class Conversation {
         "user",
         [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
       );
-      await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+      await store.addTurn(msg.userKey, "bot", maskBotReply(answer.text));
       return withMasked(answer.text);
     }
     // A company check waiting for the screenshot of its register search (src/checks/documents/evidence.ts).
@@ -506,7 +506,7 @@ export class Conversation {
         "user",
         [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
       );
-      await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+      await store.addTurn(msg.userKey, "bot", maskBotReply(answer.text));
       return withMasked(answer.text);
     }
     const files = this.deps.files;
