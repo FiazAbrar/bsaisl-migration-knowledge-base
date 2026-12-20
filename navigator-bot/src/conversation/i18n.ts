@@ -110,8 +110,8 @@ export const MESSAGES: Record<Lang, Messages> = {
       day: `You've reached today's limit of questions. Please come back tomorrow. ${HELP_LINE.en}`,
       ip: `Too many questions are coming from your network today. Please try again tomorrow. ${HELP_LINE.en}`,
       sessions: `Too many new chats are coming from your network. Please try again in an hour. ${HELP_LINE.en}`,
-      budget: `The Navigator is very busy today. Please try again tomorrow. ${HELP_LINE.en}`,
-      busy: `The Navigator is very busy right now. Please try again in a minute. ${HELP_LINE.en}`,
+      budget: `Probash is very busy today. Please try again tomorrow. ${HELP_LINE.en}`,
+      busy: `Probash is very busy right now. Please try again in a minute. ${HELP_LINE.en}`,
     },
   },
   bn: {
@@ -159,8 +159,8 @@ export const MESSAGES: Record<Lang, Messages> = {
       day: `আজকের প্রশ্নের সীমা শেষ। দয়া করে আগামীকাল আবার আসুন। ${HELP_LINE.bn}`,
       ip: `আজ আপনার নেটওয়ার্ক থেকে অনেক বেশি প্রশ্ন আসছে। দয়া করে আগামীকাল আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
       sessions: `আপনার নেটওয়ার্ক থেকে অনেক নতুন চ্যাট খোলা হচ্ছে। এক ঘণ্টা পরে আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
-      budget: `নেভিগেটর আজ খুব ব্যস্ত। দয়া করে আগামীকাল আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
-      busy: `নেভিগেটর এখন খুব ব্যস্ত। এক মিনিট পরে আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
+      budget: `প্রবাস আজ খুব ব্যস্ত। দয়া করে আগামীকাল আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
+      busy: `প্রবাস এখন খুব ব্যস্ত। এক মিনিট পরে আবার চেষ্টা করুন। ${HELP_LINE.bn}`,
     },
   },
 };

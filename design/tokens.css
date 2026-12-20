@@ -1,0 +1,71 @@
+/* Probash design tokens. Change a value here and every screen follows.
+   Pink on dark is the only theme. Meanings and rules: DESIGN.md */
+
+@font-face{font-family:"Baloo Da 2";font-weight:700;font-display:swap;src:url(fonts/baloo-da-2-bengali-700-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Baloo Da 2";font-weight:700;font-display:swap;src:url(fonts/baloo-da-2-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Hind Siliguri";font-weight:400;font-display:swap;src:url(fonts/hind-siliguri-bengali-400-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Hind Siliguri";font-weight:400;font-display:swap;src:url(fonts/hind-siliguri-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Hind Siliguri";font-weight:600;font-display:swap;src:url(fonts/hind-siliguri-bengali-600-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Hind Siliguri";font-weight:600;font-display:swap;src:url(fonts/hind-siliguri-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+
+:root{
+  color-scheme:dark;
+
+  /* grounds, darkest to lightest */
+  --ground:#15121A;        /* the page */
+  --surface:#211A26;       /* bars, fields, panels */
+  --raised:#2E2434;        /* things on a panel, hover */
+  --line:#46374F;          /* dividers, quiet outlines */
+  --line-strong:#8A7590;   /* outlines of fields and buttons */
+
+  /* text */
+  --ink:#FBEEF5;
+  --muted:#C4B3C0;         /* captions, help text, placeholders */
+
+  /* brand */
+  --pink:#E6007E;          /* fills only: main button, the person's own message */
+  --pink-side:#9C0057;     /* the solid side of anything pink */
+  --pink-text:#FF7AB8;     /* pink for links, icons and small text on dark */
+  --pink-wash:#3A1029;     /* selected, highlighted row */
+  --cream:#FFF4E0;         /* the land in the globe: buttons on pink */
+
+  /* meaning */
+  --teal:#0F7C8C;          /* checked against an official source */
+  --teal-text:#63CBD8;
+  --teal-wash:#0E2E36;
+  --orange:#FF8A3D;        /* take care, or still working */
+  --orange-wash:#3A2213;
+  --red:#FF7B7B;           /* danger, error, delete */
+  --red-wash:#43171F;
+  --red-fill:#C22F3D;
+
+  /* type */
+  --display:"Baloo Da 2","Hind Siliguri","Noto Sans Bengali",sans-serif;
+  --body:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+  --t-hero:clamp(2.25rem,1.6rem + 3vw,3.75rem);
+  --t-1:clamp(1.75rem,1.4rem + 1.5vw,2.5rem);
+  --t-2:1.5rem;
+  --t-3:1.25rem;
+  --t-body:1.0625rem;      /* 17px */
+  --t-small:.9375rem;      /* 15px, the smallest size allowed */
+  --lh-display:1.25;       /* Bangla vowel signs need this much */
+  --lh-body:1.7;
+
+  /* space: 4px steps */
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;--s9:112px;
+  --gutter:max(16px,5vw);
+  --wide:1160px;           /* page width */
+  --read:680px;            /* reading and chat width */
+
+  /* shape */
+  --r-small:8px;           /* tail corner, table, thumbnail */
+  --r-control:16px;        /* buttons, fields */
+  --r-panel:24px;          /* panels, dialogs, message bubble */
+  --r-pill:999px;          /* chips, helpline */
+  --tap:48px;              /* smallest thing a thumb can hit */
+
+  /* the solid side: the one 3D idea, copied from the logo (down and to the right) */
+  --side:1px 1px 0 var(--pink-side),2px 2px 0 var(--pink-side),3px 3px 0 var(--pink-side),4px 4px 0 var(--pink-side),5px 5px 0 var(--pink-side);
+
+  --ease:cubic-bezier(.2,.7,.3,1);
+}

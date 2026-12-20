@@ -13,6 +13,7 @@ import {
   streamText,
 } from "ai";
 import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
+import { withoutRefs } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { answersUs, asksForIt, hasTheList, roadShown, wantsAll, wantsToGo } from "./leading.ts";
 import { LiveGate } from "./live-gate.ts";
@@ -25,6 +26,31 @@ import { newsCountry, searchNews } from "./trusted-news.ts";
 import { withVideo } from "./video-line.ts";
 
 export const MAX_STEPS = 8;
+/**
+ * Past 100,000 input tokens in one request Haiku 5.5 bills every token at five times the price, cached ones included.
+ * A step after one this big is told to write now, leaving room for the tool results it adds.
+ */
+export const STEP_TOKENS_GUARD = 88_000;
+
+/** Every input token of one step: cache reads and writes included, whichever way the provider counts them. */
+export function stepInputTokens(usage: {
+  inputTokens?: number | undefined;
+  inputTokenDetails?: {
+    noCacheTokens?: number | undefined;
+    cacheReadTokens?: number | undefined;
+    cacheWriteTokens?: number | undefined;
+  };
+}): number {
+  const d = usage.inputTokenDetails ?? {};
+  const noCache = d.noCacheTokens ?? 0;
+  const read = d.cacheReadTokens ?? 0;
+  const write = d.cacheWriteTokens ?? 0;
+  if (noCache + read + write === 0) return usage.inputTokens ?? 0;
+  // Through OpenRouter the tokens written to the cache are also counted as uncached, and inputTokens adds them a third
+  // time: a step that read 69,322 and wrote 17,943 reported 17,955 uncached and 105,220 in all, yet was billed below
+  // 100k (local test, 20 Dec 2026). Where the uncached part already holds the writes, don't add them again.
+  return noCache >= write ? noCache + read : noCache + read + write;
+}
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
   "A first draft was cut off at the length limit. Write the whole answer shorter, with its source line.";
@@ -61,6 +87,10 @@ export interface AiAnswererOptions {
   providerOptions?: Record<string, Record<string, unknown>>;
   /** How freely words are picked (models.ts); the provider's default when not given. */
   temperature?: number;
+  /** After reading guide text, the model must open a source or say why what it read is enough (factory.ts turns it on). */
+  decideSources?: boolean;
+  /** Whether the answering models think before answering (a reasoning budget is set). */
+  thinks?: boolean;
 }
 
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
@@ -70,7 +100,8 @@ export function toMarkdownBold(text: string): string {
 
 /** The final reply: WhatsApp bold as Markdown bold, no stray blank lines. The model's words are left as written. */
 export function tidyAnswer(text: string): string {
-  return toMarkdownBold(text.trim()).replace(/\n{3,}/g, "\n\n");
+  // A reference to a source is for the model alone; one copied into the reply is taken out.
+  return toMarkdownBold(withoutRefs(text).trim()).replace(/\n{3,}/g, "\n\n");
 }
 
 const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };
@@ -152,6 +183,7 @@ interface Live {
 /** What each tool call is doing, as the web page says it. */
 const TOOL_STEP: Record<string, LiveStep> = {
   read_sections: "reading",
+  guide_contents: "reading",
   open_page: "reading",
   who_hires: "employers",
   web_search: "searching",
@@ -172,6 +204,16 @@ interface Generated {
   read: ModelMessage[];
 }
 
+/**
+ * Whether a tool may be forced on this model. Anthropic refuses a forced tool choice ("required" or one named tool) when
+ * the model is thinking, and Sonnet and Opus 5.5 think by default: forced, every answer from Sonnet, the fallback
+ * model, failed (local test, 20 Dec 2026). Those are left to choose for themselves (toolChoice auto).
+ */
+export function canForceTools(model: LanguageModel, thinks = false): boolean {
+  const id = typeof model === "string" ? model : ((model as { modelId?: string }).modelId ?? "");
+  return !thinks && !/claude-(sonnet|opus)/i.test(id);
+}
+
 export class AiAnswerer implements Answerer {
   private readonly opts: AiAnswererOptions;
 
@@ -181,6 +223,7 @@ export class AiAnswerer implements Answerer {
 
   async answer(input: AnswerInput): Promise<Answer> {
     const session: ToolSession = {
+      ...(this.opts.decideSources ? { decideSources: true } : {}),
       seen: [],
       startedAt: Date.now(),
       sections: [],
@@ -213,6 +256,7 @@ export class AiAnswerer implements Answerer {
       channel: input.channel,
       message: input.text,
     });
+    session.contentsShown = [...parts.contentsShown];
     // A cache point at the end of the fixed part, kept 1 hour, so every conversation reuses it (reads cost
     // a tenth of normal input on Anthropic; a 1-hour write costs 2x, but this part is written rarely). A
     // 5-minute one ends this person's part, and each tool step moves one onto the newest message (see
@@ -383,21 +427,59 @@ export class AiAnswerer implements Answerer {
     mustRead = false,
     live?: Live,
   ): Promise<Generated> {
+    const forcing = canForceTools(model, this.opts.thinks);
     const options: CallOptions = {
       model,
       instructions: system,
       messages,
       tools: guideTools(input.kb, session, this.opts.search),
-      stopWhen: stepCountIs(MAX_STEPS),
-      prepareStep: ({ stepNumber, messages: stepMessages }) => ({
-        messages: withCachePoint(stepMessages),
-        // On the last step allowed, no more tools: the model must write its reply rather than stop without one.
-        ...(stepNumber >= MAX_STEPS - 1 ? { toolChoice: "none" as const } : {}),
-        // A second try after a reply that opened nothing starts by opening sections: asked nicely, it didn't always.
-        ...(mustRead && stepNumber === 0
-          ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
-          : {}),
-      }),
+      stopWhen: [
+        stepCountIs(MAX_STEPS),
+        // A step that writes the reply and, with it, says what it read is enough has answered: another step would
+        // write the reply a second time (local test, 20 Dec 2026).
+        ({ steps }) => {
+          const last = steps.at(-1);
+          return (
+            last !== undefined &&
+            last.text.trim().length > 40 &&
+            last.toolCalls.length > 0 &&
+            last.toolCalls.every((c) => c.toolName === "sources_enough")
+          );
+        },
+      ],
+      prepareStep: ({ stepNumber, steps, messages: stepMessages }) => {
+        // The tools sent never change within an answer (no activeTools): a change to them invalidates the cached
+        // system prompt. Only toolChoice changes, which invalidates just the messages' cache.
+        const before = steps.at(-1);
+        const tooBig = before !== undefined && stepInputTokens(before.usage) > STEP_TOKENS_GUARD;
+        if (tooBig)
+          logger.warn(
+            { stepNumber, inputTokens: stepInputTokens(before.usage) },
+            "The last step was near 100k input tokens: writing the reply now",
+          );
+        // Once guide text has been read, the model decides out loud whether to open a source behind it: offered as a
+        // choice, it never looked (20 Dec 2026). It may open one, or say in a line why what it read is enough. Asked
+        // once an answer: if it reads more instead, it isn't forced again.
+        const decide =
+          session.decideSources &&
+          !session.sourcesDecided &&
+          !session.decisionAsked &&
+          session.ids.length > 0 &&
+          stepNumber > 0 &&
+          stepNumber < MAX_STEPS - 2;
+        if (decide) session.decisionAsked = true;
+        return {
+          messages: withCachePoint(stepMessages),
+          // A second try after a reply that opened nothing starts by opening sections: asked nicely, it didn't always.
+          ...(mustRead && stepNumber === 0 && forcing
+            ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
+            : {}),
+          // Forced only where the model allows it; a thinking model is left to choose (canForceTools).
+          ...(decide && forcing ? { toolChoice: "required" as const } : {}),
+          // On the last step allowed, or after a step near the price limit, no more tools: the model must write.
+          ...(stepNumber >= MAX_STEPS - 1 || tooBig ? { toolChoice: "none" as const } : {}),
+        };
+      },
       ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),
       ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
@@ -407,6 +489,15 @@ export class AiAnswerer implements Answerer {
     const result = live ? await streamed(options, live) : await generateText(options);
     const cost = result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0);
     const u = result.totalUsage;
+    // Each step's input, so the logs show that no request crossed 100k (STEP_TOKENS_GUARD).
+    const perStep = result.steps.map((step, i) => ({
+      step: i,
+      inputTokens: stepInputTokens(step.usage),
+      cacheReadTokens: step.usage.inputTokenDetails?.cacheReadTokens,
+      cacheWriteTokens: step.usage.inputTokenDetails?.cacheWriteTokens,
+    }));
+    for (const s of perStep) logger.info(s, "AI step usage");
+    const largestStep = Math.max(0, ...perStep.map((s) => s.inputTokens));
     logger.info(
       {
         steps: result.steps.length,
@@ -414,6 +505,7 @@ export class AiAnswerer implements Answerer {
         cacheReadTokens: u.inputTokenDetails?.cacheReadTokens,
         cacheWriteTokens: u.inputTokenDetails?.cacheWriteTokens,
         outputTokens: u.outputTokens,
+        largestStepInputTokens: largestStep,
         costUsd: cost,
       },
       "AI answer usage",

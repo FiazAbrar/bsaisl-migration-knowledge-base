@@ -1,6 +1,6 @@
 /**
  * The transcripts of the videos behind people.csv, so the model can read what was said around a note's minute
- * (read_transcript in src/ai/tools.ts). They sit in the knowledge base as markdown: passes/.../transcripts/<id>.md
+ * (open_source in src/ai/tools.ts, through open-source.ts). They sit in the knowledge base as markdown: passes/.../transcripts/<id>.md
  * and <guide>/sources/yt-<id>.md, each with a header and lines like "[1:05] text".
  */
 import { readdir, readFile } from "node:fs/promises";
@@ -60,6 +60,11 @@ function seconds(m: RegExpExecArray): number {
   if (a !== undefined && b !== undefined) return a * 3600 + b * 60 + (c ?? 0);
   if (a !== undefined) return a * 60 + (c ?? 0);
   return c ?? 0;
+}
+
+/** Every time stamp in a transcript: the second it gives and where it sits. */
+export function stampsOf(body: string): { at: number; index: number }[] {
+  return [...body.matchAll(STAMP)].map((m) => ({ at: seconds(m), index: m.index }));
 }
 
 export function passageOf(text: string, second: number | undefined, quote = ""): TranscriptPassage {

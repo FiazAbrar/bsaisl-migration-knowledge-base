@@ -235,13 +235,13 @@ describe("helpers", () => {
     expect(prompt).not.toContain("{{");
     expect(prompt).toContain("- stage: abroad");
     expect(prompt).toContain("Asked about wages.");
-    // The AI is never told which country the code thinks this is about.
     expect(prompt).not.toContain("Guide chosen");
+    // Every country's top-level headings; no country named, so no country's full contents.
     const malaysia = kb.sections.find((s) => s.slug === "malaysia");
-    expect(prompt).toContain(`[${malaysia?.id}] ${malaysia?.heading}`);
+    expect(prompt).toContain(`Work visa [${malaysia?.id}]`);
+    expect(prompt).not.toContain(`[${malaysia?.id}] ${malaysia?.heading}`);
     expect(prompt).toContain("## Shared guides: contents");
     expect(prompt).toContain("## The countries in one minute");
-    // Every country's contents.
     const saudi = kb.sections.find((s) => s.slug === "saudi-arabia");
     expect(prompt).toContain(`[${saudi?.id}] ${saudi?.heading}`);
   });
@@ -440,5 +440,16 @@ describe("withCachePoint", () => {
     const first = withCachePoint([{ role: "user", content: "hi" }, results("a", "b", "c")]);
     const next = withCachePoint([...first, results("d", "e")]);
     expect(marks(next)).toEqual([false, false, false, false, false, true]);
+  });
+});
+
+describe("canForceTools", () => {
+  it("never forces a tool on a model that thinks: Anthropic refuses it", async () => {
+    const { canForceTools } = await import("../../src/ai/answerer.ts");
+    const m = (modelId: string) => ({ modelId }) as never;
+    expect(canForceTools(m("anthropic/claude-haiku-5.5"))).toBe(true);
+    expect(canForceTools(m("anthropic/claude-haiku-5.5"), true)).toBe(false);
+    expect(canForceTools(m("anthropic/claude-sonnet-5.5"))).toBe(false);
+    expect(canForceTools(m("anthropic/claude-opus-5.5"))).toBe(false);
   });
 });

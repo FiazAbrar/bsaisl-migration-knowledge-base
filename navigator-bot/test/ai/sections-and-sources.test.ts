@@ -67,7 +67,8 @@ describe("opening a short lead-in section", () => {
   });
 
   it("returns them with the section from read_sections, and records the id opened", async () => {
-    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    // Oman's full contents already shown, so none come back with the section (see contents.test.ts).
+    const session: ToolSession = { seen: [], sections: [], ids: [], contentsShown: ["oman"] };
     const read = guideTools(kb, session).read_sections;
     const visa = idOf("oman", "Work visa");
     const out = (await read.execute?.(

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#211A26">
+<title>এজেন্সি যাচাই: প্রবাস</title>
+<link rel="icon" href="../logo/globe.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<style>
+.two{display:grid;gap:48px clamp(32px,6vw,88px);align-items:start}@media(min-width:900px){.two{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body class="pb">
+<header class="pb-bar"><a class="pb-brand" href="home.html"><img src="../logo/probash-bn-flat.svg" alt="প্রবাস"></a><nav class="pb-nav" aria-label="মূল মেনু"><a href="guide.html">গাইড</a><a href="check.html" aria-current=page>যাচাই</a><a href="chat.html">প্রশ্ন</a></nav><a class="pb-help" href="tel:16135"><svg class="pb-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><span class="pb-hide">হেল্পলাইন</span><b>16135</b></a></header>
+<main class="pb-band"><div class="pb-wrap two">
+  <form class="pb-stack" style="gap:24px" onsubmit="return false">
+    <div class="pb-stack" style="gap:8px"><h1>এজেন্সি যাচাই</h1><p class="pb-lead">লাইসেন্স নম্বর জানা থাকলে সবচেয়ে ভালো মেলে।</p></div>
+    <div class="pb-field"><label for="n">এজেন্সির নাম</label><input id="n" autocomplete="organization" value="নমুনা ওভারসিজ"></div>
+    <div class="pb-field bad"><label for="l">লাইসেন্স নম্বর</label><input id="l" value="1234৫" aria-invalid="true" aria-describedby="le"><p class="why" id="le"><svg class="pb-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16h.01" /><path d="M12 8v4" /><path d="M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z" /></svg>শুধু সংখ্যা ও RL লিখুন। যেমন: RL-1234</p></div>
+    <div class="pb-field"><label for="c">কোন দেশে যাচ্ছেন?</label><select id="c"><option>সৌদি আরব</option><option>সংযুক্ত আরব আমিরাত</option><option>মালয়েশিয়া</option><option>অন্য দেশ</option></select></div>
+    <div class="pb-field"><label for="f">কাগজের ছবি</label><label class="pb-drop"><svg class="pb-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></svg><b>ছবি তুলুন বা ফাইল দিন</b><span class="pb-muted pb-small">যাচাইয়ের জন্য পড়া হয়, রাখা হয় না</span><input id="f" type="file" class="pb-hide" accept="image/*,.pdf"></label></div>
+    <button class="pb-btn main">যাচাই করুন</button>
+  </form>
+  <div class="pb-stack" aria-live="polite" style="gap:20px">
+    <section class="pb-result unsure"><header><svg class="pb-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg><h2 style="font-size:var(--t-2)">নিশ্চিত হওয়া যায়নি</h2></header>
+      <p>নামটি তালিকায় আছে, কিন্তু লাইসেন্স নম্বর মেলেনি। নম্বর না মেলা পর্যন্ত টাকা দেবেন না।</p>
+      <dl class="pb-facts"><dt>নাম</dt><dd>নমুনা ওভারসিজ</dd><dt>আপনার দেওয়া নম্বর</dt><dd>RL-1234</dd><dt>তালিকা দেখা হয়েছে</dt><dd>২০ ডিসেম্বর ২০২৬</dd></dl>
+      <div class="pb-row"><a class="pb-btn second" href="tel:16135"><svg class="pb-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>ফোনে জেনে নিন</a><button class="pb-btn quiet">আবার যাচাই</button></div>
+    </section>
+    <p class="pb-muted pb-small">এটি নমুনা ফল। আসল এজেন্সির তথ্য নয়।</p>
+  </div>
+</div></main><footer class="pb-foot"><div class="pb-wrap pb-row" style="justify-content:space-between"><p>প্রবাস ব্র্যাকের একটি বিনামূল্যের সেবা।</p><p class="pb-row" style="gap:20px"><a href="#">গোপনীয়তা</a><a href="#">আমার তথ্য মুছুন</a></p></div></footer>
+
+</body>
+</html>

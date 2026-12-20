@@ -70,9 +70,14 @@ the same guides, the same employer and visa checks.
 
 No keyword search. The model reads the guides the way a person uses a book: contents first, then the pages.
 
-1. The system prompt holds the contents of every guide, shared and country: each section's `[id]` and heading,
-   indented under its parent (the country guides' part is about 50,000 tokens, cached). It also holds every country guide's own "In one
-   minute" summary, so the bot can compare countries without opening 21 guides.
+1. The system prompt holds the shared guides' full contents (each section's `[id]` and heading, indented under its
+   parent) and every country guide's top-level headings (about 5,000 tokens, cached), plus every country guide's own
+   "In one minute" summary, so the bot can compare countries without opening 21 guides. The full contents of up to 3
+   countries the conversation is about (named in the new message, the last reply's source line, the remembered
+   profile or earlier turns; picked by code) go in the conversation's part, after the cache point. Any other
+   country's come from `guide_contents`, or with the first section `read_sections` opens from it. The full country
+   lists (about 48,000 tokens) took every request over 100,000 input tokens, past which Haiku 5.5 bills each token at
+   5x; a step after one over 88,000 is told to write the reply (`STEP_TOKENS_GUARD`, answerer.ts).
 2. The model picks sections by their headings and opens them with `read_sections`, up to 10 a call, from any
    mix of guides (a section is at most 900 words).
 3. If what it read points elsewhere or doesn't answer the question, it opens more.
