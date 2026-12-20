@@ -5,14 +5,14 @@
  */
 export const MODELS = {
   /**
-   * Answers people. 21 Dec 2026: Gemini Helium understood casual Bangla, Banglish and dialects about as well as Sonnet
-   * 5.5 (blind scoring, 26 real-style messages x 3: 92% vs 94%, 98% vs 94% on the hardest; Haiku 5.5 scored 71%), and
-   * gave answers as good as Sonnet's through the whole bot (5 messages incl. a crisis line), at about 9 cents a reply
-   * against Sonnet's 20-28. Tests: bot-sessions/understanding-test/, bot-sessions/model-e2e/.
+   * Answers people. 21 Dec 2026: Haiku 5.5 misread casual Bangla, Banglish and dialect (71% in a blind test of 26
+   * real-style messages x 3, e.g. "mamur beta" as a real cousin); Sonnet 5.5 scored 98% and answered well through the
+   * whole bot, a crisis message included. Gemini Helium read the messages well on its own (92%) but every call through
+   * our tool loop failed with a 400 (bot-sessions/model-e2e/log-helium.txt), so it isn't usable yet.
    */
-  answer: process.env.TEST_MODEL ?? "google/gemini-helium", // TEST_MODEL: for comparing models on a PC only
-  /** Answers when the one above is rate-limited or down: dearer, so only then. */
-  answerFallback: "anthropic/claude-sonnet-5.5",
+  answer: process.env.TEST_MODEL ?? "anthropic/claude-sonnet-5.5", // TEST_MODEL: for comparing models on a PC only
+  /** Answers when the one above is rate-limited or down: a different model, so one outage doesn't stop both. */
+  answerFallback: "anthropic/claude-haiku-5.5",
   /** Reads web search results and notes down what they say. */
   search: "anthropic/claude-haiku-5.5",
   /** The profile card and the running summary. */
