@@ -320,7 +320,7 @@ The DEMO also gives a three-day pre-decision training on legal migration, avoidi
 At the employment and manpower office (DEMO) of your own district: Sylhet's DEMO says it fingerprints people [LB0232, F0215] [PV0020]. BMET approved fingerprint machines for the training centres (TTCs) too in 2023 [PV0065], so ask at yours. This is BMET's own fingerprint, also called "bio finger". It is separate from the fingerprints some countries take for the visa. Without it there is no clearance, a training-centre teacher told his class (TTC Training, posted November 2026) [PV0024].
 
 1. Register on OEP first and print two copies of the registration card. Take both [F0215].
-2. Go before or after the visa. The same teacher said any time will do [PV0021]. But some centres won't take a Malaysia worker's fingerprints until the calling visa has come, says Rakib Khan on his channel Rakib On Camera (November 2026), which he says offers no visas; a Rakib Khan who heads the licensed recruiting agency Fayaz International (RL 2824) presents the channel tGal, very likely the same man [PV0022, VF0008], so phone yours before you travel.
+2. Go before or after the visa. The same teacher said any time will do [PV0021]. But some centres won't take a Malaysia worker's fingerprints until the calling visa has come, says Rakib Khan on his channel Rakib On Camera (November 2026), which he says offers no visas; a Rakib Khan who heads the licensed recruiting agency Fayaz International (RL 2824) presents the channel tGal, very likely the same man [PV0022, VF0008], so phone yours before you travel. Give them only at a DEMO or TTC: a fingerprint given anywhere else may be cancelled, says SR Tuhin Mollik on his channel (October 2026) [HW0012].
 3. **Check it was recorded.** Open www.oep.gov.bd, then Download, then Employee Card [PV0025, PV0027]. Type the BMET number printed on your registration card, do the sum on the page and press Search. The card must say the bio finger is "completed". If it says "not complete", it hasn't been recorded [PV0023, PV0026].
 
 The channel Dhoom Tech Bangla says (August 2026) the fingerprint stays valid for about a year [PV0028].
@@ -365,9 +365,10 @@ It is a compulsory 3-day course at one of 70 training institutes, booked on OEP 
 **Book it** (register on OEP and take the live photo first: see How do I register on OEP?):
 1. Log in at employee.oep.gov.bd. Open "প্রশিক্ষণ" (Training), then "পিডিও" (PDO) [PV0029].
 2. Choose your division, district and training centre and press Search. Open a batch. If it says there are not enough seats, go back and open another [PV0030].
-3. Press Enroll. Check that the photo is you today: after you pay you can't change it [PV0031]. Press Continue, then Pay Now.
+3. Press Enroll. Check that the photo is you today: after you pay you can't change it [PV0031]. The screen asks for a photo taken within the last three months, a September 2026 recording shows [HW0003, HW0002]. If yours is older or no longer looks like you, press "Upload profile photo" on the same screen and change it now [HW0001]. Press Continue, then Pay Now.
 4. Type your passport number, choose the country you are going to, press "Add for PDO", then Confirm [PV0032]. The place is cancelled if you don't finish paying [PV0033].
-5. Pay by bKash, Nagad or another wallet. Then download the enrolment card yourself, because the payment page doesn't give it: www.oep.gov.bd, Download, PDO Enrollment Card [PV0036]. Take it on the first day.
+5. Pay by bKash, Nagad or another wallet. Pay opens the Sonali Bank payment gateway: choose Mobile Banking, then your wallet, type the wallet number, then the six-digit code it sends, then your PIN [HW0004, HW0005, HW0006].
+6. Download the enrolment card yourself, because the payment page doesn't give it: www.oep.gov.bd, Download, PDO Enrollment Card [PV0036]. Type the passport number and the captcha (click the captcha for a new one if you can't read it) and press Search [HW0007]. Check the payment status says "Paid" before you press View [HW0008]. The card is also under "My Course" in your own account [HW0009, HW0010]. Take it on the first day.
 
 **Get the certificate.** It appears online one or two days after the course ends, the training-centre teacher told his class (TTC Training, posted November 2026) [PV0037]. Open www.oep.gov.bd, Download, PDO Certificate, type your passport number and the captcha and press Search, then View [PV0042]. You can do it yourself, free, without a shop, he said [PV0039]. If it comes out without your passport number or roll number, he puts it down to a busy server: download it again later [PV0038].
 
@@ -417,7 +418,7 @@ At a press conference of the expatriates' welfare adviser on 24 September 2024, 
 
 Look in your own OEP account. You don't have to ask the agency. The steps are as a worker (BM Move On, July 2026) and the man who runs With Anik Go (August 2026) showed them [PV0056, PV0053].
 
-1. Log in at employee.oep.gov.bd. If the agency or a shop registered you, they used your mobile number: choose to log in with a code (OTP) and type that number [PV0056].
+1. Log in at employee.oep.gov.bd. If the agency or a shop registered you, they used your mobile number: choose to log in with a code (OTP) and type that number [PV0056]. Once you have set a password, log in with the number and password and you don't need a code each time [HW0011].
 2. Open the menu (the three lines at the top) and press "বহির্গমন ছাড়পত্রের অবস্থা" (Emigration Clearance Status) [PV0052].
 3. If the agency has applied, you see a reference number, the agency's name, the status and the date [PV0053]. If the list is empty, ask the agency for the reference number of its application and look again. Don't pay the rest on its word alone.
 4. When it is approved and the agency has paid the fees, a download button appears. Download the card there [PV0054]. "Approved" with the payment still "Pending" is not a finished card.

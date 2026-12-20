@@ -1179,6 +1179,8 @@ Kuwait is the main overseas employer of Bangladeshi nurses, and the route runs g
 
 ### Driving licences
 
+**New licences for foreigners are stopped.** Kuwait suspended them on 7 December 2026 while it reviews the licensing system, with no date for starting again [HW0001, HW0002]. People who already hold one could have to take the test again [HW0003].
+
 A foreigner needs more than two years' legal residence, a university degree and a salary of at least KD 600 a month (about Tk 2.4 lakh) for a private driving licence [W0054, G0002].
 
 **Exempt from all three:**
@@ -1190,7 +1192,7 @@ Engineers and doctors with a degree are exempt from the residence and salary con
 
 > **Need to know**
 > - How do company drivers on Article 18 get a Kuwaiti licence, and what does the test cost?
-> - How long is an expatriate's licence valid in 2026?
+> - How long is an expatriate's licence valid in 2026? A Bangladeshi licence holder there says some were given five years and some three, his own three (KUWAIT INfORMATION, December 2026) [HW0004].
 
 
 ## Family visa (dependants)
