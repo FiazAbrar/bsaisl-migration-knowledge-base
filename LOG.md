@@ -34,6 +34,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Checked by:** `npm run check` (708 tests), `npm run kb:check`; a local script opened 400 Saudi references and the first note, all readable (13 long sources cut, 12 of them centred on the quote found). No bot run against the API.
 - **Open:** Abrar to try it on localhost and count open_source calls in the logs.
 
+## 2026-12-20 · Probash design kit added · agent for Abrar
+
+- **Done:** Abrar's design kit for every Probash screen is in `design/` (DESIGN.md, tokens, components, sample screens, logo, fonts, icons). A note at the top of DESIGN.md records two decisions that override it: no phone number on the page, English digits everywhere.
+- **Checked by:** copied as is from Abrar's folder; fonts (SIL OFL) and icons (Lucide, ISC) keep their licence files.
+
+## 2026-12-20 · README: a plain description and the list of guides · agent for Abrar
+
+- **Done:** the front page now only says what this is, names Probash and BSAISL, and lists every guide as nested bullets. The trust, feedback and contributing sections are removed (Abrar).
+- **Checked by:** every link points to an existing folder.
+
 ## 2026-12-20 · README: Probash, the wider scope, how videos are used · agent for Abrar
 
 - **Done:** the front page names the bot Probash, says the guides cover life abroad, money home and coming back as well as going, gives about 1,100 videos (was "more than 800"), explains how a video sentence says who speaks, counts and names sellers (link to METHOD-videos.md), and gives the measured error of the video sentences (about 3 in 100, 20 Dec 2026).
