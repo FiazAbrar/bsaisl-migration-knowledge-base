@@ -9,6 +9,9 @@
  *   cites an official source is "(partly news report)" or "(partly video, worker)", followed by the unofficial facts'
  *   own claims ("; only this is reported: «…»"), so the official rest of the sentence still reads as official. A year
  *   is added when the newest source, official or not, is older than 2025.
+ * - Every citation, official or not, ends in a reference for the model alone, ` ⟨src saudi-arabia/A0001 N0002⟩`: the
+ *   guide and the fact ids, which open_source (src/ai/tools.ts) turns into the saved text of each source. It is never
+ *   counted in a section's length, never read as a figure (numbers.ts), and taken out of every reply (answerer.ts).
  * - A `> **Need to know**` block becomes OPEN QUESTIONS, which the bot must never state as fact.
  * - Sections longer than MAX_WORDS are split into parts.
  */
@@ -26,7 +29,7 @@ export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state 
  */
 export type FactKinds = ReadonlyMap<
   string,
-  { sourceType: string; year: string; speaker?: string; claim?: string; video?: string }
+  { sourceType: string; year: string; speaker?: string; claim?: string }
 >;
 /** The news facts' claims a "partly" marker names. They are left out when a section's length is counted. */
 const NAMED_PARTS = /; only this is (?:reported|from the video): «[^»]*»(?:; «[^»]*»)*/g;
@@ -36,12 +39,46 @@ export function withoutNamedParts(text: string): string {
   return text.replace(NAMED_PARTS, "");
 }
 
-/** The start of a text, up to `max` characters of the guide's own words: the claims a marker names come free. */
+/** The model's references to the sources behind a sentence: " ⟨src saudi-arabia/A0001 N0002⟩". */
+export const REFS = / ?⟨src [^⟩\n]*⟩/g;
+
+/** One reference: the guide, then one or more fact ids. */
+const REF = /^⟨src ([a-z0-9-]+)\/([A-Z]{1,3}\d{3,5}(?: [A-Z]{1,3}\d{3,5})*)⟩$/;
+
+/** A text without the references to its sources: what a person may see, and what a length or a figure counts. */
+export function withoutRefs(text: string): string {
+  return text.replace(REFS, "");
+}
+
+/** The words a section's length is counted in: not the claims a marker names, not the references. */
+export function countedText(text: string): string {
+  return withoutRefs(withoutNamedParts(text));
+}
+
+/** The reference for some of a guide's facts. */
+export function sourceRef(slug: string, ids: readonly string[]): string {
+  return ids.length > 0 && slug ? ` ⟨src ${slug}/${ids.join(" ")}⟩` : "";
+}
+
+/** "saudi-arabia/A0001", one for each fact a reference names. */
+export function refsIn(text: string): string[] {
+  return [...text.matchAll(REFS)].flatMap((m) => {
+    const [, slug, ids] = REF.exec(m[0].trim()) ?? [];
+    return slug && ids ? ids.split(" ").map((id) => `${slug}/${id}`) : [];
+  });
+}
+
+const FREE = new RegExp(`${NAMED_PARTS.source}|${REFS.source}`, "g");
+
+/**
+ * The start of a text, up to `max` characters of the guide's own words: the claims a marker names, and the references,
+ * come free.
+ */
 export function clip(text: string, max: number): string {
   let out = "";
   let kept = 0;
   let last = 0;
-  for (const m of text.matchAll(NAMED_PARTS)) {
+  for (const m of text.matchAll(FREE)) {
     const before = text.slice(last, m.index);
     if (kept + before.length >= max) return out + before.slice(0, max - kept);
     out += before + m[0];
@@ -74,8 +111,17 @@ function splitIds(group: string): string[] {
   return group.split(",").map((id) => id.trim());
 }
 
-/** What the reader sees in place of a citation. */
-export function citationMarker(ids: string[], kinds: FactKinds): string {
+/**
+ * What the reader sees in place of a citation: who says it, and, with the guide's slug, the reference the model opens
+ * the sources with.
+ */
+export function citationMarker(ids: string[], kinds: FactKinds, slug = ""): string {
+  const known = ids.filter((id) => kinds.has(id));
+  const label = citationLabel(known, kinds);
+  return label + sourceRef(slug, [...new Set(known)]);
+}
+
+function citationLabel(ids: string[], kinds: FactKinds): string {
   const found = ids.map((id) => kinds.get(id)).filter((k) => k !== undefined);
   if (found.length === 0) return "";
   // The newest of all the sources, not only the official ones: a sentence with the 2019 legal maximum and a 2026
@@ -95,11 +141,7 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
   // plain report, some 1,500 official rules backed up by the news would have read as hearsay (18 Dec 2026).
   const partly = unofficial.length < found.length;
   const label = partly ? `partly ${kind}` : kind;
-  // Where the video says it ("video id@second"), for read_transcript: a video sentence the bot doubts or needs whole
-  // can be read in the speaker's own words (Abrar, 20 Dec 2026).
-  const refs = video ? [...new Set(unofficial.map((k) => k.video).filter(Boolean))].slice(0, 2) : [];
-  const where = refs.length > 0 ? `, transcript ${refs.join(" ")}` : "";
-  const dated = (old ? `${label}, ${old}` : label) + where;
+  const dated = old ? `${label}, ${old}` : label;
   // Which part is the report: its own claim. Without it the bot called Saudi Arabia's official Najiz wage rule
   // "news, not confirmed", because one news report backed the same sentence (Phase 3 check, 18 Dec 2026).
   const claims = partly
@@ -113,6 +155,7 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
 export function cleanSection(
   lines: readonly string[],
   kinds: FactKinds = new Map(),
+  slug = "",
 ): { body: string; facts: string[]; openQuestions: boolean } {
   const out: string[] = [];
   const facts: string[] = [];
@@ -121,7 +164,7 @@ export function cleanSection(
   for (const line of lines) {
     for (const m of line.matchAll(CITE_RE)) facts.push(...splitIds(m[1] ?? ""));
     const text = line
-      .replace(CITE_RE, (_all, group: string) => citationMarker(splitIds(group), kinds))
+      .replace(CITE_RE, (_all, group: string) => citationMarker(splitIds(group), kinds, slug))
       .trimEnd();
     const stripped = text.replace(/^[> ]+/, "").trim();
     // A Need to know block may sit inside a numbered step, indented under it ("   > **Need to know**").
@@ -149,10 +192,10 @@ export function cleanSection(
 
 /**
  * Split a long section into parts of at most MAX_WORDS, at blank lines (or at lines inside a long list). The claims
- * a "partly" marker names aren't counted, so naming them moves no section's parts.
+ * a "partly" marker names and the references aren't counted, so adding them moves no section's parts.
  */
 export function splitLong(body: string): string[] {
-  const words = (text: string) => wordCount(withoutNamedParts(text));
+  const words = (text: string) => wordCount(countedText(text));
   if (words(body) <= MAX_WORDS) return [body];
   const blocks: string[] = [];
   for (const block of body.split("\n\n")) {
@@ -186,7 +229,7 @@ export function parseDoc(markdown: string, slug: string, kinds: FactKinds = new 
   let current = { heading: "Introduction", level: 1, lines: [] as string[] };
 
   const flush = () => {
-    const { body, facts, openQuestions } = cleanSection(current.lines, kinds);
+    const { body, facts, openQuestions } = cleanSection(current.lines, kinds, slug);
     if (!body) return;
     const parents = [...stack.entries()]
       .filter(([level]) => level < current.level)

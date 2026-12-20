@@ -13,6 +13,7 @@ import {
   streamText,
 } from "ai";
 import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
+import { withoutRefs } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { answersUs, asksForIt, hasTheList, roadShown, wantsAll, wantsToGo } from "./leading.ts";
 import { LiveGate } from "./live-gate.ts";
@@ -66,7 +67,8 @@ export function toMarkdownBold(text: string): string {
 
 /** The final reply: WhatsApp bold as Markdown bold, no stray blank lines. The model's words are left as written. */
 export function tidyAnswer(text: string): string {
-  return toMarkdownBold(text.trim()).replace(/\n{3,}/g, "\n\n");
+  // A reference to a source is for the model alone; one copied into the reply is taken out.
+  return toMarkdownBold(withoutRefs(text).trim()).replace(/\n{3,}/g, "\n\n");
 }
 
 const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };

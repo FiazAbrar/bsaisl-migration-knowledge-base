@@ -126,7 +126,10 @@ describe("people_like_you", () => {
   it("is offered only when there are notes, and an unreadable file fails the pull-request check", async () => {
     const session: ToolSession = { seen: [], sections: [], ids: [] };
     const bare = await makeKb();
-    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual(["read_sections"]);
+    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual([
+      "open_source",
+      "read_sections",
+    ]);
     await bare.cleanup();
     const broken = await makeKb({
       "global/people.csv": `${HEAD}\nx,"never closed\n`,

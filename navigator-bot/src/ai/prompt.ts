@@ -10,6 +10,7 @@ import type { ConversationContext } from "../conversation/context.ts";
 import { profileCard } from "../conversation/context.ts";
 import { countriesIn, DISPLAY } from "../kb/countries.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
+import { withoutRefs } from "../kb/parse.ts";
 import { contentsList } from "./tools.ts";
 
 let template: string | undefined;
@@ -31,7 +32,8 @@ function contentsOf(kb: KnowledgeBase, kind: "shared" | "country"): string {
 
 /**
  * Every country guide's own "In one minute" summary, side by side (about 5,700 words in all), so the bot can
- * answer "where could I go?" without opening 21 guides. Same for everyone, so it caches.
+ * answer "where could I go?" without opening 21 guides. Same for everyone, so it caches. Without the references to
+ * sources (about 7,000 characters on every answer): opening the section gives them.
  */
 export function countrySummaries(kb: KnowledgeBase): string {
   return kb
@@ -39,7 +41,7 @@ export function countrySummaries(kb: KnowledgeBase): string {
     .map((g) => {
       const text = kb.sections
         .filter((s) => s.slug === g.slug && s.heading === "In one minute")
-        .map((s) => s.text)
+        .map((s) => withoutRefs(s.text))
         .join("\n\n");
       return text && `### ${title(g.title)} (${g.slug})\n${text}`;
     })

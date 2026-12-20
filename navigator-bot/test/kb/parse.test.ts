@@ -140,9 +140,13 @@ describe("parseDoc", () => {
 
   it("replaces citations with markers and collects fact ids", () => {
     const open = doc.sections[1];
-    expect(open?.text).toContain("The corridor is open. Fees are capped at 165,000 taka (news report).");
+    expect(open?.text).toContain(
+      "The corridor is open ⟨src saudi-arabia/A0001⟩. Fees are capped at 165,000 taka (news report) ⟨src saudi-arabia/N0002⟩.",
+    );
     expect(open?.facts).toEqual(["A0001", "N0002"]);
-    expect(doc.sections[3]?.text).toContain("GAMCA medical test (news report, 2023).");
+    expect(doc.sections[3]?.text).toContain(
+      "GAMCA medical test (news report, 2023) ⟨src saudi-arabia/N0003⟩.",
+    );
   });
 
   it("turns Need to know blocks into open questions", () => {

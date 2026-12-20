@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Bot: open_source opens the source behind anything it reads · agent for Abrar
+
+- **Done:** one general tool `open_source` replaces `read_transcript`. Every citation in the section text the model reads, official or not, now ends in a reference only the model sees, e.g. `(partly news report; only this is reported: «…») ⟨src saudi-arabia/A0001 N0002⟩`; the old ", transcript ID@second" in video markers is gone. Given "saudi-arabia/A0001" (also a bare id when only one guide has it, the whole ⟨src …⟩ marker, a note id PN0123, or "videoid@second"), the tool returns the fact's saved .md (else .txt) copy from that guide's sources/ folder, with title, publisher, date, the fact's claim and quote and a how_to_use note: whole up to 6,000 words, else 6,000 words centred on the quote (or the second, for a video). Only an official source's text is added to what figures are checked against. The nearest one or two stories now come with the whole transcript up to the same cap (was 300 words). The prompt has one principle (open whenever more context would help; it is cheap, being wrong costs the person a lot) with seven examples of when and one of when not. Each call is logged ("open_source", with the ref).
+- **Cost:** references add about 14% to the characters of section text (6.7M to 7.7M over all guides); they are left out of the cached "In one minute" summaries in the prompt. They are not counted in a section's length (no section's parts move; kb:check unchanged), not read as figures by the number check, and taken out of any reply.
+- **Where:** `navigator-bot/src/kb/open-source.ts` (new), `src/kb/parse.ts`, `src/kb/index.ts`, `src/kb/transcripts.ts`, `src/ai/tools.ts`, `src/ai/numbers.ts`, `src/ai/answerer.ts`, `src/ai/prompt.ts`, `prompts/system.md`, `README.md`, `test/kb/open-source.test.ts`.
+- **Checked by:** `npm run check` (708 tests), `npm run kb:check`; a local script opened 400 Saudi references and the first note, all readable (13 long sources cut, 12 of them centred on the quote found). No bot run against the API.
+- **Open:** Abrar to try it on localhost and count open_source calls in the logs.
+
 ## 2026-12-20 · README: Probash, the wider scope, how videos are used · agent for Abrar
 
 - **Done:** the front page names the bot Probash, says the guides cover life abroad, money home and coming back as well as going, gives about 1,100 videos (was "more than 800"), explains how a video sentence says who speaks, counts and names sellers (link to METHOD-videos.md), and gives the measured error of the video sentences (about 3 in 100, 20 Dec 2026).
