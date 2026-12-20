@@ -108,3 +108,16 @@ button.pb-task:disabled b { color: var(--muted); }
 .cite-card .cite-says { display: block; font-weight: 600; margin: 2px 0 4px; }
 @media (hover: hover) { .cite:hover .cite-card, .cite:focus-within .cite-card { display: block; } }
 .cite.open .cite-card { display: block; }
+
+/* Home: one centred column, like a browser's new-tab page (Abrar, 20 Dec 2026). */
+.home { display: flex; flex-direction: column; align-items: center; gap: var(--s5); max-width: var(--read); margin: 0 auto; padding: clamp(32px, 12vh, 120px) 0 var(--s6); text-align: center; }
+.home .home-logo { width: min(260px, 70vw); height: auto; }
+.home .home-composer { width: 100%; text-align: start; }
+.home-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s4); margin: 0; padding: 0; list-style: none; }
+.home-action { display: flex; flex-direction: column; align-items: center; gap: var(--s2); min-width: 96px; min-height: var(--tap); padding: var(--s3) var(--s2); border: 0; border-radius: var(--r-control); background: transparent; color: var(--ink); font: 600 var(--t-small)/1.3 var(--body); cursor: pointer; }
+.home-action .pb-icon { width: 32px; height: 32px; color: var(--pink-text); }
+.home-action:hover { background: var(--surface); }
+.home-action:disabled { opacity: .5; cursor: default; }
+.home-note { margin: 0; color: var(--muted); font-size: var(--t-small); max-width: 52ch; }
+.home-foot { display: flex; gap: var(--s4); justify-content: center; align-items: baseline; margin: 0; font-size: var(--t-small); }
+.home-foot a, .home-foot .link-btn { font: inherit; line-height: 1.5; padding: 0; }

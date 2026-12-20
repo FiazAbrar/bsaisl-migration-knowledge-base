@@ -106,26 +106,11 @@
        [data-slot="composer"]. Text is filled in with textContent. -->
   <template id="tpl-welcome">
     <section class="home">
-      <div class="hero">
-        <img class="home-logo" src="/src/design/logo/probash-bn-3d.svg" alt="প্রবাস" width="892" height="340">
-        <div class="start">
-          <div class="pb-stack">
-            <div class="home-composer" data-slot="composer"></div>
-            <ul class="pb-chips" data-examples></ul>
-          </div>
-        </div>
-      </div>
-      <div class="checks">
-        <h2 data-w="tasksTitle"></h2>
-        <ul class="pb-tasks" data-tasks></ul>
-      </div>
-      <div class="pb-note care">
-        <svg class="pb-icon" aria-hidden="true"><use href="#i-care"/></svg>
-        <p><b data-w="noteTitle"></b><span data-w="note"></span><span class="note-date pb-small" data-note-date></span></p>
-      </div>
-      <footer class="pb-foot home-foot">
-        <p class="pb-row"><a href="/privacy" target="_blank" rel="noopener" data-w="privacy"></a><button type="button" class="link-btn" data-forget data-w="forget"></button></p>
-      </footer>
+      <img class="home-logo" src="/src/design/logo/probash-bn-3d.svg" alt="প্রবাস" width="892" height="340">
+      <div class="home-composer" data-slot="composer"></div>
+      <ul class="home-actions" data-tasks></ul>
+      <p class="home-note"><span data-w="note"></span> <span data-note-date></span></p>
+      <p class="home-foot"><a href="/privacy" target="_blank" rel="noopener" data-w="privacy"></a><button type="button" class="link-btn" data-forget data-w="forget"></button></p>
     </section>
   </template>
 </body>

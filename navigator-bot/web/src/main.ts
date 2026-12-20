@@ -186,26 +186,22 @@ const TASKS = [
 // Three topics as example questions, picked once per visit so they don't jump when the language changes.
 const EXAMPLES = [...TOPICS].sort(() => Math.random() - 0.5).slice(0, 3);
 
-/** Kit .pb-tasks: the title says the action, the second line what it needs. Buttons, since they act here. */
+/** One row of shortcuts under the message box, an icon over a short label, like a browser's new-tab page. */
 function renderTasks(container: HTMLElement): void {
   container.replaceChildren();
   for (const task of TASKS) {
+    if (task.id === "ask") continue; // the box itself is the way to ask
     if (task.id === "photo" && !fileMaxBytes) continue;
     const li = document.createElement("li");
     const b = document.createElement("button");
     b.type = "button";
-    b.className = "pb-task";
+    b.className = "home-action";
     b.disabled = busy;
-    const text = document.createElement("div");
-    const title = document.createElement("b");
-    title.textContent = t(task.label);
-    const what = document.createElement("span");
-    what.textContent = t(`taskd_${task.id}` as StrKey);
-    text.append(title, what);
-    b.append(icon(task.icon), text, icon("i-next"));
+    const label = document.createElement("span");
+    label.textContent = t(task.label);
+    b.append(icon(task.icon), label);
     b.addEventListener("click", () => {
-      if (task.id === "ask") input.focus();
-      else if (task.id === "photo") fileInput.click();
+      if (task.id === "photo") fileInput.click();
       else void send(t(`check_${task.id}_cmd` as StrKey));
     });
     li.appendChild(b);
