@@ -668,10 +668,19 @@ export const COMMON_FALLBACK = LL(
     "Don't pay the agency or a broker, and don't hand over your passport, before the visa is checked.",
   ],
   [
-    "বিএমইটি বিনামূল্যে ভিসা যাচাই করে: ভিসা আর পাসপোর্টের ভিসার পাতার কপি নিয়ে বিএমইটি, ৮৯/২ কাকরাইল, ঢাকা, অথবা জেলা জনশক্তি অফিসে (DEMO) যান। প্রায় ৩ কর্মদিবস লাগে।",
+    "বিএমইটি বিনামূল্যে ভিসা যাচাই করে: ভিসা আর পাসপোর্টের ভিসার পাতার কপি নিয়ে বিএমইটি, 89/2 কাকরাইল, ঢাকা, অথবা জেলা জনশক্তি অফিসে (DEMO) যান। প্রায় 3 কর্মদিবস লাগে।",
     "ভিসা যাচাইয়ের আগে এজেন্সি বা দালালকে টাকা দেবেন না, পাসপোর্টও দেবেন না।",
   ],
 );
+
+/**
+ * How to complain to BMET about an agency or broker, from the guides (global/dalal-scams, "Complain to BMET"): the
+ * how behind a red flag's "report it", in place of a bare "contact BMET".
+ */
+export const BMET_COMPLAINT: Record<"en" | "bn", string> = {
+  en: "To complain about the agency or a broker: it is free, online on OEP (the Overseas Employment Platform), or on BMET's paper form (Form Ka) at BMET, 89/2 Kakrail, Dhaka, or your district manpower office (DEMO). The form asks for your NID, passport and BMET smart card numbers and the agency's or broker's details; BMET is to decide within 30 working days.",
+  bn: "এজেন্সি বা দালালের বিরুদ্ধে অভিযোগ বিনামূল্যে করা যায়: অনলাইনে OEP (ওভারসিজ এমপ্লয়মেন্ট প্ল্যাটফর্ম)-এ, অথবা বিএমইটির কাগজের ফর্মে (ফরম ক) বিএমইটি, 89/2 কাকরাইল, ঢাকা, বা আপনার জেলা জনশক্তি অফিসে (DEMO)। ফর্মে আপনার এনআইডি, পাসপোর্ট ও বিএমইটি স্মার্ট কার্ডের নম্বর এবং এজেন্সি বা দালালের তথ্য লাগে; 30 কর্মদিবসের মধ্যে বিএমইটির সিদ্ধান্ত দেওয়ার কথা।",
+};
 
 export const VISA_CATALOG: readonly VisaCatalogEntry[] = [
   {
@@ -716,7 +725,7 @@ export const VISA_CATALOG: readonly VisaCatalogEntry[] = [
         "Ami Probashi helpline 16768 checks a Qatar visa for a small fee and replies valid or invalid by SMS.",
       ],
       [
-        "বিএমইটি কাতারের ভিসা অনলাইনে বিনামূল্যে, ৩ কর্মদিবসে যাচাই করে।",
+        "বিএমইটি কাতারের ভিসা অনলাইনে বিনামূল্যে, 3 কর্মদিবসে যাচাই করে।",
         "আমি প্রবাসী হেল্পলাইন 16768 সামান্য ফিতে কাতারের ভিসা যাচাই করে, বৈধ কি না এসএমএসে জানায়।",
       ],
     ),
@@ -1036,7 +1045,7 @@ export const VISA_CATALOG: readonly VisaCatalogEntry[] = [
         "A visit visa sold as a job is illegal work.",
       ],
       [
-        'কেনা একক ভিসা (২,০০০ দিনার পর্যন্ত) বা "ফ্রি ভিসা"-র শেষে প্রায়ই কোনো চাকরি থাকে না; কেউ কেউ পৌঁছে জেনেছেন ভিসা ভুয়া বা ফি দেওয়া হয়নি।',
+        'কেনা একক ভিসা (2,000 দিনার পর্যন্ত) বা "ফ্রি ভিসা"-র শেষে প্রায়ই কোনো চাকরি থাকে না; কেউ কেউ পৌঁছে জেনেছেন ভিসা ভুয়া বা ফি দেওয়া হয়নি।',
         "চাকরির নামে ভিজিট ভিসা অবৈধ কাজ।",
       ],
     ),

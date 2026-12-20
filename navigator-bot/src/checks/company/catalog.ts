@@ -95,7 +95,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         },
         goodResult: {
           en: '"Validated successfully", "Registered with VAT: Yes", and the name (in Arabic) is your employer\'s. Not found? A business earning under SAR 375,000 a year doesn\'t have to register for VAT: use the QR code instead.',
-          bn: '"Validated successfully", "Registered with VAT: Yes", আর নামটি (আরবিতে) আপনার নিয়োগকর্তার। না পেলে: বছরে ৩,৭৫,০০০ রিয়ালের কম আয়ের ব্যবসার ভ্যাট নিবন্ধন বাধ্যতামূলক নয়, তাই QR কোড দিয়ে যাচাই করুন।',
+          bn: '"Validated successfully", "Registered with VAT: Yes", আর নামটি (আরবিতে) আপনার নিয়োগকর্তার। না পেলে: বছরে 3,75,000 রিয়ালের কম আয়ের ব্যবসার ভ্যাট নিবন্ধন বাধ্যতামূলক নয়, তাই QR কোড দিয়ে যাচাই করুন।',
         },
         whyManual: {
           en: "The page is protected by Google reCAPTCHA, which stops programs.",
@@ -168,7 +168,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
       ],
       bn: [
         "বাণিজ্য মন্ত্রণালয়ের নিজস্ব কোম্পানি খোঁজার পেজে কোম্পানির নম্বর লিখবেন না: সেখানে সৌদি আইডি বা ইকামা আর নাফাথ লগইন চায়।",
-        "ভিসা ও পাসপোর্টের ভিসার পাতার কপি নিয়ে বিএমইটি (৮৯/২ কাকরাইল, ঢাকা) বা আপনার জেলার DEMO অফিসে যান: তারা বিনা খরচে ৩ কর্মদিবসের মধ্যে ভিসা অনলাইনে যাচাই করে।",
+        "ভিসা ও পাসপোর্টের ভিসার পাতার কপি নিয়ে বিএমইটি (89/2 কাকরাইল, ঢাকা) বা আপনার জেলার DEMO অফিসে যান: তারা বিনা খরচে 3 কর্মদিবসের মধ্যে ভিসা অনলাইনে যাচাই করে।",
         BMET_LETTER.bn,
       ],
     },
