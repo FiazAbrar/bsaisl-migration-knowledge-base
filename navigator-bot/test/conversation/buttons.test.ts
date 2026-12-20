@@ -244,6 +244,25 @@ describe("Conversation buttons", () => {
   });
 });
 
+describe("the source line", () => {
+  it("is left out of the reply people see and kept in the saved conversation", async () => {
+    const key = `src${n}`;
+    const reply = await conversation(ai(CHOICES)).handle(msg(key, "saudi medical"));
+    expect(reply?.text).not.toContain("সূত্র");
+    expect(reply?.text.endsWith("ভিসা জানতে **2**।")).toBe(true);
+    const turns = await store.recentTurns(key, 5);
+    expect(turns.find((t) => t.role === "bot")?.text).toContain("*সূত্র:* BRAC সৌদি আরব গাইড › Step 1");
+  });
+
+  it("marks a factual web answer so the page can ask 👍/👎, and not other replies", async () => {
+    expect((await conversation(ai(FACTUAL)).handle(msg(`wr${n}`, "saudi", "web")))?.rate).toBe(true);
+    expect((await conversation(ai(FACTUAL)).handle(msg(`wa${n}`, "saudi")))?.rate).toBeUndefined();
+    expect(
+      (await conversation(ai("কোনো গাইড লাগেনি।")).handle(msg(`wn${n}`, "saudi", "web")))?.rate,
+    ).toBeUndefined();
+  });
+});
+
 describe("MemoryStore.rate", () => {
   it("stores one rating per answer, replaced by a second tap, and refuses someone else's answer", async () => {
     const key = `s${n}`;
@@ -298,8 +317,20 @@ describe("MessageHandler", () => {
     const { handler, posted, thread } = setup(ai(CHOICES));
     await handler.answer(thread as never, msg(`h${n}`, "saudi"), `whatsapp:in-${n}`);
     expect(posted).toHaveLength(2);
-    expect((posted[0] as { markdown: string }).markdown.startsWith(CHOICES)).toBe(true);
+    // Sent without its source line (the heading path means nothing to the person); saved with it.
+    expect((posted[0] as { markdown: string }).markdown).toBe(
+      "উত্তর।\n\nমেডিকেল জানতে **1** লিখুন, ভিসা জানতে **2**।",
+    );
     expect(JSON.stringify(posted[1])).toContain('"value":"2"');
+  });
+
+  it("on the web, sends a factual answer's text and then the 👍/👎 flag", async () => {
+    const { handler, posted, thread } = setup(ai(FACTUAL));
+    await handler.answer(thread as never, msg(`hw${n}`, "saudi", "web"), `web:in-${n}`);
+    expect(posted).toHaveLength(1);
+    const parts: unknown[] = [];
+    for await (const part of posted[0] as AsyncIterable<unknown>) parts.push(part);
+    expect(parts).toEqual(["উত্তর।", { type: "plan_update", title: "rate" }]);
   });
 
   it("answers a tapped choice as if its digit had been typed", async () => {

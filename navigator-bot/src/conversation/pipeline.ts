@@ -13,6 +13,7 @@
  * typed, with a "🎤 I heard: …" echo on top so the person can correct a misheard number or name.
  */
 
+import { hasSourceLine, withoutSourceLine } from "../ai/source-line.ts";
 import { evidenceState, openEvidence } from "../docs/evidence.ts";
 import type { DocFlow, IncomingFile } from "../docs/flow.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
@@ -53,6 +54,8 @@ export interface Reply {
   lang: Lang;
   /** Buttons to show under the reply, where the channel has them (conversation/buttons.ts). */
   buttons?: Buttons;
+  /** The web page may ask 👍/👎 under it: a factual answer from the guides. */
+  rate?: boolean;
 }
 
 export interface ConversationDeps {
@@ -306,10 +309,12 @@ export class Conversation {
       return out({ text: m.error, lang }, safeText);
     }
 
-    const parts = [masked ? m.personalRemoved : "", answerText];
+    // Saved with its source line (the bot reads it next time); sent without it.
+    const parts = [masked ? m.personalRemoved : "", withoutSourceLine(answerText)];
     const reply = parts.filter(Boolean).join("\n\n");
     const turnId = await store.addTurn(msg.userKey, "bot", answerText);
     const buttons = this.buttonsFor(msg, answerText, turnId);
+    const rate = msg.channel === "web" && hasSourceLine(answerText);
     if (this.deps.afterAnswer) {
       const task = this.deps
         .afterAnswer({ userKey: msg.userKey, lang, channel: msg.channel })
@@ -317,7 +322,7 @@ export class Conversation {
         .catch((err) => logger.error({ err: describeError(err) }, "Updating the profile or summary failed"));
       if (this.deps.defer) this.deps.defer(task);
     }
-    return out({ text: reply, lang, ...(buttons ? { buttons } : {}) }, safeText);
+    return out({ text: reply, lang, ...(buttons ? { buttons } : {}), ...(rate ? { rate } : {}) }, safeText);
   }
 
   /**
@@ -328,8 +333,8 @@ export class Conversation {
     if (msg.channel === "web") return undefined;
     const choices = followUpChoices(answer);
     if (choices.length > 0) return { kind: "choices", choices };
-    const factual = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:/u.test(answer);
-    if (factual && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey)) return { kind: "rate", turnId };
+    if (hasSourceLine(answer) && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey))
+      return { kind: "rate", turnId };
     return undefined;
   }
 
