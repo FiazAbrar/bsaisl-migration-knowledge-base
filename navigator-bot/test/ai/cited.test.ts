@@ -33,6 +33,7 @@ V0004,Pay late,salary comes two months late,v.md,https://www.youtube.com/watch?v
 A0005,Long,${"a very long quote ".repeat(20)},l.md,https://mol.gov.om/l,2026-03-01,official,verified
 A0006,Same page as A0001,another line of the same page,a.md,https://mol.gov.om/a,2026-01-01,official,verified
 A0007,Plain http page,words,h.md,http://old.gov.om/x,2019,official,verified
+A0008,Saved post,words,p.md,"https://www.facebook.com/ (verified page of the ministry, screenshot saved)",2026-10-15,official,verified
 `;
 const OMAN_SOURCES = `url,publisher,title
 https://mol.gov.om/a,Oman Ministry of Labour (MOL),Ministerial decision 1/2026
@@ -105,6 +106,11 @@ describe("resolving and numbering", () => {
     ]);
     expect(sources[0]?.title).toBe("Ministerial decision 1/2026");
     expect(sources[0]?.quote).toBe("the issuance of new work visas is suspended");
+  });
+
+  it("links a source by its address alone, never the note written after it", () => {
+    const { sources } = numberMarks("Recruitment restarts ⟨src oman/A0008⟩.", from(), "en");
+    expect(sources[0]?.url).toBe("https://www.facebook.com/");
   });
 
   it("moves a mark written after the full stop to before it", () => {

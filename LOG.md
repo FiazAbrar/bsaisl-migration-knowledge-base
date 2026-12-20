@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Web search tested on Sonnet; source links without notes · agent for Abrar
+
+- **Done:** 3 news questions through the bot on Sonnet 5.5 with Exa search (bot-sessions/websearch-sonnet/): Malaysia searched once and cited a 2026 news page on the deal's extension; Italy searched once and cited the labour ministry's 2027 click-day page; the Saudi fee question answered from the guides without searching. Every step stayed near 100-115k tokens; about 30 cents a reply. Fixed: a source saved with a note after its address ("https://www.facebook.com/ (verified page …)") linked to the address plus the note; it now links the address alone.
+- **Checked by:** npm run check (810).
+- **Open:** the Saudi question didn't search; watch how often Sonnet searches in real use.
+
 ## 2026-12-21 · Step guard raised to 170k so the bot can still search · agent for Abrar
 
 - **Done:** the guard that tells the model to stop looking things up and write now moved from 88k to 170k input tokens. With the fixed prompt at ~74k and the first guide reads at ~95-99k, it was firing before any search (0 searches in 3 test questions, 11¢). Steps over 100k cost 5x; Abrar: a good answer comes first.

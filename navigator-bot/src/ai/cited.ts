@@ -183,8 +183,11 @@ export function resolve(token: Token, from: CiteSources, lang: Lang): Cited | un
   if (!kb) return undefined;
   const guides = token.slug ? [token.slug] : kb.guidesWithFact(token.id);
   if (guides.length !== 1) return undefined;
-  const fact = kb.fact(guides[0] ?? "", token.id);
-  if (!fact || !/^https?:\/\//.test(fact.url)) return undefined;
+  const found = kb.fact(guides[0] ?? "", token.id);
+  if (!found || !/^https?:\/\//.test(found.url)) return undefined;
+  // Some saved sources (a Facebook post, a circular saved as a PDF) have a note after the address in sources.csv,
+  // "https://www.facebook.com/ (verified page …)": the link is the address alone, the note is never part of it.
+  const fact = { ...found, url: found.url.trim().split(/\s+/)[0] ?? found.url };
   const video = videoId(fact.url) !== undefined;
   const url = minuteLink(fact.url);
   // A known newspaper by its own name (in Bangla for a Bangla reply); else the publisher sources.csv gives.
