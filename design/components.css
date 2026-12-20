@@ -1,0 +1,175 @@
+/* Probash components. Load tokens.css first. Every class starts with pb- and works in plain HTML. */
+
+/* ---------- base: put class="pb" on <body> ----------
+   :where() keeps these rules weak, so any component class or your own class wins without !important */
+:where(.pb),:where(.pb) *,:where(.pb) *::before,:where(.pb) *::after{box-sizing:border-box}
+.pb{margin:0;background:var(--ground);color:var(--ink);font:400 var(--t-body)/var(--lh-body) var(--body);-webkit-text-size-adjust:100%;overflow-wrap:break-word}
+:where(.pb) :where(h1,h2,h3,p,ul,ol,figure){margin:0}
+:where(.pb) :where(h1,h2,h3){font-family:var(--display);font-weight:700;line-height:var(--lh-display);text-wrap:balance}
+:where(.pb) :where(h1,h2){font-size:var(--t-1)}:where(.pb) :where(h3){font-size:var(--t-3)}
+:where(.pb) :where(strong,b){font-weight:600}
+:where(.pb) :where(a){color:var(--pink-text);text-underline-offset:.22em;text-decoration-thickness:1px}
+:where(.pb) :where(a:hover){text-decoration-thickness:2px}
+:where(.pb) :where(img,svg){display:block;max-width:100%}
+:where(.pb) :where(button,input,textarea,select){font:inherit;color:inherit}
+:where(.pb) :where(button){cursor:pointer}
+.pb :focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.pb [hidden]{display:none!important}
+.pb-icon{width:22px;height:22px;flex:none}
+.pb-hide{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ---------- layout ---------- */
+.pb-wrap{width:min(var(--wide),100% - 2*var(--gutter));margin-inline:auto}
+.pb-read{width:min(var(--read),100% - 2*var(--gutter));margin-inline:auto}
+.pb-band{padding-block:clamp(var(--s7),8vw,var(--s9))}
+.pb-stack{display:grid;gap:var(--s4);justify-items:start;align-content:start}.pb-stack>*{min-width:0;max-width:100%}
+.pb-row{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center}
+.pb-lead{font-size:var(--t-3);line-height:1.6;color:var(--muted);max-width:34em}
+.pb-muted{color:var(--muted)}.pb-small{font-size:var(--t-small);line-height:1.6}
+
+/* ---------- top bar ---------- */
+.pb-bar{display:flex;align-items:center;gap:var(--s3);min-height:64px;padding:var(--s2) var(--gutter);background:var(--surface)}
+.pb-brand{display:flex;align-items:center;min-height:var(--tap);margin-inline-end:auto}
+.pb-brand img{height:38px;width:auto}
+.pb-nav{display:flex;gap:var(--s1)}
+.pb-nav a{display:flex;align-items:center;min-height:var(--tap);padding:0 var(--s3);color:var(--ink);text-decoration:none;border-radius:var(--r-control)}
+.pb-nav a:hover{background:var(--raised)}.pb-nav a[aria-current]{color:var(--pink-text);font-weight:600}
+@media(max-width:700px){.pb-nav{display:none}}
+
+/* helpline: on every screen, always a real tel: link */
+.pb-help{display:inline-flex;align-items:center;gap:var(--s2);min-height:var(--tap);padding:0 18px 0 14px;border-radius:var(--r-pill);background:var(--pink-wash);color:var(--ink);text-decoration:none;white-space:nowrap}
+.pb-help .pb-icon{color:var(--pink-text)}.pb-help b{font-size:1.125rem}
+.pb-help:hover{background:var(--raised)}
+
+/* ---------- buttons ---------- */
+.pb-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border:0;border-radius:var(--r-control);font-weight:600;font-size:1.125rem;line-height:1.3;text-align:center;text-decoration:none;background:transparent;color:var(--ink);transition:transform .12s var(--ease),box-shadow .12s var(--ease),background-color .12s}
+/* main: one per view. The solid side says "press me" */
+.pb-btn.main{background:var(--pink);color:#fff;box-shadow:var(--side);margin:0 5px 5px 0}
+.pb-btn.main:hover{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--pink-side),2px 2px 0 var(--pink-side),3px 3px 0 var(--pink-side),4px 4px 0 var(--pink-side)}
+.pb-btn.main:active{transform:translate(5px,5px);box-shadow:none}
+.pb-btn.cream{background:var(--cream);color:#3A1029}              /* main button on a pink band */
+.pb-btn.second{box-shadow:inset 0 0 0 1.5px var(--line-strong)}
+.pb-btn.second:hover{background:var(--raised)}
+.pb-btn.quiet{padding-inline:12px;color:var(--pink-text)}
+.pb-btn.quiet:hover{background:var(--pink-wash)}
+.pb-btn.delete{background:var(--red-fill);color:#fff}
+.pb-btn.delete:hover{background:#A82532}
+.pb-btn:disabled,.pb-btn[aria-disabled=true]{background:var(--raised);color:var(--muted);box-shadow:none;transform:none;cursor:not-allowed}
+.pb-btn.full{width:calc(100% - 5px)}
+/* square button that holds one icon; needs an aria-label */
+.pb-tool{display:grid;place-items:center;width:var(--tap);height:var(--tap);flex:none;padding:0;border:0;border-radius:var(--r-control);background:transparent;color:var(--ink)}
+.pb-tool:hover{background:var(--raised)}
+.pb-tool.send{background:var(--pink);color:#fff;border-radius:50%}
+.pb-tool.send:hover{background:#C9006E}
+.pb-tool.send:disabled{background:var(--raised);color:var(--muted);cursor:not-allowed}
+.pb-tool[aria-pressed=true]{background:var(--pink-wash);color:var(--pink-text)}
+
+/* ---------- chips: ready-made questions ---------- */
+.pb-chips{display:flex;flex-wrap:wrap;gap:var(--s2);padding:0;list-style:none}
+.pb-chip{display:inline-flex;align-items:center;gap:var(--s2);min-height:var(--tap);padding:8px 18px;border:1.5px solid var(--line-strong);border-radius:var(--r-pill);background:transparent;color:var(--ink);line-height:1.45;text-align:start;text-decoration:none}
+.pb-chip:hover{background:var(--pink-wash);border-color:var(--pink-text)}
+.pb-chip[aria-pressed=true],.pb-chip[aria-checked=true]{background:var(--pink-wash);border-color:var(--pink-text);color:var(--pink-text);font-weight:600}
+
+/* ---------- ask box ---------- */
+.pb-ask{display:grid;width:100%;padding:var(--s2);border:1.5px solid var(--line-strong);border-radius:var(--r-panel);background:var(--surface)}
+.pb-ask:focus-within{border-color:var(--pink);box-shadow:0 0 0 3px var(--pink-wash)}
+.pb-ask textarea{color:var(--ink);width:100%;min-height:88px;padding:var(--s3) var(--s3) 0;border:0;outline:0;resize:none;background:transparent;font-size:1.125rem;line-height:1.6}
+.pb-ask ::placeholder{color:var(--muted);opacity:1}
+.pb-ask-tools{display:flex;align-items:center;gap:var(--s1)}.pb-ask-tools .send{margin-inline-start:auto}
+.pb-ask.line{grid-template-columns:auto minmax(0,1fr) auto;align-items:end}
+.pb-ask.line textarea{min-height:var(--tap);max-height:168px;padding:10px var(--s1);field-sizing:content}
+.pb-ask.line .pb-ask-tools{display:contents}
+/* attached photo or file, sits inside the ask box above the text */
+.pb-file{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--s3);align-items:center;padding:var(--s2);border-radius:var(--r-control);background:var(--raised)}
+.pb-file img,.pb-file>.pb-icon{width:48px;height:48px;border-radius:var(--r-small);object-fit:cover}.pb-file>.pb-icon{padding:11px;background:var(--ground);color:var(--pink-text)}
+.pb-file b{display:block;line-height:1.4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pb-file span{display:block;color:var(--muted);font-size:var(--t-small);line-height:1.5}
+
+/* ---------- conversation ---------- */
+.pb-chat{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100dvh}
+.pb-log{overflow-y:auto;overscroll-behavior:contain;padding-block:var(--s5)}
+.pb-log>.pb-read{display:grid;gap:var(--s5)}
+.pb-dock{padding:var(--s2) 0 max(var(--s3),env(safe-area-inset-bottom));background:var(--ground)}
+.pb-you{justify-self:end;max-width:min(85%,520px);padding:12px 18px;border-radius:var(--r-panel) var(--r-panel) var(--r-small) var(--r-panel);background:var(--pink);color:#fff}
+.pb-you img{width:120px;border-radius:var(--r-small);margin:4px 0 8px}
+/* Probash's answers have no bubble: full width keeps Bangla lines long enough to read on a phone */
+.pb-reply{display:grid;grid-template-columns:36px minmax(0,1fr);gap:var(--s2) var(--s3)}
+.pb-reply>img{width:36px;height:36px}.pb-reply>div{display:grid;gap:var(--s3);padding-top:3px}
+@media(max-width:560px){.pb-reply{grid-template-columns:minmax(0,1fr)}.pb-reply>img{width:30px;height:30px}}
+.pb-acts{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--s1);margin-inline-start:-10px;color:var(--muted);font-size:var(--t-small)}
+.pb-acts button{display:inline-flex;align-items:center;gap:6px;min-height:var(--tap);padding:0 10px;border:0;border-radius:var(--r-control);background:transparent;color:inherit}
+.pb-acts button:hover{color:var(--ink);background:var(--surface)}.pb-acts .pb-icon{width:18px;height:18px}
+/* working: a dot travelling along a short route */
+.pb-wait{display:inline-flex;align-items:center;gap:var(--s3);color:var(--muted)}
+.pb-wait i{position:relative;width:52px;height:3px;border-radius:2px;background:var(--line)}
+.pb-wait i::after{content:"";position:absolute;top:-4px;left:0;width:11px;height:11px;border-radius:50%;background:var(--orange);animation:pb-go 1.5s var(--ease) infinite alternate}
+@keyframes pb-go{to{left:41px}}
+
+/* ---------- notes: the colour always comes with an icon and words ---------- */
+.pb-note{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--s1) var(--s3);width:100%;padding:14px 18px;border-radius:var(--r-control);background:var(--surface)}
+.pb-note>.pb-icon{margin-top:3px}.pb-note b{display:block}
+.pb-note.official{background:var(--teal-wash)}.pb-note.official>.pb-icon{color:var(--teal-text)}
+.pb-note.care{background:var(--orange-wash)}.pb-note.care>.pb-icon{color:var(--orange)}
+.pb-note.danger{background:var(--red-wash)}.pb-note.danger>.pb-icon{color:var(--red)}
+/* where an answer came from */
+.pb-source{display:inline-flex;align-items:center;gap:var(--s2);min-height:var(--tap);color:var(--teal-text)}
+
+/* ---------- the route: only for real steps in a real order ---------- */
+.pb-route{display:grid;gap:0;padding:0;list-style:none;counter-reset:r;width:100%}
+.pb-route>li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:var(--s4);padding-bottom:var(--s6);counter-increment:r}
+.pb-route>li::before{content:counter(r,bengali);display:grid;place-items:center;width:44px;height:44px;padding-top:.15em;border-radius:50%;background:var(--surface);box-shadow:inset 0 0 0 2px var(--line-strong);font:700 1.25rem/1 var(--display);z-index:1}
+.pb-route>li::after{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line-strong)}
+.pb-route>li:last-child{padding-bottom:0}.pb-route>li:last-child::after{display:none}
+.pb-route h3{padding-top:8px}.pb-route p{color:var(--muted)}
+.pb-route>li.done::before{content:"✓";padding:0;background:var(--teal);box-shadow:none;font-family:var(--body)}
+.pb-route>li.done::after{background:var(--teal)}
+.pb-route>li.now::before{background:var(--pink);box-shadow:none;color:#fff}
+@media(min-width:900px){.pb-route.across{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.pb-route.across>li{grid-template-columns:minmax(0,1fr);align-content:start;gap:var(--s2);padding:0 var(--s5) 0 0}.pb-route.across>li::after{left:44px;right:0;top:21px;bottom:auto;width:auto;height:2px}}
+
+/* ---------- tasks: big rows, one job each ---------- */
+.pb-tasks{display:grid;padding:0;list-style:none;width:100%;border-top:1px solid var(--line)}
+.pb-task{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--s4);align-items:center;padding:20px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.pb-task>.pb-icon:first-child{width:32px;height:32px;color:var(--pink-text)}.pb-task>.pb-icon:last-child{color:var(--muted);transition:transform .15s var(--ease)}
+.pb-task b{display:block;font:700 var(--t-3)/1.35 var(--display)}.pb-task span{color:var(--muted)}
+.pb-task:hover b{color:var(--pink-text)}.pb-task:hover>.pb-icon:last-child{transform:translateX(4px)}
+
+/* ---------- forms ---------- */
+.pb-field{display:grid;gap:6px;width:100%}
+.pb-field>label:not(.pb-drop),.pb-field>legend{font-weight:600;padding:0}
+.pb-field small{color:var(--muted);font-size:var(--t-small);line-height:1.55}
+.pb-field input,.pb-field select,.pb-field textarea{width:100%;min-height:54px;padding:10px 16px;border:1.5px solid var(--line-strong);border-radius:var(--r-control);background:var(--surface);font-size:1.125rem}
+.pb-field input:focus,.pb-field select:focus,.pb-field textarea:focus{outline:0;border-color:var(--pink);box-shadow:0 0 0 3px var(--pink-wash)}
+.pb-field ::placeholder{color:var(--muted);opacity:1}
+.pb-field select{appearance:none;padding-inline-end:46px;background:var(--surface) url("icons/down-light.svg") no-repeat right 14px center/22px}
+.pb-field.bad input,.pb-field.bad select,.pb-field.bad textarea{border-color:var(--red)}
+.pb-field .why{display:flex;gap:6px;color:var(--red);font-size:var(--t-small);line-height:1.55}.pb-field .why .pb-icon{width:18px;height:18px;margin-top:3px}
+.pb-tick{display:flex;gap:var(--s3);align-items:flex-start;min-height:var(--tap);padding-block:10px;cursor:pointer}
+.pb-tick input{width:24px;height:24px;flex:none;margin:2px 0 0;accent-color:var(--pink)}
+.pb-drop{display:grid;justify-items:center;gap:var(--s1);width:100%;padding:var(--s5);border:2px dashed var(--line-strong);border-radius:var(--r-panel);text-align:center;cursor:pointer}
+.pb-drop:hover,.pb-drop:focus-within{border-color:var(--pink-text);background:var(--pink-wash)}.pb-drop .pb-icon{width:32px;height:32px;color:var(--pink-text)}
+
+/* ---------- result of a check ---------- */
+.pb-result{display:grid;gap:var(--s4);width:100%;padding:var(--s5);border-radius:var(--r-panel);background:var(--surface)}
+.pb-result header{display:flex;gap:var(--s3);align-items:center}.pb-result header .pb-icon{width:36px;height:36px}
+.pb-result.match header{color:var(--teal-text)}.pb-result.unsure header{color:var(--orange)}.pb-result.nomatch header{color:var(--red)}
+.pb-facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--s2) var(--s5);margin:0}.pb-facts dt{color:var(--muted)}.pb-facts dd{margin:0}
+
+/* ---------- table ---------- */
+.pb-scroll{overflow-x:auto;width:100%}
+.pb-table{width:100%;border-collapse:collapse;line-height:1.5}
+.pb-table th,.pb-table td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.pb-table thead th{color:var(--muted);font-weight:400;font-size:var(--t-small)}.pb-table .num{text-align:end;white-space:nowrap;padding-inline-end:0}
+.pb-table tfoot td,.pb-table tfoot th{border-bottom:0;font-weight:600;font-size:var(--t-3)}
+
+/* ---------- pink band: the one loud moment on a page ---------- */
+.pb-pink{background:var(--pink);color:#fff}
+.pb-pink :focus-visible{outline-color:#fff}
+
+/* ---------- dialog, toast, empty ---------- */
+.pb-dialog{width:min(440px,100% - 32px);padding:var(--s5);border:0;border-radius:var(--r-panel);background:var(--surface);color:var(--ink)}
+.pb-dialog::backdrop{background:rgba(10,6,12,.72)}
+.pb-dialog>*+*{margin-top:var(--s3)}.pb-dialog .pb-row{margin-top:var(--s5)}
+.pb-toast{display:inline-flex;align-items:center;gap:var(--s2);padding:12px 20px;border-radius:var(--r-control);background:var(--cream);color:#2A0A1C;font-weight:600}
+.pb-foot{padding-block:var(--s6);border-top:1px solid var(--line);color:var(--muted)}
+.pb-foot a{color:var(--ink);display:inline-flex;align-items:center;min-height:var(--tap)}
+
+@media (prefers-reduced-motion:reduce){.pb *,.pb *::before,.pb *::after{animation:none!important;transition:none!important}}

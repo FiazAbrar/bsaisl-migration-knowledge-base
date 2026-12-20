@@ -18,6 +18,11 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Probash design kit added · agent for Abrar
+
+- **Done:** Abrar's design kit for every Probash screen is in `design/` (DESIGN.md, tokens, components, sample screens, logo, fonts, icons). A note at the top of DESIGN.md records two decisions that override it: no phone number on the page, English digits everywhere.
+- **Checked by:** copied as is from Abrar's folder; fonts (SIL OFL) and icons (Lucide, ISC) keep their licence files.
+
 ## 2026-12-20 · README: a plain description and the list of guides · agent for Abrar
 
 - **Done:** the front page now only says what this is, names Probash and BSAISL, and lists every guide as nested bullets. The trust, feedback and contributing sections are removed (Abrar).
