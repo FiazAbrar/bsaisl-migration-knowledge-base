@@ -11,7 +11,7 @@ The method in `METHOD-videos.md` applied to `countries/united-kingdom/doc.md`, 2
 
 ## Counts (from `tools/video_counts.py`)
 
-- `uk-students` 4: Sajal, Onti, Eka, Nazmul.
+- `uk-students` 3: Sajal, Onti, Eka (Nazmul dropped in the full check: he never says on which visa he came).
 - `uk-students-findwork` 3: Onti (7 days), Eka (6 months), Nazmul (none after about two months). Sajal didn't say.
 - `uk-students-fees-work` 2: Eka (family paid year one), Onti (husband's 65-70 hours).
 - `uk-callers` 2: the two callers on nursing visas on TV3 Bangla, June 2026 (the woman on 6131; the man's code heard as 'টি ওয়ান', likely 6131).

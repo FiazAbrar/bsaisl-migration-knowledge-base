@@ -8,15 +8,15 @@ The method in `METHOD-videos.md` applied to `countries/cambodia/doc.md`, 20 Dece
 
 ## First-hand people counted
 
-17 person ids in claims.csv; 12 people counted (`kh-people`). The Daily Star's unnamed men of 2022 are one id, and the three Rajbari and Bogura men in Taalash one id, because the films don't show which of them speaks (as Independent TV's returnees in the Saudi pass). Tofayel Ahmed on Jamuna TV and Probash24 is one id. The man on Jamuna TV's 3 September film is the same as the speaker in its airport report that day (same words on the seven arrested), one id.
+17 person ids in claims.csv; 11 people counted (`kh-people`; 12 before pass 2, which refiled the brother on the phone to Taalash as `heard`, since he was in Bangladesh). The Daily Star's unnamed men of 2022 are one id, and the three Rajbari and Bogura men in Taalash one id, because the films don't show which of them speaks (as Independent TV's returnees in the Saudi pass). Tofayel Ahmed on Jamuna TV and Probash24 is one id. The man on Jamuna TV's 3 September film is the same as the speaker in its airport report that day (same words on the seven arrested), one id.
 
 | Road | People | Who is missing |
 |---|---|---|
 | Scam compounds | 5 held (2 said they were given typing first; 3 told their price: USD 5,000 a head, 3,200, 20,000) | anyone who went in 2026 through BMET clearance and came home without being held |
-| Sent home or never placed | Mamun (23 days), a brother sent back at the airport, the Rajbari and Bogura men | the employers named on their clearances |
+| Sent home or never placed | Mamun (23 days), the Rajbari and Bogura men (a brother sent back at the airport is told only second-hand, by phone) | the employers named on their clearances |
 | Ordinary job | 1 (Nur Hossain, Tk 25,000 a month instead of Tk 60,000, eating house closed) | anyone paid the promised pay; anyone on a BMET letter's construction job |
-| Family telling it | 3 (Sohag Molla's family, a father, a brother) | |
-| Paid to go | 6 of the 12, Tk 4.5 lakh plus USD 1,000 to Tk 8 lakh | women; anyone who paid only the BMET cap |
+| Family telling it | 2 (Sohag Molla's family, a father) | |
+| Paid to go | 6 of the 11, Tk 4.5 lakh plus USD 1,000 to Tk 8 lakh | women; anyone who paid only the BMET cap |
 
 ## Left open
 

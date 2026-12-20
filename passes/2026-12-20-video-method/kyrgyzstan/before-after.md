@@ -14,7 +14,7 @@ Why: our conclusion is gone; the tie is now an official fact, and the rest is wh
 
 **Before:** **Wages come late, or never.** A Bangladeshi worker there told the channel Kg Safu 07 in April 2026 that this is the main trouble. Pay due on the 1st comes on the 15th or 20th, sometimes half of it.
 
-**After:** Of the 3 workers who told their own case, 2 said they were not paid properly. A Bangladeshi worker interviewed by Kg Safu 07 in Bishkek in April 2026 says "we" are not getting the money properly and calls it the main trouble. In his telling, pay due on the 1st comes on the 15th or 20th at most places …
+**After:** Of the 3 workers who told their own case, 2 said they were not paid properly. A Bangladeshi worker interviewed by Kg Safu 07 in Kyrgyzstan in April 2026 says "our" money is not paid properly and calls it the main trouble. In his telling, pay due on the 1st comes on the 15th or 20th at most places …
 
 Why: the bullet's heading reads as a rule; now it says how many first-hand people back it, and his general lines are told as his.
 
@@ -22,7 +22,7 @@ Why: the bullet's heading reads as a rule; now it says how many first-hand peopl
 
 **Before:** **The target is the trap.** You can sew 500 pieces and are told to do 700. The extra hours are not paid.
 
-**After:** The April worker says you can sew 500 pieces and are told to do 700; if you miss it you work longer, the extra hours are not paid, and pay can be cut. "That's how we work," he says.
+**After:** The April worker says you can sew 500 pieces and are told to do 700; if you miss it you work longer, the extra hours are not paid, and pay can be cut. (Pass 2 dropped a "That's how we work" quote: the captions don't show whether he or the presenter said it.)
 
 Why: it was one man's account given as how factories work; the pay cut he also mentioned was missing.
 
@@ -51,5 +51,5 @@ Why: true details in the transcript were missing, and the reporter's "two years"
 
 ## Left as it was
 
-- The worked sum ("Goes well / Goes badly") is our own illustration, with "our guess" in it. It doesn't rest on one video case, so it stayed; it could be replaced by real cases, but none of the three workers gave his own pay or what he paid to go.
+- The worked sum ("Goes well / Goes badly") did not stay, as this line first said: it was replaced by "The figures, for people who went before it closed" (price, pay, unpaid, going home without papers, each cited). Its sums rested on "our guess" of Tk 5,000 a month and are gone. The rewrite also lost the line "Interest at 24% a year is the most a microcredit NGO may charge"; pass 2 restored it under Price, cited to the Microcredit Regulatory Authority via The Daily Star Bangla (PS0001).
 - No second reader checked kinds and labels.

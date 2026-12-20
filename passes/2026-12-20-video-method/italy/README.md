@@ -14,16 +14,16 @@ The method in `METHOD-videos.md` applied to `countries/italy/doc.md`, 20 Decembe
 
 ## Counts (from `tools/video_counts.py`)
 
-- it-own, 11 people who told their own Italy story: Red Islam, Shoeb, Simu, Naim Khan, Rana Sikder (family visa), Swapan, Rasel, the Sk's World man, Amir, two protesters (Sylhet 2023 file; Embassy, July 2025). Not counted: the vineyard worker (video looks rehearsed), the DBC News man (reporter's narration of the family's account), Abir Raihan's contact (told to Abir).
+- it-own, 11 people who told their own Italy story: Riyad Islam, Shoeb, Simu, Naim Khan, Rana Sikder (family visa), Swapan, Rasel, the Sk's World man, Amir, two protesters (Sylhet 2023 file; Embassy, July 2025). Not counted: the vineyard worker (video looks rehearsed), the DBC News man (reporter's narration of the family's account), Abir Raihan's contact (told to Abir).
 - it-irregular, 3: Swapan (Croatia), Rasel and the Sk's World man (Libya). Missing: anyone caught or sent back who spoke for himself.
 - it-workvisa, 1: Naim Khan (2022). Missing, and said in the guide: anyone on a 2025 or 2026 work visa telling what happened after landing.
-- it-sums, 2: Swapan and Red Islam gave their own money figures.
+- it-sums, 2: Swapan and Riyad Islam gave their own money figures.
 
 ## Changed sentences
 
 About 65 sentences changed or added, on the 28 lines in `changed.txt`: the whole "What people who went say" part, "What people really pay" (Amir), room and food, the pre-filling step (Stranieri d'Italia named), the nulla osta checks (Travels Tech BD, GoSettly, Ashraful Islam Lalon named), the ATN family case in Scams, and the Prenota Facile booking (the "50 to 60 euros" became "50 to 60 in his words": he says "rupees").
 
-Removed, on purpose: the "Goes well / Goes badly" sums (built on our guesses and one-off figures), "We think one thing matters most..." (our view), "Don't accept that." (our advice from one case). Every fact in them stays elsewhere in the part (pay, room and food, debt, farm days). No true detail was dropped. New: Red Islam's first jobs, Shoeb's CV round, Simu's work around a child, Swapan's route, cost and night queue at the police station, Rasel's rescue and quarantine, the Sk's World man's week-promise and the 27 or 28 sent back, the Sylhet protester, Naim Khan's own visa, and the ATN family case.
+Removed, on purpose: the "Goes well / Goes badly" sums (built on our guesses and one-off figures), "We think one thing matters most..." (our view), "Don't accept that." (our advice from one case). Every fact in them stays elsewhere in the part (pay, room and food, debt, farm days). No true detail was dropped. New: Riyad Islam's first jobs, Shoeb's CV round, Simu's work around a child, Swapan's route, cost and night queue at the police station, Rasel's rescue and quarantine, the Sk's World man's week-promise and the 27 or 28 sent back, the Sylhet protester, Naim Khan's own visa, and the ATN family case.
 
 ## Left open
 

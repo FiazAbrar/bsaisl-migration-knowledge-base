@@ -18,13 +18,13 @@ The rules are in `METHOD-videos.md`. The full old text is `doc-before.md` in thi
 
 **Before:** Hasibur, a Bangladeshi building worker there, said on his channel Probashi Hasibur in April 2026 that he paid the medical and insurance himself [YT0008].
 
-**After:** … said on his channel Probashi Hasibur in April 2026 that the worker pays the medical and insurance himself [YT0008]. And under What people find: "without saying what he paid"; the held-back month: "He says it of the companies there, not of his own pay slip."
+**After:** … said on his channel Probashi Hasibur in April 2026 that the worker pays the medical and insurance himself [YT0008]. And under What people find: "and gives no sum"; the held-back month: "He says it of the companies there, not of his own pay slip."
 
-## 4. Our verdict becomes a sum with its sources, and an honest gap
+## 4. Our verdict becomes figures with their sources, and an honest gap
 
 **Before:** **What decides it.** We think it is the price you pay to go. … This rests on few people, all men.
 
-**After:** In both sums it is the price paid to go … None of the 3 workers on video said what he paid to go, so the sums rest on BOESL's terms and what the men in the videos say, not on anyone's real case. Each line of the two sums now names whose number it is (Hasibur's 26 days and Tk 15,000, Ratan's Tk 4 lakh, Arif's one or two idle months, the Sherpur man's Tk 20,000).
+**After:** The verdict and both worked sums went. In their place, "The figures to weigh" lists price, pay, living costs, months without pay and the loan cap, each naming whose number it is (BOESL's circular, Ratan's Tk 2.5 to 4 lakh, Hasibur's 26 to 28 days and Tk 10,000 to 15,000, Arif's one or two idle months, the Sherpur man's Tk 20,000), then a Need to know asking what a worker who went through BOESL in 2026 paid in all and how many days a month he worked. None of the 3 workers on video said what he paid to go.
 
 ## 5. A seller's trade and a hearsay price named
 

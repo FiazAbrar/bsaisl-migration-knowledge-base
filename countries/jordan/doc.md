@@ -184,7 +184,7 @@ What workers say is left at month end, and how long the money takes to come back
   - March 2025, Tusker: Tk 21,311 [PD0025];
   - July 2026, Tusker: Tk 22,500 [A0083];
   - September 2026: USD 183.61, about Tk 22,587 [PD0031].
-- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) [A0092]. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) [A0058]. A garment worker from Narail, a year in Jordan when Somota Global Vlogs filmed her in May 2024, said she gets about Tk 26,000, and Tk 28,000 to 30,000 when there is more overtime [WN0002].
+- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) [A0092]. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) [A0058]. A garment worker from Narail, a year in Jordan in a Somota Global Vlogs video of May 2024, said she gets about Tk 26,000, and Tk 28,000 to 30,000 when there is more overtime [WN0002].
 
 At JD 130, about Tk 22,000, a Tk 40,000 to 60,000 recruitment cost equals two to three months' cash pay [A0023, A0018, A0089].
 
@@ -448,7 +448,7 @@ This happens in Jordan, between the factory, MOL and MOI [G0052, G0058].
    3. Answer the small question on the page (a sum, or which number is lowest) and press "Search" [AV0004, AV0008].
    4. A real visa shows its number, your name, your nationality and how long it is valid [AV0005].
 
-   If nothing comes up: the presenter of the YouTube channel Ctq360 said in January 2025 that many people tell him they search online for their Jordan visa and don't find it [VJ0001], and that only BOESL can check the visa of anyone coming to Jordan, so ask BOESL rather than search online [AV0007]. He gave no source, and private agencies also send workers to Jordan [A0084]. ITBD.Canada's video of October 2025 shows the search returning a visa record (number, name, nationality, how long it is valid) [AV0002, AV0005].
+   If the site won't open or nothing comes up: the presenter of the YouTube channel Ctq360 said in January 2025 that many people tell him they look for a way to check their Jordan visa online and can't find one [VJ0001], and that only BOESL can check the visa of anyone coming to Jordan, so ask BOESL rather than search online [AV0007]. He gave no source, and a private agency, Al-Sourav Overseas, held a 2023 Ministry permission and a BMET letter for 100 Jordan factory visas [A0084, G0042]. ITBD.Canada's video of October 2025 shows the search returning a visa record (number, name, nationality, how long it is valid) [AV0002, AV0005].
 
    > **Need to know**
    > - If MOL refuses the factory's recruitment approval or MOI the visa, is there an appeal, and is the worker told?

@@ -22,7 +22,7 @@ Why: Rakib says on camera (10:00) that he is not giving his own pay; the old lin
 
 **Before:** **You don't know which firm you will get** [YT0032].
 
-**After:** **You don't choose the firm.** Whom to hire is the employer's decision alone [R0100]. "Nobody knows which company they will land in," said Reza, a Bangladeshi E-9 machine operator there (Reza's Notebook, November 2022) [YT0032].
+**After:** **You don't choose the firm.** Whom to hire is the employer's decision alone [R0100]. "Nobody knows which company they will land in," said Reza, a Bangladeshi machine operator in a Korean factory (Reza's Notebook, November 2022) [YT0032].
 
 Why: the rule now rests on the official source; Reza's words are his.
 
@@ -30,9 +30,9 @@ Why: the rule now rests on the official source; Reza's words are his.
 
 **Before:** The test cost a student on the roster over Tk 1 lakh and two years of university ... Others left jobs or businesses, said another man on the roster [YT0037].
 
-**After:** A university student who passed the tests in 2022 and was still on the roster in April 2025 told The Daily Inqilab the test had cost him over Tk 1 lakh in 2022, with living away from home, and two years of university ... Many on the roster had left jobs or businesses, or come back from working abroad, said a man on the roster at the same protest [YT0037].
+**After:** A university student who passed the tests in 2022 and was still on the roster in April 2025 told The Daily Inqilab the test had cost him over Tk 1 lakh in 2022, with living away from home, and two years of university ... Many on the roster had left jobs or businesses, or come back from working abroad, said the same student [YT0037].
 
-Why: the transcript runs 2:30 to 4:04 as one unbroken speech, so "another man" was not shown; the story's year (2022) and the lost detail (living away from home, coming back from abroad) are restored.
+Why: the transcript runs 2:30 to 4:04 as one unbroken speech, so "another man" was not shown and the line is the same student's; the story's year (2022) and the lost detail (living away from home, coming back from abroad) are restored.
 
 ## 5. Our advice drawn from one opinion goes; the case stays
 

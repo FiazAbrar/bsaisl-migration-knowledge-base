@@ -159,9 +159,9 @@ Workers already in Kuwait are not covered, and employers may pay more [B0187, M0
 
 What men told video makers there, each his own case (see What people who went say for more):
 
-- **Cleaner on a government contract, came in 2025:** Sohel Rana from Rajshahi paid Tk 8 lakh and came for KD 75, about Tk 30,000 (Monir Mirza Eid, November 2025) [WK0001, WK0002]. The KD 90 rule had been made but not yet applied, it was said in the interview [WK0003]. He doesn't think three years will bring his money back; four, he said, and his company's contract is five years [WK0004, WK0026, VK0019].
+- **Cleaner on a government contract, came in 2025:** Sohel Rana from Rajshahi paid Tk 8 lakh and came for KD 75, about Tk 30,000 (Monir Mirza Eid, November 2025) [WK0001, WK0002]. The KD 90 rule had been made but not yet applied, it was said in the interview [WK0003]. He doesn't think three years will bring his money back; four, it was said in the interview, and his company's contract is five years [WK0004, WK0026, VK0019].
 - **Office cleaner, there since 2024:** Ismail, who runs the channel NK Ismail Vlogs, gets KD 98 for 10 hours a day; about Tk 30,000 is left after food, and he sends it home (November 2026) [WK0005, WK0006]. He has asked for 16-hour work for years and can't get it while his contract is tied to the office he cleans; some companies give it, he says [WK0007, WK0028]. He sat 10 to 15 days without work when he arrived in 2024, because he came mid-month and his company starts new men on the 1st [WK0027].
-- **Restaurant helper, six months there in 2024:** KD 140 and food, for 12 to 13 hours with no day off, and leave only for serious illness (Monir Mirza Eid, November 2024) [WK0009, WK0023, WK0008, WK0010, WK0029]. A cook in his restaurant who knows all the work gets KD 350 to 400 for 11 hours, he says [WK0011, WK0012].
+- **Restaurant helper, six months there in 2024:** KD 140 and food, for 12 to 13 hours with no weekly day off, and sick leave only when seriously ill: with a fever he still works (Monir Mirza Eid, November 2024) [WK0009, WK0023, WK0008, WK0010, WK0029]. A cook who knows all the work gets KD 350 to 400 for 11 hours, he says [WK0011, WK0012].
 - **Welder, seven months there in 2026:** a welder from Kishoreganj trained and tested at a training centre in Bangladesh and came through an agency for about Tk 7 lakh (BD Jahangir Vlog, September 2026) [WK0013]. He gets KD 180 and KD 25 for food, for 8 hours, always on time, and says he got the same as the agency had told him [WK0014, WK0015, WK0016, VK0026]. He sat three or four months before the company began training him in its workshop [WK0017].
 
 > **Need to know**
@@ -219,7 +219,7 @@ The harms reported most are a visa bought at a high price with no real job behin
 
 ### What people who went say
 
-We counted 17 people who told their own story of work in Kuwait on video, 2023 to 2026: 11 men and a woman who clean, a restaurant helper, a welder, a security guard and a tradesman who came on house visas, and a shop salesman [YT0043, VK0001, YT0045, YT0087, VK0009, WK0001, YT0018, YT0023, YT0025, VK0016, WK0005, VK0020, WK0009, WK0013, VK0023, VK0028, VK0034]. People on video are not a sample. All 17 were in Kuwait when filmed; we found nobody who had been sent home tell their own story, and no cleaner who said he came on a visa issued under the KD 90 minimum of August 2025 (see What the job pays) [M0014]. So this shows what can happen and how, not how often. For driving, see the guide to jobs abroad, Driving in Kuwait.
+We counted 17 people who told their own story of work in Kuwait on video, 2023 to 2026: 11 men and a woman who clean, a restaurant helper, a welder, a security guard and a tradesman (these last two on house visas), and a shop salesman [YT0043, VK0001, YT0045, YT0087, VK0009, WK0001, YT0018, YT0023, YT0025, VK0016, WK0005, VK0020, WK0009, WK0013, VK0023, VK0028, VK0034]. People on video are not a sample. All 17 were in Kuwait when filmed; we found nobody who had been sent home tell their own story, and no cleaner who said he came on a visa issued under the KD 90 minimum of August 2025 (see What the job pays) [M0014]. So this shows what can happen and how, not how often. For driving, see the guide to jobs abroad, Driving in Kuwait.
 
 "75 taka" in Kuwait means KD 75, and it is for a month.
 
@@ -227,7 +227,7 @@ We counted 17 people who told their own story of work in Kuwait on video, 2023 t
 
 Eleven Bangladeshi men who clean in Kuwait told their own case on four channels, 2024 to 2026 [YT0043, VK0001, YT0045, YT0087, VK0009, WK0001, YT0018, YT0023, YT0025, VK0016, WK0005]:
 
-- on Probashi Bangla Vlog (June 2024), Mohammad Alamin and Riyad, hospital cleaners who came in 2023, and Rahmat Ali, a doctor's messenger on a cleaning-company visa [YT0043, VK0001, YT0045];
+- on Probashi Bangla Vlog (June 2024), Mohammad Alamin and Riyad, hospital cleaners who came in 2023, and Rahmat Ali, a doctor's messenger on a government-contract (akud hukuma) cleaning-company visa [YT0043, VK0001, YT0045, YT0049];
 - on BD Jahangir Vlog, Abdul Hakim, a hospital cleaner there since 2023 (August 2025), and a cleaner from Sarail there since early 2024 (April 2026) [YT0087, VK0009];
 - on Monir Mirza Eid (November 2025), Sohel Rana on a government contract, and four men who came together in 2025, among them Mohammad Sohan and Rakibul Islam, who works for a supply company [WK0001, YT0018, YT0023, YT0025, VK0016, VK0017];
 - Ismail, who cleans a government office and runs the channel NK Ismail Vlogs (November 2026) [WK0005].
@@ -237,10 +237,10 @@ Monir Mirza Eid says in every video that nobody should come on a cleaner visa [V
 - **Cost:** 8 of the 11 said what they paid: Tk 7 lakh for Alamin, Riyad, Rahmat Ali and Abdul Hakim; Tk 8 lakh for Sohel Rana and for one of the four newcomers; Tk 8.5 lakh for another newcomer, from Gafargaon; Tk 9 lakh for the cleaner from Sarail [YT0043, VK0001, YT0045, YT0087, WK0001, YT0018, YT0023, YT0011].
 - **Pay:** 9 of the 11 gave their own pay. It was KD 75 for 7 of them: Alamin, Riyad (the same as Alamin, he says), Rahmat Ali, Abdul Hakim, Sohel Rana and two of the newcomers [VK0004, VK0041, YT0045, VK0005, WK0002, YT0107, YT0024]. Abdul Hakim's KD 75 is for eight hours, and his company never pays overtime [VK0005]. The cleaner from Sarail gets KD 95 for nine hours and pays his own food and room, KD 40 to 50 a month [VK0009, VK0010, VK0011]; Ismail gets KD 98 for ten hours [WK0005].
 - **Promise and pay:** 3 of the 4 newcomers say brokers spoke of about KD 120, two of them for eight hours [YT0019, YT0020, VK0014, VK0016]. The one from Gafargaon first says he was told KD 90 [VK0042]; later he says the broker in Dhaka spoke of about KD 120 and he then heard KD 90 [VK0014, VK0015]. Two of them get KD 75, and after three months had been paid KD 39 and KD 36 in all [YT0107, YT0024, YT0021]. Of everything the broker told him, says the first, the only true thing was that he would cook his own food [VK0038]. Alamin, by contrast, says the job and the pay matched what he was told (June 2024) [YT0002, YT0115].
-- **Residence card:** Sohan still had none more than three months after arriving, and Monir Mirza Eid spoke to all four as still without one [YT0026, VK0039]. Monir Mirza Eid told the newcomers not to leave their room until they had one, because police were sending people home without delay [VK0039].
+- **Residence card:** Sohan still had none more than three months after arriving, and Monir Mirza Eid spoke to the group as still without one [YT0026, VK0039]. Monir Mirza Eid told the newcomers not to leave their room until they had one, because police were sending people home without delay [VK0039].
 - **Who brought them:** 2 of the 11 came through someone they knew: Abdul Hakim through a close friend, and Sohan on a visa his father got from a friend, who said the company was good [YT0087, YT0025]. The man from Gafargaon had a father and brother in Kuwait; his brother said their own company wasn't good, so he went through a broker in Dhaka [VK0014].
 - **Money sent home:** 4 of the 11 said what they send home or have left: Abdul Hakim finds even Tk 20,000 a month hard; Riyad sends about Tk 20,000 and had sent Tk 2.5 lakh in ten months; the cleaner from Sarail sends about Tk 30,000; Ismail has about Tk 30,000 left after food, and sends it [YT0090, YT0044, VK0002, VK0013, WK0006].
-- **Earning back:** 3 of the 11 said how long it takes to earn back what they paid: at least two years for Abdul Hakim, counting tips at the hospital; two or three more years for Riyad, ten months in; four years for Sohel Rana [VK0006, VK0003, WK0026]. Abdul Hakim, two years in, can't yet see when he will be able to go home [VK0007].
+- **Earning back:** 3 of the 11 said how long it takes to earn back what they paid: at least two years for Abdul Hakim, counting tips at the hospital; two or three more years for Riyad, ten months in; more than three years for Sohel Rana (four, it was said in the interview) [VK0006, VK0003, WK0004, WK0026]. Abdul Hakim, two years in, can't yet see when he will be able to go home [VK0007].
 
 **A woman cleaner**
 
@@ -249,13 +249,13 @@ Nipa from Dinajpur, a year and a half with a cleaning company on KD 75, says she
 **Who takes the money**
 
 - **The chain:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says Monzur Hossain Bhuiyan, a Bangladeshi businessman in Kuwait since 1991 (The Business Standard, October 2025) [VK0040, YT0100]. By then, he says, a cleaning visa came to Tk 9, 10 or 12 lakh [YT0101].
-- **The price now:** two men there since 2017 say people now pay Tk 8, 9 or 12 lakh to come, and call it foolish (BD Jahangir Vlog, August 2026) [YT0067].
+- **The price now:** one of two men there since 2017 says people now pay Tk 8, 9 or 12 lakh to come, and calls it foolish (BD Jahangir Vlog, August 2026) [YT0067].
 - **When the seller keeps the money:** the company won't take the worker, says the presenter of Voice Of Probashi (October 2025) [YT0032].
 - **It is a crime for the buyer too:** up to a year in prison, a fine of up to KD 1,000, or both. You are exempt if you report it [L0416, L0415].
 
 **Side work**
 
-Abdul Hakim was told before he came that outside work would bring Tk 1 to 1.5 lakh a month; he says nobody finds it on arrival, and those who look go round for many days, at their own risk (BD Jahangir Vlog, August 2025) [YT0091, YT0092]. The cleaner from Sarail says brokers promise another Tk 40,000 to 50,000 from part-time work; he has none [VK0012, VK0013]. Alamin and Riyad say outside work is for those who know a trade (June 2024) [YT0010]; the two men there since 2017 say it comes through your own people and otherwise very little, and that checks have grown since the 2024 amnesty (August 2026) [YT0070]. It is a crime, and you can be sent home (see Working for someone else and visa trading).
+Abdul Hakim was told before he came that outside work would bring Tk 1 to 1.5 lakh a month; he says nobody finds it easily on arrival: those who look, at their own risk, find it only after going round for many days (BD Jahangir Vlog, August 2025) [YT0091, YT0092]. The cleaner from Sarail says brokers promise another Tk 40,000 to 50,000 from part-time work; he has none [VK0012, VK0013]. Alamin and Riyad say outside work is for those who know a trade (June 2024) [YT0010]; one of the two men there since 2017 says it comes through your own people and otherwise very little, and that checks have grown since the 2024 amnesty (August 2026) [YT0070]. It is a crime, and you can be sent home (see Working for someone else and visa trading).
 
 **Pay for a month, as one presenter puts it**
 
@@ -265,7 +265,7 @@ The presenter of BD Jahangir Vlog, who lives in Kuwait, gives these figures for 
 - security guard: KD 100-120; KD 120-150 [YT0077];
 - building helper: about KD 120; KD 150-180 [YT0078];
 - electrician, new: up to KD 150; KD 150 to 200 or more, and KD 250 to 300 for one who knows the work [YT0116];
-- AC technician: KD 150-160; KD 200-250 [YT0117];
+- AC technician: KD 150-160; KD 200-250, up to 300 or more [YT0117];
 - welder: KD 180-200; KD 250-300 [YT0118];
 - food delivery: mostly 12 hours, for KD 120 and KD 20 for food [YT0079].
 
@@ -273,23 +273,23 @@ For new visas the Embassy asks for more than KD 75 (see What the job pays).
 
 **What is left**
 
-Food costs Abdul Hakim KD 20 to 25 a month [YT0089], and Rahmat Ali about KD 30 for food and everything else [YT0048]. The cleaner from Sarail pays KD 40 to 50 for food and room [VK0011]. A room, if the company gives none, is about KD 20, says the security guard on BD Jahangir Vlog (January 2026) [YT0039]. Companies also take KD 120 a year from workers for the residence, say the two men there since 2017 (August 2026) [YT0069]. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), Step 7) [W0021, W0027, W0030].
+Food costs Abdul Hakim KD 20 to 25 a month [YT0089], and Rahmat Ali about KD 30 for food and everything else [YT0048]. The cleaner from Sarail pays KD 40 to 50 for food and room [VK0011]. A room, if the job gives none, is about KD 20, says the security guard on BD Jahangir Vlog (January 2026) [YT0039]. Companies also take KD 120 a year from workers for the residence, say the two men there since 2017 (August 2026) [YT0069]. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), Step 7) [W0021, W0027, W0030].
 
-When the contract ends, Alamin and Riyad say, staying on with the company costs KD 350 (June 2024) [YT0008].
+When the contract ends, staying on with the company costs KD 350, it is said in the interview with Alamin and Riyad (June 2024) [YT0008].
 
 **Two cases, at both ends**
 
 - **Goes badly:** a cleaner who came in 2025 paid Tk 8 lakh through a broker who promised KD 120 for eight hours; he gets KD 75, and in three months had been paid KD 39 in all (Monir Mirza Eid, November 2025) [YT0018, YT0019, YT0020, YT0107, YT0021].
-- **Goes well:** Raihan from Fatikchhari, Chattogram, came on a soun ahli visa his uncle got him for about Tk 2.5 lakh; a year and a half later he had long earned it back and works as a salesman in an electrical and plumbing shop (BD Jahangir Vlog, October 2026) [VK0032, VK0035, VK0033, VK0034].
+- **Goes well:** Raihan from Fatikchhari, Chattogram, came on a soun ahli visa his uncle got him for about Tk 2.5 lakh; a year and a half later he had long earned it back and works as a salesman in an electrical and plumbing shop (BD Jahangir Vlog, October 2026) [PS0002, VK0035, VK0033, VK0034].
 
 **Other visas**
 
 Bangladesh's ambassador in Kuwait calls the "free visa" a fraud (Jamuna TV, October 2026) [YT0112].
 
-- **Sold on soun ahli (শোন আহলি):** a man there wrote to Asikul, who lives in Kuwait and makes videos, that he had no work after a month (Life in Kuwait with Asikul, October 2025) [YT0053]. Asikul says trained welders, electricians and AC technicians needn't worry about finding work [YT0055]. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed [YT0113]. He tells newcomers to have the residence with the company they really work for [YT0114].
-- **Sold on khadem (house visa):** a security guard two and a half years there came on what he calls a "khadem free visa", and earns at most KD 150 (BD Jahangir Vlog, January 2026) [VK0023, YT0038]. He pays KD 900 to 1,000 every two years to renew, sets aside Tk 15,000 to 18,000 a month for it, and had to pay for a new residence before he had earned back what he paid to come [YT0036, VK0025, VK0024]. If caught working outside, he says, nothing protects him [YT0040]. Abdul Salam from Rangunia, Chattogram, paid Tk 13 lakh for a khadem visa that passed through two or three hands (BD Jahangir Vlog, October 2026) [VK0028, VK0030]. He knew electrical, plumbing and painting work, says he earns KD 400 to 500 a month and made Tk 17 to 18 lakh in a year, and went home on leave within a year and five months [VK0029, VK0027, VK0031].
+- **Sold on soun ahli (শোন আহলি):** a man there wrote to Asikul, who lives in Kuwait and makes videos, that he had no work after a month (Life in Kuwait with Asikul, October 2025) [YT0053]. Asikul says trained welders, electricians and AC technicians needn't worry about finding work [YT0055]. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed [YT0113]. He tells newcomers to have the residence with a good company and to work there [YT0114].
+- **Sold on khadem (house visa):** a security guard two and a half years there came on what he calls a "khadem free visa", and earns at most KD 150 (BD Jahangir Vlog, January 2026) [VK0023, YT0038]. He pays KD 900 to 1,000 every two years to renew, sets aside Tk 15,000 to 18,000 a month for it, and had to pay for a new residence before he had earned back what he paid to come [YT0036, VK0025, VK0024]. If police catch him working outside, he says, there is no guarantee: he can be sent home at any moment [YT0040, PS0001]. Abdul Salam from Rangunia, Chattogram, paid Tk 13 lakh for a khadem visa that passed through two or three hands (BD Jahangir Vlog, October 2026) [VK0028, VK0030]. He knew electrical, plumbing and painting work, says he earns KD 400 to 500 a month and made Tk 17 to 18 lakh in a year, and went home on leave within a year and five months [VK0029, VK0027, VK0031].
 - **House visas, new ones:** reported closed to Bangladeshis (see Who can go now). Don't pay for one. The Embassy attests a house visa only with the sponsor or his attorney there [D0024].
-- **Farm (majra, মাজরা):** KD 100 with food and room, says the man who runs Tushar Mia 16, who asks people who want to come to contact him (June 2024) [YT0060, VK0037]. In Abdali, he says, there is no bank, so pay goes home through the sponsor [YT0063].
+- **Farm (majra, মাজরা):** KD 100 with food and room, says the man who runs Tushar Mia 16, who urges viewers to come on this visa and asks those who want to come to contact him, so he may be selling (June 2024) [YT0060, QK0001, VK0037]. In Abdali, he says, there is no bank, so pay goes home through the sponsor [YT0063].
 
 **Before you pay**
 
@@ -796,7 +796,7 @@ In November 2026 a Kuwaiti criminal court sentenced a Bangladeshi to death for t
 
 #### Traffic
 
-Check a fine yourself before the company takes it from your pay. The Bangladeshi of KUWAIT INfORMATION, who drives for a company, said in June 2026 that companies cut the money without saying which fine it was [GV0028]. On moi.gov.kw's traffic page choose "Pay Violations", then "Individuals" for fines on you, or "companies" with the company's unified number from the car's papers [GV0029]. The company's page lists every fine with the car's plate number, so look for your own plate [GV0031].
+Check a fine yourself before the company takes it from your pay. The Bangladeshi who runs KUWAIT INfORMATION said in June 2026 that companies cut the money from a driver's pay without saying which fine it was [GV0028]. On moi.gov.kw's traffic page choose "Pay Violations", then "Individuals" for fines on you, or "companies" with the company's unified number from the car's papers [GV0029]. The company's page lists every fine with the car's plate number, so look for your own plate [GV0031].
 
 Most low-wage workers can't get a private driving licence: it needs two years' residence, a KD 600 salary and a university degree, with exceptions such as drivers of government bodies who hold a valid licence, and household workers who change to driver after two years with the same sponsor [W0054, W0055, W0085]. Drivers of private companies are not named in the exceptions [W0055, W0085]. Under the traffic law in force since April 2025, driving without a valid licence costs KD 75, or up to 3 months in jail and KD 150 to 300 in court [L0390, L0391]. Running a red light is a felony with up to 3 years and up to KD 1,000, and using a phone while driving costs KD 75 [L0390]. Police arrest drivers under drink or drugs, drivers who injure or kill someone, and drivers who flee an accident [L0392]. Carrying passengers without a permit is a serious offence [L0394, L0289]. A foreigner can be deported for a single serious traffic offence after an investigation; 15 were deported this way in May to July 2025 [L0395, L0290]. In October 2026 the Interior Minister said 300 delivery workers had been deported for violations in a few days [L0354].
 
@@ -1780,7 +1780,7 @@ The old deportation prison at Talha in Jleeb Al-Shuyoukh closed in 2024; detaine
 
 Deportation can come before a wage case is settled: in July 2025, 127 Bangladeshis who gathered at Fintas police station to complain about five months' unpaid wages were deported without being allowed to collect their belongings [U0055, U0056, U0057]. Workers often go home without wages or end-of-service pay owed in a pending case [U0104].
 
-The same company, Captech, had paid up eight months before, when the men went to the Bangladesh Embassy instead: it called the owner in, in November 2024, and the late pay was paid, the Embassy told Channel 24 [WK0018]. In July 2025, unpaid since March and after asking the company again and again [WK0024], they went on strike without telling it [WK0019], and on the 27th went to Fintas police station themselves to complain [WK0025]. The police held them for the strike, which is against the law in Kuwait [WK0020]. Only then did the owner offer one month's pay at once and the rest in three parts. They refused and were sent to the deportation centre [WK0021]. The Embassy counts four unpaid months, the news five. In this one case, the Embassy's call got the late pay paid, and the strike and the group complaint at the police station ended in the deportation centre [WK0018, WK0021].
+The same company, Captech, had paid up eight months before, when the men went to the Bangladesh Embassy instead: it called the owner in, in November 2024, and the late pay was paid, the Embassy told Channel 24 [WK0018]. In July 2025, unpaid since March and after asking the company again and again [WK0024], they went on strike without telling it [WK0019], and on the 27th went to Fintas police station themselves to complain [WK0025]. The police held them for the strike, which is against the law in Kuwait [WK0020]. Only then did the owner offer one month's pay at once and the rest in three parts. They refused and were sent to the deportation centre [WK0021]. The Embassy counts four unpaid months, the news five. In this one case, as the Embassy tells it, its call got the late pay paid, and the strike and the group complaint at the police station ended in the deportation centre [WK0018, WK0021].
 
 **If you might be deported, in this order:**
 1. **File the wage complaint at PAM, not the police** (see If you aren't paid) [U0112, U0059].

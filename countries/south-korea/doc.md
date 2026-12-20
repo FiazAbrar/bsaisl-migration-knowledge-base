@@ -254,11 +254,11 @@ The advice of Rakib, a Bangladeshi worker in a plastics factory there (Rakib RAZ
 
 **What people find there**
 
-- **You don't choose the firm.** Whom to hire is the employer's decision alone [R0100]. "Nobody knows which company they will land in," said Reza, a Bangladeshi E-9 machine operator there (Reza's Notebook, November 2022) [YT0032]. He also said 90% of firms are busy, and that many have no overtime and pay only the basic [YT0054, YT0031].
+- **You don't choose the firm.** Whom to hire is the employer's decision alone [R0100]. "Nobody knows which company they will land in," said Reza, a Bangladeshi machine operator in a Korean factory (Reza's Notebook, November 2022) [YT0032]. He also said 90% of firms are busy, and that many have no overtime and pay only the basic [YT0054, YT0031].
 - **The room may not be free.** The firm of Rakib, the plastics-factory worker, gives a free room (August 2026) [YT0004]. Your contract says what you will be charged (see Step 9: The Standard Labour Contract: read it before you agree).
-- **The work can be heavy.** M A Bashar, who had welded in Korea for 14 years by February 2023, left a job as a police sub-inspector to go [WV0011, WV0019]. In a February 2023 speech he said he welds, lays tiles and bricks and does the electrical repairs at his company for 70,000 won a day, and that his eyeball once split and was repaired with eight or nine stitches [WV0010, YT0018]. He said very few Bangladeshis who come had done factory work before [YT0021]. Reza says each machine task is shown once and learnt in 10 to 15 minutes at most, and that experience brings nothing extra [WV0001].
+- **The work can be heavy.** M A Bashar left a job as a police sub-inspector to go to Korea, and said in February 2023 that he had welded for 14 years [WV0011, WV0019]. In that February 2023 speech he said he welds, lays tiles and bricks and does the electrical repairs at his company for 70,000 won a day, that his eyeball once split and was joined by laser, and that he has nine stitches in and around the eye [WV0010, YT0018, WF0001]. He said very few Bangladeshis who come had done factory work before [YT0021]. Reza says each machine task is shown once and learnt in 10 to 15 minutes at most, and that experience brings little advantage, though someone who can already weld finds welding work there easy [WV0001, WF0002, WF0003].
 - **What new workers complain of.** M A Bashar, who says he gets at least 500 messages a day on one of his channels, hears of three to a room, mess bills and heavy deductions, and owners who swear and don't pay properly (August 2022 and February 2023) [WV0012, YT0023, YT0019]. He calls most of it excuses. The law doesn't (see Your rights at work).
-- **Fishing is cold.** Most Bangladeshis who went for it left the work, said Sufian, a Bangladeshi worker there who does not fish himself and didn't say how he knew (This Is Sufian, February 2024) [YT0014]. We found no one on video who works on a Korean fishing boat or fish farm.
+- **Fishing is cold.** Most Bangladeshis who came for it in earlier years left the work, said Sufian, a Bangladeshi worker there who does not fish himself and didn't say how he knew (This Is Sufian, February 2024) [YT0014]. We found no one on video who works on a Korean fishing boat or fish farm.
 
 **"Farm visa"**
 
@@ -271,12 +271,18 @@ The legal minimum is about Tk 2 lakh a month in 2026 [C0080]. Reza (November 202
 Of the 6 workers on video, two gave their own pay:
 
 - **M A Bashar:** 70,000 won a day for all the building and repair work at his company (February 2023) [WV0010].
-- **The man on Hello Korea Life,** more than ten years in Korea in a full-time company job, so not a newcomer, visa not stated: about Tk 2.5 lakh a month left after tax and insurance, or Tk 2.8 to 2.9 lakh with overtime; he and his wife spend about Tk 1.2 to 1.3 lakh a month before shopping, Tk 50,000 of it on rent, electricity and gas, and about Tk 2 lakh with shopping (January 2026) [WV0006, WV0005, WV0007, WV0008, WV0009, WV0020].
+- **The man on Hello Korea Life,** more than ten years in Korea in a full-time company job, so not a newcomer, visa not stated: about Tk 2.5 lakh a month left after tax and insurance, or Tk 2.8 to 2.9 lakh with overtime; he and his wife spend about Tk 1.2 to 1.3 lakh a month before shopping, Tk 50,000 of it on rent, electricity and gas; with shopping he first put it at about Tk 2 lakh, then at Tk 1.5 to 1.8 lakh with shopping and weekend outings (January 2026) [WV0006, WV0005, WV0007, WV0008, WV0009, WV0020, PS0001, PS0002].
 
-Each sum below counts KRW 489,000 (Tk 45,000) for food and living, the least it costs in the view of Arju, an E-9 factory worker (Arju With South korea, December 2025) [YT0007], and 6% for tax and insurance, which is our guess.
+**The figures to weigh**
 
-- *Better than average:* two hours of overtime a day and a free room. Pay is KRW 2,830,000 [C0080], and about Tk 2 lakh is left. That counts KRW 673,000 of overtime; a 2024 survey's average was 425,000 [C0130].
-- *Goes badly:* no overtime, and 15% taken for the room, the most allowed for housing alone [C0078]. Pay is KRW 2,157,000 [C0080], and about Tk 1.12 lakh is left. The Tk 1.87 lakh then takes nearly two months to save.
+- **Pay:** the 2026 minimum is KRW 10,320 an hour, KRW 2,156,880 a month on 209 hours [C0080]. In a 2024 survey of manufacturers, foreign workers' overtime averaged KRW 425,000 a month [C0130].
+- **Room:** an employer who gives housing only may take at most 15% of the monthly ordinary wage (8% for a temporary structure), or 20% with meals (13%) [C0078]. 15% of the minimum is about KRW 324,000.
+- **Living:** at least Tk 40,000 to 45,000 a month, in the view of Arju, a Bangladeshi in Korea who runs the channel Arju With South korea (December 2025) [YT0007].
+- **Tax and insurance:** you pay half of the health insurance premium, taken from your wage [E0036, PS0003].
+- **Before you fly:** about Tk 1.87 lakh without the air ticket, of which the deposit and the return insurance are refundable [R0188, R0038, R0035, C0025, R0174, C0031, R0175].
+
+> **Need to know**
+> - How much is taken in all from an E-9 worker's minimum monthly pay in 2026 for income tax, health insurance and employment insurance?
 
 **What decides whether it goes well**
 
@@ -286,12 +292,12 @@ Two things matter most, and you control neither: whether an employer picks you, 
 
 - *"I can get you picked."* Nobody can (see Step 8: Wait for an employer, and how employers choose).
 - *"Your job has come. Pay or lose it."* A protester said on Maasranga TV (May 2026) that people were phoned and told to pay Tk 10 lakh, without proof [YT0042]. Check your own status on eps.go.kr [R0101]. BOESL takes only bank pay orders, never cash [R0110].
-- *"Go on a visit visa, and we will make papers there."* The presenter of the YouTube channel Nazmul The Great told viewers in April 2026 to go on a 90-day tourist visa and find a sponsor to switch to a work permit, offered, as a seller, to try to find them a job or sponsor through his followers there, and sent them to the travel agency Travel Nest BD for the tourist-visa papers [WV0017, WV0021, WV0018]. You can't change to a work visa that way (see Visit to work: not allowed).
+- *"Go on a visit visa, and we will make papers there."* The presenter of the YouTube channel Nazmul The Great told viewers in April 2026 to go on a 90-day tourist visa and find a sponsor to switch to a work permit, offered, as a seller, to try to find them a job or sponsor through his followers there, and promoted the travel agency Travel Nest BD for the tourist-visa papers, pointing viewers to its details in his title, pinned comment and description [WV0017, WV0021, WV0018, WF0005]. You can't change to a work visa that way (see Visit to work: not allowed).
 - *"Study, work and send money home."* Tanvir, a Bangladeshi student over three years there (Tanvir in Korea, May 2026), puts what students who keep the rules earn at Tk 1 to 1.5 lakh a month before costs [YT0053], and says the first six months to a year are hard for finding a job [YT0027] (see Part-time work).
 
 **If you are already there**
 
-- **Don't take a Sunday job elsewhere,** even if your boss suggests it [E0129, E0170]. The boss of Mohammad Piyas Hossain and Mohammad Khairul Islam, E-9 factory workers, offered them three hours of farm work on a Sunday for KRW 50,000, which they filmed for Days in South Korea in September 2023 [YT0044, WV0015, WV0016]. It can end your visa (see Working for another employer).
+- **Don't take a Sunday job elsewhere,** even if your boss suggests it [E0129, E0170]. The boss of Mohammad Piyas Hossain and Mohammad Khairul Islam, Bangladeshi factory workers, offered them three hours of farm work on a Sunday for KRW 50,000, which they filmed for Days in South Korea and posted on 1 September 2023 [YT0044, WV0015, WV0016, WF0004]. It can end your visa (see Working for another employer).
 - **Don't just stop going to work.** After 5 days away without permission your employer must report you [E0160, E0130]. You can lose your papers and face removal, up to 3 years in prison or a KRW 30 million fine [C0066]. If you are in danger, get to a safe place first. Then call 1577-0071 [E0100]. Unpaid wages or unfair treatment can be legal reasons to move [E0068] (see How many changes, and for what reasons).
 - **Not paid, or hurt?** See If you aren't paid and If you are injured at work.
 - **Going home with little.** A Bangladeshi in Korea told Somoy TV in October 2024 that some overstay at the end because they have not saved what they hoped, or lose heart about what they would do at home [YT0024, WV0014].
@@ -725,7 +731,7 @@ The minimum wage for 2026 is KRW 10,320 an hour, KRW 290 (2.9%) more than in 202
 
 #### Health insurance and the other social insurances
 
-- **National Health Insurance (NHI):** as an E-9 worker with alien registration, you are automatically a workplace subscriber [E0058, E0035]. The employer must report you to the National Health Insurance Service within 14 days of employment [E0034]. You and the employer each pay half of the premium, deducted from your wage [E0036].
+- **National Health Insurance (NHI):** as an E-9 worker with alien registration, you are automatically a workplace subscriber [E0058, E0035]. The employer must report you to the National Health Insurance Service within 14 days of employment [E0034]. You and the employer each pay half of the premium, deducted from your wage [E0036, PS0003].
 - **Industrial accident insurance:** mandatory; you get the same compensation as a Korean for a work injury, illness, disability or death [E0007].
 - **Employment insurance:** mandatory for the job-stability and training parts; the unemployment-benefit part is voluntary for E-9 workers [E0042].
 - **National Pension:** normally not for you. Nationals of countries whose pension schemes do not cover Koreans are excluded, and Korea's National Pension Service listed Bangladesh as excluded on 1 February 2025 [E0041, YT0052]. If your payslip shows 국민연금 (national pension), ask NPS why, and about a refund (see Before you leave Korea).

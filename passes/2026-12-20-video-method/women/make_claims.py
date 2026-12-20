@@ -21,7 +21,7 @@ HT = ("hello-tourist-jordan", "Man who runs Hello Tourist, Bangladeshi in Jordan
 NAR = ("narail-woman-jordan", "Sewing worker from Narail, one year in a Jordan garment factory (Somota Global Vlogs)")
 OKR = ("okup-returnee-jordan-rickshaw", "Woman back from a Jordan house, nine months' pay kept, bought a rickshaw (OKUP film)")
 OKD = ("okup-returnee", "Woman back from abroad, beaten and jailed, bought ducks (OKUP film)")
-OKC = ("okup-returnee-cow", "Woman back from house work, three houses' work for one pay (OKUP film)")
+OKC = ("okup-returnee-cow", "Woman back from house work, made to do three houses' work instead of one (OKUP film)")
 OKL = ("okup-returnee-lebanon", "Woman who went to Lebanon at 13, later Saudi Arabia, now keeps a shop (OKUP film)")
 PAT = ("patharghata-woman-jordan", "Woman back from four years in a Jordan garment factory (Patharghata News)")
 GL = ("gaatw-lebanon-returnee-2012", "Woman back from a Lebanese house, sold her house to go (GAATW, 2012)")
@@ -161,7 +161,7 @@ K = {
  "WM0189": (("jharna-moslim-qatar", "Jharna, house worker in Qatar, own channel JHARNA MOSLIM VLOG"), "opinion", V, "2024", "not cited in the doc", "", ""),
  "WM0194": (("rehana-dubai", "Rehana, house worker in Dubai, own channel Rehanas Lifestyles & vlogs"), "own", V, "2023", "", "wm-women", ""),
  "WM0301": (("rehana-dubai", "Rehana, house worker in Dubai, own channel Rehanas Lifestyles & vlogs"), "own", V, "2023", "her video's title", "", ""),
- "WM0285": (("explore-with-akash-presenter", "Man who runs Explore With Akash, filming at Keraniganj TTC"), "saw", V, "July 2026", "a fee read at one centre; the doc gives it as what was asked there, not as the fee", "", ""),
+ "WM0285": (("explore-with-akash-presenter", "Man who runs Explore With Akash, filming at Keraniganj TTC"), "heard", V, "July 2026", "a fee read at one centre; the doc gives it as what was asked there, not as the fee", "", ""),
 }
 EXTRA = {
  "WM0008b": ("WM0008", ARJU, "opinion", V, "2026", "her general line: with Arabs you can't work with your mouth shut", "", ""),
