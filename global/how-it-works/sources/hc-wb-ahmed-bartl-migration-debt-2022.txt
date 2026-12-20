@@ -1,0 +1,87 @@
+LOAN CHOICE AND INDEBTEDNESS OF
+BANGLADESHI RETURN MIGRANTS
+
+
+S. AMER AHMED & ESTHER BARTL
+NOVEMBER 8, 2022
+KATHMANDU
+10 TH SOUTH ASIA ECONOMIC POLICY NETWORK CONFERENCE
+ Scope of the paper
+Key questions:
+◦ What characteristics influence migrants’ decision to financing migration through loans?
+◦ Are their differences in the characteristics of the different sources of loans?
+◦ Do these differences affect debt burden upon return?
+
+
+Draw on Bangladesh Return Migrant Survey 2018/19 (BRMS)
+
+
+Inform policies and programs to:
+◦ Reduce barriers to migration
+◦ Reduce vulnerability
+  Costs for economic migrants from Bangladesh
+  are among highest in the world
+Migration costs and the amounts borrowed over   Sources of migration financing (%)
+time (100,000s of BDT, per migrant)
+
+
+
+
+Note: Data from BRMS 2018/19
+   Loans can take a long time to repay and
+   come from many sources
+ Est. average years need to repay migration debt   Source of loans (%)
+ (distribution in %)
+
+
+
+
+Note: Data from BRMS 2018/19
+There are differences in loan characteristics
+across sources
+Determinants of
+decision to take loan
+Probit regression
+◦ Similar coefficients with linear probability
+Factors increasing probability of taking out a loan
+for financing migration
+◦ Cost
+◦ Age (decreasing over time)
+◦ Lack of land
+◦ Not coming from Dhaka/Chattagram
+◦ Being employed in 5 years prior to migrating
+◦ Lower household income
+Determinants of loan
+type
+Multinomial logistic regression of loan choice
+on migrants’ characteristics
+
+Key differences emerge between choice of
+going with a loan from formal versus informal
+sources, e.g. household/family versus
+moneylender
+◦ Years of experience matter
+◦ Migrants from richer households less likely to
+  go outside household/friends
+◦ Higher migration costs reduce probability of
+  households/friends, and increase probability of
+  moneylender
+   Key takeaways
+Costs of migration significant determinant of decision to take on loans
+ ◦ Loan repayment after return tends to be slow presenting drag on financial well-being/viability of
+   remigration
+Choice of loan product driven by several key individual characteristics
+ ◦ Key difference in options is between formal (banks, moneylenders) and informal (friends, family)
+ ◦ Migrants from lower-income households, but who have worked for 5 years before departure tend to go to
+   moneylenders or banks because informal sources may not have funds to give
+ ◦ At the same time, workers without as much work experience may not qualify for formal loans
+Policy suggestion
+ ◦ Interventions to reduce costs of migration, e.g. investments in migration systems, government-to-
+   government programs
+ ◦ More and new loan microfinance products, which tend to be non-collaterized, better targeted to lower-
+   income households
+ ◦ Streamlining access and range of products from formal channels
+     Thank you
+sahmed20@worldbank.org
+  ebartl@worldbank.org
+

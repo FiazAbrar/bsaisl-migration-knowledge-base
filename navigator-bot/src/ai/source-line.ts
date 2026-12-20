@@ -24,6 +24,7 @@ const SHARED_BN: Record<string, string> = {
   skills: "কাজ শেখা ও প্রশিক্ষণ",
   women: "বিদেশগামী নারী",
   "coming-home": "দেশে ফেরা",
+  "how-it-works": "বিদেশে কাজের পুরো প্রক্রিয়া",
 };
 const COUNTRY_BN = new Map(DISPLAY.map(([slug, , bn]) => [slug, bn]));
 
