@@ -105,6 +105,16 @@ Many people can't type well, so a WhatsApp or Telegram voice message (or an audi
 
 ## Employer check
 
+Both checks live in `src/checks/` (see its README); the research behind them is in `../verification/`.
+
+**Starting a check.** A person doesn't need set words. When the AI understands they want to know whether their
+visa or an employer is real ("ei visa ta ki asol?", "is this Saudi company real?"), it calls `start_check` with the
+country and the company's name it understood, instead of writing a reply, and the check takes over in its own fixed
+words (`src/ai/tools.ts`, `src/conversation/pipeline.ts`). The shortcuts **check company** / **check visa** (and
+the Bangla) still start one at once, without the AI. Either way, a check first looks at what can be done for that
+country, and says at once when no check works there (no public register, or a country neither check covers),
+with what to do instead, instead of asking for details it can't use.
+
 With `EMPLOYER_CHECK=on`, a person can send **check company** (or **কোম্পানি যাচাই**) and the bot looks the employer up
 in the official business register of the destination country. It asks one question at a time: country, the
 company's registration number (or "no"), then its name as written on the job offer or BMET letter, and answers
@@ -112,21 +122,23 @@ from fixed Bangla/English templates (no AI): found and active, a red flag (close
 number that belongs to another name), couldn't confirm (name not found, several similar names), or couldn't check
 (register down). Every answer links to the register, gives the date and says it doesn't prove the job is real.
 
-- Countries searched automatically: the 13 with a source switched on in `src/verify/sources/` (`enabled: true`;
-  list in `company-verification/hard-countries.md`). Each register is one file in
-  `src/verify/sources/`; the shared core does matching, limits, caching and wording. Adding a country:
-  `company-verification/build-plan.md`, section 8.
+- Countries searched automatically: the 13 with a source switched on in `src/checks/company/sources/` (`enabled: true`;
+  list in `verification/company/hard-countries.md`). Each register is one file in
+  `src/checks/company/sources/`; the shared core does matching, limits, caching and wording. Adding a country:
+  `verification/company/build-plan.md`, section 8.
 - Only the company's name or number is sent to the register. During the number question a valid company number
   is kept out of personal-number masking (a 13-digit one only for Japan, whose format is marked `long`);
   everything else is still masked. A register searched by name only (UK) skips the number question; one
   searched by number only (Japan, Belarus, Romania) ends the check on "no" and says to get the number.
 - Limits: `GUARD_CHECKS_PER_DAY` per person (default 10); each register has its own pace and pauses itself
-  after repeated failures. Results are cached (24 h found, 1 h not found; failures never).
+  after repeated failures. A register's whole search (all its requests, retries included) stops after 25 s
+  (visa sites: 30 s) and counts as "couldn't check". Results are cached (24 h found, 1 h not found; failures
+  never).
 - Each check is logged in `verify_log` without the person (12 months), to review quality and spot scam names.
 - Health: `.github/workflows/verify-health.yml` searches each register's known company every day
   (07:30 Bangladesh time); a failed run means a register changed or is down.
-- Tests: `test/verify/` (the contract every register must pass, the labelled name-matching set
-  `match-eval.csv`, verdicts on saved replies) and `test/conversation/check-flow.test.ts`.
+- Tests: `test/checks/company/` (the contract every register must pass, the labelled name-matching set
+  `match-eval.csv`, verdicts on saved replies) and `test/checks/chat/company-flow.test.ts`.
 
 ### The employer-check API
 
@@ -144,7 +156,10 @@ The same checker as an API, for the bot and for other apps (BRAC staff tools, pa
       gives the page, what to type and what a good result looks like.
   - It also has every source searched (`result.sources`, with candidates and reasons) and a ready-made
     `message` in Bangla or English.
-- `GET /api/v1/countries`: every destination in `src/verify/catalog.ts` and what can be checked there.
+- `GET /api/v1/countries`: every destination in `src/checks/company/catalog.ts` and what can be checked there.
+- `GET /api/v1/coverage` (or `?country=qatar`, any name people type): both checks in one answer, what each can
+  do in each destination: `automatic`, `guided`, `fallback`, `coming_soon` or `none`. Ask this first, before
+  asking a person for any details.
 - `GET /api/v1/sources`: every register, whether it is in use, its terms and whether it is paused.
 - `GET /api/v1/openapi.json`: the OpenAPI description (no key needed).
 - Keys: `npm run verify:key -- <caller name>` prints a key (give it once, privately) and the `name:hash` line
@@ -156,17 +171,17 @@ The same checker as an API, for the bot and for other apps (BRAC staff tools, pa
 ## Visa check
 
 With `VISA_CHECK=on`, a person can send **check visa** (or **ভিসা যাচাই**) for the 15 destinations in
-`src/visa/catalog.ts`. The bot asks the country, then works in one of three ways, and answers from fixed
+`src/checks/visa/catalog.ts`. The bot asks the country, then works in one of three ways, and answers from fixed
 Bangla/English templates (no AI words a result). Plan, rules and what each country needs:
-`../visa-verification/build-plan.md`.
+`../verification/visa/build-plan.md`.
 
 - **Automatic** (Malaysia and the Maldives): the person sends every detail in one
   message, the bot searches the official site and says valid, a red flag (not found, rejected, cancelled,
   expired), couldn't confirm (still being processed), or couldn't check (site down). Each source is one file in
-  `src/visa/sources/`.
+  `src/checks/visa/sources/`.
 - **Guided** (Saudi Arabia, Qatar, UAE, Singapore, Kyrgyzstan, Cambodia, South Korea, Oman): a CAPTCHA, a login or the site's terms stop the bot, so it gives the official page, the steps, what a good
   and a bad result look like, and asks for a screenshot of the result. It reads the
-  screenshot (`src/visa/screenshot.ts`) and checks the website, the status, the visa type (a visit visa for a
+  screenshot (`src/checks/visa/screenshot.ts`) and checks the website, the status, the visa type (a visit visa for a
   job is a red flag), the expiry and, if known, the last 4 characters of the number. It says a screenshot can be
   edited. The bot never touches a CAPTCHA.
 - **Fallback** (Kuwait, Jordan, Brunei, Italy, Japan): no official online check a worker can use; it says what to
@@ -178,8 +193,8 @@ Bangla/English templates (no AI words a result). Plan, rules and what each count
   "…"}, "lang": "bn"}` (a guided country answers `needs_your_step` with an `evidence.token`; send `last4` to have
   the screenshot matched), and `POST /api/v1/visa/screenshot` (multipart `file` or JSON base64, with
   `evidenceToken` or `country`).
-- Tests: `test/visa/` (sources on saved replies, verdicts, the catalogue's fact ids against each guide's
-  `facts.csv`, screenshot rules), `test/conversation/visa-flow.test.ts`, `test/web/visa-api.test.ts`.
+- Tests: `test/checks/visa/` (sources on saved replies, verdicts, the catalogue's fact ids against each guide's
+  `facts.csv`, screenshot rules), `test/checks/chat/visa-flow.test.ts`, `test/checks/api/visa-api.test.ts`.
 
 ## Telegram
 
@@ -298,8 +313,8 @@ and number, Telegram token, OpenRouter key, Postgres address and Sentry project.
 - `src/conversation/` the pipeline, commands, Bangla/English texts, safeguards, context builder
 - `src/kb/` guide discovery, parsing, country buttons, GitHub sync and safe swap, the PR check
 - `src/memory/` people and messages (hashed, with retention), the restart inbox
-- `src/verify/` the employer check: registers, matching, verdicts, answers (`src/conversation/check-flow.ts` asks the questions)
-- `src/visa/` the visa check: official sources, the 15-country catalogue, verdicts, screenshot checks (`src/conversation/visa-flow.ts` asks the questions)
+- `src/checks/` the employer and visa checks (its README): `company/` and `visa/` (sources, catalogues, verdicts,
+  answers), `documents/` (reading a photo or PDF), `chat/` (the checks as a conversation), `api/` (`/api/v1/...`)
 - `src/voice/` voice notes: limits, transcription, the "I heard" echo
 - `src/guard/` abuse limits and daily AI budgets · `src/ai/` model, tools, prompt, number check, memory updates
 - `src/db/` database schema and connection (migrations in `drizzle/`) · `src/ops/` logging and Sentry

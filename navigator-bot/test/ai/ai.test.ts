@@ -293,6 +293,66 @@ describe("AiAnswerer", () => {
     context: emptyContext,
   });
 
+  it("hands a wish to check a visa or company to the check, in one step and without a reply", async () => {
+    const { model, prompts } = scripted([
+      toolCall("start_check", { kind: "company", country: "Saudi Arabia", company_name: "Al Noor Trading" }),
+      text("This must never be sent."),
+    ]);
+    const answer = await new AiAnswerer({ model, timeoutMs: 10_000 }).answer({
+      ...input("ei saudi company Al Noor Trading ta ki asol?"),
+      checks: { company: true, visa: true },
+    });
+    expect(answer.check).toEqual({ kind: "company", country: "Saudi Arabia", company: "Al Noor Trading" });
+    expect(answer.text).toBe("");
+    expect(prompts).toHaveLength(1);
+    expect(answer.costUsd).toBeCloseTo(0.002);
+  });
+
+  it("stops the news search when the AI hands the message to a check", async () => {
+    let stopped = false;
+    let searched = false;
+    const news = new MockLanguageModelV4({
+      doGenerate: (o) =>
+        new Promise((_, reject) => {
+          searched = true;
+          o.abortSignal?.addEventListener("abort", () => {
+            stopped = true;
+            reject(new Error("aborted"));
+          });
+        }),
+    });
+    const { model } = scripted([toolCall("start_check", { kind: "company", country: "Saudi Arabia" })]);
+    const answer = await new AiAnswerer({ model, news, timeoutMs: 10_000 }).answer({
+      ...input("Is this Saudi company real?"),
+      checks: { company: true },
+    });
+    expect(answer.check?.kind).toBe("company");
+    expect(searched).toBe(true);
+    expect(stopped).toBe(true);
+  });
+
+  it("offers the check tool only for the checks switched on", async () => {
+    const tools = async (checks?: { company?: boolean; visa?: boolean }) => {
+      const sent: unknown[] = [];
+      const model = new MockLanguageModelV4({
+        doGenerate: async (o) => {
+          sent.push(o.tools);
+          return text("ok") as GenerateResult;
+        },
+      });
+      await new AiAnswerer({ model, timeoutMs: 10_000 }).answer({
+        ...input("hi"),
+        ...(checks ? { checks } : {}),
+      });
+      return JSON.stringify(sent[0]);
+    };
+    expect(await tools()).not.toContain("start_check");
+    const visaOnly = await tools({ visa: true });
+    expect(visaOnly).toContain("start_check");
+    expect(visaOnly).not.toContain("employer or company abroad");
+    expect(await tools({ company: true, visa: true })).toContain("employer or company abroad");
+  });
+
   it("opens sections from the contents, answers from them and adds up the cost", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([

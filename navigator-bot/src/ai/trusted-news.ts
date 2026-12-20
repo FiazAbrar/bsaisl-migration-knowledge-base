@@ -141,14 +141,22 @@ export function newsCountry(message: string, lastReply = ""): string | undefined
 const lastSource = (reply: string) => SOURCE_LINE.exec(reply)?.[1] ?? "";
 
 /** One search of the trusted sites, read by a cheap model; never throws. */
-export async function searchNews(model: LanguageModel, country: string, today = new Date()): Promise<News> {
+export async function searchNews(
+  model: LanguageModel,
+  country: string,
+  today = new Date(),
+  /** Stops the search when its answer is no longer wanted (the AI handed the message to a check). */
+  stop?: AbortSignal,
+): Promise<News> {
   const query = `${country} Bangladeshi workers new rule ban visa ${today.getUTCFullYear()}`;
   try {
     const result = await generateText({
       model,
       instructions: INSTRUCTIONS,
       prompt: `Search: ${query}\nToday: ${today.toISOString().slice(0, 10)}`,
-      abortSignal: AbortSignal.timeout(TIMEOUT_MS),
+      abortSignal: stop
+        ? AbortSignal.any([AbortSignal.timeout(TIMEOUT_MS), stop])
+        : AbortSignal.timeout(TIMEOUT_MS),
       maxRetries: 0,
     });
     const returned = result.sources.flatMap((s) => (s.sourceType === "url" ? [s.url] : []));
@@ -167,7 +175,8 @@ export async function searchNews(model: LanguageModel, country: string, today = 
     );
     return { lines, query, cost };
   } catch (err) {
-    logger.warn({ err: describeError(err) }, "The trusted news search failed");
+    if (stop?.aborted) logger.info({ country }, "Trusted news search stopped: not needed");
+    else logger.warn({ err: describeError(err) }, "The trusted news search failed");
     return { lines: [], query, cost: 0 };
   }
 }

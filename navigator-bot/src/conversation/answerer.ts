@@ -1,5 +1,5 @@
 /** What turns a question into an answer. The bot's is AiAnswerer (src/ai/answerer.ts); tests use a stand-in. */
-import type { ReadableType } from "../docs/reader.ts";
+import type { ReadableType } from "../checks/documents/reader.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel } from "../memory/store.ts";
 import type { ConversationContext } from "./context.ts";
@@ -20,6 +20,17 @@ export interface AnswerInput {
   file?: AttachedFile;
   /** The web page's live view while the reply is worked out. */
   live?: LiveView;
+  /** The checks switched on here: the AI may hand a message to one instead of answering (ai/tools.ts, start_check). */
+  checks?: { company?: boolean; visa?: boolean };
+}
+
+/** A check the AI understood the person wants, handed to the check's own fixed conversation (src/checks/chat). */
+export interface CheckStart {
+  kind: "visa" | "company";
+  /** The destination, in English, if they named it or it is clear from the conversation. */
+  country?: string;
+  /** The company's name, if they gave it (employer check only). */
+  company?: string;
 }
 
 export interface AttachedFile {
@@ -46,6 +57,8 @@ export interface Answer {
   costUsd?: number;
   /** How the AI reached the answer (for the logs; never shown to people). */
   trace?: AnswerTrace;
+  /** Instead of a reply: the check to start. The check words its own answer, never the AI. */
+  check?: CheckStart;
 }
 
 export interface AnswerTrace {

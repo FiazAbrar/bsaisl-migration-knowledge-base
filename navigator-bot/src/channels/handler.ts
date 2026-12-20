@@ -24,11 +24,11 @@ import {
   type Thread,
 } from "chat";
 import { plainLinks } from "../ai/news-line.ts";
+import type { IncomingFile } from "../checks/documents/flow.ts";
+import { readableType } from "../checks/documents/reader.ts";
 import { type Buttons, MENU_WORDS, type MenuItem } from "../conversation/buttons.ts";
 import { type Lang, MESSAGES } from "../conversation/i18n.ts";
 import type { Conversation, IncomingMessage } from "../conversation/pipeline.ts";
-import type { IncomingFile } from "../docs/flow.ts";
-import { readableType } from "../docs/reader.ts";
 import type { Inbox } from "../memory/inbox.ts";
 import { type Channel, userKey } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";

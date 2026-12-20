@@ -79,17 +79,17 @@ const schema = z.object({
   SENTRY_DSN: optionalText,
   SENTRY_ENVIRONMENT: optionalText,
 
-  // Employer check (src/verify, src/conversation/check-flow.ts): off unless switched on.
+  // Employer check (src/checks/company, src/checks/chat/company-flow.ts): off unless switched on.
   EMPLOYER_CHECK: flag(false),
-  // Visa check (src/visa, src/conversation/visa-flow.ts, visa-verification/build-plan.md): off unless on.
+  // Visa check (src/checks/visa, src/checks/chat/visa-flow.ts, verification/visa/build-plan.md): off unless on.
   // The visa API (/api/v1/visa/*) is on with it, when VERIFY_API_KEYS is set.
   VISA_CHECK: flag(false),
-  // The employer-check API (src/web/verify-api.ts): off unless keys are set. "name:sha256hex,..."
+  // The employer-check API (src/checks/api/company-api.ts): off unless keys are set. "name:sha256hex,..."
   VERIFY_API_KEYS: optionalText,
   VERIFY_API_PER_MINUTE: int(30, 1),
   VERIFY_API_PER_DAY: int(1000, 1),
 
-  // Reading photos, screenshots and PDFs people send (src/docs): on unless DOC_READING=off.
+  // Reading photos, screenshots and PDFs people send (src/checks/documents): on unless DOC_READING=off.
   DOC_READING: flag(true),
   DOC_MAX_MB: int(10, 1),
 
@@ -154,7 +154,7 @@ export interface Config {
     contextTokenBudget: number;
   };
   sentry: { dsn: string | undefined; environment: string };
-  /** Reading photos, screenshots and PDFs (src/docs). */
+  /** Reading photos, screenshots and PDFs (src/checks/documents). */
   docs: { enabled: boolean; model: string; maxBytes: number };
   /** Transcribing voice notes (src/voice). */
   voice: { enabled: boolean; model: string; maxBytes: number; maxSeconds: number };

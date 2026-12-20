@@ -6,6 +6,7 @@
  */
 import {
   generateText,
+  hasToolCall,
   type LanguageModel,
   type ModelMessage,
   type SystemModelMessage,
@@ -199,6 +200,7 @@ const TOOL_STEP: Record<string, LiveStep> = {
   who_hires: "employers",
   web_search: "searching",
   people_like_you: "people",
+  start_check: "checking",
 };
 
 type Tools = ReturnType<typeof guideTools>;
@@ -235,6 +237,7 @@ export class AiAnswerer implements Answerer {
   async answer(input: AnswerInput): Promise<Answer> {
     const session: ToolSession = {
       ...(this.opts.decideSources ? { decideSources: true } : {}),
+      ...(input.checks ? { checks: input.checks } : {}),
       seen: [],
       startedAt: Date.now(),
       sections: [],
@@ -250,8 +253,9 @@ export class AiAnswerer implements Answerer {
     const lastReply = input.context.turns.filter((t) => t.role === "bot").at(-1)?.text;
     const newsFor = this.opts.news ? newsCountry(input.text, lastReply) : undefined;
     let newsCost = 0;
+    const newsStop = new AbortController();
     if (this.opts.news && newsFor)
-      session.news = searchNews(this.opts.news, newsFor).then((n) => {
+      session.news = searchNews(this.opts.news, newsFor, new Date(), newsStop.signal).then((n) => {
         newsCost = n.cost;
         return n;
       });
@@ -310,6 +314,20 @@ export class AiAnswerer implements Answerer {
       return this.generate(system, messages, input, session, live);
     });
     live?.gate?.stop();
+    // The person wants a check: the check answers, in its own fixed words. Nothing the AI wrote is used, and the news
+    // search started with the answer is stopped: nothing will read it (its cost so far, if it had finished, counts).
+    if (session.startCheck) {
+      newsStop.abort();
+      logger.info(
+        { kind: session.startCheck.kind, country: session.startCheck.country },
+        "AI started a check",
+      );
+      return {
+        text: "",
+        check: session.startCheck,
+        costUsd: first.cost + (session.searchCost ?? 0) + newsCost,
+      };
+    }
     let { text, cost } = first;
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
     /** Asks for the reply once more, with a note on what was wrong; if that fails, the draft stands. */
@@ -434,6 +452,8 @@ export class AiAnswerer implements Answerer {
         stepCountIs(MAX_STEPS),
         // A step that writes the reply and, with it, says what it read is enough has answered: another step would
         // write the reply a second time (local test, 20 Dec 2026).
+        // The person wants a check: the check takes over now (start_check).
+        hasToolCall("start_check"),
         ({ steps }) => {
           const last = steps.at(-1);
           return (
@@ -503,7 +523,7 @@ export class AiAnswerer implements Answerer {
       },
       "AI answer usage",
     );
-    if (!result.text.trim()) throw new Error(NO_TEXT);
+    if (!result.text.trim() && !session.startCheck) throw new Error(NO_TEXT);
     return {
       text: result.text,
       cost,

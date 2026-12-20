@@ -27,7 +27,7 @@ export const users = pgTable("users", {
   summary: text("summary").notNull().default(""),
   /** Highest turn id already folded into the summary. */
   summarisedTo: bigint("summarised_to", { mode: "number" }).notNull().default(0),
-  /** Where the person is in an employer check (src/conversation/check-flow.ts), or null. */
+  /** Where the person is in an employer check (src/checks/chat/company-flow.ts), or null. */
   checkFlow: jsonb("check_flow").$type<Record<string, unknown> | null>(),
   /** "en" when the person asked for answers in English; null means Bangla, the default. */
   replyLang: text("reply_lang"),
@@ -141,7 +141,7 @@ export const registerRows = pgTable(
     /** A second number for the same company (Mongolia's 10-digit state registration number). */
     altId: text("alt_id"),
     name: text("name").notNull(),
-    /** The name folded to plain Latin letters (src/verify/core/fold.ts), for searching. */
+    /** The name folded to plain Latin letters (src/checks/company/core/fold.ts), for searching. */
     nameKey: text("name_key").notNull(),
     statusRaw: text("status_raw").notNull(),
     legalForm: text("legal_form"),

@@ -40,7 +40,7 @@ function asciiDigits(text: string): string {
  * The text with personal numbers replaced, and whether anything was replaced.
  * `keep`: character ranges to leave alone. Only the employer check passes these, for a valid company
  * registration number while the person is answering "what is the company's number?"
- * (src/conversation/check-flow.ts); a personal-looking number lying inside one of them is kept.
+ * (src/checks/chat/company-flow.ts); a personal-looking number lying inside one of them is kept.
  */
 export function maskPersonal(
   text: string,

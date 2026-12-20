@@ -18,6 +18,21 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Visa and company checks: one folder, started from what people say, "can't check" said at once · agent for Angkon-Dutta-Joy
+
+- **Why:** the user asked for (1) both checks in one folder, (2) a better API design for speed and accuracy, (3) a check started from what the person means, not only set words, and (4) a check that first sees whether that country can be checked, and says so at once if not.
+- **Done:**
+  - One folder: `navigator-bot/src/checks/` holds `company/`, `visa/`, `documents/`, `chat/` (the two conversations) and `api/` (was `src/verify`, `src/visa`, `src/docs`, `src/conversation/check-flow.ts`, `visa-flow.ts`, `src/web/verify-api.ts`, `visa-api.ts`, `verify-key.ts`); the tests moved to match under `test/checks/`. The research folders `company-verification/` and `visa-verification/` are now `verification/company/` and `verification/visa/`. Every import and every path named in comments, docs, `package.json` and the health workflow was rewritten; behaviour unchanged.
+  - Started from understanding: the AI has a `start_check` tool (only for the checks switched on). When it understands the person wants their visa or an employer checked, in any words, it calls the tool with the country and company name instead of replying, and the check takes over in its fixed words. One step, no extra AI call; the AI never words a result. The set words still work without the AI.
+  - Said at once: a country with no public register (company: Qatar, Portugal, Iraq, Lebanon, Congo) gets what to do instead at once, instead of "not supported, pick another"; a destination neither check covers (Germany, Canada…) is named and told what works anyway (company: the agency's papers and the embassy's labour wing; visa: BMET's free check). A misspelt country is still asked again once.
+  - API: `GET /api/v1/coverage` (or `?country=`) gives what both checks can do in each destination in one call. Each official site's whole search now stops after 25 s (company) or 30 s (visa) and counts as "couldn't check", never "not found"; before, a site needing two or three requests, each retried, could keep a person waiting about a minute.
+- **Where:** `navigator-bot/src/checks/` (new `README.md`, `chat/countries.ts`, `api/coverage-api.ts`), `src/ai/tools.ts`, `src/ai/answerer.ts`, `src/ai/trusted-news.ts`, `src/conversation/answerer.ts`, `src/conversation/pipeline.ts`, `src/server.ts`, `navigator-bot/README.md`, `verification/`.
+- **Checked by:** 757 tests (18 new: the AI start for both checks, "can't check" at once, the time limits, the coverage API), tsc, Biome. Live, in the local web chat with the real model, three questions, about $0.05 in all: "ei company ta ki asol?" about a Saudi employer started the company check (Saudi Arabia, the company's name passed on; one AI step, $0.016); "malaysia r visa ta asol kina kivabe bujhbo?" started the visa check, which asked for Malaysia's two numbers (one step, $0.001, reply in about 3 s); "Saudi jete visa r jonno koto taka lage?", sent while that check waited, left it and got the usual guide answer, no check.
+- **Tried and dropped:** a separate AI call to spot a check request before answering (a second paid call on every message); faking a trigger message ("check company qatar: …") to start a check from the AI (fragile parsing; each check got a `start()` instead).
+- **Fixed after the live test:** the news search started with every answer kept running when the AI handed the message to a check (about $0.008 each, used by nothing, not counted in the daily budget); it is now stopped the moment a check starts (`src/ai/trusted-news.ts`, `src/ai/answerer.ts`, one more test, 758 in all).
+- **Merged with main (PR 70, the web redesign and "a photo or PDF is part of the message"):** main's file handling kept, pointed at the new folders; the check hand-over moved into main's `answerWithAi`. 771 tests pass after the merge.
+- **Open:** whether OpenRouter still bills a news search cut off part way isn't known.
+
 ## 2026-12-20 · Reverted #72 (video dashboard data) · agent for Abrar
 
 - **Done:** #72 was merged by mistake; this takes its dashboard data and work-log entry back out of main. The dashboard page on claude.ai is unchanged.
