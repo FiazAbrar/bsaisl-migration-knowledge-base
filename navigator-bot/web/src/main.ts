@@ -191,7 +191,8 @@ function renderTasks(container: HTMLElement): void {
   container.replaceChildren();
   for (const task of TASKS) {
     if (task.id === "ask") continue; // the box itself is the way to ask
-    if (task.id === "photo" && !fileMaxBytes) continue;
+    // The document check isn't offered on the home row until its answers have been checked (Abrar, 20 Dec 2026).
+    if (task.id === "photo") continue;
     const li = document.createElement("li");
     const b = document.createElement("button");
     b.type = "button";
