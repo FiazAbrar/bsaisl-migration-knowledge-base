@@ -1,6 +1,6 @@
 /**
- * Which language to answer in. The person's own language: a message in Bangla script gets Bangla, one in English
- * gets English, and Banglish (Bangla in English letters) gets Bangla. "Answer in English" or "answer in Bangla" is
+ * Which language to answer in. Bangla unless the message is clearly English: Bangla script, Banglish (Bangla in
+ * English letters), dialects and misspellings all get Bangla (see writtenIn). "Answer in English" or "answer in Bangla" is
  * a request, kept (users.reply_lang) until they ask for the other or delete their data: it decides Banglish and
  * messages whose language can't be told. Only a request counts: a question about English ("do I need an English
  * test?") changes nothing. Until 18 Dec 2026 every answer was in Bangla unless English was asked for, and people who
@@ -83,46 +83,39 @@ export function languageAsked(text: string): Lang | undefined {
   return undefined;
 }
 
-// Words that show a message in English letters is English, and words that show it is Banglish. Short, common words
-// only: a message is judged by how many of each it has, so a stray English word in Banglish ("on average") or a
-// place name changes nothing.
+// English function words: the small words every English sentence is built from. A message is English only when
+// these make up a good share of its words, so English nouns, place names and acronyms inside Banglish ("work permit",
+// "BMET clearance", "agency") never make it English. Words that are also everyday Banglish ("a", "to", "pay",
+// "so", "ar", "na") are left out on purpose: "work permit a to ektai jamela" is Bangla.
 const ENGLISH_WORDS = new Set(
   (
-    "the a an is are was were be been am do does did can could will would should shall may must have has had i my me " +
-    "mine we our you your he she they their it its this that these those what which who whom whose when where why how " +
-    "to for of in on at from with about into after before if then than and or but not no yes there here any some much " +
-    "many more most need want get go going come work working job pay paid cost costs please thanks thank tell know " +
-    "help also still just only really every all happen happens happened status legal real living housing now open " +
-    "closed new long old salary money country countries"
-  ).split(" "),
-);
-const BANGLISH_WORDS = new Set(
-  (
-    "ami amar amra amader apni apnar apnara tumi tomar se tar ki kii kivabe kibhabe kemne koto kotto kothay kothai " +
-    "keno kobe kokhon kon kono ke jabo jete jaite jaowa jawa jai jay jaben lagbe lage lagse den din diben deben " +
-    "dao bolen bolun bolo korbo korte kora kori korchi korsi korechi koren korun kaj kaje kajer beton taka takar kagoj " +
-    "kagoz ekhon akhon shob sob chai cai chacchi ache ase achhe nai nei hobe hoy hoi hoise hoyeche jodi tahole " +
-    "kemon bhai vai apa kintu abar theke er te na ar ta ti gula gulo dite nite pabo pawa paowa pai pabe disi dici " +
-    "diyechi niche nise bolche bolse dorkar ekta kichu kisu jani janina bujhi bujhina bidesh bideshe"
+    "the an is are was were be been being am do does did done can could will would should shall may might must have " +
+    "has had i i'm my me we our us you your he she his her they them their it its this that these those what which " +
+    "who whom whose when where why how for of in on at from with about into after before if then than and or but not " +
+    "no yes there here any some much many more most need want get go going come please thanks thank tell know " +
+    "also still just only really every all now new"
   ).split(" "),
 );
 
-/** What a message is written in, or undefined when it can't be told ("ok", "Cumilla", a number). */
+/** At least this share of the words must be English function words for the message to count as English. */
+const ENGLISH_SHARE = 0.3;
+
+/**
+ * What a message is written in, or undefined when it is too short to tell ("ok", "Cumilla", "Saudi Arabia").
+ * Bangla is the default: users write Banglish, dialects (Sylheti, Chittagonian, Noakhali) and misspelt words, and
+ * real English is rare, so English letters alone say nothing. A message is English only when it is clearly English:
+ * three or more words, at least two English function words, and they are at least 30% of its words (plain English
+ * runs at 40-60%). Anything else in English letters is Banglish. Words with letters outside a-z ("ãi") are not English.
+ */
 export function writtenIn(text: string): "bn" | "banglish" | "en" | undefined {
   const bangla = (text.match(/[\u0980-\u09FF]/gu) ?? []).length;
   const latin = (text.match(/[a-z]/giu) ?? []).length;
   if (bangla > 0 && bangla >= latin) return "bn";
-  const words = normalise(text).match(/[a-z']+/g) ?? [];
-  let english = 0;
-  let banglish = 0;
-  for (const w of words) {
-    if (ENGLISH_WORDS.has(w)) english++;
-    else if (BANGLISH_WORDS.has(w)) banglish++;
-  }
-  if ((english >= 2 && english > 2 * banglish) || (english >= 1 && banglish === 0 && words.length >= 3))
-    return "en";
-  if (banglish >= 1) return "banglish";
-  return undefined;
+  const words = (normalise(text).match(/[\p{L}\p{M}']+/gu) ?? []).filter((w) => /[a-z]/.test(w));
+  if (words.length < 3) return undefined;
+  const english = words.filter((w) => ENGLISH_WORDS.has(w)).length;
+  if (english >= 2 && english / words.length >= ENGLISH_SHARE) return "en";
+  return "banglish";
 }
 
 /**

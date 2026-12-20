@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Bot: Bangla unless the message is clearly English · agent for FiazAbrar
+
+- **Done:** `navigator-bot/src/conversation/language.ts` no longer guesses English from a few English words. A message in English letters is English only when it has 3+ words and English function words ("the", "is", "what", "for"...) make up at least 30% of them (and at least two); everything else is Bangla. The Banglish word list is gone; Latin-letter words with other letters ("ãi") never count as English; words shared with Banglish ("a", "to", "pay") are not counted. "ãi mlesia zaiyum, hon agency bala?" got English replies before (the lone "i" in "ãi" made it English). Explicit choices still win as before: "English"/"Bangla" requests and the page's button (`users.reply_lang`) decide Banglish and short messages.
+- **Where:** `navigator-bot/src/conversation/language.ts`, `navigator-bot/test/conversation/language.test.ts`.
+- **Checked by:** unit tests: 26 Bangla messages (Banglish, Chittagonian, Sylheti, Noakhali, misspellings) all get Bangla; 6 plain English questions get English. `npm run check` and `kb:check` pass. No model called.
+- **Tried and dropped:** handing the choice to the model alone; the code's choice also sets the language of the bot's own texts (privacy notice, menus), so a guess is still needed.
+- **Open:** choosing Bangla is stored as "no choice" (`setReplyLang(null)`), so a person who picked Bangla and then writes a clearly English sentence gets English; fixing it means storing "bn" in `src/memory/` and `src/server.ts`, left to the backend owner.
+
 ## 2026-12-21 · Check text: English digits · agent for Abrar
 
 - **Done:** the Bangla check text people read now uses English digits (89/2 Kakrail, 3 and 30 working days, 2,000 dinar, 3,75,000 riyal), as the page rule says. Digit handling in parsing code is untouched.
