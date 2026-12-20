@@ -9,7 +9,7 @@
  * the web app, so it is never called.
  *
  * - A hit is {"row": {...}}. A UNP with no payer is HTTP 400 {"message": "Нет данных по запросу"} ("no data
- *   for the request"): that is a miss, not an outage.
+ *   for the request"): that is a miss, not an outage. Any other 400 is an error ("couldn't check").
  * - Status (vkods, code ckodsost) seen on 5 Dec 2026: "Действующий" (1, active), "В процессе ликвидации"
  *   (M, being liquidated), "Ликвидирован" (L, liquidated). Others are logged as unmapped.
  * - The register also lists sole traders under their own names. Only the record for the number the person sent
@@ -187,6 +187,17 @@ const Row = z.object({
 });
 const Reply = z.object({ row: Row.optional() });
 
+/** The register's "no data for the request" answer ({"message": "Нет данных по запросу"}). */
+function noData(body: string | undefined): boolean {
+  if (!body) return false;
+  try {
+    const msg = (JSON.parse(body) as { message?: unknown }).message;
+    return typeof msg === "string" && /нет данных/i.test(msg);
+  } catch {
+    return false;
+  }
+}
+
 export const byGrp: Source = {
   manifest,
   async search(query: SearchQuery, ctx: SourceContext): Promise<SearchResult> {
@@ -196,8 +207,10 @@ export const byGrp: Source = {
     try {
       raw = await ctx.http.json<unknown>(manifest.id, url);
     } catch (err) {
-      // "Нет данных по запросу": no payer has this UNP.
-      if (err instanceof SourceError && err.kind === "http" && err.status === 400) return { records: [] };
+      // Only the register's own "Нет данных по запросу" means no payer has this UNP. Any other 400 is an
+      // error from the site: "couldn't check", never "not found" (src/checks/README.md).
+      if (err instanceof SourceError && err.kind === "http" && err.status === 400 && noData(err.body))
+        return { records: [] };
       throw err;
     }
     const row = Reply.parse(raw).row;
