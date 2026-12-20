@@ -16,6 +16,7 @@
 import type { Guard } from "../../guard/guard.ts";
 import type { Channel, MemoryStore, UserRecord } from "../../memory/store.ts";
 import { bnOf } from "../bangla.ts";
+import { BMET_LETTER } from "../company/catalog.ts";
 import type { CountryCatalogEntry } from "../company/catalog-types.ts";
 import {
   type CountryInfo,
@@ -170,7 +171,7 @@ const T = {
       `Which country is the employer in? I can check companies in: ${list}.\n(Send **cancel** to stop.)`,
     notSupported: (list: string) =>
       `I can't check companies in that country automatically yet. I can check: ${list}.\n` +
-      "For other countries, ask the agency for the employer's registration certificate, and ask the Bangladesh embassy's labour wing to confirm the employer. Send a country name, or **cancel**.",
+      `For other countries, ask the agency for the employer's registration number and a copy of its licence. ${BMET_LETTER.en}\nSend a country name, or **cancel**.`,
     askNumber: (country: string, labels: string) =>
       `${country}: do you have the company's registration number? It looks like: ${labels}. It is often on the job offer or the BMET permission letter.\nSend the number, or send **no**.`,
     badNumber: (labels: string) =>
@@ -203,7 +204,7 @@ const T = {
       `নিয়োগকর্তা কোন দেশের? যেসব দেশের কোম্পানি যাচাই করতে পারি: ${list}।\n(থামাতে **বাতিল** লিখুন।)`,
     notSupported: (list: string) =>
       `ওই দেশের কোম্পানি এখনো স্বয়ংক্রিয়ভাবে যাচাই করতে পারি না। যেসব দেশের পারি: ${list}।\n` +
-      "অন্য দেশের ক্ষেত্রে এজেন্সির কাছে নিয়োগকর্তার নিবন্ধন সনদ চান, এবং বাংলাদেশ দূতাবাসের শ্রম উইংয়ের কাছে নিয়োগকর্তাকে নিশ্চিত করতে বলুন। একটি দেশের নাম লিখুন, অথবা **বাতিল** লিখুন।",
+      `অন্য দেশের ক্ষেত্রে এজেন্সির কাছে নিয়োগকর্তার নিবন্ধন নম্বর ও লাইসেন্সের কপি চান। ${BMET_LETTER.bn}\nএকটি দেশের নাম লিখুন, অথবা **বাতিল** লিখুন।`,
     askNumber: (country: string, labels: string) =>
       `${country}: কোম্পানির নিবন্ধন নম্বর কি আপনার কাছে আছে? নম্বরটি এমন: ${labels}। এটি প্রায়ই চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে থাকে।\nনম্বরটি পাঠান, অথবা **না** লিখুন।`,
     badNumber: (labels: string) => `এটি সঠিক ${labels} মনে হচ্ছে না। নম্বরটি মিলিয়ে আবার পাঠান, অথবা **না** লিখুন।`,
