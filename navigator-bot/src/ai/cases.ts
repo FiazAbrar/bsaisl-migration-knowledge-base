@@ -135,7 +135,7 @@ const MAX_SHARE = 0.02;
  * What a job's permit allows there ("Don't count on a cashier's job. Work-pass holders may not do customer-facing
  * work"), for someone at the start. The job itself has to be named in the line. Closeness alone, as in casesLike,
  * once handed over the warning to women and a line about an online shop as facts about supermarket work, and the
- * reply opened with them (17 Dec 2026). Rules about women come from womenRule.
+ * reply opened with them (17 Dec 2026).
  */
 export function jobRules(
   kb: KnowledgeBase,
@@ -168,17 +168,4 @@ export function jobRules(
         tests.map((t) => t.test),
       ),
     }));
-}
-
-/** The embassy's or High Commission's word to women not to go to this country, where the guide has one. */
-export function womenRule(kb: KnowledgeBase, slugs: ReadonlySet<string>): CaseLine | undefined {
-  for (const section of kb.sections) {
-    if (!slugs.has(section.slug)) continue;
-    // The sentence alone: the rest of the paragraph points to other sections, and the pointers got into a reply.
-    const line = section.text
-      .split(/\n|(?<=\.(?: \([^)]*\)\.?)?) (?=[A-Z])/)
-      .find((l) => /women not to go/.test(l));
-    if (line) return { section, line };
-  }
-  return undefined;
 }

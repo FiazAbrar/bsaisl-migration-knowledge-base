@@ -1,36 +1,9 @@
-/* Dark only, like the chat page. */
-:root {
-  --bg: #17151a;
-  --text: #ece8f0;
-  --muted: #b3adbb;
-  --accent: #ff6cc4;
-  color-scheme: dark;
-}
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font:
-    16px / 1.6 system-ui,
-    "Noto Sans Bengali",
-    sans-serif;
-}
-main {
-  max-width: 44rem;
-  margin: 0 auto;
-  padding: 24px 16px 64px;
-}
-h1 {
-  font-size: 1.6rem;
-  line-height: 1.25;
-}
-h2 {
-  font-size: 1.15rem;
-  margin-top: 2rem;
-}
-a {
-  color: var(--accent);
-}
-.muted {
-  color: var(--muted);
-}
+/* The privacy page, in the Probash design kit's look (design/DESIGN.md): the kit's tokens and components. */
+@import "./design/tokens.css";
+@import "./design/components.css";
+
+.privacy { padding-block: var(--s6) var(--s8); }
+.privacy h1 { font-size: var(--t-1); margin-block: var(--s4) var(--s2); }
+.privacy h2 { font-size: var(--t-2); margin-block: var(--s6) var(--s3); }
+.privacy p, .privacy ul { margin-block: var(--s3); }
+.privacy li + li { margin-top: var(--s2); }

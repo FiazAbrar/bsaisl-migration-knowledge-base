@@ -2,7 +2,7 @@
  * Answers with the AI model (through OpenRouter, so models can be compared and swapped by setting
  * models.ts). The model picks sections from the guides' contents lists and reads them with read-only tools, then answers following
  * prompts/system.md. Code-side safeguards: a step limit, an output-length cap, a timeout with a fallback
- * model, cost recorded against the daily budget, and the number check.
+ * model, cost recorded against the daily budget, and the phone and link check (numbers.ts).
  */
 import {
   generateText,
@@ -16,15 +16,13 @@ import {
 import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
 import { withoutRefs } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
-import { answersUs, asksForIt, hasTheList, roadShown, wantsAll, wantsToGo } from "./leading.ts";
+import { type CiteSources, citedFacts, numberMarks, withoutSourceList, withSources } from "./cited.ts";
 import { LiveGate } from "./live-gate.ts";
-import { withNewsLinks, withNewsMarks } from "./news-line.ts";
-import { hasAmount, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
-import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
-import { withSourceNames } from "./source-line.ts";
+import { unsupportedNumbers, withoutUnconfirmed } from "./numbers.ts";
+import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
+import { sourceLineFor } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 import { newsCountry, searchNews } from "./trusted-news.ts";
-import { withVideo } from "./video-line.ts";
 
 export const MAX_STEPS = 8;
 /**
@@ -54,7 +52,7 @@ export function stepInputTokens(usage: {
 }
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
-  "A first draft was cut off at the length limit. Write the whole answer shorter, with its source line.";
+  "A first draft was cut off at the length limit. Write the whole answer shorter, with the same source marks.";
 
 /**
  * Asks for the reply again after a failed check. The note goes in the instructions, and the draft stays out of
@@ -92,6 +90,21 @@ export interface AiAnswererOptions {
   decideSources?: boolean;
   /** Whether the answering models think before answering (a reasoning budget is set). */
   thinks?: boolean;
+}
+
+/**
+ * The person's new message. A photo or PDF they sent is part of it, as in any chat app: the model reads the file with
+ * their caption. It comes last, after every cache point but the step's own (withCachePoint), and is never stored.
+ */
+export function userMessage(input: Pick<AnswerInput, "text" | "file">): ModelMessage {
+  if (!input.file) return { role: "user", content: input.text };
+  return {
+    role: "user",
+    content: [
+      { type: "file", data: input.file.data, mediaType: input.file.mediaType },
+      ...(input.text.trim() ? [{ type: "text" as const, text: input.text }] : []),
+    ],
+  };
 }
 
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
@@ -170,8 +183,6 @@ type GenerateArgs = [
   messages: ModelMessage[],
   input: AnswerInput,
   session: ToolSession,
-  /** The first step must open guide sections. */
-  mustRead?: boolean,
   /** The web page's live view: what the bot is doing, and the reply as it is written (live-gate.ts). */
   live?: Live,
 ];
@@ -231,18 +242,12 @@ export class AiAnswerer implements Answerer {
       startedAt: Date.now(),
       sections: [],
       ids: [],
-      roadShown: roadShown(input.context.turns),
-      asksForIt: asksForIt(input.text, input.context.turns),
-      hasTheList: hasTheList(input.text, input.context.turns),
-      wantsAll: wantsAll(input.text),
       theySaid: [
         input.text,
         ...input.context.turns.filter((t) => t.role === "user").map((t) => t.text),
         input.context.summary,
         JSON.stringify(input.context.profile),
       ].join("\n"),
-      wantsToGo: wantsToGo(input.text) || answersUs(input.text, input.context.turns),
-      askedBefore: questionsAsked(input.context),
     };
     // Started now, read with the first sections the model opens, so it runs while the model thinks.
     const lastReply = input.context.turns.filter((t) => t.role === "bot").at(-1)?.text;
@@ -276,29 +281,37 @@ export class AiAnswerer implements Answerer {
     const messages: ModelMessage[] = [
       ...input.context.turns.map(
         (t): ModelMessage =>
-          t.role === "user" ? { role: "user", content: t.text } : { role: "assistant", content: t.text },
+          // An earlier reply without its list of sources and their numbers, which point at nothing in this one.
+          t.role === "user"
+            ? { role: "user", content: t.text }
+            : { role: "assistant", content: withoutSourceList(t.text) },
       ),
-      { role: "user", content: input.text },
+      userMessage(input),
     ];
 
-    // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
-    // conversation so far.
+    // What a phone number, link or amount may come from: everything the tools gave (guide text, sources, transcripts,
+    // searches), the countries' summaries, and the conversation, so a number the person wrote (a dalal's price, their
+    // age) may be repeated back.
     const checkedAgainst = () => [
       ...session.seen,
       countrySummaries(input.kb),
       input.text,
       ...input.context.turns.map((t) => t.text),
     ];
+    // A paper they sent shows its own phone numbers and figures, and nothing here can read them in it: with a file only
+    // links are checked.
+    const confirmed = (raw: string) =>
+      withoutUnconfirmed(raw, [...checkedAgainst(), promptTemplate()], !input.file);
     const live: Live | undefined = input.live && {
       step: input.live.step,
-      ...(input.live.text ? { gate: this.liveGate(input, session, checkedAgainst, input.live.text) } : {}),
+      ...(input.live.text ? { gate: this.liveGate(input, session, confirmed, input.live.text) } : {}),
     };
     // Now and then the model ends without writing a reply (seen once in 41 eval answers): try once more
     // before the person gets an error message.
-    const first = await this.generate(system, messages, input, session, false, live).catch((err: Error) => {
+    const first = await this.generate(system, messages, input, session, live).catch((err: Error) => {
       if (err.message !== NO_TEXT) throw err;
       logger.warn("The model returned no text; asking again");
-      return this.generate(system, messages, input, session, false, live);
+      return this.generate(system, messages, input, session, live);
     });
     live?.gate?.stop();
     // The person wants a check: the check answers, in its own fixed words. Nothing the AI wrote is used, and the news
@@ -320,17 +333,13 @@ export class AiAnswerer implements Answerer {
     /** Asks for the reply once more, with a note on what was wrong; if that fails, the draft stands. */
     let read = first.read;
     const redone: string[] = [];
-    const again = async (why: string, note: string, mustRead = false) => {
+    const again = async (why: string, note: string) => {
       redone.push(why);
       input.live?.step("checking");
       // What it looked up stays in front of it, so the second try is one step, not the whole search once more.
-      const next = await this.generate(
-        askAgain(system, note),
-        [...messages, ...read],
-        input,
-        session,
-        mustRead,
-      ).catch(() => undefined);
+      const next = await this.generate(askAgain(system, note), [...messages, ...read], input, session).catch(
+        () => undefined,
+      );
       if (!next) return;
       read = [...read, ...next.read];
       text = next.text;
@@ -344,55 +353,46 @@ export class AiAnswerer implements Answerer {
       logger.warn("The answer was cut off at the length limit; asking again");
       await again("cut-off", CUT_OFF);
     }
-    // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
-    // didn't open was taken for an invented figure, which cost a whole second try.
-    const badNumbers = () =>
-      unsupportedNumbers(
-        text.replace(/\[[^\]\n]*\]|(?:সূত্র|Source)[:* \t]+[\d, ]+$/gm, " "),
-        checkedAgainst(),
-      );
-    const badLinks = () => unsupportedLinks(text, [...checkedAgainst(), promptTemplate()]);
-    let unsupported = badNumbers();
-    const links = badLinks();
-    const retried = unsupported.length > 0 || links.length > 0;
-    if (retried) {
+    // Phone numbers and links: a hard rule, kept in code. One that nothing read or written holds is taken out.
+    const rawText = text;
+    const checked = confirmed(text);
+    if (checked.phones.length > 0 || checked.links.length > 0)
       logger.warn(
-        { numbers: unsupported.length, links: links.length },
-        "Answer failed a check; asking again",
+        { phones: checked.phones, links: checked.links },
+        "Unconfirmed phone numbers or links taken out",
       );
-      await again(
-        [unsupported.length > 0 && "numbers", links.length > 0 && "links"].filter(Boolean).join("+"),
-        [
-          unsupported.length > 0 &&
-            `A first draft used numbers that are in nothing it read: ${unsupported.join(", ")}. Open the ` +
-              "sections you need. Use one of these numbers only if you find it there, or if it is your own sum and " +
-              "you show the numbers it comes from.",
-          links.length > 0 &&
-            `A first draft gave web addresses that are in nothing it read: ${links.join(", ")}. Give only an ` +
-              "address you find in a guide or a search result.",
-        ]
-          .filter(Boolean)
-          .join("\n\n"),
-      );
-      unsupported = badNumbers();
-      if (unsupported.length > 0)
-        logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
-      text = withoutLinks(text, badLinks());
-    }
+    text = checked.text;
+    // Amounts are only watched: the ones found in nothing read are logged and kept in the trace. Ids in square brackets
+    // are source marks, not figures. A paper they sent shows its own figures, which nothing here can
+    // check, so with a file there is nothing to watch.
+    const unsupported = input.file
+      ? []
+      : unsupportedNumbers(
+          text.replace(/\[[^\]\n]*\]|(?:সূত্র|Source)[:* \t]+[\d, ]+$/gm, " "),
+          checkedAgainst(),
+        );
+    if (unsupported.length > 0) logger.info({ unsupported }, "Amounts not found in what was read");
+    // The marks after its sentences become sources: chips on the web page, a short list in a chat app (cited.ts). The
+    // guide facts it cites name the sections it drew on, in a line kept with the saved reply (source-line.ts).
+    const from = this.citeSources(input, session);
+    const sent = withSources(text, from, input.lang, input.channel !== "web");
+    const line = sourceLineFor(input.kb, citedFacts(text, input.kb), session.ids, input.lang);
+    const newsUsed = (session.newsGiven ?? []).filter((u) => sent.sources.some((s) => s.url === u));
     // One line for every answer, so a log shows how often a first draft stood, by who it was for.
-    const linked = withNewsLinks(text, session.newsLines ?? [], input.lang);
-    const newsUsed = (session.newsGiven ?? []).filter((u) => linked.includes(u));
-    logger.info({ redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed }, "Reply checked");
-    const withVideoLink = withVideo(linked, session.people ?? [], input.lang);
+    logger.info(
+      { redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed, sources: sent.sources.length },
+      "Reply checked",
+    );
     return {
-      text: tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang)),
+      text: tidyAnswer(line ? `${sent.text}\n\n${line}` : sent.text),
       costUsd: cost + (session.searchCost ?? 0) + newsCost,
       trace: {
         seen: session.seen,
         sections: session.sections,
-        rawText: text,
-        retried,
+        rawText,
         unsupported,
+        ...(checked.phones.length > 0 ? { phonesRemoved: checked.phones } : {}),
+        ...(checked.links.length > 0 ? { linksRemoved: checked.links } : {}),
         redone,
         ...(session.newsGiven?.length ? { news: session.newsGiven } : {}),
         ...usage,
@@ -401,28 +401,26 @@ export class AiAnswerer implements Answerer {
   }
 
   /**
-   * The web page's live view: a sentence is shown once its numbers, links and ratios are found in what was read, and
-   * tidied as the finished reply is. A reply that will be asked for again (figures without opening a guide, the
-   * wrong language) isn't shown at all,. They see what the bot is doing instead.
+   * The web page's live view: each finished sentence, once an unconfirmed phone number or link is taken out of it, tidied
+   * as the finished reply is. They see what the bot is doing until the first sentences come.
    */
   private liveGate(
     input: AnswerInput,
     session: ToolSession,
-    checkedAgainst: () => string[],
+    confirmed: (raw: string) => { text: string },
     emit: (text: string) => void,
   ): LiveGate {
     return new LiveGate({
       emit,
-      passes: (raw) => {
-        if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(raw))) return false;
-        const against = checkedAgainst();
-        return (
-          unsupportedNumbers(raw.replace(/\[[^\]\n]*\]/g, " "), against).length === 0 &&
-          unsupportedLinks(raw, [...against, promptTemplate()]).length === 0
-        );
-      },
-      tidy: (raw) => tidyAnswer(withVideo(withNewsMarks(raw, session.newsLines ?? []), [], input.lang)),
+      // Numbered as the finished reply is, so it carries on from what was shown; the list comes with the end.
+      tidy: (raw) =>
+        tidyAnswer(numberMarks(confirmed(raw).text, this.citeSources(input, session), input.lang).text),
     });
+  }
+
+  /** What the marks in a reply may name: the loaded guides, and the news lines and notes given for this reply. */
+  private citeSources(input: AnswerInput, session: ToolSession): CiteSources {
+    return { kb: input.kb, news: session.newsLines ?? [], notes: session.people ?? [] };
   }
 
   /** One reply from the first model; if that fails (rate-limited, down, too slow), from the second. */
@@ -442,7 +440,6 @@ export class AiAnswerer implements Answerer {
     messages: ModelMessage[],
     input: AnswerInput,
     session: ToolSession,
-    mustRead = false,
     live?: Live,
   ): Promise<Generated> {
     const forcing = canForceTools(model, this.opts.thinks);
@@ -490,10 +487,6 @@ export class AiAnswerer implements Answerer {
         if (decide) session.decisionAsked = true;
         return {
           messages: withCachePoint(stepMessages),
-          // A second try after a reply that opened nothing starts by opening sections: asked nicely, it didn't always.
-          ...(mustRead && stepNumber === 0 && forcing
-            ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
-            : {}),
           // Forced only where the model allows it; a thinking model is left to choose (canForceTools).
           ...(decide && forcing ? { toolChoice: "required" as const } : {}),
           // On the last step allowed, or after a step near the price limit, no more tools: the model must write.

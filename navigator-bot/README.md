@@ -37,7 +37,8 @@ The bot reads the guides from the repository it sits in and keeps its memory in 
 Every channel goes through the same steps (`src/conversation/pipeline.ts`):
 
 1. A voice note is written down (`src/voice/`, see Voice notes below) and then goes through every step below
-   as if typed; a photo or PDF goes to the document check. Anything else (sticker, video) → "please send
+   as if typed; a photo or PDF is part of the message: the answering model reads it with the caption (step 6),
+   unless a company or visa check is waiting for a screenshot of its register search. Anything else (sticker, video) → "please send
    text" in Bangla and English.
 2. Commands: `help` (examples of what to ask, with buttons for the company and visa checks on WhatsApp and
    Telegram), `reset`, `delete my data` (also in Bangla, and `/start`, `/help`, `/reset`, `/delete` on Telegram).

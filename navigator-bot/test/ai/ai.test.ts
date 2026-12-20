@@ -1,9 +1,15 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { z } from "zod";
-import { AiAnswerer, costOf, tidyAnswer, toMarkdownBold, withCachePoint } from "../../src/ai/answerer.ts";
+import { AiAnswerer, costOf, toMarkdownBold, withCachePoint } from "../../src/ai/answerer.ts";
 import { createMemoryUpdater, fitProfile, profileOutput } from "../../src/ai/memory.ts";
-import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
+import {
+  phoneNumbers,
+  significantNumbers,
+  unsupportedNumbers,
+  unsupportedPhones,
+  withoutUnconfirmed,
+} from "../../src/ai/numbers.ts";
 import { figuresIn, statusToldFor, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
 import { profileCard } from "../../src/conversation/context.ts";
 import type { Database } from "../../src/db/client.ts";
@@ -122,6 +128,36 @@ describe("numbers check", () => {
       "01711123456",
       "2031",
     ]);
+  });
+});
+
+describe("the phone number and link check", () => {
+  it("finds phone numbers, and a short hotline only next to a word for calling", () => {
+    expect(phoneNumbers("ফোন 01711-123456, +880 9610 102030; call 16135. Pay 16135 taka.")).toEqual([
+      "01711123456",
+      "8809610102030",
+      "16135",
+    ]);
+    expect(phoneNumbers("Call 2 days ahead; the fee is 1,500 and 999 taka in 2026.")).toEqual([]);
+    expect(phoneNumbers("হটলাইন 999")).toEqual(["999"]);
+  });
+
+  it("confirms a number written another way in what was read", () => {
+    expect(unsupportedPhones("Call 01711 123456.", ["Phone: +880-1711-123456"])).toEqual([]);
+    expect(unsupportedPhones("হটলাইন 333", ["Dial 333 for help"])).toEqual([]);
+    expect(unsupportedPhones("হটলাইন 334", ["Dial 333 for help, 23345"])).toEqual(["334"]);
+    expect(unsupportedPhones("Call 16135.", [])).toEqual([]);
+  });
+
+  it("takes out a made-up phone number with its sentence and a made-up address alone, keeping the lines", () => {
+    const out = withoutUnconfirmed(
+      "এজেন্সির খোঁজ নিন। ফোন করুন 01799-000111 নম্বরে।\n- দেখুন fake.example/jobs এখানে।\nটাকা দেবেন না।",
+      ["Read the guide."],
+    );
+    expect(out.text).toBe("এজেন্সির খোঁজ নিন। \n- দেখুন  এখানে।\nটাকা দেবেন না।");
+    expect(out.phones).toEqual(["01799000111"]);
+    expect(out.links).toEqual(["fake.example/jobs"]);
+    expect(withoutUnconfirmed("Call 01799-000111.", [], false).text).toBe("Call 01799-000111.");
   });
 });
 
@@ -335,11 +371,37 @@ describe("AiAnswerer", () => {
     expect(JSON.stringify(prompts.at(-1))).toContain("165,000 taka (news report)");
     expect(answer.trace?.sections).toEqual([`${section?.slug} > ${section?.path}`]);
     expect(answer.trace?.steps).toBe(2);
-    expect(answer.trace?.retried).toBe(false);
     expect(answer.trace?.redone).toEqual([]);
   });
 
-  it("asks again when the answer has a number the guides don't contain", async () => {
+  it("a photo sent with the message reaches the model as a file part of the last user message, after the cache points", async () => {
+    const { model, prompts } = scripted([text("The offer says SR 1,200 a month for a cleaner.")]);
+    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer({
+      ...input("is this ok?"),
+      file: { data: new Uint8Array([1, 2, 3]), mediaType: "image/jpeg" },
+    });
+    // The paper's own figures are said back without a retry: nothing here can check them against it.
+    expect(answer.text).toBe("The offer says SR 1,200 a month for a cleaner.");
+    expect(answer.trace?.redone).toEqual([]);
+    expect(prompts).toHaveLength(1);
+    const sent = prompts[0] as { role: string; content: unknown; providerOptions?: unknown }[];
+    const last = sent.at(-1) as {
+      role: string;
+      content: { type: string; mediaType?: string; text?: string }[];
+    };
+    expect(last.role).toBe("user");
+    expect(last.content.map((p) => p.type)).toEqual(["file", "text"]);
+    expect(last.content[0]?.mediaType).toBe("image/jpeg");
+    expect(last.content[1]?.text).toBe("is this ok?");
+    // The system part keeps its two cache points, both before the file.
+    const systems = sent.filter((m) => m.role === "system");
+    expect(systems.every((m) => JSON.stringify(m.providerOptions ?? {}).includes("cacheControl"))).toBe(true);
+    expect(sent.findIndex((m) => m.role === "user")).toBeGreaterThan(
+      sent.findLastIndex((m) => m.role === "system"),
+    );
+  });
+
+  it("sends an amount found in nothing read as written, only noting it, and takes out a made-up phone number", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([
       toolCall(
@@ -347,26 +409,17 @@ describe("AiAnswerer", () => {
         { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] },
         "c1",
       ),
-      text("The fee is 999,999 taka."),
-      text("I couldn't confirm the fee in the guide."),
+      text("The fee is 999,999 taka. Call 01711-987654 to complain. Keep the receipt."),
     ]);
     const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
       input("fee?"),
     );
-    expect(answer.text).toBe("I couldn't confirm the fee in the guide.");
-    const again = prompts.at(-1) as { role: string }[];
-    expect(JSON.stringify(again.filter((m) => m.role === "system"))).toContain("999999");
-    // The draft is not in the conversation, so the model can't answer it as if the person had written it.
-    expect(JSON.stringify(again)).not.toContain("999,999");
-    // What it looked up is, so it needn't be looked up twice.
-    expect(again.filter((m) => m.role !== "system").map((m) => m.role)).toEqual([
-      "user",
-      "assistant",
-      "tool",
-    ]);
-    expect(answer.trace?.retried).toBe(true);
-    expect(answer.trace?.redone).toEqual(["numbers"]);
-    expect(answer.trace?.unsupported).toEqual([]);
+    // No second model call.
+    expect(prompts).toHaveLength(2);
+    expect(answer.text).toBe("The fee is 999,999 taka. Keep the receipt.");
+    expect(answer.trace?.redone).toEqual([]);
+    expect(answer.trace?.unsupported).toEqual(["999999"]);
+    expect(answer.trace?.phonesRemoved).toEqual(["01711987654"]);
   });
 
   // Manual test, 18 Dec 2026: "based on everything I've told you" was answered twice without opening a section,

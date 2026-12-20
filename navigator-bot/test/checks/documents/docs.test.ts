@@ -7,7 +7,7 @@ import { CATALOG as REAL_CATALOG } from "../../../src/checks/company/catalog.ts"
 import type { CountryCatalogEntry } from "../../../src/checks/company/catalog-types.ts";
 import { createVerifier } from "../../../src/checks/company/index.ts";
 import { assess, hostOf, isOfficialHost } from "../../../src/checks/documents/assess.ts";
-import { DocFlow, type IncomingFile } from "../../../src/checks/documents/flow.ts";
+import type { IncomingFile } from "../../../src/checks/documents/flow.ts";
 import {
   clampReading,
   type DocReader,
@@ -503,70 +503,118 @@ describe("documents in the chat", () => {
     fetch: async () => new Uint8Array([1, 2, 3]),
   });
 
-  function chat(reader?: DocReader, maxBytes = 1024) {
+  function chat({ files = true, maxBytes = 1024, answerer = new StandInAnswerer() } = {}) {
     const guard = new Guard(database.db);
-    const docFlow = reader
-      ? new DocFlow({ reader, verifier: verifier(), catalog: CATALOG, guard, maxBytes })
-      : undefined;
     return new Conversation({
       kb: () => kb,
       store,
       guard,
-      answerer: new StandInAnswerer(),
+      answerer,
       contextTokenBudget: 3000,
-      ...(docFlow ? { docFlow } : {}),
+      ...(files ? { files: { maxBytes } } : {}),
     });
   }
 
-  it("reads a photo, replies with the checks and keeps only a note", async () => {
-    const reader = new FakeReader(reading({ companies: [company()] }));
-    const progress: string[] = [];
-    const reply = await chat(reader).handle(
-      { channel: "telegram", userKey: user, kind: "file", file: file(), text: "is this real?" },
-      { progress: async (t) => void progress.push(t) },
-    );
-    expect(reader.calls).toBe(1);
-    expect(progress).toHaveLength(1);
-    expect(reply?.text).toContain("DBS BANK LTD.");
-    const turns = await store.recentTurns(user, 10);
-    expect(turns[0]?.text).toContain("[Sent a document: employment_contract; risk low]");
-    expect(turns[0]?.text).toContain("is this real?");
-  });
-
-  it("refuses a file over the size limit without downloading or reading it", async () => {
-    const reader = new FakeReader(reading());
-    const reply = await chat(reader, 100).handle({
+  it("a photo is part of the message: the answerer gets the file with the caption, and only a note is kept", async () => {
+    const answerer = new StandInAnswerer("It is an offer from DBS Bank for a cleaner's job.");
+    const reply = await chat({ answerer }).handle({
       channel: "telegram",
       userKey: user,
       kind: "file",
-      file: file(5000),
+      file: file(),
+      text: "is this real?",
     });
-    expect(reader.calls).toBe(0);
+    expect(reply?.text).toBe("It is an offer from DBS Bank for a cleaner's job.");
+    expect(answerer.inputs).toHaveLength(1);
+    const input = answerer.inputs[0];
+    expect(input?.text).toBe("is this real?");
+    expect(input?.file?.mediaType).toBe("image/png");
+    expect([...(input?.file?.data ?? [])]).toEqual([1, 2, 3]);
+    const turns = await store.recentTurns(user, 10);
+    expect(turns.map((t) => t.text)).toEqual([
+      "[Sent a photo] is this real?",
+      "It is an offer from DBS Bank for a cleaner's job.",
+    ]);
+  });
+
+  it("a PDF without a caption goes to the answerer too, noted as a PDF", async () => {
+    const answerer = new StandInAnswerer();
+    await chat({ answerer }).handle({
+      channel: "whatsapp",
+      userKey: user,
+      kind: "file",
+      file: { mediaType: "application/pdf", fetch: async () => new Uint8Array([9]) },
+    });
+    expect(answerer.inputs[0]?.text).toBe("");
+    expect(answerer.inputs[0]?.file?.mediaType).toBe("application/pdf");
+    expect((await store.recentTurns(user, 10))[0]?.text).toBe("[Sent a PDF]");
+  });
+
+  it("a passport number in the caption is removed before the answerer sees it", async () => {
+    const answerer = new StandInAnswerer();
+    const reply = await chat({ answerer }).handle({
+      channel: "telegram",
+      userKey: user,
+      kind: "file",
+      file: file(),
+      text: "my passport A01234567, is this visa ok?",
+    });
+    expect(answerer.inputs[0]?.text).not.toContain("A01234567");
+    expect(reply?.text).toContain(MESSAGES.en.personalRemoved);
+    expect(JSON.stringify(await store.recentTurns(user, 10))).not.toContain("A01234567");
+  });
+
+  it("refuses a file over the size limit without downloading it or asking the AI", async () => {
+    const answerer = new StandInAnswerer();
+    let fetched = false;
+    const reply = await chat({ answerer, maxBytes: 100 }).handle({
+      channel: "telegram",
+      userKey: user,
+      kind: "file",
+      file: {
+        mediaType: "image/png",
+        size: 5000,
+        fetch: async () => {
+          fetched = true;
+          return new Uint8Array(5000);
+        },
+      },
+    });
+    expect(fetched).toBe(false);
+    expect(answerer.inputs).toHaveLength(0);
     expect(reply?.text).toMatch(/too large/);
   });
 
-  it("says so when reading fails", async () => {
-    const reply = await chat(new FakeReader(new Error("timeout"))).handle({
+  it("says so when the file can't be downloaded", async () => {
+    const answerer = new StandInAnswerer();
+    const reply = await chat({ answerer }).handle({
+      channel: "telegram",
+      userKey: user,
+      kind: "file",
+      file: {
+        mediaType: "image/png",
+        fetch: async () => {
+          throw new Error("gone");
+        },
+      },
+    });
+    expect(answerer.inputs).toHaveLength(0);
+    expect(reply?.text).toBe(MESSAGES.en.fileFailed);
+  });
+
+  it("without file reading, a photo gets the old 'send text' reply", async () => {
+    const reply = await chat({ files: false }).handle({
       channel: "telegram",
       userKey: user,
       kind: "file",
       file: file(),
     });
-    expect(reply?.text).toMatch(/couldn't read/);
-  });
-
-  it("without document reading, a photo gets the old 'send text' reply", async () => {
-    const reply = await chat().handle({ channel: "telegram", userKey: user, kind: "file", file: file() });
     expect(reply?.text).toContain(MESSAGES.en.sendText);
     expect(reply?.text).not.toContain("PDF");
   });
 
-  it("with document reading, a voice note is told photos and PDFs work", async () => {
-    const reply = await chat(new FakeReader(reading())).handle({
-      channel: "telegram",
-      userKey: user,
-      kind: "other",
-    });
+  it("with file reading, a sticker is told photos and PDFs work", async () => {
+    const reply = await chat().handle({ channel: "telegram", userKey: user, kind: "other" });
     expect(reply?.text).toContain(MESSAGES.en.sendTextOrFile);
   });
 });

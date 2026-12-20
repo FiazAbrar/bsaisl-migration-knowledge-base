@@ -10,13 +10,12 @@ import { type LanguageModel, tool } from "ai";
 import { z } from "zod";
 import type { CheckStart } from "../conversation/answerer.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
-import { type OpenedSource, openSource, openTranscript, SOURCE_WORDS } from "../kb/open-source.ts";
+import { type OpenedSource, openSource, openTranscript } from "../kb/open-source.ts";
 import type { PersonNote } from "../kb/people.ts";
 import { logger } from "../ops/logger.ts";
-import { type CaseLine, casesLike, jobRules, womenRule } from "./cases.ts";
+import { type CaseLine, casesLike, jobRules } from "./cases.ts";
 import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
-import { costsOf, howToRegister, papersFor } from "./papers.ts";
 import { HOW_TO_TELL, passageLine, peopleLike, tellNow } from "./people-like-you.ts";
 import { type News, type NewsLine, newsBlock } from "./trusted-news.ts";
 import { searchWeb, withoutPhones } from "./web-search.ts";
@@ -38,31 +37,19 @@ export interface ToolSession {
   sections: string[];
   /** Ids of the sections opened, for the source line. */
   ids: number[];
-  /** They want to go, or answer our question on the way, with no offer or trouble in it (leading.ts). */
-  wantsToGo?: boolean;
-  /** They asked for something in particular, such as the list of papers (leading.ts). */
-  asksForIt?: boolean;
   /** Everything they have written, and what is remembered about them: a district has to come from here. */
   theySaid?: string;
-  /** They want everything at once, the cost too. */
-  wantsAll?: boolean;
-  /** They have the list of papers from an earlier reply, and want the rest. */
-  hasTheList?: boolean;
-  /** The steps were laid out in an earlier reply (leading.ts). */
-  roadShown?: boolean;
   /** For someone starting: the guide's rule on what their job's permit allows. */
   aboutJob?: string[];
   /** The notes of people it was given (people-like-you.ts). */
   people?: PersonNote[];
-  /** The questions earlier replies ended on (prompt.ts), told again with the reminder that is read last. */
-  askedBefore?: string[];
   /** What the web searches cost. */
   searchCost?: number;
   /** The search of trusted sites for what is new (trusted-news.ts), started with the answer. */
   news?: Promise<News>;
   /** The lines handed to the model with the guide text, once. */
   newsGiven?: string[];
-  /** The lines themselves, in the order shown, so code can link the ones the reply used (news-line.ts). */
+  /** The lines themselves, in the order shown, so code can name the ones the reply used (cited.ts). */
   newsLines?: NewsLine[];
   /** Searches made and pages opened, against their limits. */
   searches?: number;
@@ -181,15 +168,13 @@ export function subsectionsOf(kb: KnowledgeBase, id: number): string[] {
 }
 
 /**
- * The last thing the model reads before it writes. It only points back to the system prompt: a long reminder here
- * overrides the prompt, because what comes last is followed best.
+ * The last thing the model reads before it writes, the same every time. It only points back to the system prompt: a
+ * long reminder here overrides the prompt, because what comes last is followed best. Until 20 Dec 2026 it changed with
+ * what code guessed the message was (wanting to go, asking for the papers, answering our question); those guesses are
+ * gone, and the model's own they_are label is what remains.
  */
-const BEFORE_YOU_WRITE =
-  "Now write to this person, as the system prompt says: answer what they asked first; if they told you something " +
-  "hard, one line of your own about it; the one thing they most likely don't know that changes what they do; if a " +
-  "person in the notes above has been where they are, tell that person in a sentence with who and where and the " +
-  "note's id; one step for today with how, free way first; one easy question only if it changes your advice. " +
-  "Every figure from what you read. As short as fully answers them, usually one phone screen; short paragraphs, no bullets, in the reply language.";
+export const BEFORE_YOU_WRITE =
+  "Answer what they asked first. Every figure from what you read. As short as fully answers them.";
 
 /** Guides about agencies by name, or about services: a match there is not somebody's own case. */
 const NOT_CASES = new Set(["agencies", "services", "money"]);
@@ -230,7 +215,7 @@ function closestCases(
   ];
 }
 
-/** For someone at the start: what the job's permit allows and, once they know the road, a rule that shuts out women. */
+/** For someone at the start: what the job's permit allows. */
 function aboutTheJob(
   kb: KnowledgeBase,
   session: ToolSession,
@@ -240,7 +225,6 @@ function aboutTheJob(
   const countries = new Set(kb.listGuides("country").map((g) => g.slug));
   const open = new Set(opened.map((id) => kb.section(id)?.slug ?? "").filter((slug) => countries.has(slug)));
   const job = jobRules(kb, words, open);
-  const women = session.roadShown ? womenRule(kb, open) : undefined;
   session.aboutJob = job.map(({ line }) => line);
   const given = (lines: readonly CaseLine[]) =>
     lines.map(({ section, line }) => {
@@ -248,74 +232,7 @@ function aboutTheJob(
       session.ids.push(section.id);
       return { section_id: section.id, guide: kb.guide(section.slug)?.title ?? section.slug, text: line };
     });
-  return [
-    ...(job.length > 0 ? [{ about_this_job: given(job) }] : []),
-    ...(women ? [{ rule_for_women: given([women]) }] : []),
-  ];
-}
-
-/** What each step of the visa they ask about needs, from all its steps at once. */
-function allPapers(
-  kb: KnowledgeBase,
-  session: ToolSession,
-  opened: readonly number[],
-): { papers_in_every_step: { section_id: number; step: string; what_for: string; needs: string }[] }[] {
-  const papers = papersFor(kb, opened);
-  if (papers.length === 0) return [];
-  return [
-    {
-      papers_in_every_step: papers.map(({ section, whatFor, needs }) => {
-        session.seen.push(needs);
-        session.ids.push(section.id);
-        return { section_id: section.id, step: section.path, what_for: whatFor, needs };
-      }),
-    },
-  ];
-}
-
-/** Their own fees for a list of papers; the agency's charge as well when they want everything. */
-function costs(
-  kb: KnowledgeBase,
-  session: ToolSession,
-  opened: readonly number[],
-): { what_it_costs: { section_id: number; about: string; text: string }[] }[] {
-  const found = costsOf(kb, opened).filter((c) => session.wantsAll || c.about === "what_they_pay_themselves");
-  if (found.length === 0) return [];
-  return [
-    {
-      what_it_costs: found.map(({ section, about, text }) => {
-        session.seen.push(text);
-        session.ids.push(section.id);
-        return { section_id: section.id, about, text };
-      }),
-    },
-  ];
-}
-
-/** The first step in full, for someone who knows the way and is about to begin it. */
-function registering(
-  kb: KnowledgeBase,
-  session: ToolSession,
-  opened: readonly number[],
-): { how_to_register: { section_id: number; text: string } }[] {
-  const how = howToRegister(kb, opened);
-  if (!how) return [];
-  session.seen.push(how.text);
-  session.ids.push(how.section.id);
-  return [{ how_to_register: { section_id: how.section.id, text: how.text } }];
-}
-
-/**
- * The questions earlier replies asked, at the end of the reminder. Told only at the top of the instructions, the model
- * asked "what job did the agent offer?" again two replies later, in Bangla after English (19 Dec 2026).
- */
-export function alreadyAsked(questions: readonly string[]): string {
-  if (questions.length === 0) return "";
-  return (
-    `\n\nAlready asked in earlier replies: ${questions.map((q) => `«${q}»`).join("; ")}. Unless their messages since ` +
-    "answered it, it is still open: don't ask it again, in other words or in another language. End with a different " +
-    "question only if its answer would change your advice now; otherwise end without one."
-  );
+  return job.length > 0 ? [{ about_this_job: given(job) }] : [];
 }
 
 /** How long into an answer the news search is still waited for; after that the model writes without it. */
@@ -346,20 +263,23 @@ async function newerThanTheGuides(session: ToolSession): Promise<Record<string, 
 }
 
 /**
- * Said last when news lines were given: the first live test used a line and left its id out, so no link was shown
+ * Said with the reminder when news lines were given: the first live test used a line and left its id out, so no link was shown
  * (20 Dec 2026).
  */
-function newsIds(session: ToolSession): string {
+function newsIds(session: ToolSession): { news_ids: string }[] {
   const n = session.newsLines?.length ?? 0;
-  if (n === 0) return "";
+  if (n === 0) return [];
   const ids = session.newsLines?.map((_l, i) => `[NW${i + 1}]`).join(", ");
-  return (
-    `\n\nIf a sentence says something from the newer lines (${ids}), it must end with that line's id, like "[NW1]", ` +
-    "even if the guide says it too: code turns the id into a numbered link the person can open. No id, no link."
-  );
+  return [
+    {
+      news_ids:
+        `If a sentence says something from the newer lines (${ids}), it must end with that line's id, like "[NW1]", ` +
+        "even if the guide says it too: code turns the id into a source the person can open. No id, no source.",
+    },
+  ];
 }
 
-/** The notes the model is given, remembered so code can link the one it tells (video-line.ts). */
+/** The notes the model is given, remembered so code can name the one it tells as a source (cited.ts). */
 function tellOf(kb: KnowledgeBase, session: ToolSession, notes: PersonNote[]) {
   const lines = notes.map((n) => passageLine(kb.people, n));
   session.people = [...(session.people ?? []), ...notes];
@@ -552,7 +472,8 @@ const STORY_WORDS = 1500;
  * What the nearest one or two people actually said, from the transcript, so a story is told from their words and not
  * only from a one-line note: the whole video, or SOURCE_WORDS around the note's minute. Offered as a tool, the
  * transcript was never opened (0 of the chats on 20 Dec 2026), so it comes with the notes; 300 words around the minute
- * were too few to tell a story from (Abrar, 20 Dec 2026). Its words are not added to what figures are checked against.
+ * were too few to tell a story from (Abrar, 20 Dec 2026). Its words count as read: a figure from them is no invented
+ * one, though the prompt says to tell it as theirs.
  */
 async function whatTheySaid(kb: KnowledgeBase, session: ToolSession, notes: PersonNote[]) {
   const stories = notes.filter((n) => n.kind === "own" || n.kind === "saw").slice(0, STORIES_WITH_WORDS);
@@ -565,6 +486,7 @@ async function whatTheySaid(kb: KnowledgeBase, session: ToolSession, notes: Pers
       { note_id: n.id, words: Math.min(found.cut.words, STORY_WORDS) },
       "transcript given with a story",
     );
+    session.seen.push(found.cut.text);
     out.push({ note_id: n.id, who: n.who, words: found.cut.text });
   }
   return out;
@@ -650,8 +572,13 @@ function sourceTool(kb: KnowledgeBase, session: ToolSession) {
       session.sections.push(`source: ${ref}`);
       const source = await openSource(kb, ref).catch(() => ({ error: "This source can't be read now." }));
       if ("error" in source) return source;
-      // An official page's figures may be stated (it is what the guide rests on); a report's or a video's may not.
-      if (source.official) session.seen.push(source.text);
+      // Whatever it opened counts as read, a report's or a video's too: the prompt says how to tell their figures, and
+      // a figure from a transcript it was given is no invented one.
+      session.seen.push(
+        [source.url, source.claim, source.quote, source.text]
+          .filter((x): x is string => Boolean(x))
+          .join("\n"),
+      );
       return {
         ref: source.ref,
         title: source.title,
@@ -795,10 +722,7 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
       execute: async ({ they_are, section_ids, case_words, district, place_they_wrote, what_they_need }) => {
         // Calls made side by side start in order: let people_like_you begin first, so nobody is given twice.
         await new Promise((resolve) => setImmediate(resolve));
-        const asked = session.asksForIt === true && they_are !== "in_trouble";
-        // "One clear question" is also how the model has labelled "I want to go, what do I need to do?".
-        const starting =
-          !asked && (they_are === "starting" || (session.wantsToGo === true && they_are !== "in_trouble"));
+        const starting = they_are === "starting";
         return [
           ...[...new Set(section_ids)].map((id) => {
             const s = kb.section(id);
@@ -836,19 +760,14 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
           ).map((c) => ({ contents_of_this_guide: c })),
           ...(starting
             ? aboutTheJob(kb, session, section_ids, case_words ?? [])
-            : asked
-              ? []
-              : closestCases(kb, session, section_ids, case_words ?? [])),
+            : closestCases(kb, session, section_ids, case_words ?? [])),
           ...nearThem(kb, session, district, place_they_wrote),
-          ...(asked ? [...allPapers(kb, session, section_ids), ...costs(kb, session, section_ids)] : []),
-          ...(starting && session.roadShown ? registering(kb, session, section_ids) : []),
-          ...(starting || asked
+          ...(starting
             ? []
             : aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])])),
           ...(await newerThanTheGuides(session)),
-          {
-            before_you_write: BEFORE_YOU_WRITE + alreadyAsked(session.askedBefore ?? []) + newsIds(session),
-          },
+          { before_you_write: BEFORE_YOU_WRITE },
+          ...newsIds(session),
           // Last, because what comes last is followed best.
           ...(await peopleThere(kb, session, case_words ?? [])),
         ];

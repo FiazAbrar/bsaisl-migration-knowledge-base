@@ -8,7 +8,9 @@
  * while it lasts; it may send one "checking…" message (`progress`) before its reply.
  * A visa check ("check visa", src/checks/chat/visa-flow.ts) works the same way and comes first; a
  * screenshot sent while its screenshot session is open goes to it (src/checks/visa/screenshot.ts).
- * A photo, screenshot or PDF goes to the document check (src/checks/documents/flow.ts) when it is on.
+ * A photo, screenshot or PDF is part of the person's message: the answering model reads it with their caption and the
+ * conversation, as in any chat app. Only while a check waits for a screenshot of its register search does the file go
+ * to that check (the visa check's src/checks/visa/screenshot.ts, the company check's src/checks/documents/flow.ts).
  * A voice note is transcribed (src/voice/flow.ts) when voice is on, then answered exactly as if it had been
  * typed, with a "🎤 I heard: …" echo on top so the person can correct a misheard number or name.
  */
@@ -21,10 +23,10 @@ import type { DocFlow, IncomingFile } from "../checks/documents/flow.ts";
 import { openVisaEvidence } from "../checks/visa/screenshot.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
-import type { Channel, MemoryStore } from "../memory/store.ts";
+import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import type { Answerer, CheckStart, LiveView } from "./answerer.ts";
+import type { Answerer, AttachedFile, CheckStart, LiveView } from "./answerer.ts";
 import type { Buttons, MenuItem, RatingSampler } from "./buttons.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
@@ -72,7 +74,12 @@ export interface ConversationDeps {
   afterAnswer?: (info: { userKey: string; lang: Lang; channel: Channel }) => Promise<void>;
   /** The employer check (only when EMPLOYER_CHECK is on). */
   checkFlow?: CheckFlow;
-  /** Reading photos, screenshots and PDFs (only when DOC_READING is on). */
+  /**
+   * Photos, screenshots and PDFs sent in the chat go to the answering model with the text (only when DOC_READING is
+   * on). `maxBytes`: the largest file read, as the web page and server already enforce.
+   */
+  files?: { maxBytes: number };
+  /** The company check's screenshot step: reads the register result a company check asked for (DOC_READING). */
   docFlow?: DocFlow;
   /** The visa check (only when VISA_CHECK is on). */
   visaFlow?: VisaFlow;
@@ -127,7 +134,7 @@ export class Conversation {
   }
 
   async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
-    const readsFiles = Boolean(this.deps.docFlow || this.deps.visaFlow?.readsScreenshots);
+    const readsFiles = Boolean(this.deps.files || this.deps.docFlow || this.deps.visaFlow?.readsScreenshots);
     const sendText = bilingual((m) => (readsFiles ? m.sendTextOrFile : m.sendText));
     if (msg.kind === "file" && msg.file && readsFiles) return this.handleFile(msg, msg.file, opts);
     if (msg.kind === "voice" && msg.audio?.length && this.deps.voiceFlow)
@@ -289,11 +296,45 @@ export class Conversation {
       return out({ text: m.welcome, lang, ...(menu ? { buttons: menu } : {}) }, safeText);
     }
 
+    return out(
+      await this.answerWithAi({
+        msg,
+        user,
+        text: safeText,
+        saved: safeText,
+        masked,
+        lang,
+        opts,
+        quiet: Boolean(voice),
+      }),
+      safeText,
+    );
+  }
+
+  /**
+   * The AI's answer to a message (`text`, personal numbers removed), with a photo or PDF when one was sent. `saved` is
+   * what the history keeps of the message (for a file, a one-line note and the caption). `quiet`: the reply will start
+   * with something else, so it isn't shown live.
+   */
+  private async answerWithAi(a: {
+    msg: IncomingMessage;
+    user: UserRecord;
+    text: string;
+    saved: string;
+    masked: boolean;
+    lang: Lang;
+    opts: HandleOptions;
+    quiet?: boolean;
+    file?: AttachedFile;
+  }): Promise<Reply> {
+    const { msg, user, text, masked, lang, opts } = a;
+    const m = MESSAGES[lang];
+    const { store, guard } = this.deps;
     // The AI sees every guide and works out for itself which country a message is about. Matching words here told
     // it the wrong one: "I live in Dubai, I want to go to Germany" became the UAE.
     const kb = this.deps.kb();
     const context = await buildContext(store, user, this.deps.contextTokenBudget);
-    await store.addTurn(msg.userKey, "user", safeText);
+    await store.addTurn(msg.userKey, "user", a.saved);
     let answerText: string;
     let check: CheckStart | undefined;
     const checks = { company: Boolean(this.deps.checkFlow), visa: Boolean(this.deps.visaFlow) };
@@ -301,17 +342,18 @@ export class Conversation {
       const answer = await this.deps.answerer.answer({
         channel: msg.channel,
         userKey: msg.userKey,
-        text: safeText,
+        text,
         lang,
         kb,
         context,
         ...(checks.company || checks.visa ? { checks } : {}),
+        ...(a.file ? { file: a.file } : {}),
         ...(opts.live
           ? {
               live: {
                 step: opts.live.step,
                 // A reply that starts with what was heard or "personal numbers removed" isn't shown live.
-                ...(opts.live.text && !voice && !masked ? { text: opts.live.text } : {}),
+                ...(opts.live.text && !a.quiet && !masked ? { text: opts.live.text } : {}),
               },
             }
           : {}),
@@ -321,7 +363,7 @@ export class Conversation {
       if (answer.costUsd) await guard.addCost(msg.channel, answer.costUsd);
     } catch (err) {
       logger.error({ err: describeError(err), channel: msg.channel }, "Answering failed");
-      return out({ text: m.error, lang }, safeText);
+      return { text: m.error, lang };
     }
 
     // The AI understood they want a visa or employer check: the check answers, in its own fixed words.
@@ -329,7 +371,7 @@ export class Conversation {
       const turn = {
         channel: msg.channel,
         userKey: msg.userKey,
-        text: safeText,
+        text,
         lang,
         user,
         ...(opts.progress ? { progress: opts.progress } : {}),
@@ -343,10 +385,10 @@ export class Conversation {
       } catch (err) {
         logger.error({ err: describeError(err), kind: check.kind }, "Starting a check failed");
       }
-      if (!started) return out({ text: m.error, lang }, safeText);
+      if (!started) return { text: m.error, lang };
       await store.addTurn(msg.userKey, "bot", maskPersonal(started).text);
       const startedParts = [masked ? m.personalRemoved : "", started];
-      return out({ text: startedParts.filter(Boolean).join("\n\n"), lang }, safeText);
+      return { text: startedParts.filter(Boolean).join("\n\n"), lang };
     }
 
     // Saved with its source line (the bot reads it next time); sent without it.
@@ -362,7 +404,7 @@ export class Conversation {
         .catch((err) => logger.error({ err: describeError(err) }, "Updating the profile or summary failed"));
       if (this.deps.defer) this.deps.defer(task);
     }
-    return out({ text: reply, lang, ...(buttons ? { buttons } : {}), ...(rate ? { rate } : {}) }, safeText);
+    return { text: reply, lang, ...(buttons ? { buttons } : {}), ...(rate ? { rate } : {}) };
   }
 
   /**
@@ -381,7 +423,7 @@ export class Conversation {
     return {
       company: Boolean(d.checkFlow),
       visa: Boolean(d.visaFlow),
-      files: Boolean(d.docFlow),
+      files: Boolean(d.files),
       voice: Boolean(d.voiceFlow),
     };
   }
@@ -398,15 +440,17 @@ export class Conversation {
     return { kind: "menu", items };
   }
 
-  /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/checks/documents/flow.ts). */
+  /**
+   * A photo, screenshot or PDF, with any caption: the abuse limits, then the check waiting for a screenshot if there is
+   * one, else the AI's answer with the file as part of the message. The file is never stored or logged.
+   */
   private async handleFile(
     msg: IncomingMessage,
     file: IncomingFile,
     opts: HandleOptions,
   ): Promise<Reply | null> {
-    const flow = this.deps.docFlow;
     const caption = cleanText(msg.text ?? "");
-    const lang = this.replyLang(await this.chosenLang(msg.userKey));
+    const lang = await this.languageFor(msg.userKey, caption);
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
     if (charCount(caption) > MAX_CHARS) return { text: m.tooLong, lang };
@@ -415,6 +459,10 @@ export class Conversation {
 
     const { user } = await store.touch(msg.userKey);
     const { text: safeCaption, masked } = maskPersonal(caption);
+    const withMasked = (text: string): Reply => ({
+      text: [masked ? m.personalRemoved : "", text].filter(Boolean).join("\n\n"),
+      lang,
+    });
     const visaExpected = openVisaEvidence(user.checkFlow);
     if (visaExpected && this.deps.visaFlow?.readsScreenshots) {
       const answer = await this.deps.visaFlow.handleScreenshot({
@@ -433,34 +481,58 @@ export class Conversation {
         [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
       );
       await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-      const parts = [masked ? m.personalRemoved : "", answer.text];
-      return { text: parts.filter(Boolean).join("\n\n"), lang };
+      return withMasked(answer.text);
     }
-    if (!flow) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
-    // A file shows its own country. No guess from earlier messages is added (see answering, above).
+    // A company check waiting for the screenshot of its register search (src/checks/documents/evidence.ts).
     const expected = openEvidence(user.checkFlow);
-    const answer = await flow.handle({
-      channel: msg.channel,
-      userKey: msg.userKey,
-      lang,
-      file,
-      ...(safeCaption ? { caption: safeCaption } : {}),
-      ...(expected ? { expected } : {}),
-      ...(opts.progress ? { progress: opts.progress } : {}),
-    });
-    if (answer.evidence !== undefined)
-      await store.setCheckFlow(
+    if (expected && this.deps.docFlow) {
+      const answer = await this.deps.docFlow.handle({
+        channel: msg.channel,
+        userKey: msg.userKey,
+        lang,
+        file,
+        expected,
+        ...(safeCaption ? { caption: safeCaption } : {}),
+        ...(opts.progress ? { progress: opts.progress } : {}),
+      });
+      if (answer.evidence !== undefined)
+        await store.setCheckFlow(
+          msg.userKey,
+          answer.evidence ? { ...evidenceState(answer.evidence, lang) } : null,
+        );
+      // History keeps a one-line note and the reply (company details only), never the file.
+      await store.addTurn(
         msg.userKey,
-        answer.evidence ? { ...evidenceState(answer.evidence, lang) } : null,
+        "user",
+        [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
       );
-    // History keeps a one-line note and the reply (company details only), never the file.
-    await store.addTurn(
-      msg.userKey,
-      "user",
-      [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
-    );
-    await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-    const parts = [masked ? m.personalRemoved : "", answer.text];
-    return { text: parts.filter(Boolean).join("\n\n"), lang };
+      await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+      return withMasked(answer.text);
+    }
+    const files = this.deps.files;
+    if (!files) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
+
+    const mb = Math.floor(files.maxBytes / (1024 * 1024));
+    if (file.size !== undefined && file.size > files.maxBytes) return { text: m.fileTooBig(mb), lang };
+    let data: Uint8Array;
+    try {
+      data = await file.fetch();
+    } catch (err) {
+      logger.warn({ err: describeError(err), channel: msg.channel }, "Could not download a sent file");
+      return { text: m.fileFailed, lang };
+    }
+    if (data.byteLength > files.maxBytes) return { text: m.fileTooBig(mb), lang };
+    // The history keeps only that a file was sent, and the caption; the reply says what it showed.
+    const note = file.mediaType === "application/pdf" ? m.pdfNote : m.fileNote;
+    return this.answerWithAi({
+      msg,
+      user,
+      text: safeCaption,
+      saved: [note, safeCaption].filter(Boolean).join(" "),
+      masked,
+      lang,
+      opts,
+      file: { data, mediaType: file.mediaType },
+    });
   }
 }

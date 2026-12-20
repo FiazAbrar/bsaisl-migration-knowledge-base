@@ -1,7 +1,9 @@
 /**
- * A photo, screenshot or PDF sent in the chat: read it (src/checks/documents/reader.ts), check it (src/checks/documents/assess.ts)
- * and reply. One document counts as one employer check against the person's daily limit
- * (GUARD_CHECKS_PER_DAY), because it may search a register; a document that couldn't be read is refunded.
+ * The company check's screenshot step: while a company check waits for the screenshot of a register search
+ * (src/checks/documents/evidence.ts), the file sent is read (src/checks/documents/reader.ts), checked against the company asked about
+ * (src/checks/documents/assess.ts) and answered. Any other photo or PDF goes to the answering model with the person's message
+ * (src/conversation/pipeline.ts). One screenshot counts as one employer check against the person's daily limit
+ * (GUARD_CHECKS_PER_DAY), because it may search a register; one that couldn't be read is refunded.
  *
  * The file is fetched from the channel, sent to the model and dropped: it is never stored or logged. The
  * conversation keeps only a one-line note of what was read, so a follow-up question has context.

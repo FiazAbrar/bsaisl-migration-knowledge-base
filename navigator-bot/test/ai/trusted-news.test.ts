@@ -131,7 +131,7 @@ describe("what is new, in an answer", () => {
     expect(sent[1]).toContain("Malaysia reopened to Bangladeshi workers");
     expect(sent[1]).not.toContain(STAR);
     expect(answer.text).toContain("reported a reopening [1].");
-    expect(answer.text).toContain(`📰 News sources:\n[1] [The Daily Star, `);
+    expect(answer.text).toContain(`📚 Sources:\n[1] [The Daily Star, `);
     expect(answer.text).toContain(STAR);
     expect(answer.trace?.news).toEqual([STAR]);
     expect(answer.costUsd).toBeCloseTo(0.001 + 0.008);

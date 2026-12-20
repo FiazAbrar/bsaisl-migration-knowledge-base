@@ -6,8 +6,12 @@
  * - Links in replies are rebuilt as <a> elements only for https URLs, opened with rel="noopener noreferrer".
  * - Icons are fixed shapes in index.html, referenced by fixed ids from this file; nothing from the server.
  * - No keys live here: the page talks only to its own server (/api/...), which holds the secrets.
+ *
+ * Look and markup follow the Probash design kit (design/DESIGN.md): pb- classes from design/components.html, the
+ * home layout from design/screens/home.html and the chat from design/screens/chat.html.
  */
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
+import { parseHistory, type Restored, type RestoredTurn, savedAnswer } from "./history.ts";
 import {
   footnotes,
   isFootnote,
@@ -58,7 +62,11 @@ const attachBtn = el<HTMLButtonElement>("attach");
 const micBtn = el<HTMLButtonElement>("mic");
 const fileInput = el<HTMLInputElement>("file-input");
 const attachmentEl = el("attachment");
-const composerHome = el("composer").parentElement as HTMLElement; // the footer the message box lives in during a chat
+const composerHome = el("dock"); // the bottom of the page, where the message box lives during a chat
+const askEl = el("ask");
+const offlineEl = el("offline");
+const confirmDlg = el<HTMLDialogElement>("confirm");
+const globeSrc = (document.querySelector(".brand-globe") as HTMLImageElement | null)?.src ?? "";
 
 // The page is in Bangla only (no language button). STR.en stays as a fallback for any missing Bangla text.
 const lang = "bn" as Lang;
@@ -131,6 +139,7 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 function icon(id: string): SVGSVGElement {
   const svg = document.createElementNS(SVG_NS, "svg");
+  svg.setAttribute("class", "pb-icon");
   svg.setAttribute("aria-hidden", "true");
   svg.setAttribute("focusable", "false");
   const use = document.createElementNS(SVG_NS, "use");
@@ -139,19 +148,22 @@ function icon(id: string): SVGSVGElement {
   return svg;
 }
 
-function avatar(): HTMLElement {
-  const a = document.createElement("span");
-  a.className = "avatar";
-  a.setAttribute("aria-hidden", "true");
-  a.appendChild(icon("i-compass"));
-  return a;
+/** The globe beside each reply (design kit: logo/globe.svg, the chat avatar). */
+function avatar(): HTMLImageElement {
+  const img = document.createElement("img");
+  img.src = globeSrc;
+  img.alt = t("bot");
+  img.width = 36;
+  img.height = 36;
+  return img;
 }
 
 function formatDate(iso: string): string {
   const [y = 0, m = 1, d = 1] = iso.split("-").map(Number);
   const date = new Date(Date.UTC(y, m - 1, d));
   try {
-    return date.toLocaleDateString(lang === "bn" ? "bn-BD" : "en-GB", {
+    // English digits everywhere (a project decision over the design kit), with Bangla month names.
+    return date.toLocaleDateString(lang === "bn" ? "bn-BD-u-nu-latn" : "en-GB", {
       day: "numeric",
       month: "long",
       year: "numeric",
@@ -164,50 +176,53 @@ function formatDate(iso: string): string {
 
 // ---------- home screen: one message box in the middle, four tasks, a few example questions ----------
 
-/** The four big tasks under the message box. "Ask" only puts the cursor in the box; "photo" needs file reading. */
+/** The four tasks under the message box. "Ask" only puts the cursor in the box; "photo" needs file reading. */
 const TASKS = [
-  { id: "ask", icon: "i-bot", label: "task_ask" },
-  { id: "visa", icon: "i-passport", label: "check_visa" },
-  { id: "company", icon: "i-building", label: "task_company" },
+  { id: "ask", icon: "i-ask", label: "task_ask" },
+  { id: "visa", icon: "i-visa", label: "check_visa" },
+  { id: "company", icon: "i-agency", label: "task_company" },
   { id: "photo", icon: "i-camera", label: "task_photo" },
 ] as const satisfies readonly { id: string; icon: string; label: StrKey }[];
 
 // Three topics as example questions, picked once per visit so they don't jump when the language changes.
 const EXAMPLES = [...TOPICS].sort(() => Math.random() - 0.5).slice(0, 3);
 
+/** One row of shortcuts under the message box, an icon over a short label, like a browser's new-tab page. */
 function renderTasks(container: HTMLElement): void {
   container.replaceChildren();
   for (const task of TASKS) {
-    if (task.id === "photo" && !fileMaxBytes) continue;
+    if (task.id === "ask") continue; // the box itself is the way to ask
+    // The document check isn't offered on the home row until its answers have been checked (Abrar, 20 Dec 2026).
+    if (task.id === "photo") continue;
+    const li = document.createElement("li");
     const b = document.createElement("button");
     b.type = "button";
-    b.className = "home-task";
+    b.className = "home-action";
     b.disabled = busy;
-    const ic = document.createElement("span");
-    ic.className = "home-task-icon";
-    ic.appendChild(icon(task.icon));
     const label = document.createElement("span");
     label.textContent = t(task.label);
-    b.append(ic, label);
+    b.append(icon(task.icon), label);
     b.addEventListener("click", () => {
-      if (task.id === "ask") input.focus();
-      else if (task.id === "photo") fileInput.click();
-      else void send(t(`check_${task.id}_cmd` as StrKey));
+      void send(t(`check_${task.id}_cmd` as StrKey));
     });
-    container.appendChild(b);
+    li.appendChild(b);
+    container.appendChild(li);
   }
 }
 
+/** Kit .pb-chip: a short question on the chip; the full question is what is sent. */
 function renderExamples(container: HTMLElement): void {
   container.replaceChildren();
   for (const topic of EXAMPLES) {
+    const li = document.createElement("li");
     const b = document.createElement("button");
     b.type = "button";
-    b.className = "home-chip";
+    b.className = "pb-chip";
     b.disabled = busy;
-    b.textContent = t(`topicq_${topic.id}` as StrKey);
+    b.textContent = t(`topicc_${topic.id}` as StrKey);
     b.addEventListener("click", () => void send(t(`topicq_${topic.id}` as StrKey)));
-    container.appendChild(b);
+    li.appendChild(b);
+    container.appendChild(li);
   }
 }
 
@@ -216,11 +231,17 @@ function atHome(): boolean {
   return feed.querySelector(".home") !== null;
 }
 
-/** The message box sits in the middle of the home screen and at the bottom during a chat. */
+/**
+ * The message box sits in the home screen (tall, kit .pb-ask) and at the bottom during a chat (one line,
+ * .pb-ask.line). Home is page-wide (.pb-wrap); a chat is one reading column (.pb-read).
+ */
 function placeComposer(): void {
   const slot = feed.querySelector<HTMLElement>('.home [data-slot="composer"]');
   const home = slot !== null;
   document.body.classList.toggle("is-home", home);
+  askEl.classList.toggle("line", !home);
+  feed.classList.toggle("pb-wrap", home);
+  feed.classList.toggle("pb-read", !home);
   const target = slot ?? composerHome;
   if (form.parentElement !== target) {
     const hadFocus = document.activeElement === input;
@@ -234,7 +255,7 @@ function leaveHome(): void {
   placeComposer();
 }
 
-// The home screen; rebuilt when the language changes, if it is showing.
+// The home screen; rebuilt when the language or the server's settings change, if it is showing.
 function renderWelcome(): void {
   const old = feed.querySelector(".home");
   if (!old && feed.childElementCount > 0) return; // a chat is under way: no home screen
@@ -247,8 +268,9 @@ function renderWelcome(): void {
   if (tasks) renderTasks(tasks);
   const examples = node.querySelector<HTMLElement>("[data-examples]");
   if (examples) renderExamples(examples);
+  for (const b of node.querySelectorAll<HTMLButtonElement>("[data-forget]"))
+    b.addEventListener("click", () => forgetBtn.click());
   if (old) {
-    node.style.animation = "none"; // a rebuild (new language, settings) shouldn't fade in again
     // keep the message box: move it out before the old screen goes
     composerHome.appendChild(form);
     old.replaceWith(node);
@@ -258,21 +280,9 @@ function renderWelcome(): void {
 
 // Bold, https links, and what a phone should open with a tap (links.ts).
 const TOKEN_RE = new RegExp(
-  String.raw`(${NAMED_LINK_SOURCE}|\[\d\](?:\s*\[\d\])*|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
+  String.raw`(${NAMED_LINK_SOURCE}|\[\d{1,2}\](?:\s*\[\d{1,2}\])*|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
   "gu",
 );
-
-function formatTime(d: Date): string {
-  try {
-    return d.toLocaleTimeString(lang === "bn" ? "bn-BD" : "en-GB", {
-      hour: "2-digit",
-      minute: "2-digit",
-      hour12: false,
-    });
-  } catch {
-    return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
-  }
-}
 
 function safeLink(raw: string): HTMLAnchorElement | null {
   try {
@@ -291,39 +301,47 @@ function safeLink(raw: string): HTMLAnchorElement | null {
 
 // Bot replies use a tiny Markdown subset: **bold**, bare links and line breaks.
 /**
- * The sources a sentence used, as ChatGPT and Claude show them: a small chip after it with the first paper's name
- * ("প্রথম আলো +1"). Pointing at it (or the first tap on a phone) shows a card with each source: the paper, what it
- * says and its date, each opening the article. Before the sources have come, while the reply is written, it is a
- * plain chip.
+ * The sources a sentence used, as ChatGPT and Claude show them: a small chip after it with the first source's name
+ * ("প্রথম আলো +1"), teal when every source in it is official. Pointing at it (or the first tap on a phone) shows a
+ * card with each source: who published it, its title, the source's own words if short, its date, each opening the
+ * page (a video at its minute). Before the sources have come, while the reply is written, it is a plain chip.
  */
 function citation(tok: string, notes: Map<string, Source>): HTMLElement {
   const chip = document.createElement("span");
   chip.className = "cite";
-  const numbers = [...new Set(tok.match(/\d/g) ?? [])];
+  const numbers = [...new Set(tok.match(/\d{1,2}/g) ?? [])];
   const sources = numbers.map((n) => notes.get(n)).filter((s) => s !== undefined);
   const first = sources[0];
-  const a = first ? safeLink(first.href) : null;
-  if (!first || !a) {
+  if (!first) {
     chip.textContent = t("sourceChip");
     chip.classList.add("pending");
     return chip;
   }
-  const label = `${nameAndDate(first).name}${sources.length > 1 ? ` +${sources.length - 1}` : ""}`;
-  a.textContent = label;
+  // An old official page on http is named but not opened: the page opens only https.
+  const a: HTMLElement = safeLink(first.href) ?? document.createElement("span");
+  if (a.tagName !== "A") a.tabIndex = 0;
+  a.textContent = `${nameAndDate(first).name}${sources.length > 1 ? ` +${sources.length - 1}` : ""}`;
   a.className = "cite-chip";
+  if (sources.every((s) => s.official)) chip.classList.add("official");
   a.setAttribute("aria-label", sources.map((s) => s.text).join("; "));
   const card = document.createElement("span");
   card.className = "cite-card";
   card.setAttribute("role", "tooltip");
   for (const source of sources) {
-    const item = safeLink(source.href);
-    if (!item) continue;
+    const link = safeLink(source.href);
+    const item: HTMLElement = link ?? document.createElement("span");
     item.className = "cite-item";
     item.replaceChildren();
     const { name, date } = nameAndDate(source);
     const site = document.createElement("span");
     site.className = "cite-site";
     site.textContent = name;
+    if (source.official) {
+      const checked = document.createElement("span");
+      checked.className = "cite-official";
+      checked.textContent = `✓ ${t("officialSource")}`;
+      site.append(" ", checked);
+    }
     item.append(site);
     if (source.title) {
       const says = document.createElement("span");
@@ -331,13 +349,20 @@ function citation(tok: string, notes: Map<string, Source>): HTMLElement {
       says.textContent = source.title;
       item.append(says);
     }
+    if (source.quote) {
+      const quote = document.createElement("span");
+      quote.className = "cite-quote";
+      quote.textContent = `«${source.quote}»`;
+      item.append(quote);
+    }
     const when = document.createElement("span");
     when.className = "cite-date";
-    when.textContent = [date, `${t("openSource")} ↗`].filter(Boolean).join(" · ");
+    const open = link ? `${t(source.video ? "watchMinute" : "openSource")} ↗` : "";
+    when.textContent = [date, open].filter(Boolean).join(" · ");
     item.append(when);
     card.append(item);
   }
-  // A phone has no pointing: the first tap shows the card, a source in it opens the article.
+  // A phone has no pointing: the first tap shows the card, a source in it opens the page.
   a.addEventListener("click", (e) => {
     if (!coarsePointer.matches || chip.classList.contains("open")) return;
     e.preventDefault();
@@ -370,10 +395,10 @@ function appendInline(parent: HTMLElement, line: string, notes: Map<string, Sour
     if (at > last) parent.appendChild(document.createTextNode(line.slice(last, at)));
     const tok = m[0];
     const named = namedLink(tok);
-    if (/^\[\d\]/.test(tok)) {
+    if (/^\[\d{1,2}\]/.test(tok)) {
       parent.appendChild(listItem ? document.createTextNode(tok) : citation(tok, notes));
     } else if (named) {
-      // A news source in the list: its name opens the page; what it says shows when pointed at.
+      // A source in the list (copy and share keep it): its name opens the page; its title shows when pointed at.
       const a = safeLink(named.href);
       if (a) {
         a.textContent = named.text;
@@ -415,7 +440,7 @@ function renderRich(target: HTMLElement, text: string): void {
   // The list of sources is in the chips: the page leaves it out, copy and share keep it.
   // A chip goes after the sentence's full stop, as in ChatGPT: "…নিচ্ছে।" then the chip, not before the "।".
   const shown = (notes.size > 0 ? withoutSourceList(text) : text).replace(
-    /((?:\s*\[\d\])+)([।.!?])(?=\s|$)/gu,
+    /((?:\s*\[\d{1,2}\])+)([।.!?])(?=\s|$)/gu,
     "$2$1",
   );
   for (const line of shown.split("\n")) {
@@ -437,10 +462,10 @@ function scrollToEnd(): void {
  * a smooth scroll started on every typed word restarts itself and stutters.
  */
 function scrollToward(bubble: HTMLElement): void {
-  const row = bubble.closest(".msg") as HTMLElement | null;
+  const row = bubble.closest(".pb-reply") as HTMLElement | null;
   const question = row?.previousElementSibling as HTMLElement | null;
   const anchor =
-    question?.classList.contains("msg-user") && question.offsetHeight < chatEl.clientHeight * 0.4
+    question?.classList.contains("pb-you") && question.offsetHeight < chatEl.clientHeight * 0.4
       ? question
       : row;
   const chatTop = chatEl.getBoundingClientRect().top;
@@ -520,80 +545,122 @@ function typedView(target: () => HTMLElement | null): TypedView {
   };
 }
 
+/** How an error looks: no internet (the offline icon) or anything else (take care). */
+type ErrorKind = "offline" | "care";
+
+/**
+ * A message in the conversation. The person's own: kit .pb-you (pink). Probash's: kit .pb-reply, no bubble, with
+ * the globe, the text, and .pb-acts under it (শুনুন first). An error is a kit .pb-note: icon, bold first sentence,
+ * then what to do. `bubble` is where the reply's text goes; `meta` is its row of actions.
+ */
 function addMessage(
   role: "user" | "bot",
   text: string,
-  { error = false, file }: { error?: boolean; file?: PendingFile } = {},
+  { error, file }: { error?: ErrorKind; file?: PendingFile } = {},
 ): { row: HTMLElement; bubble: HTMLElement; meta: HTMLElement } {
-  const row = document.createElement("div");
-  row.className = `msg msg-${role}${error ? " msg-error" : ""}`;
+  if (role === "user") {
+    const row = document.createElement("div");
+    row.className = "pb-you";
+    if (file) row.appendChild(fileTag(file));
+    if (text) row.appendChild(document.createTextNode(text));
+    feed.appendChild(row);
+    scrollToEnd();
+    return { row, bubble: row, meta: row };
+  }
+  const row = document.createElement("article");
+  row.className = "pb-reply";
   const body = document.createElement("div");
-  body.className = "msg-body";
   const bubble = document.createElement("div");
-  bubble.className = "bubble";
-  if (role === "bot") renderRich(bubble, text);
-  else bubble.textContent = text;
-  if (file) bubble.appendChild(fileTag(file));
   const meta = document.createElement("div");
-  meta.className = "meta";
-  const who = document.createElement("span");
-  who.textContent = role === "user" ? t("you") : t("bot");
-  const now = new Date();
-  const time = document.createElement("time");
-  time.dateTime = now.toISOString();
-  time.textContent = formatTime(now);
-  meta.append(who, document.createTextNode("·"), time);
-  if (role === "bot" && !error && navigator.clipboard) meta.appendChild(copyButton(bubble));
-  if (role === "bot" && !error && canSpeak()) meta.appendChild(listenButton(bubble));
-  body.append(bubble, meta);
-  if (role === "bot") row.appendChild(avatar());
-  row.appendChild(body);
+  meta.className = "pb-acts";
+  if (error) {
+    bubble.className = `pb-note ${error === "offline" ? "" : "care"}`.trim();
+    const [first = text, ...more] = text.split(/(?<=[।.!?])\s+/u);
+    const p = document.createElement("p");
+    const b = document.createElement("b");
+    b.textContent = first;
+    p.appendChild(b);
+    if (more.length) p.appendChild(document.createTextNode(more.join(" ")));
+    bubble.append(icon(error === "offline" ? "i-offline" : "i-care"), p);
+    body.appendChild(bubble);
+  } else {
+    bubble.className = "reply-text";
+    renderRich(bubble, text);
+    if (canSpeak()) meta.appendChild(listenButton(bubble));
+    if (navigator.clipboard) meta.appendChild(copyButton(bubble));
+    body.append(bubble, meta);
+  }
+  row.append(avatar(), body);
   feed.appendChild(row);
   scrollToEnd();
   return { row, bubble, meta };
 }
 
-/** The line under a sent message naming the photo or PDF that went with it. */
+/** The photo, PDF or voice message that went with a sent message, inside its pink bubble. */
 function fileTag(file: PendingFile): HTMLElement {
-  const tag = document.createElement("span");
-  tag.className = "msg-file";
   if (file.preview) {
     const img = document.createElement("img");
     img.src = file.preview;
-    img.alt = "";
-    tag.appendChild(img);
-  } else tag.appendChild(icon(file.mediaType.startsWith("audio/") ? "i-mic" : "i-clip"));
+    img.alt = file.name;
+    return img;
+  }
+  const tag = document.createElement("span");
+  tag.className = "you-file";
+  tag.appendChild(icon(file.mediaType.startsWith("audio/") ? "i-mic" : "i-document"));
   const name = document.createElement("span");
   name.textContent = file.name;
   tag.appendChild(name);
   return tag;
 }
 
-/** 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). */
-function addRating(meta: HTMLElement): void {
+/** One button in a reply's .pb-acts: an icon, and words unless it is icon-only (then an aria-label). */
+function actButton(iconId: string, label: string, iconOnly = false): HTMLButtonElement {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.appendChild(icon(iconId));
+  if (iconOnly) {
+    b.setAttribute("aria-label", label);
+    b.title = label;
+  } else {
+    const span = document.createElement("span");
+    span.textContent = label;
+    b.appendChild(span);
+  }
+  return b;
+}
+
+/** Swap a button's icon (copy to check, listen to stop). */
+function setIcon(b: HTMLElement, id: string): void {
+  b.querySelector("use")?.setAttribute("href", `#${id}`);
+}
+
+/**
+ * 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). A restored answer
+ * names its turn; a live one is the latest answer.
+ */
+function addRating(meta: HTMLElement, turnId?: number): void {
   for (const old of feed.querySelectorAll(".rate")) old.remove();
   const box = document.createElement("span");
   box.className = "rate";
   const ask = document.createElement("span");
+  ask.className = "rate-ask";
   ask.textContent = t("rateAsk");
   box.appendChild(ask);
   for (const [rating, ic, labelKey] of [
-    ["up", "i-up", "rateUp"],
-    ["down", "i-down", "rateDown"],
+    ["up", "i-yes", "rateUp"],
+    ["down", "i-no", "rateDown"],
   ] as const) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "rate-btn";
-    b.setAttribute("aria-label", t(labelKey));
-    b.title = t(labelKey);
-    b.appendChild(icon(ic));
+    const b = actButton(ic, t(labelKey), true);
     b.addEventListener("click", async () => {
       for (const x of box.querySelectorAll("button")) x.disabled = true;
       try {
-        const res = await post("/api/rate", { rating });
+        const res = await post("/api/rate", turnId === undefined ? { rating } : { rating, turn_id: turnId });
         const data = res.ok ? await readJson(res) : null;
         if (data?.ok !== true) throw new Error("not stored");
-        box.replaceChildren(document.createTextNode(t(rating === "up" ? "rateThanks" : "rateSorry")));
+        const thanks = document.createElement("span");
+        thanks.className = "acts-note";
+        thanks.textContent = t(rating === "up" ? "rateThanks" : "rateSorry");
+        box.replaceChildren(thanks);
       } catch {
         box.remove(); // a rating that didn't go through isn't worth an error message
       }
@@ -620,19 +687,16 @@ function canSpeak(): boolean {
   return speechVoice() !== undefined;
 }
 
-/** "Listen": reads the answer aloud, without its source line; a second tap stops it. */
+/** "Listen" (শুনুন): reads the answer aloud, without its source line; a second tap stops it. */
 function listenButton(bubble: HTMLElement): HTMLButtonElement {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.className = "copy-btn";
-  const ic = icon("i-speak");
-  const label = document.createElement("span");
-  label.textContent = t("listen");
-  b.append(ic, label);
+  const b = actButton("i-listen", t("listen"));
+  const label = b.querySelector("span") as HTMLSpanElement;
   const reset = () => {
     label.textContent = t("listen");
-    ic.firstElementChild?.setAttribute("href", "#i-speak");
+    setIcon(b, "i-listen");
+    b.setAttribute("aria-pressed", "false");
   };
+  b.setAttribute("aria-pressed", "false");
   b.addEventListener("click", () => {
     const synth = window.speechSynthesis;
     if (b.dataset.speaking) {
@@ -641,7 +705,7 @@ function listenButton(bubble: HTMLElement): HTMLButtonElement {
     }
     synth.cancel(); // one answer at a time
     // biome-ignore lint/performance/useDomNodeTextContent: line breaks become pauses
-    const text = bubble.innerText.replace(/\n\s*(🎥|📰|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
+    const text = bubble.innerText.replace(/\n\s*(🎥|📰|📚|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
     const say = new SpeechSynthesisUtterance(text);
     const voice = speechVoice();
     if (voice) {
@@ -654,8 +718,9 @@ function listenButton(bubble: HTMLElement): HTMLButtonElement {
       reset();
     };
     b.dataset.speaking = "1";
+    b.setAttribute("aria-pressed", "true");
     label.textContent = t("listenStop");
-    ic.firstElementChild?.setAttribute("href", "#i-stop");
+    setIcon(b, "i-stop");
     synth.speak(say);
   });
   return b;
@@ -716,9 +781,9 @@ async function startRecording(): Promise<void> {
   recorder = rec;
   recordStart = Date.now();
   rec.start();
-  micBtn.classList.add("recording");
+  micBtn.setAttribute("aria-pressed", "true");
   micBtn.setAttribute("aria-label", t("voiceStop"));
-  micBtn.querySelector("use")?.setAttribute("href", "#i-stop");
+  setIcon(micBtn, "i-stop");
   setStatus(t("recording", { time: clock(0) }));
   recordTimer = window.setInterval(() => {
     const s = (Date.now() - recordStart) / 1000;
@@ -731,9 +796,9 @@ function stopRecording(): void {
   window.clearInterval(recordTimer);
   const rec = recorder;
   recorder = null;
-  micBtn.classList.remove("recording");
+  micBtn.setAttribute("aria-pressed", "false");
   micBtn.setAttribute("aria-label", t("voice"));
-  micBtn.querySelector("use")?.setAttribute("href", "#i-mic");
+  setIcon(micBtn, "i-mic");
   setStatus("");
   if (rec && rec.state !== "inactive") rec.stop();
 }
@@ -800,24 +865,20 @@ async function toWav(blob: Blob): Promise<Blob> {
   return new Blob([view], { type: "audio/wav" });
 }
 
+/** "Copy" (কপি), then "Copied" (কপি হয়েছে) with a tick for a moment. */
 function copyButton(bubble: HTMLElement): HTMLButtonElement {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.className = "copy-btn";
-  const ic = icon("i-copy");
-  const label = document.createElement("span");
-  label.textContent = t("copy");
-  b.append(ic, label);
+  const b = actButton("i-copy", t("copy"));
+  const label = b.querySelector("span") as HTMLSpanElement;
   b.addEventListener("click", async () => {
     try {
       // innerText, not textContent: it keeps the line breaks between paragraphs.
       // biome-ignore lint/performance/useDomNodeTextContent: line breaks matter when copying
       await navigator.clipboard.writeText(bubble.dataset.plain ?? bubble.innerText);
       label.textContent = t("copied");
-      ic.firstElementChild?.setAttribute("href", "#i-check");
+      setIcon(b, "i-check");
       setTimeout(() => {
         label.textContent = t("copy");
-        ic.firstElementChild?.setAttribute("href", "#i-copy");
+        setIcon(b, "i-copy");
       }, 1800);
     } catch {
       // copying not allowed here; nothing to do
@@ -826,21 +887,31 @@ function copyButton(bubble: HTMLElement): HTMLButtonElement {
   return b;
 }
 
-function showTyping(): HTMLElement {
-  const row = document.createElement("div");
-  row.className = "msg msg-bot";
+/** Working: kit .pb-wait, naming the work (never just dots). Screen readers hear it too (the row is a status). */
+function showTyping(label: string): HTMLElement {
+  const row = document.createElement("article");
+  row.className = "pb-reply";
   row.setAttribute("role", "status");
-  row.setAttribute("aria-label", t("typing"));
-  const bubble = document.createElement("div");
-  bubble.className = "bubble typing";
-  for (let i = 0; i < 3; i++) bubble.appendChild(document.createElement("span"));
   const body = document.createElement("div");
-  body.className = "msg-body";
-  body.appendChild(bubble);
+  const wait = document.createElement("span");
+  wait.className = "pb-wait";
+  const step = document.createElement("span");
+  step.className = "typing-step";
+  step.textContent = label;
+  wait.append(document.createElement("i"), step);
+  body.appendChild(wait);
   row.append(avatar(), body);
   feed.appendChild(row);
   scrollToEnd();
   return row;
+}
+
+/** What the bot starts on: the question, or the photo, paper or voice message sent with it. */
+function firstStep(file: PendingFile | null): string {
+  if (!file) return t("stepStart");
+  if (file.mediaType.startsWith("audio/")) return t("stepVoice");
+  if (file.mediaType.startsWith("image/")) return t("stepPhoto");
+  return t("stepPdf");
 }
 
 /** The steps the server names (ai/answerer.ts, TOOL_STEP), and what the page says for each. */
@@ -853,16 +924,10 @@ const STEP_LABEL: Record<string, StrKey | undefined> = {
   checking: "stepChecking",
 };
 
-/** What the bot is doing, beside the typing dots; screen readers hear it too (the row is a status). */
+/** What the bot is doing now, in the working line. */
 function showStep(row: HTMLElement, label: string): void {
-  let el = row.querySelector<HTMLElement>(".typing-step");
-  if (!el) {
-    el = document.createElement("span");
-    el.className = "typing-step";
-    row.querySelector(".bubble")?.appendChild(el);
-  }
-  el.textContent = label;
-  row.setAttribute("aria-label", label);
+  const el = row.querySelector<HTMLElement>(".typing-step");
+  if (el) el.textContent = label;
 }
 
 function setStatus(text: string): void {
@@ -891,9 +956,7 @@ function refreshInput(): void {
 function setBusy(on: boolean): void {
   busy = on;
   form.setAttribute("aria-busy", on ? "true" : "false");
-  for (const b of document.querySelectorAll<HTMLButtonElement>(
-    ".country, .topic-card, .topic-row, .home-task, .home-chip, .shell-chip",
-  ))
+  for (const b of document.querySelectorAll<HTMLButtonElement>(".home .pb-task, .home .pb-chip"))
     b.disabled = on;
   attachBtn.disabled = on;
   micBtn.disabled = on;
@@ -974,31 +1037,28 @@ function clearFile(): void {
   refreshInput();
 }
 
-/** The chip above the message box: the photo's thumbnail or "PDF", its name, "never stored", and ✕. */
+/** Kit .pb-file inside the message box: the photo's thumbnail or a paper icon, its name, "never stored", and ✕. */
 function renderAttachment(): void {
   attachBtn.hidden = !fileMaxBytes;
   attachmentEl.replaceChildren();
   attachmentEl.hidden = !pendingFile;
   if (!pendingFile) return;
-  const thumb = document.createElement("span");
-  thumb.className = "att-thumb";
+  let thumb: Element;
   if (pendingFile.preview) {
     const img = document.createElement("img");
     img.src = pendingFile.preview;
     img.alt = "";
-    thumb.appendChild(img);
-  } else thumb.textContent = "PDF";
-  const text = document.createElement("span");
-  text.className = "att-text";
-  const name = document.createElement("span");
-  name.className = "att-name";
+    thumb = img;
+  } else thumb = icon("i-document");
+  const text = document.createElement("div");
+  const name = document.createElement("b");
   name.textContent = pendingFile.name;
-  const note = document.createElement("small");
+  const note = document.createElement("span");
   note.textContent = t("fileNote");
   text.append(name, note);
   const remove = document.createElement("button");
   remove.type = "button";
-  remove.className = "icon-btn att-remove";
+  remove.className = "pb-tool";
   remove.setAttribute("aria-label", t("removeFile"));
   remove.appendChild(icon("i-close"));
   remove.addEventListener("click", () => {
@@ -1188,6 +1248,7 @@ async function send(
     file: recorded,
   }: { fromInput?: boolean; silent?: boolean; noNewSession?: boolean; file?: PendingFile } = {},
 ): Promise<void> {
+  await restoring; // the saved conversation first, so a new message goes under it
   const text = cleanText(raw);
   const file = recorded ?? (fromInput ? pendingFile : null);
   if ((!text && !file) || busy) return;
@@ -1195,7 +1256,10 @@ async function send(
     setStatus(t("tooLong", { n: maxChars }));
     return;
   }
-  if (fromInput && text && looksPersonal(text) && !window.confirm(t("piiWarn"))) return;
+  if (fromInput && text && looksPersonal(text)) {
+    const ok = await confirmBox({ title: "piiTitle", text: "piiWarn", yes: "piiYes", no: "piiNo" });
+    if (!ok) return;
+  }
   const now = Date.now();
   if (!silent && now - lastSend < MIN_GAP_MS) return;
   if (!silent) lastSend = now;
@@ -1212,7 +1276,7 @@ async function send(
     renderAttachment();
     refreshInput();
   }
-  let typing: HTMLElement | null = silent ? null : showTyping();
+  let typing: HTMLElement | null = silent ? null : showTyping(firstStep(file));
   let restore = fromInput;
   try {
     // Use the cookie we may already have. Ask for a new session only when the server says there is
@@ -1263,29 +1327,30 @@ async function send(
     if (bubble) {
       await typer.finish();
       const spoken = document.createElement("span");
-      spoken.className = "sr-only";
+      spoken.className = "pb-hide";
       // innerText, not textContent: the reply as shown, with its paragraph breaks, no "**", links as their text.
       // biome-ignore lint/performance/useDomNodeTextContent: the line breaks between paragraphs are wanted
       spoken.textContent = (bubble as HTMLElement).innerText;
       (bubble as HTMLElement).before(spoken);
     }
-    if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back
+    if (!silent && !reply) addMessage("bot", t("busy"), { error: "care" }); // the server sent nothing back
     if (meta && corrected) {
       const note = document.createElement("span");
-      note.className = "corrected";
+      note.className = "acts-note";
       note.textContent = t("corrected");
       (meta as HTMLElement).appendChild(note);
     }
     if (meta && rate) addRating(meta);
   } catch (e) {
     if (!silent) {
+      const offline = !(e instanceof HttpError) && !(e instanceof Error && e.message === "bot_check");
       const msg =
         e instanceof HttpError
           ? errorText(e.status, e.data)
           : e instanceof Error && e.message === "bot_check"
             ? t("botCheck")
             : t("network");
-      addMessage("bot", msg, { error: true });
+      addMessage("bot", msg, { error: offline ? "offline" : "care" });
     }
   } finally {
     typing?.remove();
@@ -1314,16 +1379,143 @@ newChatBtn.addEventListener("click", async () => {
   input.focus();
 });
 
-forgetBtn.addEventListener("click", () => {
+forgetBtn.addEventListener("click", async () => {
   if (busy) return;
-  if (window.confirm(t("confirmForget")))
+  const ok = await confirmBox({
+    title: "confirmForgetTitle",
+    text: "confirmForget",
+    yes: "forgetYes",
+    no: "keep",
+    danger: true,
+  });
+  if (ok)
     void send(t("forgetCommand")).then(() => {
       if (lang === "en") langPending = true;
     });
 });
 
+// ---------- confirming: the kit's .pb-dialog, opened with showModal() ----------
+
+/**
+ * Asks before something that can't be undone or may expose the person. Resolves true for "yes"; Escape or "no"
+ * is false. Deleting data uses the kit's red delete button; anything else keeps "no" as the main button, so the
+ * safer choice is the obvious one.
+ */
+function confirmBox(o: {
+  title: StrKey;
+  text: StrKey;
+  yes: StrKey;
+  no: StrKey;
+  danger?: boolean;
+}): Promise<boolean> {
+  const title = el("confirm-title");
+  const text = el("confirm-text");
+  const yes = el<HTMLButtonElement>("confirm-yes");
+  const no = el<HTMLButtonElement>("confirm-no");
+  title.textContent = t(o.title);
+  text.textContent = t(o.text);
+  yes.textContent = t(o.yes);
+  no.textContent = t(o.no);
+  yes.className = `pb-btn ${o.danger ? "delete" : "second"}`;
+  no.className = `pb-btn ${o.danger ? "second" : "main"}`;
+  return new Promise((resolve) => {
+    const done = (answer: boolean) => {
+      yes.onclick = no.onclick = null;
+      confirmDlg.onclose = null;
+      if (confirmDlg.open) confirmDlg.close();
+      resolve(answer);
+    };
+    yes.onclick = () => done(true);
+    no.onclick = () => done(false);
+    confirmDlg.onclose = () => done(false);
+    confirmDlg.showModal();
+    no.focus();
+  });
+}
+
+// ---------- offline: said above the message box while there is no connection ----------
+
+function renderOnline(): void {
+  offlineEl.hidden = navigator.onLine;
+}
+window.addEventListener("online", renderOnline);
+window.addEventListener("offline", renderOnline);
+
+// ---------- the saved conversation: a reload or a new tab in this browser shows it again ----------
+
+const HISTORY_POLL_MS = 3000;
+const RESTORE_WAIT_MS = 1500; // the longest the page stays blank waiting for the saved conversation
+let restoring: Promise<void> = Promise.resolve();
+
+/** This browser's saved conversation (GET /api/history); null with no session yet (401) or on any failure. */
+async function fetchHistory(): Promise<Restored | null> {
+  try {
+    const res = await fetch("/api/history", {
+      credentials: "same-origin",
+      cache: "no-store",
+      signal: AbortSignal.timeout(15_000),
+    });
+    return res.ok ? parseHistory(await readJson(res)) : null;
+  } catch {
+    return null;
+  }
+}
+
+/** One saved turn, drawn as a live one is: links, chips, read aloud, copy, and 👍/👎 under the latest answer. */
+function showTurn(turn: RestoredTurn): void {
+  if (turn.role === "user") {
+    addMessage("user", turn.text);
+    return;
+  }
+  const { meta } = addMessage("bot", turn.text);
+  if (turn.rate && turn.id !== undefined) addRating(meta, turn.id);
+}
+
+/** On load: the saved conversation in place of the home screen, if there is one. */
+async function restore(): Promise<void> {
+  const saved = await fetchHistory();
+  if (!saved || saved.turns.length === 0 || !atHome() || busy) return;
+  leaveHome();
+  feed.setAttribute("aria-busy", "true"); // screen readers aren't read the whole conversation again
+  for (const turn of saved.turns) showTurn(turn);
+  feed.removeAttribute("aria-busy");
+  scrollToEnd();
+  if (saved.pending) void awaitAnswer();
+}
+
+/**
+ * The page was reloaded while an answer was being written. The server finishes it and saves it whole (nothing of
+ * a half-written answer is saved), so show the working line and look again every few seconds until it is there.
+ */
+async function awaitAnswer(): Promise<void> {
+  setBusy(true);
+  const typing = showTyping(t("stepWriting"));
+  const until = Date.now() + REQUEST_TIMEOUT_MS;
+  try {
+    while (Date.now() < until) {
+      await new Promise((r) => setTimeout(r, HISTORY_POLL_MS));
+      const now = await fetchHistory();
+      if (now && now.turns.length === 0) return; // cleared from another tab
+      const answer = now ? savedAnswer(now) : null;
+      if (answer) {
+        typing.remove();
+        for (const turn of answer) showTurn(turn);
+        return;
+      }
+    }
+  } finally {
+    typing.remove();
+    setBusy(false);
+  }
+}
+
 // ---------- start ----------
 
 applyLang();
+document.body.classList.add("restoring");
+restoring = Promise.race([restore(), new Promise<void>((r) => setTimeout(r, RESTORE_WAIT_MS))]).finally(() =>
+  document.body.classList.remove("restoring"),
+);
+renderOnline();
 refreshInput();
 void loadConfig();
