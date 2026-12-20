@@ -1,13 +1,13 @@
 count_id	doc	phrase
 jobs-lu-told	global/jobs/doc.md	{n} people told their own case
-jobs-lu-working	global/jobs/doc.md	**Working, {n} of the 18:**
-jobs-lu-unpaid	global/jobs/doc.md	**Worked and not paid, {n} of the 18:**
-jobs-lu-nowork	global/jobs/doc.md	**No work when they wrote, {n} of the 18:**
+jobs-lu-working	global/jobs/doc.md	**Working, {n} of the 21:**
+jobs-lu-unpaid	global/jobs/doc.md	**Worked and not paid, {n} of the 21:**
+jobs-lu-nowork	global/jobs/doc.md	**No work when they wrote, {n} of the 21:**
 jobs-lu-other	global/jobs/doc.md	**The other {n}** wrote
-jobs-lu-noiqama	global/jobs/doc.md	**No iqama, or only a 3-month one, {n} of the 18:**
-jobs-lu-promised	global/jobs/doc.md	**Promised other work, {n} of the 18:**
-jobs-lu-paid	global/jobs/doc.md	{n} of the 18 people above said what they paid
-jobs-lu-earn	global/jobs/doc.md	Only {n} of the 18 said what they earn
+jobs-lu-noiqama	global/jobs/doc.md	**No iqama, or only a 3-month one, {n} of the 21:**
+jobs-lu-promised	global/jobs/doc.md	**Promised other work, {n} of the 21:**
+jobs-lu-paid	global/jobs/doc.md	{n} of the 21 people above said what they paid
+jobs-lu-earn	global/jobs/doc.md	Only {n} of the 21 said what they earn
 jobs-lu-comments	global/jobs/doc.md	{n} in YouTube comments
 jobs-lu-video	global/jobs/doc.md	and {n} on video
 jobs-amel-men	global/jobs/doc.md	For the {n} men on video whose work we saw or heard first-hand
@@ -16,8 +16,8 @@ jobs-amel-pay	global/jobs/doc.md	{n} of the 3 gave their pay
 jobs-amel-price	global/jobs/doc.md	and {n} gave his price
 jobs-sg-told	global/jobs/doc.md	{W} people's own Singapore stories were told
 jobs-sg-cost	global/jobs/doc.md	**Cost:** {n} of the 9 said what they paid
-jobs-sg-start	global/jobs/doc.md	Of the {n} building workers on video whose starting pay was given
-jobs-sg-start	global/jobs/doc.md	of the {w} men on video whose starting pay was given
+jobs-sg-start	global/jobs/doc.md	Of the {n} building workers whose starting pay was given on video
+jobs-sg-start	global/jobs/doc.md	of the {w} men whose starting pay was given on video
 jobs-sg-start	global/jobs/doc.md	**Starting pay:** {n} of the 9 gave it
 jobs-sg-senthome	global/jobs/doc.md	**Sent home:** {n} of the 9 was sent home
 jobs-sg-tested	global/jobs/doc.md	**The test:** {n} of the 9 were tested in Bangladesh

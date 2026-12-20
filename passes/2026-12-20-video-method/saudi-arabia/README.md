@@ -15,7 +15,7 @@ Counts come from `tools/video_counts.py` (tags in the `counts` column of `claims
 | Road | People | Who is missing |
 |---|---|---|
 | Free, labourer and load-unload visas | 11 men (4 no job waiting, 2 lost status after paying, 5 working; none said his visa named load-unload) | men who paid and never left; a man on a load-unload visa through OEP with a named employer |
-| House work | 17 women (4 there now, 1 good house, 12 home; 7 of the 12 unpaid for some or all months) | women who went in 2026; only one said what she paid |
+| House work | 19 women (4 there now, 2 good houses, 13 home; 7 of the 13 unpaid for some or all months) | women who went in 2026; only one said what she paid |
 | Cleaning | 8 men (7 spoke, 1 brother; 6 gave pay: 4 on SR 400 to 650, 2 on SR 1,000 and 1,100 with own food) | women, office cleaners, anyone who came home |
 | Shops and warehouses | 5 men (0 inside a warehouse) | anyone on a warehouse or packing visa |
 | House drivers | 4 men (0 gave own pay) | anyone who came home; any price paid |
@@ -29,3 +29,5 @@ Changed after the 20 December check (`../check.md`): Kawsar left the free-visa c
 - Basic Bangla Tech's "paid promotion" flag in seller-signs.csv has no saved words, so it doesn't count.
 - The guide's table in What people who went say was kept (the format rules say no tables; changing it was outside this pass).
 - `countries/saudi-arabia/sources.csv` had no row for the BBS/ILO survey behind WK0030, so the build stopped; the row was copied from the UAE guide.
+
+Second read of the fixes (20 December, later): BBC Bangla's 2019 report names three women who went for house work, not one, so Dalia Akter (home disabled) and Sabina (two stints, no trouble) joined the women's count (17 -> 19; home 12 -> 13; good houses 1 -> 2); facts VM0075-VM0081 added (Amir promised electrician work; Kamrul's kafil gives room, food and iqama, his pay, hours and cost; Dalia; Sabina); Real Life Ujjal's RA0026 and RA0028 claim texts corrected (he is on an amel adi visa; new free visas no longer come as amel). Global/jobs line 121 must follow the new women counts.

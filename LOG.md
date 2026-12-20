@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Recheck of the video-method fixes (aa361f21) · agent for Abrar
+
+- **Why:** the fixes from the check and the counts that moved had not been rechecked by a second reader.
+- **Done:** every check.md item in the four guides read again against the transcripts. Most fixes held. Fixed what didn't: Saudi house women 17 -> 19 (BBC Bangla 2019 also has Sabina, two good stints, and Dalia Akter, home disabled), Jobs follows; Jobs load-unload 18 -> 21 (three first-hand comments left out: V14, V15, V17); Vietnam people held back to 2 (a second man at 7:58 got out over a wall); Portugal 2022 video: six women counted by name (new count `od-pt-women`, Portugal own-life speakers 9 -> 14); wrong seconds on VM0073/74; RA0026/28, VM0043/44, VH0013, VG0016 claim texts corrected; Uzbekistan man paid the last Tk 50,000 at the ticket, not "before any paper"; Platinum Overseas payments not 2026; LEGAL FIST named as a legal-advice channel, the two lawyers set to `views` (no offer found); dropped true details restored (Serbia 10 women, Russia 23 and 40 women, hundi wording, the "own bag" passport advice, helper and mason pay estimate, USD 350 buying back USD 270-300). Fiji: Abu Sanowar's count tag moved from the presenter's line to his own.
+- **Open points:** Independent TV clips: can't be settled (no names, ages or handover words; dialect differs between clips), counted as one and the doc says so. Kamrul: his kafil gives room, food and iqama and leave is unpaid because the shop is owner-run, so likely the owner, but he never says so; the doc says exactly that. Portugal women: settled, six.
+- **Where:** the four guides, their facts.csv, `passes/2026-12-20-video-method/*/claims.csv` and `counts.tsv`.
+- **Checked by:** `video_counts.py` (154 phrases match); builds and `facts.py cited` show no MISSING. Spot-check of 11 counts (load-unload, Kuwait drivers, Singapore, free-visa men, shops, house women, Romania, Fiji, Australia, RTV Serbia): house women and load-unload were short, Fiji had a mis-tagged row; the rest held. Not rechecked by a third reader.
+
 ## 2026-12-20 · Video method: principles instead of rules; counts from code; fixes from the check · agent for Abrar
 
 - **Why:** Abrar decided against a rulebook for weighing videos. A second reader's check (`passes/2026-12-20-video-method/check.md`) found hand counts wrong: errors in 7 of 25 sampled Saudi sentences, 3 in Jobs and Dalal, 1 in Other destinations; Saudi and Jobs disagreed (17 vs 15 house women, 5 vs 6 cleaners with pay).
