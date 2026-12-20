@@ -8,11 +8,20 @@ For each claim note who says it, as the video shows him (not the channel's name)
 
 - `own`: it happened to him ("I paid Tk 21 lakh").
 - `saw`: he saw it happen to someone else at first hand.
-- `heard`: someone told him, or "many people say".
-- `opinion`: a judgement, advice, a forecast or a sweeping line ("nobody gets IT jobs"). A sweeping line resting on his own case is still opinion; only his case is usable.
+- `heard`: someone told him, or "many people say", or a general fact he gives without a source ("providers have partner insurers").
+- `opinion`: a judgement, advice, a forecast or a sweeping line ("nobody gets IT jobs"). A sweeping line resting on his own case is still opinion; only his case is usable. A forecast about his own future ("the bank will give me 2.5%") is opinion, not own.
+
+A claim that mixes his own case with a general rate is split into two rows.
 - `official`: he reads out or shows a rule, an official page or paper. Use the official source itself, not him.
 
-And what he gains if believed: `sells` (visas, courses, agency work, a paid service), `views` (earns from views only), `none`. Count as a seller: a WhatsApp number or "contact me" in the video or description, a sponsored video, an interview with the seller's own customer, a staff member of a school or agency. Treat as unusable for numbers: AI-voiced, staged or scripted videos and reuploads of someone else's video.
+And what he gains if believed:
+
+- `sells`: a paid offer is seen: a price, a course or service on offer, "enrol on WhatsApp", a sponsored video, or he is staff of a school or agency.
+- `sells (customer)`: he bought from the channel that films him. Tell his case as one customer's case, never as the only source for a pattern.
+- `contact`: he only invites messages or questions, with nothing paid seen. Note it; it is not selling.
+- `views` (earns from views only) or `none`.
+
+Save the seller evidence with the claim: the words and the second in the video, or the description text saved with the transcript. A mark with no saved evidence doesn't count. Treat as unusable for numbers: AI-voiced, staged or scripted videos and reuploads of someone else's video.
 
 ## 2. What a video may carry on its own
 
@@ -44,15 +53,25 @@ YouTube is not a sample. People who did fine rarely film it, people who failed q
 
 ## 6. Creator trust changes the wording
 
-Each channel with at least three claims that an official source can check gets a track record (`creators.csv`): right, wrong, out of date, what it sells, how often it speaks from its own case and how often it generalises.
+Each **person** (not channel) with at least three checkable claims gets a track record in `creators.csv`; a host and his guests are scored apart. Verdicts:
+
+- `right`: matches the official figure on the same basis and for the same date.
+- `partly right`, `wrong`, `out of date` (the rule changed since the story's own date).
+- `against the law` or `against official advice`: he describes a real practice (an agency fee) as normal, where the rule forbids or advises against it. Not "wrong": the practice exists.
+- `can't settle`: a rough range, a different basis (his payslip share against a total rate), or no official figure. Not checkable, so not counted.
+
+Trust:
 
 - **High** (checked claims right, speaks from his own case, sells nothing or says what he sells): his own case is told plainly, with his name.
-- **Medium** (mostly right but out of date or loose, or sells a related service): his case is told with what he sells ("the man who runs X and sells application help") and only where the official source doesn't already say it.
-- **Low** (wrong on checked facts, or sells the thing he talks about, or never speaks from his own case): never the only source for a sentence. Use only as an example of what is being claimed ("a video titled … says agencies take Tk 5 to 10 lakh"), set against the rule.
-- A channel with fewer than three checkable claims has no score; its claims are judged one by one.
+- **Medium** (mostly right but out of date, partly right or loose; or sells a related service; or a seller's customer): his case is told with what he sells ("the man who runs X and sells application help") and only where the official source doesn't already say it.
+- **Low** (wrong on checked facts, or sells the same step the claim is about: placement, visa, application help, or a course when the claim is about language): never the only source for a sentence. Use only as an example of what is being claimed ("a video titled … says agencies take Tk 5 to 10 lakh"), set against the rule.
+- Speaking from no own case sets no level by itself: each such claim is judged as `official` or `heard`.
+- A person with fewer than three checkable claims has no score; his claims are judged one by one.
+- A second reader checks a sample of kinds, verdicts and trust labels before the pass merges.
 
 ## 7. In the doc
 
 - Each road may have a short **What people who went found**: the counts, what separated those who did well, set against the official numbers, and who is missing. Every sentence cites the facts of each person counted.
-- A case keeps its who, where and when. Never drop a true detail; reword it.
+- A case keeps its who, where and when, in the summaries too: the year it happened, not only the upload. Never drop a true detail; reword it.
+- Every count gives its denominator, also inside one road: "three of the six said how long it took".
 - Keep the guide's usual rules: every sentence cited, news and video as `[Nn]`.

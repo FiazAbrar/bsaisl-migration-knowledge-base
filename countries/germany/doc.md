@@ -560,8 +560,8 @@ Three Bangladeshis told their own student road on video: a bachelor's student wh
 - **Cost.** The two who came in 2026 spent Tk 21.5 lakh and Tk 21.4 lakh before they flew, the blocked money included [GV0001, GV0009].
 - **Offers.** Three from four applications, and one from twelve [GV0004, GV0012].
 - **The visa.** Both got it [GV0001, GV0013]. Rokon had his three to four days after handing in his papers [GV0013]. The bachelor's student was told at the interview that the reason for changing subject was not good enough [GV0006].
-- **A job beside study.** Asif found one in about 20 days through an older student [GV0039]. Rokon found none for two or three months in a small city, until he set the job app to bigger cities nearby [GV0020, GV0021].
-- **What is left.** Asif keeps about EUR 184 in a month of 80 hours [GV0033]. Rokon says work hurts his studies, but his loans at home come first [GV0025].
+- **A job beside study.** Asif, who came in October 2023, found one in about 20 days through an older student, as he told it in September 2024 [GW0007, GV0039]. Rokon found none for two or three months in a small city, until he set the job app to bigger cities nearby [GV0020, GV0021].
+- **What is left.** Asif's own sums leave about EUR 184 in a month of 80 hours, but they use the health price for people under 30; at the EUR 260 to 270 he says he pays, about EUR 70 to 80 is left [GV0033, GV0035]. Rokon says work hurts his studies, but his loans at home come first [GV0025].
 
 All three filmed after they had arrived and found their feet [GV0001, GV0009, GV0039]. We found no student on video who was refused a visa, ran out of money, failed or went home. In 2025 the embassy in Dhaka processed 1,853 study visas [GC0207], and 215 Bangladeshis changed from a study permit to a work permit in Germany [GF0020].
 
@@ -589,7 +589,7 @@ This is the main road to work in Germany for a young person with an SSC, HSC or 
 
 It is a real road, but a narrow one. On 31 March 2026 only 316 Bangladeshis were in paid training in all of Germany [GB0148]. A year before it was 206 [GB0149]. Of the 316, 130 were in hospitals, care homes and social care, and 66 in hotels and restaurants [GB0151]. These are all Bangladeshi citizens, also those who were already living there. The embassy in Dhaka doesn't publish how many training visas it gives. We also found no count of people who learn German for this and never get a contract.
 
-Many contracts break off early. In company trades it was 29.7% in 2024 [GB0260], and 38.2% for foreign trainees against 28.3% for Germans [GB0261]. Nursing is not in this count. Some of these people start again elsewhere.
+Many contracts break off early. In company trades it was 29.7% in 2024 [GB0260], and 38.2% for foreign trainees against 28.3% for Germans [GB0261]. Nursing is not in this count. About half of the trainees whose contract ends early sign a new training contract [GB0269].
 
 The hard part is here in Bangladesh: learning German to B1, then finding a company that says yes. Tanjil Hossen, a Bangladeshi building trainee (his own channel, May 2026), planned one year for it. He began German in 2023 and arrived in 2025 [GV0079].
 
@@ -719,12 +719,12 @@ More than a third of foreign trainees in company trades see their contract end e
 
 Six Bangladeshi trainees told their own story on video: two nursing trainees in Stuttgart, Sajjadur Rahman, Tanjil Hossen in building work, a woman in shop training on a Baltic Sea island, and a man who finished hotel training [GV0072, GV0059, GV0075, GV0090, GV0085]. The last two appear on the channel of a school that sells German courses [GV0090, GV0085].
 
-- **German took longest.** The two nursing trainees needed 14 and 16 months to pass B1 [GV0069, GV0070]. Tanjil began in 2023, failed two of the four B1 parts the first time, and landed in 2025 [GV0079, GV0076].
-- **Finding the place** took one week, three to four months, and for Tanjil close to 1,000 refused applications before a place in another trade [GV0072, GW0001, GV0078, GV0079].
-- **Money.** Three of the six said they locked no money in a blocked account [GV0135, GV0074]. One got a room from the company and one had to find his own [GV0090, GV0057].
-- **How it stands.** All six were still in training or working when they filmed [GV0059, GV0072, GV0075, GV0090, GV0085]. On 31 March 2026, 316 Bangladeshis were in paid training in Germany [GB0148], and 38.2% of foreign trainees in company trades see their contract end early [GB0261].
+- **German took longest.** The two nursing trainees needed 14 and 16 months to pass B1 [GV0069, GV0070]. Tanjil began in 2023, failed two of the four B1 parts the first time, and landed in 2025 [GW0008, GV0076, GW0009].
+- **Finding the place.** Three of the six said how long it took: one week after B1, three to four months, and for Tanjil close to 1,000 refused applications in four to five months before a place in building work [GV0072, GW0001, GV0078].
+- **Money.** Three of the six said they locked no money in a blocked account [GV0135, GV0074]. Of the four who said where they live, two got a room from the company and two did not [GV0090, GW0010, GW0012, GV0057].
+- **How it stands.** All six were still in training or working when they filmed [GV0059, GV0072, GV0075, GV0090, GV0085]. On 31 March 2026, 316 Bangladeshis were in paid training in Germany [GB0148], and in company trades 38.2% of foreign trainees' contracts end early, against 28.3% for Germans [GB0261].
 
-No one on video learned German and never found a place, quit the training or was sent home, though the 38.2% shows that many leave early [GB0261]. Only one of the six is a woman [GV0090].
+No one on video learned German and never found a place, quit the training or was sent home. The 38.2% counts contracts, not people who leave: about half of all trainees whose contract ends early sign a new training contract [GB0261, GB0269]. Only one of the six is a woman [GV0090].
 
 ### After you pass
 
@@ -800,7 +800,7 @@ Sajjadur Rahman, a Bangladeshi trainee in another trade, spent 15 hours in a car
 
 ### What people who went found
 
-Three Bangladeshis in nursing and care told their own story on video [GV0072, GV0094]. Two are nursing trainees in Stuttgart who went straight from Bangladesh with B1 German; their road is told with the other trainees' under "Vocational training (Ausbildung)" [GV0072, GV0074]. The third is a woman with law degrees who married in Germany and works as an assistant nurse [GV0094]. In March 2026, 264 Bangladeshis worked in health care and 331 in care homes and social work [GF0034, GF0033].
+Three Bangladeshis in nursing and care told their own story on video [GV0072, GV0094]. Two are nursing trainees in Stuttgart who went straight from Bangladesh with B1 German; their road is told with the other trainees' under "Vocational training (Ausbildung)" [GV0072, GV0074]. The third is a woman with law degrees who married in Germany and works as an assistant nurse (PatEva, March 2023) [GV0094]. In March 2026, 264 Bangladeshis worked in health care and 331 in care homes and social work [GF0034, GF0033].
 
 We found no video by a nurse trained in Bangladesh who works as a nurse in Germany, and none by someone who left nursing training.
 
@@ -1047,7 +1047,7 @@ Tell the foreigners' office within two weeks [GA0021]. Then it must leave you at
 Two Bangladeshis in skilled work told their own story on video, and neither came straight from Bangladesh to a job:
 
 - A man who finished hotel training in Germany earns EUR 2,400 to 2,800 a month before deductions in his first job (March 2026), and now sells German courses on the channel that filmed him (Aim Genius) [GV0085].
-- A Bangladeshi who leads a computing team got his own job before he had finished his master's thesis there [GW0005]. He says he could then have had four or five offers in a month [GV0109]. He told the channel Mostafiz (September 2026) that his team has hired nobody in four years, and that he knows graduates still without work after 10 to 15 months [GV0108, GV0107]. That is one workplace, and he speaks of people already in Germany [GV0107].
+- A Bangladeshi who leads a computing team got his own job before he had finished his master's thesis there, and has been with one company for five years [GW0005, GW0011]. He says he could then have had four or five offers in a month [GV0109]. He told the channel Mostafiz (September 2026) that his team has hired nobody in four years, and that he knows graduates still without work after 10 to 15 months [GV0108, GV0107]. That is one workplace, and he speaks of people already in Germany [GV0107].
 
 One nursing trainee in Stuttgart says he has seen many Bangladeshis with a German master's now in vocational training; he gave no count [GW0003]. The numbers are larger than the videos: in 2025, 287 Bangladeshis got a first permit for work in Germany and 215 changed from study to work [GF0012, GF0020], and 976 worked in information and communication in March 2026 [GF0032]. We found no video by someone who got a work visa in Dhaka for a job found from Bangladesh.
 
