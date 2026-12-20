@@ -26,6 +26,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Checked by:** 780 tests (9 new, with fake timers: the refresh on each channel, stopping before the reply, the 3-minute stop, a failed indicator, none on the web or on a replay), tsc, Biome. Not yet seen on a real WhatsApp or Telegram chat.
 - **Open:** whether WhatsApp's Cloud API accepts the indicator again for the same message every 20 s isn't confirmed on a live number; if it refuses, the error is ignored and nothing else changes.
 
+## 2026-12-20 · Web page: no new-chat button · agent for Abrar
+
+- **Done:** removed the "+" (new chat) button from the page's top bar: one browser keeps one thread. "Delete my data" still clears it. Also dropped the bare "check with BMET" advice: the line under the home box (only the date stays) and the photo warning about unusual promises.
+- **Checked by:** npm run check; web build.
+- **Open:** none.
+
 ## 2026-12-20 · Visa and company checks: one folder, started from what people say, "can't check" said at once · agent for Angkon-Dutta-Joy
 
 - **Why:** the user asked for (1) both checks in one folder, (2) a better API design for speed and accuracy, (3) a check started from what the person means, not only set words, and (4) a check that first sees whether that country can be checked, and says so at once if not.
