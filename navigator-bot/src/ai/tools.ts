@@ -44,6 +44,8 @@ export interface ToolSession {
   people?: PersonNote[];
   /** The pages the model's web searches returned, in order, for the reply's sources (web-search.ts, cited.ts). */
   web?: WebResult[];
+  /** Web searches made in this answer so far, by finished generations (web-search.ts searchesIn). */
+  searches?: number;
   /** Pages opened, against their limit. */
   pagesOpened?: number;
   /** The addresses the searches returned. */

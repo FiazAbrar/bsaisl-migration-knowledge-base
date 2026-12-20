@@ -39,7 +39,7 @@ Prices are OpenRouter's list prices on 3 Dec 2026 (voice: 8 Dec 2026)
 Web search is the answering model's own: OpenRouter's `openrouter:web_search` server tool on Exa
 (`src/ai/web-search.ts`; the engine is set in `src/ai/models.ts`, `WEB_SEARCH_ENGINE`). At most 4 pages of 1,500
 characters a search and 8 pages a request, so a search adds about 1.5k tokens in English and 3k in Bangla. Exa costs
-$0.007 a search. Both are in the request's own cost, so the daily budget counts them.
+$0.007 a search, at most 3 searches an answer. Both are in the request's own cost, so the daily budget counts them.
 
 ## Voice notes
 

@@ -23,7 +23,13 @@ import { unsupportedNumbers, withoutUnconfirmed } from "./numbers.ts";
 import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
 import { sourceLineFor } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
-import { recordWeb, webSoFar, withCitedPages, withoutPastedExcerpts } from "./web-search.ts";
+import {
+  MAX_SEARCHES_PER_ANSWER,
+  recordWeb,
+  searchesIn,
+  webSoFar,
+  withoutPastedExcerpts,
+} from "./web-search.ts";
 
 export const MAX_STEPS = 8;
 /**
@@ -399,7 +405,13 @@ export class AiAnswerer implements Answerer {
     const webUsed = sent.sources.filter((s) => session.web?.some((w) => w.url === s.url)).map((s) => s.url);
     // One line for every answer, so a log shows how often a first draft stood, and how often the web was searched.
     logger.info(
-      { redone, webPages: session.web?.length ?? 0, webUsed, sources: sent.sources.length },
+      {
+        redone,
+        searches: session.searches ?? 0,
+        webPages: session.web?.length ?? 0,
+        webUsed,
+        sources: sent.sources.length,
+      },
       "Reply checked",
     );
     return {
@@ -513,8 +525,20 @@ export class AiAnswerer implements Answerer {
         // Pages a search returned in an earlier step are said again after the cache point: the request no longer
         // holds the results themselves (web-search.ts).
         for (const step of steps) recordWeb(session, step.sources);
-        const web = webSoFar(session.web);
+        // Searches are capped per request by the tool and per answer here, without touching the tool list (that would
+        // undo the prompt cache): OpenRouter's max_tool_calls bounds this request to what is left, and once none is
+        // left the model is told so.
+        const left = MAX_SEARCHES_PER_ANSWER - (session.searches ?? 0) - searchesIn(steps);
+        const web = webSoFar(session.web, left <= 0);
         return {
+          ...(left > 0 && this.opts.webSearch
+            ? {
+                providerOptions: {
+                  ...this.opts.providerOptions,
+                  openrouter: { ...this.opts.providerOptions?.openrouter, max_tool_calls: left },
+                } as never,
+              }
+            : {}),
           messages: [
             ...withCachePoint(stepMessages),
             ...(web ? [{ role: "user" as const, content: web }] : []),
@@ -533,6 +557,7 @@ export class AiAnswerer implements Answerer {
     };
     const result = live ? await streamed(options, live, session) : await generateText(options);
     for (const step of result.steps) recordWeb(session, step.sources);
+    session.searches = (session.searches ?? 0) + searchesIn(result.steps);
     const cost = result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0);
     const u = result.totalUsage;
     // Each step's input, so the logs show that no request crossed 100k (STEP_TOKENS_GUARD).
@@ -577,8 +602,8 @@ export class AiAnswerer implements Answerer {
             result.responseMessages.findLastIndex((m) => m.role === "tool") + 1,
           ),
         );
-      text = withCitedPages(wrote.text, wrote.sources);
-    } else text = withCitedPages(text, result.steps.at(-1)?.sources);
+      text = wrote.text;
+    }
     return {
       text,
       cost,

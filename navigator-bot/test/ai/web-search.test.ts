@@ -4,9 +4,9 @@ import { AiAnswerer, lastRequestTokens } from "../../src/ai/answerer.ts";
 import { siteKind } from "../../src/ai/trusted-news.ts";
 import {
   recordWeb,
+  searchesIn,
   webSearchTool,
   webSoFar,
-  withCitedPages,
   withoutPastedExcerpts,
 } from "../../src/ai/web-search.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
@@ -108,17 +108,19 @@ describe("the model's own web search", () => {
     expect(webSearchTool("k", "native")).toMatchObject({ args: { parameters: { engine: "native" } } });
   });
 
-  it("puts the cited pages at the end of the paragraph the citation points into, three at most, official first", () => {
-    const text = "First paragraph, about the ban.\n\nSecond paragraph, about fees.\n\nWhere are you going?";
-    const at = text.indexOf("fees") + 2;
-    const pages = ["a", "b", "c", "d"].map((x) => source(`https://news.example/${x}`, x, "", at));
-    expect(withCitedPages(text, [...pages, source(BMET, "BMET", "", at), source(STAR, "Star", "", 5)])).toBe(
-      `First paragraph, about the ban. ⟨web ${STAR}⟩\n\nSecond paragraph, about fees. ⟨web ${BMET}⟩ ` +
-        "⟨web https://news.example/a⟩ ⟨web https://news.example/b⟩\n\nWhere are you going?",
-    );
-    // No usable offset: the last paragraph that isn't a question. One already written out is left alone.
-    expect(withCitedPages(text, [source(STAR)])).toBe(text.replace("fees.", `fees. ⟨web ${STAR}⟩`));
-    expect(withCitedPages(`See ${STAR}.`, [source(STAR)])).toBe(`See ${STAR}.`);
+  it("counts searches from the reported usage, or from the new pages a step returned", () => {
+    const pages = (...urls: string[]) => urls.map((u) => source(u));
+    expect(
+      searchesIn([{ sources: pages("a:1", "a:2", "a:3", "a:4", "a:5") }, { sources: pages("a:1") }]),
+    ).toBe(2);
+    expect(
+      searchesIn([
+        {
+          sources: pages("a:1"),
+          response: { body: { usage: { server_tool_use_details: { web_search_requests: 3 } } } },
+        },
+      ]),
+    ).toBe(3);
   });
 
   it("counts only the last request of a step that searched against the 100k line", () => {
@@ -151,21 +153,20 @@ describe("the model's own web search", () => {
     expect(webSoFar([])).toBeUndefined();
   });
 
-  it("searches in the same step as reading the guides, and the pages it cites become source chips", async () => {
+  it("searches in the same step as reading the guides; only pages the model marks become chips", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
-    const reply = "The guide's answer. The Daily Star reported a reopening.\n\nBMET has a notice.";
+    const OTHER = "https://www.dhakatribune.com/found-not-used";
     const { model, sent, tools } = scripted(
       calls("read_sections", { they_are: "asking_one_thing", case_words: [], section_ids: [section?.id] }, [
         source(STAR, "Malaysia reopens", "Malaysia reopened to Bangladeshi workers."),
+        source(OTHER, "Found, not used"),
       ]),
-      {
-        ...(says(reply, 0.012) as object),
-        content: [
-          { type: "text", text: reply },
-          source(STAR, "Malaysia reopens", "", reply.indexOf("reopening")),
-          source(BMET, "Notice", "", reply.length),
-        ],
-      } as never,
+      says(
+        `The guide's answer. The Daily Star reported a reopening ⟨web ${STAR} 2026-12-18⟩. A made-up page ` +
+          "⟨web https://fake.example/x 2026-12-01⟩. BMET has a notice ⟨web https://bmet.gov.bd/notice/123⟩.",
+        0.012,
+        [BMET],
+      ),
     );
     const answer = await new AiAnswerer({ model, webSearch, timeoutMs: 10_000 }).answer(
       input("Is Malaysia open now?"),
@@ -177,14 +178,38 @@ describe("the model's own web search", () => {
     expect(tools[0]).toContain("openrouter.web_search");
     expect(answer.text).toContain("reported a reopening [1].");
     expect(answer.text).toContain("BMET has a notice [2].");
-    expect(answer.text).toContain("[1] [The Daily Star](");
+    expect(answer.text).not.toContain("fake.example");
+    // Returned by the search but not marked: no chip.
+    expect(answer.text).not.toContain(OTHER);
+    expect(answer.text).toContain("[1] [The Daily Star, 18 December 2026](");
     expect(answer.text).toContain("[2] ✓ [bmet.gov.bd](");
-    expect(answer.trace?.web).toEqual([STAR, BMET]);
     expect(answer.costUsd).toBeCloseTo(0.001 + 0.012);
   });
 
+  it("bounds each request to the searches left, and says when none are left", async () => {
+    const pages = (p: string) => [1, 2, 3, 4].map((i) => source(`https://news.example/${p}${i}`));
+    const bodies: string[] = [];
+    let n = 0;
+    const steps = [
+      calls("guide_contents", { countries: ["Oman"] }, [...pages("a"), ...pages("b")]),
+      calls("guide_contents", { countries: ["Oman"] }, pages("c")),
+      says("Done."),
+    ];
+    const model = new MockLanguageModelV4({
+      doGenerate: async (o) => {
+        bodies.push(JSON.stringify({ options: o.providerOptions, prompt: o.prompt }));
+        return steps[n++] as never;
+      },
+    });
+    await new AiAnswerer({ model, webSearch, timeoutMs: 10_000 }).answer(input("Is Oman open?"));
+    expect(bodies[0]).toContain('"max_tool_calls":3');
+    expect(bodies[1]).toContain('"max_tool_calls":1');
+    expect(bodies[2]).not.toContain("max_tool_calls");
+    expect(bodies[2]).toContain("No more web searches in this answer");
+  });
+
   it("lists the pages as numbered sources on WhatsApp", async () => {
-    const { model } = scripted(says("Reported.", 0.01, [STAR]));
+    const { model } = scripted(says(`Reported ⟨web ${STAR}⟩.`, 0.01, [STAR]));
     const answer = await new AiAnswerer({ model, webSearch, timeoutMs: 10_000 }).answer(
       input("Is Malaysia open now?", "whatsapp"),
     );
