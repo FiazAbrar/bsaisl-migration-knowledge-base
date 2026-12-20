@@ -1,0 +1,11 @@
+{"level":40,"time":"2026-12-20T15:34:13.045Z","service":"navigator-bot","msg":"The web chat is on without a bot check: set TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY before going public"}
+{"level":30,"time":"2026-12-20T15:34:16.428Z","service":"navigator-bot","guides":35,"sections":4262,"msg":"Guides loaded"}
+{"level":30,"time":"2026-12-20T15:34:16.431Z","service":"navigator-bot","component":"chat","args":[],"msg":"Initializing chat instance..."}
+{"level":30,"time":"2026-12-20T15:34:16.431Z","service":"navigator-bot","component":"chat","args":[{"adapters":["web"]}],"msg":"Chat instance initialized"}
+{"level":30,"time":"2026-12-20T15:34:16.469Z","service":"navigator-bot","port":8011,"channels":["web"],"database":"pglite","msg":"Navigator bot is listening"}
+{"level":30,"time":"2026-12-20T15:34:32.546Z","service":"navigator-bot","country":"Saudi Arabia","returned":8,"written":3,"kept":["2026-12-18 https://en.prothomalo.com/bangladesh/ty0jb1h31u","2026-09-24 https://www.tbsnews.net/bangladesh/migration/saudi-skill-test-gets-costlier-low-paid-bangladeshi-workers-see-no-wage-gain"],"costUsd":0.0079176,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T15:34:49.480Z","service":"navigator-bot","steps":2,"inputTokens":259708,"cacheReadTokens":236164,"cacheWriteTokens":23538,"outputTokens":3722,"costUsd":0.035827450000000004,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-20T15:34:49.493Z","service":"navigator-bot","numbers":0,"links":0,"turned":0,"wrongScript":false,"nobody":true,"msg":"Answer failed a check; asking again"}
+{"level":30,"time":"2026-12-20T15:35:08.909Z","service":"navigator-bot","steps":1,"inputTokens":139149,"cacheReadTokens":116563,"cacheWriteTokens":22584,"outputTokens":3569,"costUsd":0.02886665,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T15:35:08.932Z","service":"navigator-bot","theyAre":"deciding","redone":["nobody"],"newsFor":"Saudi Arabia","newsGiven":2,"newsUsed":[],"officialGiven":6,"officialUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T15:35:08.945Z","service":"navigator-bot","firstTextMs":18893,"totalMs":41916,"shown":733,"final":1000,"replaced":true,"msg":"Live web reply"}

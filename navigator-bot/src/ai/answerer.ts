@@ -17,10 +17,12 @@ import { withoutRefs } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { answersUs, asksForIt, hasTheList, roadShown, wantsAll, wantsToGo } from "./leading.ts";
 import { LiveGate } from "./live-gate.ts";
+import { withNewsLinks, withNewsMarks } from "./news-line.ts";
 import { hasAmount, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
 import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
+import { newsCountry, searchNews } from "./trusted-news.ts";
 import { withVideo } from "./video-line.ts";
 
 export const MAX_STEPS = 8;
@@ -76,6 +78,8 @@ export interface AiAnswererOptions {
   fallback?: LanguageModel;
   /** Searches the web (web-search.ts); without it the AI has no web_search. */
   search?: LanguageModel;
+  /** Searches only trusted sites for what is new (trusted-news.ts); without it there is no such search. */
+  news?: LanguageModel;
   /** Only for tests: the bot sets no limit (models.ts). */
   maxOutputTokens?: number;
   timeoutMs: number;
@@ -237,6 +241,15 @@ export class AiAnswerer implements Answerer {
       wantsToGo: wantsToGo(input.text) || answersUs(input.text, input.context.turns),
       askedBefore: questionsAsked(input.context),
     };
+    // Started now, read with the first sections the model opens, so it runs while the model thinks.
+    const lastReply = input.context.turns.filter((t) => t.role === "bot").at(-1)?.text;
+    const newsFor = this.opts.news ? newsCountry(input.text, lastReply) : undefined;
+    let newsCost = 0;
+    if (this.opts.news && newsFor)
+      session.news = searchNews(this.opts.news, newsFor).then((n) => {
+        newsCost = n.cost;
+        return n;
+      });
     const parts = systemPromptParts(input.kb, {
       lang: input.lang,
       context: input.context,
@@ -288,7 +301,9 @@ export class AiAnswerer implements Answerer {
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
     /** Asks for the reply once more, with a note on what was wrong; if that fails, the draft stands. */
     let read = first.read;
-    const again = async (note: string, mustRead = false) => {
+    const redone: string[] = [];
+    const again = async (why: string, note: string, mustRead = false) => {
+      redone.push(why);
       input.live?.step("checking");
       // What it looked up stays in front of it, so the second try is one step, not the whole search once more.
       const next = await this.generate(
@@ -309,7 +324,7 @@ export class AiAnswerer implements Answerer {
     // A reply that stopped at the output cap ends mid-sentence: ask once for a shorter one.
     if (first.cutOff) {
       logger.warn("The answer was cut off at the length limit; asking again");
-      await again(CUT_OFF);
+      await again("cut-off", CUT_OFF);
     }
     // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
     // didn't open was taken for an invented figure, which cost a whole second try.
@@ -328,6 +343,7 @@ export class AiAnswerer implements Answerer {
         "Answer failed a check; asking again",
       );
       await again(
+        [unsupported.length > 0 && "numbers", links.length > 0 && "links"].filter(Boolean).join("+"),
         [
           unsupported.length > 0 &&
             `A first draft used numbers that are in nothing it read: ${unsupported.join(", ")}. Open the ` +
@@ -345,16 +361,22 @@ export class AiAnswerer implements Answerer {
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = withoutLinks(text, badLinks());
     }
-    const withVideoLink = withVideo(text, session.people ?? [], input.lang);
+    // One line for every answer, so a log shows how often a first draft stood, by who it was for.
+    const linked = withNewsLinks(text, session.newsLines ?? [], input.lang);
+    const newsUsed = (session.newsGiven ?? []).filter((u) => linked.includes(u));
+    logger.info({ redone, newsFor, newsGiven: session.newsGiven?.length ?? 0, newsUsed }, "Reply checked");
+    const withVideoLink = withVideo(linked, session.people ?? [], input.lang);
     return {
       text: tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang)),
-      costUsd: cost + (session.searchCost ?? 0),
+      costUsd: cost + (session.searchCost ?? 0) + newsCost,
       trace: {
         seen: session.seen,
         sections: session.sections,
         rawText: text,
         retried,
         unsupported,
+        redone,
+        ...(session.newsGiven?.length ? { news: session.newsGiven } : {}),
         ...usage,
       },
     };
@@ -381,7 +403,7 @@ export class AiAnswerer implements Answerer {
           unsupportedLinks(raw, [...against, promptTemplate()]).length === 0
         );
       },
-      tidy: (raw) => tidyAnswer(withVideo(raw, [], input.lang)),
+      tidy: (raw) => tidyAnswer(withVideo(withNewsMarks(raw, session.newsLines ?? []), [], input.lang)),
     });
   }
 

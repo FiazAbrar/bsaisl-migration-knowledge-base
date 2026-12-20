@@ -30,3 +30,60 @@ export function linkFor(token: string): Link | null {
   if (new RegExp(`^(?:${SITE})$`, "u").test(text)) return { href: `https://${text}`, text, rest };
   return null;
 }
+
+/**
+ * A news source under a reply, written "[The Daily Star, 13 December 2026](https://… "what it says")": shown as the
+ * name, opening the page (src/ai/news-line.ts). Only https; the title is optional.
+ */
+export const NAMED_LINK_SOURCE = String.raw`\[[^\]\n]+\]\(https:\/\/[^\s)]+(?: "[^"\n]*")?\)`;
+const NAMED_LINK = /^\[([^\]\n]+)\]\((https:\/\/[^\s)]+)(?: "([^"\n]*)")?\)$/u;
+
+export interface Source {
+  /** "The Daily Star, 13 December 2026". */
+  text: string;
+  href: string;
+  /** What the article says, in a line. */
+  title?: string;
+}
+
+/** The name, address and title of a "[name](address "title")" token, or null. */
+export function namedLink(token: string): Source | null {
+  const m = NAMED_LINK.exec(token);
+  if (!m?.[1] || !m[2]) return null;
+  return { text: m[1], href: m[2], ...(m[3] ? { title: m[3] } : {}) };
+}
+
+/** A line of the list under a reply: "[1] [name](address "title")". */
+const FOOTNOTE = /^\[(\d)\] (\[[^\]\n]+\]\(https:\/\/[^\s)]+(?: "[^"\n]*")?\))\s*$/u;
+
+/** Whether a line is one of the sources listed under a reply. */
+export const isFootnote = (line: string) => FOOTNOTE.test(line);
+
+/** The sources listed under a reply, by number, so "[1]" in the text can show and open its page, as on Wikipedia. */
+export function footnotes(text: string): Map<string, Source> {
+  const out = new Map<string, Source>();
+  for (const line of text.split("\n")) {
+    const m = FOOTNOTE.exec(line);
+    const source = m?.[2] ? namedLink(m[2]) : null;
+    if (m?.[1] && source) out.set(m[1], source);
+  }
+  return out;
+}
+
+/** The reply without the list of sources and its heading ("📰 …"), for a page that shows them in chips. */
+export function withoutSourceList(text: string): string {
+  return text
+    .split("\n")
+    .filter((line) => !FOOTNOTE.test(line) && !/^\s*📰/u.test(line))
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+/** The reply as text to copy or share: each named link as "name: address", so the address isn't lost. */
+export function plainReply(text: string): string {
+  return text
+    .replace(/\[([^\]\n]+)\]\((https:\/\/[^\s)]+)(?: "[^"\n]*")?\)/gu, "$1: $2")
+    .replace(/\*\*([^*\n]+?)\*\*/gu, "$1")
+    .replace(/(?<![*\w])\*([^*\n]+?)\*(?![*\w])/gu, "$1");
+}

@@ -1,0 +1,5 @@
+{"level":40,"time":"2026-12-20T15:18:10.537Z","service":"navigator-bot","msg":"The web chat is on without a bot check: set TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY before going public"}
+{"level":30,"time":"2026-12-20T15:18:13.173Z","service":"navigator-bot","guides":35,"sections":4262,"msg":"Guides loaded"}
+{"level":30,"time":"2026-12-20T15:18:13.176Z","service":"navigator-bot","component":"chat","args":[],"msg":"Initializing chat instance..."}
+{"level":30,"time":"2026-12-20T15:18:13.176Z","service":"navigator-bot","component":"chat","args":[{"adapters":["web"]}],"msg":"Chat instance initialized"}
+{"level":30,"time":"2026-12-20T15:18:13.212Z","service":"navigator-bot","port":8011,"channels":["web"],"database":"pglite","msg":"Navigator bot is listening"}

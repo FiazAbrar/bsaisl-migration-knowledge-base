@@ -8,7 +8,17 @@
  * - No keys live here: the page talks only to its own server (/api/...), which holds the secrets.
  */
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
-import { LINK_SOURCE, linkFor } from "./links.ts";
+import {
+  footnotes,
+  isFootnote,
+  LINK_SOURCE,
+  linkFor,
+  NAMED_LINK_SOURCE,
+  namedLink,
+  plainReply,
+  type Source,
+  withoutSourceList,
+} from "./links.ts";
 import { readReply } from "./stream.ts";
 import { type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
 import { type TypedView, typewriter } from "./typewriter.ts";
@@ -248,7 +258,7 @@ function renderWelcome(): void {
 
 // Bold, https links, and what a phone should open with a tap (links.ts).
 const TOKEN_RE = new RegExp(
-  String.raw`(\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
+  String.raw`(${NAMED_LINK_SOURCE}|\[\d\](?:\s*\[\d\])*|\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
   "gu",
 );
 
@@ -280,13 +290,97 @@ function safeLink(raw: string): HTMLAnchorElement | null {
 }
 
 // Bot replies use a tiny Markdown subset: **bold**, bare links and line breaks.
-function appendInline(parent: HTMLElement, line: string): void {
+/**
+ * The sources a sentence used, as ChatGPT and Claude show them: a small chip after it with the first paper's name
+ * ("প্রথম আলো +1"). Pointing at it (or the first tap on a phone) shows a card with each source: the paper, what it
+ * says and its date, each opening the article. Before the sources have come, while the reply is written, it is a
+ * plain chip.
+ */
+function citation(tok: string, notes: Map<string, Source>): HTMLElement {
+  const chip = document.createElement("span");
+  chip.className = "cite";
+  const numbers = [...new Set(tok.match(/\d/g) ?? [])];
+  const sources = numbers.map((n) => notes.get(n)).filter((s) => s !== undefined);
+  const first = sources[0];
+  const a = first ? safeLink(first.href) : null;
+  if (!first || !a) {
+    chip.textContent = t("sourceChip");
+    chip.classList.add("pending");
+    return chip;
+  }
+  const label = `${nameAndDate(first).name}${sources.length > 1 ? ` +${sources.length - 1}` : ""}`;
+  a.textContent = label;
+  a.className = "cite-chip";
+  a.setAttribute("aria-label", sources.map((s) => s.text).join("; "));
+  const card = document.createElement("span");
+  card.className = "cite-card";
+  card.setAttribute("role", "tooltip");
+  for (const source of sources) {
+    const item = safeLink(source.href);
+    if (!item) continue;
+    item.className = "cite-item";
+    item.replaceChildren();
+    const { name, date } = nameAndDate(source);
+    const site = document.createElement("span");
+    site.className = "cite-site";
+    site.textContent = name;
+    item.append(site);
+    if (source.title) {
+      const says = document.createElement("span");
+      says.className = "cite-says";
+      says.textContent = source.title;
+      item.append(says);
+    }
+    const when = document.createElement("span");
+    when.className = "cite-date";
+    when.textContent = [date, `${t("openSource")} ↗`].filter(Boolean).join(" · ");
+    item.append(when);
+    card.append(item);
+  }
+  // A phone has no pointing: the first tap shows the card, a source in it opens the article.
+  a.addEventListener("click", (e) => {
+    if (!coarsePointer.matches || chip.classList.contains("open")) return;
+    e.preventDefault();
+    for (const other of document.querySelectorAll(".cite.open")) other.classList.remove("open");
+    chip.classList.add("open");
+  });
+  chip.append(a, card);
+  return chip;
+}
+
+/** "The Daily Star, 13 December 2026" as its name and its date. */
+function nameAndDate(source: Source): { name: string; date: string } {
+  const at = source.text.lastIndexOf(", ");
+  const date = at > 0 ? source.text.slice(at + 2) : "";
+  return /\d{4}$/.test(date) ? { name: source.text.slice(0, at), date } : { name: source.text, date: "" };
+}
+
+const coarsePointer = window.matchMedia("(hover: none)");
+document.addEventListener("click", (e) => {
+  if (!(e.target as Element | null)?.closest?.(".cite"))
+    for (const open of document.querySelectorAll(".cite.open")) open.classList.remove("open");
+});
+
+function appendInline(parent: HTMLElement, line: string, notes: Map<string, Source> = new Map()): void {
+  // In the list itself, "[1]" is the item's number, not a citation.
+  const listItem = isFootnote(line);
   let last = 0;
   for (const m of line.matchAll(TOKEN_RE)) {
     const at = m.index ?? 0;
     if (at > last) parent.appendChild(document.createTextNode(line.slice(last, at)));
     const tok = m[0];
-    if (tok.startsWith("http")) {
+    const named = namedLink(tok);
+    if (/^\[\d\]/.test(tok)) {
+      parent.appendChild(listItem ? document.createTextNode(tok) : citation(tok, notes));
+    } else if (named) {
+      // A news source in the list: its name opens the page; what it says shows when pointed at.
+      const a = safeLink(named.href);
+      if (a) {
+        a.textContent = named.text;
+        if (named.title) a.title = named.title;
+      }
+      parent.appendChild(a ?? document.createTextNode(named.text));
+    } else if (tok.startsWith("http")) {
       const trimmed = tok.replace(/[.,;:!?)\]]+$/, "");
       parent.appendChild(safeLink(trimmed) ?? document.createTextNode(trimmed));
       if (trimmed.length < tok.length) parent.appendChild(document.createTextNode(tok.slice(trimmed.length)));
@@ -315,9 +409,18 @@ function appendInline(parent: HTMLElement, line: string): void {
 
 function renderRich(target: HTMLElement, text: string): void {
   target.replaceChildren();
-  for (const line of text.split("\n")) {
+  // What copy and share give: the addresses written out, which a named link hides.
+  target.dataset.plain = plainReply(text);
+  const notes = footnotes(text);
+  // The list of sources is in the chips: the page leaves it out, copy and share keep it.
+  // A chip goes after the sentence's full stop, as in ChatGPT: "…নিচ্ছে।" then the chip, not before the "।".
+  const shown = (notes.size > 0 ? withoutSourceList(text) : text).replace(
+    /((?:\s*\[\d\])+)([।.!?])(?=\s|$)/gu,
+    "$2$1",
+  );
+  for (const line of shown.split("\n")) {
     const p = document.createElement("p");
-    if (line.trim()) appendInline(p, line);
+    if (line.trim()) appendInline(p, line, notes);
     else p.className = "gap";
     target.appendChild(p);
   }
@@ -538,7 +641,7 @@ function listenButton(bubble: HTMLElement): HTMLButtonElement {
     }
     synth.cancel(); // one answer at a time
     // biome-ignore lint/performance/useDomNodeTextContent: line breaks become pauses
-    const text = bubble.innerText.replace(/\n\s*(🎥|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
+    const text = bubble.innerText.replace(/\n\s*(🎥|📰|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
     const say = new SpeechSynthesisUtterance(text);
     const voice = speechVoice();
     if (voice) {
@@ -709,7 +812,7 @@ function copyButton(bubble: HTMLElement): HTMLButtonElement {
     try {
       // innerText, not textContent: it keeps the line breaks between paragraphs.
       // biome-ignore lint/performance/useDomNodeTextContent: line breaks matter when copying
-      await navigator.clipboard.writeText(bubble.innerText);
+      await navigator.clipboard.writeText(bubble.dataset.plain ?? bubble.innerText);
       label.textContent = t("copied");
       ic.firstElementChild?.setAttribute("href", "#i-check");
       setTimeout(() => {

@@ -1,0 +1,9 @@
+{"level":40,"time":"2026-12-20T15:32:35.068Z","service":"navigator-bot","msg":"The web chat is on without a bot check: set TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY before going public"}
+{"level":30,"time":"2026-12-20T15:32:37.687Z","service":"navigator-bot","guides":35,"sections":4262,"msg":"Guides loaded"}
+{"level":30,"time":"2026-12-20T15:32:37.690Z","service":"navigator-bot","component":"chat","args":[],"msg":"Initializing chat instance..."}
+{"level":30,"time":"2026-12-20T15:32:37.690Z","service":"navigator-bot","component":"chat","args":[{"adapters":["web"]}],"msg":"Chat instance initialized"}
+{"level":30,"time":"2026-12-20T15:32:37.742Z","service":"navigator-bot","port":8011,"channels":["web"],"database":"pglite","msg":"Navigator bot is listening"}
+{"level":30,"time":"2026-12-20T15:33:18.379Z","service":"navigator-bot","country":"Qatar","returned":8,"written":1,"kept":["2026-12-06 https://probashi.gov.bd/pages/miscellaneous-infos/go-for-qatar-9k6j80-6b1a8d59684a5b166fcc709c"],"costUsd":0.0080294,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T15:33:28.141Z","service":"navigator-bot","steps":2,"inputTokens":260020,"cacheReadTokens":235143,"cacheWriteTokens":24871,"outputTokens":2181,"costUsd":0.032757025,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T15:33:28.150Z","service":"navigator-bot","theyAre":"in_trouble","redone":[],"newsFor":"Qatar","newsGiven":1,"newsUsed":[],"officialGiven":6,"officialUsed":["https://almeezan.qa/legislations/800cf3cc-7799-4405-a5eb-c16408300d73","https://almeezan.qa/legislations/800cf3cc-7799-4405-a5eb-c16408300d73"],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T15:33:28.161Z","service":"navigator-bot","firstTextMs":14180,"totalMs":16652,"shown":892,"final":1193,"replaced":false,"msg":"Live web reply"}

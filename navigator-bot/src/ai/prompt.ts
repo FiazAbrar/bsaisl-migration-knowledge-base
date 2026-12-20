@@ -11,6 +11,7 @@ import { profileCard } from "../conversation/context.ts";
 import { countriesIn, DISPLAY } from "../kb/countries.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import { withoutRefs } from "../kb/parse.ts";
+import { NEWS_LIST_LINE } from "./news-line.ts";
 import { contentsList, topLevelContents } from "./tools.ts";
 
 let template: string | undefined;
@@ -179,7 +180,9 @@ export function questionsAsked(context: ConversationContext): string[] {
   for (const turn of context.turns.filter((t) => t.role === "bot").slice(-4)) {
     const body = turn.text
       .split("\n")
-      .filter((line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:|^\s*🎥/u.test(line))
+      .filter(
+        (line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:|^\s*🎥/u.test(line) && !NEWS_LIST_LINE.test(line),
+      )
       .join(" ");
     const question = body
       .split(/(?<=[.!?।])\s+/u)

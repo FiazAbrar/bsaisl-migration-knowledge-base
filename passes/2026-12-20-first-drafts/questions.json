@@ -1,0 +1,21 @@
+{
+  "about": "First-draft test, 20 Dec 2026: 6 conversations, 10 messages, all from people finding their way (starting, or asking for the papers or everything at once), written before the changed bot was run and not used in any earlier test. Same shape as the Phase 3 bench, so ../2026-12-18-answer-quality-review/phase-4/run.mjs plays it.",
+  "conversations": [
+    { "id": "B1", "turns": [
+      { "q": "ami rajmistri, qatar e kaj korte chai. ki korte hobe?", "lang": "bn" },
+      { "q": "5 bochor dhore rajmistrir kaj kori, passport ache", "lang": "bn" } ] },
+    { "id": "B2", "turns": [
+      { "q": "কুয়েতে যেতে চাই, কীভাবে শুরু করব?", "lang": "bn" },
+      { "q": "আমি দর্জির কাজ জানি", "lang": "bn" } ] },
+    { "id": "B3", "turns": [
+      { "q": "I want to go to Singapore for construction work. Where do I start?", "lang": "en" },
+      { "q": "I have worked as an electrician's helper for 3 years.", "lang": "en" } ] },
+    { "id": "B4", "turns": [
+      { "q": "japan e jaite ki ki kagoj lagbe?", "lang": "bn" },
+      { "q": "shob eksathe bolen, khoroch shoho", "lang": "bn" } ] },
+    { "id": "B5", "turns": [
+      { "q": "amar bon jordan e garments e jaite chay, ki kora lagbe?", "lang": "bn" } ] },
+    { "id": "B6", "turns": [
+      { "q": "romania jaite chai, kivabe jabo?", "lang": "bn" } ] }
+  ]
+}
