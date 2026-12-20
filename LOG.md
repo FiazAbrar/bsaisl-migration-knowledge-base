@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Bot checks: correct Bangla country endings; a fuller "can't check employers here" reply · agent for Angkon-Dutta-Joy
+
+- **Why:** a live test of the "can't check" replies (Qatar employer, Germany visa, Canada employer; one AI step each, 2 to 3 s, $0.020 in all, news search stopped each time) worked, but showed two faults. The fixed Bangla replies stuck the ending on with a hyphen ("কাতার-এ", "জার্মানি-এর", "কানাডা-এ") instead of writing it as Bangla does ("কাতারে", "জার্মানির", "কানাডায়"). And the reply for a country no employer check covers was one line that sent people to "the Bangladesh embassy's labour wing there", which Bangladesh has in some countries only.
+- **Done:** `navigator-bot/src/checks/bangla.ts` gives a country's name its "in" and "of" ending from how the name ends (consonant: কাতারে, কাতারের; া: কানাডায়, কানাডার; ি: জার্মানিতে, জার্মানির; ই: ব্রুনাইয়ে, ব্রুনাইয়ের); a name not in Bangla keeps the hyphen. Used in all 8 such replies (company: no register, coming soon, not covered, number only; visa: no online check, not covered; document check: passport kept, fee above the cap). The not-covered employer reply now lists steps that work anywhere, all already in the bot's checked texts: ask the agency for the registration number and licence, BMET's permission letter, BMET's free visa check, don't pay first, and the 16135 helpline. The labour wing line is gone.
+- **Where:** `navigator-bot/src/checks/bangla.ts`, `src/checks/company/lookup.ts`, `answer.ts`, `catalog.ts`, `src/checks/visa/answer.ts`, `src/checks/documents/assess.ts`, `src/checks/chat/company-flow.ts`; tests in `test/checks/bangla.test.ts`, `test/checks/chat/company-flow.test.ts`.
+- **Checked by:** 793 tests (13 new: each ending kind, every destination name in the catalogues and on the web page gets an ending with no hyphen, the Qatar, Canada and Germany replies), tsc, Biome; the start-up test that times out in full runs passes alone, as before. Not re-tested live (it would cost about $0.02 again).
+- **Open:** Canada publishes an official list of employers approved to hire foreign workers (positive LMIA); adding it as a check for Canada is separate research.
+
 ## 2026-12-21 · Bot: "typing…" stays on in WhatsApp and Telegram until the reply comes · agent for Angkon-Dutta-Joy
 
 - **Why:** the bot showed "typing…" once. WhatsApp hides it after about 25 s and Telegram after 5 s, while an answer takes 13 to 16 s and a check up to 30 s, so on Telegram the person saw nothing for most of every answer, and on WhatsApp for the end of slow ones, and could think the bot had stopped.

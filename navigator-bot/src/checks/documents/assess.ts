@@ -19,6 +19,7 @@
  * Free text the model wrote (its "detail" notes) is never shown: it may hold a person's name. Only company
  * names, numbers, status words and the job title are shown, cleaned like any registry text.
  */
+import { bnIn, bnOf } from "../bangla.ts";
 import { safeText } from "../company/answer.ts";
 import type { CountryCatalogEntry, WorkPermitRules } from "../company/catalog-types.ts";
 import {
@@ -285,9 +286,9 @@ const T = {
         'নিবন্ধন তালিকায় এই কোম্পানির ওপর আদালতের একটি আদেশ লেখা আছে (যেমন "Execution Seizure": দেনা শোধের জন্য এর টাকা বা সম্পদ আটকে রাখা হয়েছে)। টাকা দেওয়ার আগে এজেন্সির কাছে এ বিষয়ে জানতে চান।',
     },
     passportBanned: (country: string) =>
-      `এতে লেখা আছে, নিয়োগকর্তা আপনার পাসপোর্ট রেখে দেবে। ${country}-এ আইন কখনোই এটি করতে দেয় না: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।`,
+      `এতে লেখা আছে, নিয়োগকর্তা আপনার পাসপোর্ট রেখে দেবে। ${bnIn(country)} আইন কখনোই এটি করতে দেয় না: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।`,
     feeOverCap: (paid: string, cap: string, country: string) =>
-      `এতে ${paid} টাকা চাওয়া হয়েছে। ${country}-এর জন্য সরকার-নির্ধারিত সর্বোচ্চ খরচ সব মিলিয়ে ${cap} টাকা, আর আপনার বিএমইটি অনুমতিপত্রে এর চেয়েও কম লেখা থাকতে পারে।`,
+      `এতে ${paid} টাকা চাওয়া হয়েছে। ${bnOf(country)} জন্য সরকার-নির্ধারিত সর্বোচ্চ খরচ সব মিলিয়ে ${cap} টাকা, আর আপনার বিএমইটি অনুমতিপত্রে এর চেয়েও কম লেখা থাকতে পারে।`,
     permitTooLong: (permit: string, months: number, max: number) =>
       `এতে মেয়াদ ${months} মাস লেখা, কিন্তু ${permit} ইস্যুর দিন থেকে সর্বোচ্চ ${max} মাস বৈধ থাকে। যে অফিস এটি দিয়েছে তারা বা দূতাবাস নিশ্চিত না করা পর্যন্ত কাউকে টাকা দেবেন না।`,
     permitOld: (permit: string, date: string, max: number, olderOk: string) =>

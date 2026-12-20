@@ -236,7 +236,13 @@ describe("employer check flow", () => {
     await c.handle(msg("check company"));
     const r = await c.handle(msg("Saudi Arabia"));
     expect(r?.text).toContain("haven't yet found how to check employers in Saudi Arabia");
-    expect(r?.text).toContain("labour wing");
+    // Steps that work anywhere: the agency's papers, BMET's permission letter and free visa check, the helpline.
+    expect(r?.text).toContain("registration number and a copy of its licence");
+    expect(r?.text).toContain("BMET's permission letter");
+    expect(r?.text).toContain("BMET checks a visa for free");
+    expect(r?.text).toContain("16135");
+    // Not the embassy's labour wing: Bangladesh has one in some countries only.
+    expect(r?.text).not.toContain("labour wing");
     // The check has ended: a name sent next isn't taken as an answer to it.
     expect((await store.get(user))?.checkFlow ?? null).toBeNull();
   });
