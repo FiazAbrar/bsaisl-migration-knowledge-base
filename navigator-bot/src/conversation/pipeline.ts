@@ -19,13 +19,14 @@ import type { DocFlow, IncomingFile } from "../docs/flow.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore } from "../memory/store.ts";
+import { removeMemoryItem, renderMemory } from "../memory/view.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
 import type { Answerer, LiveView } from "./answerer.ts";
 import { type Buttons, followUpChoices, type MenuItem, type RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
-import { isGreeting, parseCommand } from "./commands.ts";
+import { isGreeting, parseCommand, parseRemove } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { type Abilities, bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
 import { languageAsked, onlyAsksLanguage, replyLanguage, writtenIn } from "./language.ts";
@@ -201,8 +202,13 @@ export class Conversation {
         return out({ text: m.deleted, lang }, text);
       }
       if (command === "reset") {
-        await store.forget(msg.userKey);
+        await store.clearConversation(msg.userKey);
         return out({ text: m.reset, lang }, text);
+      }
+      if (command === "memory") {
+        // Not stored as a turn: the list would copy what they told the bot into the messages.
+        const user = await store.get(msg.userKey);
+        return out({ text: renderMemory(user?.profile ?? {}, lang), lang }, text);
       }
       await store.touch(msg.userKey);
       const menu = this.menu(msg);
@@ -212,6 +218,17 @@ export class Conversation {
         await store.addTurn(msg.userKey, "bot", reply);
       }
       return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, text);
+    }
+
+    const remove = parseRemove(text);
+    if (remove !== undefined) {
+      const decision = await guard.command(msg.channel, msg.userKey);
+      if (!decision.ok)
+        return out(decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null, text);
+      const user = await store.get(msg.userKey);
+      const result = removeMemoryItem(user?.profile ?? {}, remove, lang);
+      if (user && result.profile) await store.setProfile(msg.userKey, result.profile);
+      return out({ text: result.text, lang }, text);
     }
 
     if (asked && onlyAsksLanguage(text)) {

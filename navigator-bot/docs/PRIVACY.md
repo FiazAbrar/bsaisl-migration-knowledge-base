@@ -1,6 +1,6 @@
 # Privacy Policy – Migration Navigator (test version)
 
-Last updated: 18 December 2026
+Last updated: 20 December 2026
 
 The Migration Navigator answers questions about working abroad from Bangladesh, using guides researched by the BSAISL team. You can use it on WhatsApp, on Telegram and on its web page. It is a prototype under development. The same text is published on the bot's web page at `/privacy` (`web/privacy.html`); keep the two the same.
 
@@ -8,7 +8,7 @@ The Migration Navigator answers questions about working abroad from Bangladesh, 
 - **Your messages and the bot's replies**, so the bot can follow the conversation.
 - **A short note about your situation** (for example the country you are asking about, your stage in the process, and what you have already paid), so the bot can help you next time without asking again.
 - **A scrambled code instead of your identity.** Your WhatsApp number, Telegram id or web session is turned into a code (a keyed hash) before anything is stored. The code can't be turned back into your number.
-- **On the web page:** a random session cookie, valid for 24 hours. Your internet (IP) address is used only in scrambled form, to limit how many messages one network can send.
+- **On the web page:** a random session cookie. It is renewed with a new bot check every 24 hours and kept by your browser for 30 days after your last visit, so the bot still remembers you when you come back. On a shared phone or computer, use "Delete my data" when you finish. Your internet (IP) address is used only in scrambled form, to limit how many messages one network can send.
 - **Counters** that limit how many messages one person or network can send. They are deleted after about a day.
 - **Documents you send** (a photo, screenshot or PDF): we don't keep the file. It is sent to the AI service to be read, then dropped. We keep only a one-line note of what kind of document it was and the bot's reply.
 - **Voice messages you send:** we don't keep the recording. It is sent to the AI service to be written down as text, then dropped. The text is then treated exactly like a message you typed (kept for 90 days, with ID, passport, card and phone numbers removed first).
@@ -20,7 +20,8 @@ Numbers that look like a phone, national ID (NID), passport or bank card number 
 ## How long we keep it
 - Messages: deleted after **90 days**.
 - The note about your situation: deleted **12 months after your last message**.
-- Send **delete my data** (or **আমার তথ্য মুছে দিন**, or /delete on Telegram, or the button on the web page) at any time to delete everything at once. **reset** also deletes everything and starts a new conversation.
+- Send **my info** (or **আমার তথ্য**, or /memory on Telegram, or "What you remember" on the web page) to see the note about your situation, and **remove** with a number (for example **remove 2**) to delete one wrong part of it.
+- Send **delete my data** (or **আমার তথ্য মুছে দিন**, or /delete on Telegram, or the button on the web page) at any time to delete everything at once. **reset** (or "New chat" on the web page) deletes your messages and starts a new conversation, but keeps the note about your situation.
 
 Using the bot means you agree to this. The bot's "help" message and the web page link to this policy.
 

@@ -117,14 +117,34 @@ describe("Conversation", () => {
     expect(turns[0]?.text).toBe("Malaysia, my passport is [number removed]");
   });
 
-  it("deletes everything on 'delete my data' and starts over on 'reset'", async () => {
+  it("deletes everything on 'delete my data'; 'reset' clears the chat but keeps what they said about themselves", async () => {
     const c = conversation();
     await c.handle(msg("Malaysia"));
-    expect((await c.handle(msg("reset")))?.text).toBe(MESSAGES.bn.reset);
-    expect(await store.get(user)).toBeUndefined();
+    await store.setProfile(user, { destination: "Malaysia", told: ["costs"] });
+    await store.setReplyLang(user, "en");
+    expect((await c.handle(msg("reset")))?.text).toBe(MESSAGES.en.reset);
+    const kept = await store.get(user);
+    expect(kept?.profile).toEqual({ destination: "Malaysia" });
+    expect(kept).toMatchObject({ summary: "", replyLang: null, checkFlow: null });
+    expect(await store.recentTurns(user, 10)).toEqual([]);
     await c.handle(msg("Malaysia"));
     expect((await c.handle(msg("আমার তথ্য মুছে দিন")))?.text).toBe(MESSAGES.bn.deleted);
     expect(await store.recentTurns(user, 10)).toEqual([]);
+  });
+
+  it("shows what it remembers and removes one fact on request, without storing either as a message", async () => {
+    const c = conversation();
+    expect((await c.handle(msg("আমার তথ্য")))?.text).toContain("এখনো আপনার সম্পর্কে কিছু সংরক্ষণ করিনি");
+    await c.handle(msg("Malaysia"));
+    await store.setProfile(user, { destination: "Malaysia", job: "factory worker" });
+    const shown = await c.handle(msg("আমার তথ্য"));
+    expect(shown?.text).toContain("1. দেশ: Malaysia");
+    expect(shown?.text).toContain("2. কাজ বা ভিসা: factory worker");
+    expect((await c.handle(msg("মুছুন ২")))?.text).toContain("মুছে ফেলেছি: কাজ বা ভিসা: factory worker");
+    expect((await store.get(user))?.profile).toEqual({ destination: "Malaysia" });
+    expect((await c.handle(msg("remove 5")))?.text).toContain("5 নম্বর নেই");
+    const texts = (await store.recentTurns(user, 20)).map((t) => t.text);
+    expect(texts.some((t) => t.includes("factory worker") || t === "আমার তথ্য")).toBe(false);
   });
 
   it("refuses long messages every time, and floods only once", async () => {

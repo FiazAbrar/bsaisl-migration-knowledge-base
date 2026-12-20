@@ -285,6 +285,16 @@ describe("web chat", () => {
     expect(await (await setLang(JSON.stringify({ lang: "en" }))).json()).toEqual({ ok: true });
     expect((await setLang(JSON.stringify({ lang: "fr" }))).status).toBe(400);
     expect((await setLang(JSON.stringify({ lang: "en" }), {})).status).toBe(401);
+
+    // A new bot check keeps the session id the cookie already has, so the bot still remembers this visitor.
+    const again = await app.http.request("/api/session", {
+      method: "POST",
+      body: "{}",
+      headers: { "content-type": "application/json", cookie },
+    });
+    const setCookie = again.headers.get("set-cookie") ?? "";
+    expect(setCookie.split(";")[0]?.split(".")[0]).toBe(cookie.split(".")[0]);
+    expect(setCookie).toContain(`Max-Age=${30 * 24 * 3600}`);
   });
 
   it("lets the page itself use the microphone, for voice messages", async () => {

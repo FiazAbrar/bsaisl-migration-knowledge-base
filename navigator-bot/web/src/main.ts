@@ -43,6 +43,7 @@ const sendBtn = el<HTMLButtonElement>("send");
 const statusEl = el("status");
 const newChatBtn = el<HTMLButtonElement>("new-chat");
 const forgetBtn = el<HTMLButtonElement>("forget");
+const memoryBtn = el<HTMLButtonElement>("memory");
 const botCheckEl = el("bot-check");
 const welcomeTpl = el<HTMLTemplateElement>("tpl-welcome");
 const attachBtn = el<HTMLButtonElement>("attach");
@@ -818,6 +819,7 @@ function setBusy(on: boolean): void {
   micBtn.disabled = on;
   newChatBtn.disabled = on;
   forgetBtn.disabled = on;
+  memoryBtn.disabled = on;
   refreshInput();
 }
 
@@ -1233,6 +1235,12 @@ newChatBtn.addEventListener("click", async () => {
   renderWelcome();
   chatEl.scrollTop = 0;
   input.focus();
+});
+
+// What the bot remembers about this visitor, as a numbered list they can correct ("মুছুন 2"): src/memory/view.ts.
+memoryBtn.addEventListener("click", () => {
+  if (busy) return;
+  void send(t("memoryCommand"));
 });
 
 forgetBtn.addEventListener("click", () => {

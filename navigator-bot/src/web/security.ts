@@ -9,7 +9,13 @@ import { userKey } from "../memory/store.ts";
 import { logger } from "../ops/logger.ts";
 
 export const COOKIE = "nav_sid";
+/** How long a passed bot check lasts: after that the page passes it again (POST /api/session). */
 export const SESSION_SECONDS = 24 * 3600;
+/**
+ * How long the browser keeps the cookie, counted from the last bot check. A new check within this time keeps
+ * the same session id, so the bot still remembers a visitor who comes back days later (src/server.ts).
+ */
+export const MEMORY_SECONDS = 30 * 24 * 3600;
 export const DEFAULT_TRUSTED = "127.0.0.0/8,::1/128,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,fc00::/7";
 export const TURNSTILE_VERIFY = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
@@ -18,17 +24,22 @@ function sign(secret: string, sid: string, ts: string): string {
   return createHmac("sha256", key).update(`${sid}.${ts}`).digest("hex");
 }
 
-export function newSessionCookie(secret: string, nowS = Math.floor(Date.now() / 1000)): string {
-  const sid = randomBytes(18).toString("base64url");
+/** A signed cookie value: a new random session id, or `sid` again (a returning visitor, see rememberedId). */
+export function newSessionCookie(
+  secret: string,
+  nowS = Math.floor(Date.now() / 1000),
+  sid = randomBytes(18).toString("base64url"),
+): string {
   const ts = String(nowS);
   return `${sid}.${ts}.${sign(secret, sid, ts)}`;
 }
 
-/** The session id in a cookie value, if we signed it less than a day ago. */
-export function sessionId(
+/** The session id in a cookie value we signed less than `maxAge` seconds ago. */
+function signedId(
   secret: string,
   value: string | undefined,
-  nowS = Date.now() / 1000,
+  nowS: number,
+  maxAge: number,
 ): string | undefined {
   const parts = (value ?? "").split(".");
   if (parts.length !== 3) return undefined;
@@ -37,7 +48,25 @@ export function sessionId(
   const expected = Buffer.from(sign(secret, sid, ts));
   if (!timingSafeEqual(expected, Buffer.from(sig))) return undefined;
   const age = nowS - Number(ts);
-  return age >= 0 && age < SESSION_SECONDS ? sid : undefined;
+  return age >= 0 && age < maxAge ? sid : undefined;
+}
+
+/** The session id, if the cookie's bot check is less than a day old: what chatting needs. */
+export function sessionId(
+  secret: string,
+  value: string | undefined,
+  nowS = Date.now() / 1000,
+): string | undefined {
+  return signedId(secret, value, nowS, SESSION_SECONDS);
+}
+
+/** The session id of a visitor who passed a bot check in the last 30 days: kept when they pass a new one. */
+export function rememberedId(
+  secret: string,
+  value: string | undefined,
+  nowS = Date.now() / 1000,
+): string | undefined {
+  return signedId(secret, value, nowS, MEMORY_SECONDS);
 }
 
 export function trustedProxies(list: string | undefined): BlockList {

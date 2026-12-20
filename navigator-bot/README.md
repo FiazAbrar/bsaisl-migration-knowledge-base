@@ -40,7 +40,9 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
    as if typed; a photo or PDF goes to the document check. Anything else (sticker, video) → "please send
    text" in Bangla and English.
 2. Commands: `help` (examples of what to ask, with buttons for the company and visa checks on WhatsApp and
-   Telegram), `reset`, `delete my data` (also in Bangla, and `/start`, `/help`, `/reset`, `/delete` on Telegram).
+   Telegram), `my info` (what the bot remembers, numbered; `remove 2` deletes one wrong fact), `reset` (a new
+   chat that keeps the profile card), `delete my data` (everything) (also in Bangla, and `/start`, `/help`,
+   `/memory`, `/reset`, `/delete` on Telegram).
    **Language:** answers are in Bangla unless the person asks for English ("English please", "reply in English",
    "english e bolen", "ইংরেজিতে বলুন"); the choice is kept (`users.reply_lang`) until they ask for Bangla or reset.
    A question about English ("do I need an English test?") changes nothing (`src/conversation/language.ts`).
@@ -60,7 +62,10 @@ the AI sees a short profile card about the person, a running summary of older me
 messages as fit `HISTORY_TOKENS` (`src/ai/models.ts`). After each reply, a small model updates the profile card and folds
 messages that no longer fit into the summary. Guide text is never kept in the history; it is read fresh
 for every question. Retention: messages 90 days, the person (profile, summary) 12 months after
-their last message, checked daily. "delete my data" removes everything at once. See `docs/PRIVACY.md`
+their last message, checked daily. "delete my data" removes everything at once; `reset` and the web page's
+"New chat" delete the messages, the summary and the bot's notes of what it told them, but keep the rest of the
+profile card. The person can see the card (`my info`, `আমার তথ্য`, `/memory`, the web page's "What you
+remember") and remove one wrong fact (`remove 2`, `মুছুন ২`), made by code with no AI call (`src/memory/view.ts`). See `docs/PRIVACY.md`
 (also served at `/privacy`).
 
 **Reliability.** Each message is written to an inbox before it is answered and removed once the reply is
@@ -207,9 +212,11 @@ over the AI SDK's message stream protocol (`src/server.ts` → Chat SDK's web ad
 
 - **Bot check.** Before going public, create a free Cloudflare Turnstile widget for the domain (Cloudflare
   dashboard > Turnstile > Add widget, mode "Managed") and set `TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY`.
-- **Sessions.** A visitor gets a signed cookie (`nav_sid`, 24 hours, HttpOnly, SameSite=Strict). Each session
-  counts as one user for limits and memory. "New chat" and "Delete my data" work like `reset` and
-  `delete my data`. Requests from other websites are refused.
+- **Sessions.** A visitor gets a signed cookie (`nav_sid`, HttpOnly, SameSite=Strict). The bot check in it lasts
+  24 hours; the browser keeps the cookie 30 days from the last check, and a new check within that time keeps
+  the same session id, so the bot remembers a visitor who comes back (`MEMORY_SECONDS`, `src/web/security.ts`).
+  Each session id counts as one user for limits and memory. "New chat", "What you remember" and "Delete my data"
+  work like `reset`, `my info` and `delete my data`. Requests from other websites are refused.
 - **Behind a proxy** (Render, ngrok, Cloudflare) set `PROXY_IP_HEADER`, or every visitor shares one IP limit.
   The header is believed only from `TRUSTED_PROXIES` (default: this machine and private networks).
 - **Checks and files.** "Check before you pay" buttons start the company and visa checks. The 📎 button (and

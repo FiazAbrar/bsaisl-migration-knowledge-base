@@ -36,8 +36,9 @@ import {
   clientIp,
   ipKey,
   isTrustedPeer,
+  MEMORY_SECONDS,
   newSessionCookie,
-  SESSION_SECONDS,
+  rememberedId,
   sameSite,
   sessionId,
   trustedProxies,
@@ -324,12 +325,15 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         ) {
           return c.json({ error: "bot_check" }, 403);
         }
-        setCookie(c, COOKIE, newSessionCookie(config.webSessionSecret), {
+        // A visitor back within 30 days keeps their session id, so the bot still remembers them; "Delete my data"
+        // erases what is kept under it. The cookie lives 30 days from this check, renewed at each new one.
+        const returning = rememberedId(config.webSessionSecret, getCookie(c, COOKIE));
+        setCookie(c, COOKIE, newSessionCookie(config.webSessionSecret, undefined, returning), {
           httpOnly: true,
           secure: isHttps(c),
           sameSite: "Strict",
           path: "/",
-          maxAge: SESSION_SECONDS,
+          maxAge: MEMORY_SECONDS,
         });
         return c.json({ ok: true });
       },
