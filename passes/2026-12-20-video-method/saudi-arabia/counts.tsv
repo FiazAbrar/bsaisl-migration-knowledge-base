@@ -1,0 +1,41 @@
+count_id	doc	phrase
+sa-freevisa-men	countries/saudi-arabia/doc.md	We counted {n} men with no trade, or none they went for
+sa-freevisa-men	countries/saudi-arabia/doc.md	of {n} men with no trade who told their story on video
+sa-freevisa-nojob	countries/saudi-arabia/doc.md	**No job waiting ({n}):**
+sa-freevisa-nojob	countries/saudi-arabia/doc.md	on video, {n} had no job waiting
+sa-freevisa-status	countries/saudi-arabia/doc.md	**Lost his status after paying for it ({n}):**
+sa-freevisa-working	countries/saudi-arabia/doc.md	**Working when filmed ({n}):**
+sa-cleaners	countries/saudi-arabia/doc.md	We counted {n} men who cleaned or were put to cleaning, 2018 to 2025
+sa-cleaners-spoke	countries/saudi-arabia/doc.md	2018 to 2025: {n} who spoke on video and the brother of one of them
+sa-cleaners-pay	countries/saudi-arabia/doc.md	Pay was given for {n} of them
+sa-cleaners-pay-low	countries/saudi-arabia/doc.md	**SR 400 to 650, {n} of the 6:**
+sa-cleaners-pay-high	countries/saudi-arabia/doc.md	food their own, {n} of the 6:**
+sa-cleaners	global/jobs/doc.md	We counted {n} men who cleaned in Saudi Arabia or were put to cleaning
+sa-cleaners-spoke	global/jobs/doc.md	{n} who spoke on video and the brother of one
+sa-cleaners-pay	global/jobs/doc.md	{W} of them gave their pay:
+sa-cleaners-pay	global/jobs/doc.md	{W} cleaners on video gave their own basic pay
+sa-cleaners-pay-low	global/jobs/doc.md	gave their own basic pay; {w} got SR 400 to 650
+sa-cleaners-pay-low	global/jobs/doc.md	{n} of the 6 got SR 400 to 650 a month
+sa-cleaners-promise	global/jobs/doc.md	{n} of the 6 said what they had been told
+sa-cleaners-wait	global/jobs/doc.md	{n} of the 6 waited six weeks to two months
+sa-cleaners-ontime	global/jobs/doc.md	All {n} who said whether pay came on time said it did
+sa-house-women	countries/saudi-arabia/doc.md	We counted {n} women who told their own story of house work in Saudi Arabia on video
+sa-house-women-there	countries/saudi-arabia/doc.md	the {n} who film themselves are still there
+sa-house-women-there	countries/saudi-arabia/doc.md	**Still there, years in ({n}):**
+sa-house-women-good	countries/saudi-arabia/doc.md	**A good house, then home ({n}):**
+sa-house-women-home	countries/saudi-arabia/doc.md	**Home after abuse or unpaid months ({n}):**
+sa-house-women-home	countries/saudi-arabia/doc.md	of the {n} who came home said all or part of their pay was never paid
+sa-house-women-others	countries/saudi-arabia/doc.md	12 of the {n} filmed by TV channels
+sa-house-women-unpaid	countries/saudi-arabia/doc.md	{n} of the 12 who came home said all or part
+sa-house-women	global/jobs/doc.md	We found {n} women on video who told their own story of a Saudi house
+sa-house-women-there	global/jobs/doc.md	{n} were still at work when they spoke
+sa-house-women-home	global/jobs/doc.md	The other {n} came home after abuse or unpaid pay
+sa-house-women-unpaid	global/jobs/doc.md	{n} of the 12 said all or part of their pay was never paid
+sa-shops	countries/saudi-arabia/doc.md	We counted {n} men, 2019 to 2026, and none who works inside a warehouse
+sa-drivers	countries/saudi-arabia/doc.md	We counted {n} men on house-driver visas who told their own story on video
+sa-shoppump-employer	global/jobs/doc.md	Of the {n} shop and pump workers on video who said who employs them
+sa-shoppump-employer	global/jobs/doc.md	3 of the {n} who said who employs them came through a supplier
+sa-shoppump-supplier	global/jobs/doc.md	who said who employs them, {n} came through a labour supplier
+sa-shoppump-supplier	global/jobs/doc.md	{n} of the 4 who said who employs them came through a supplier
+sa-shoppump-pay	global/jobs/doc.md	Of the {n} shop and pump workers on video who gave their own pay
+sa-shoppump-hours	global/jobs/doc.md	All {n} who gave their hours worked 11 or 12 hours a day

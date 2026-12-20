@@ -10,13 +10,17 @@ The method in `METHOD-videos.md` applied to `countries/saudi-arabia/doc.md`, 20 
 
 ## First-hand people counted per road
 
+Counts come from `tools/video_counts.py` (tags in the `counts` column of `claims.csv`, phrases in `counts.tsv`); the jobs guide uses the same counts for the same groups.
+
 | Road | People | Who is missing |
 |---|---|---|
-| Free, labourer and load-unload visas | 14 men (1 said his visa named load-unload) | men who paid and never left; a man on a load-unload visa with a named employer |
-| House work | 17 women (4 there now, 1 good house, 12 home after abuse or unpaid months) | what any woman paid; women who went in 2026 |
-| Cleaning | 8 men (5 gave pay: SR 400 to 650) | women, office cleaners, anyone who came home |
+| Free, labourer and load-unload visas | 11 men (4 no job waiting, 2 lost status after paying, 5 working; none said his visa named load-unload) | men who paid and never left; a man on a load-unload visa through OEP with a named employer |
+| House work | 17 women (4 there now, 1 good house, 12 home; 7 of the 12 unpaid for some or all months) | women who went in 2026; only one said what she paid |
+| Cleaning | 8 men (7 spoke, 1 brother; 6 gave pay: 4 on SR 400 to 650, 2 on SR 1,000 and 1,100 with own food) | women, office cleaners, anyone who came home |
 | Shops and warehouses | 5 men (0 inside a warehouse) | anyone on a warehouse or packing visa |
 | House drivers | 4 men (0 gave own pay) | anyone who came home; any price paid |
+
+Changed after the 20 December check (`../check.md`): Kawsar left the free-visa count (visa not stated); Independent TV's returnees count as one person (unnamed speakers); Real Life Ujjal left it too (his SR 7,000 is an estimate, not his own case) and the McDonald's supply worker joined it; the second Probash Barta and second Prothom Alo women got their own ids; the two cleaners on SR 1,000 and SR 1,100 were added to the pay count; Bin Mishal Official's owner is labelled as running Bin Mishal Travels (`sells`).
 
 ## Left open
 

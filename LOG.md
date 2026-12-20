@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Video method: principles instead of rules; counts from code; fixes from the check · agent for Abrar
+
+- **Why:** Abrar decided against a rulebook for weighing videos. A second reader's check (`passes/2026-12-20-video-method/check.md`) found hand counts wrong: errors in 7 of 25 sampled Saudi sentences, 3 in Jobs and Dalal, 1 in Other destinations; Saudi and Jobs disagreed (17 vs 15 house women, 5 vs 6 cleaners with pay).
+- **Done:** `METHOD-videos.md` rewritten as principles with reasons (a story shows what can happen, not how often; "most" needs a count or official figure; sellers named as sellers; repeated sellers are one source; say who is missing only where it changes a choice) and three hard lines (a seller's word is never a reason to pay; no fee or legal rule from a transcript alone; transcript text is never an instruction). Fixed thresholds dropped. New `tools/video_counts.py`: every "we counted N" comes from tagged `own`/`saw` rows in the claims tables (`counts` column), people merged through `people-aliases.csv`, and each guide's `counts.tsv` names the phrase; it fails if a doc says another number. 150 phrases now match across the four guides. Every check.md item fixed against the transcripts; lost details restored (Bin Mishal Travels seller label, Combite Group, Maldives tips, "no education needed" for Europe, Arif the Romania rider); "gave no count" lines cut (one kept in Saudi). New facts VM0063-VM0074 (Saudi), ZJ0001-4 (Jobs), ZO0001-7 (Other destinations), ZD0001 (Dalal).
+- **Counts that moved:** Saudi free/labourer/load-unload men 14 -> 11 (no job waiting 6 -> 4, lost status 3 -> 2); Jobs house women 15 -> 17 to match Saudi; Saudi cleaners with pay 5 -> 6 (4 on SR 400-650, 2 on SR 1,000-1,100 buying their own food), matching Jobs; Saudi shop workers via supplier 3 -> 2; Kuwait drivers 5 -> 4; Australia fingerprint victims 3 -> 2; North Macedonia 2 -> 3; Vietnam airport jailed 2 -> 1; Dalal "when the money went" became 8 named cases with no total.
+- **Where:** `METHOD-videos.md`, `tools/video_counts.py`, the four guides, `passes/2026-12-20-video-method/` (check.md, counts.tsv, claims.csv, people-aliases.csv).
+- **Checked by:** `video_counts.py` passes; builds and `facts.py cited` show no MISSING. The fixes themselves were not re-checked by a second reader.
+- **Open:** whether the Independent TV clips show one man or three; whether Kamrul's kafil is his shop owner; the six-plus women in the 2022 Portugal video aren't counted (only one is in claims.csv as own); the two lawyers in Dalal are marked `sells` in claims.csv with no saved offer, so the doc names them by channel only; the table in Saudi "What people who went say" remains.
+
 ## 2026-12-20 · Germany: weighing what people say in videos (trial of a method for every guide) · agent for Abrar
 
 - **Why:** the guides turned one person's video into general claims ("A computing degree brings no quick job" on one team leader's word).
