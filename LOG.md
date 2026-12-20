@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Web page: no new-chat button · agent for Abrar
+
+- **Done:** removed the "+" (new chat) button from the page's top bar: one browser keeps one thread. "Delete my data" still clears it.
+- **Checked by:** npm run check; web build.
+- **Open:** none.
+
 ## 2026-12-20 · Visa and company checks: one folder, started from what people say, "can't check" said at once · agent for Angkon-Dutta-Joy
 
 - **Why:** the user asked for (1) both checks in one folder, (2) a better API design for speed and accuracy, (3) a check started from what the person means, not only set words, and (4) a check that first sees whether that country can be checked, and says so at once if not.

@@ -21,7 +21,6 @@ export const TOPICS = [
 const STRINGS = {
   en: {
     title: "Probash",
-    newChat: "New chat",
     skip: "Skip to the message box",
     langButton: "বাংলা",
     langLabel: "Switch to Bangla",
@@ -155,7 +154,6 @@ const STRINGS = {
   },
   bn: {
     title: "প্রবাস",
-    newChat: "নতুন চ্যাট",
     skip: "বার্তা লেখার জায়গায় যান",
     langButton: "English",
     langLabel: "ইংরেজিতে দেখুন",
