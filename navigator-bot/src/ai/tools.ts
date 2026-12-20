@@ -17,6 +17,7 @@ import { courseResults, officesNear } from "./near.ts";
 import { readPage } from "./open-page.ts";
 import { costsOf, howToRegister, papersFor } from "./papers.ts";
 import { HOW_TO_TELL, passageLine, peopleLike, tellNow } from "./people-like-you.ts";
+import { type News, type NewsLine, newsBlock } from "./trusted-news.ts";
 import { searchWeb, withoutPhones } from "./web-search.ts";
 import { isRare, whoHires } from "./who-hires.ts";
 
@@ -53,6 +54,12 @@ export interface ToolSession {
   askedBefore?: string[];
   /** What the web searches cost. */
   searchCost?: number;
+  /** The search of trusted sites for what is new (trusted-news.ts), started with the answer. */
+  news?: Promise<News>;
+  /** The lines handed to the model with the guide text, once. */
+  newsGiven?: string[];
+  /** The lines themselves, in the order shown, so code can link the ones the reply used (news-line.ts). */
+  newsLines?: NewsLine[];
   /** Searches made and pages opened, against their limits. */
   searches?: number;
   pagesOpened?: number;
@@ -304,6 +311,47 @@ export function alreadyAsked(questions: readonly string[]): string {
     `\n\nAlready asked in earlier replies: ${questions.map((q) => `«${q}»`).join("; ")}. Unless their messages since ` +
     "answered it, it is still open: don't ask it again, in other words or in another language. End with a different " +
     "question only if its answer would change your advice now; otherwise end without one."
+  );
+}
+
+/** How long into an answer the news search is still waited for; after that the model writes without it. */
+const NEWS_WAIT_MS = 14_000;
+
+/**
+ * What the trusted sites say is new, with the first sections opened: the search was started with the answer, so by now
+ * it has usually come back. Given once an answer, and only if a line survived (trusted-news.ts keptLines).
+ */
+async function newerThanTheGuides(session: ToolSession): Promise<Record<string, unknown>[]> {
+  if (!session.news || session.newsGiven) return [];
+  session.newsGiven = [];
+  const left = NEWS_WAIT_MS - (Date.now() - (session.startedAt ?? Date.now()));
+  let timer: Parameters<typeof clearTimeout>[0];
+  const news = await Promise.race([
+    session.news,
+    new Promise<undefined>((resolve) => {
+      timer = setTimeout(resolve, Math.max(0, left));
+    }),
+  ]);
+  clearTimeout(timer);
+  if (!news || news.lines.length === 0) return [];
+  session.newsGiven = news.lines.map((l) => l.url);
+  session.newsLines = news.lines;
+  session.seen.push(news.lines.map((l) => `${l.date} ${l.url} ${l.says}`).join("\n"));
+  session.sections.push(`news: ${news.query}`);
+  return [newsBlock(news)];
+}
+
+/**
+ * Said last when news lines were given: the first live test used a line and left its id out, so no link was shown
+ * (20 Dec 2026).
+ */
+function newsIds(session: ToolSession): string {
+  const n = session.newsLines?.length ?? 0;
+  if (n === 0) return "";
+  const ids = session.newsLines?.map((_l, i) => `[NW${i + 1}]`).join(", ");
+  return (
+    `\n\nIf a sentence says something from the newer lines (${ids}), it must end with that line's id, like "[NW1]", ` +
+    "even if the guide says it too: code turns the id into a numbered link the person can open. No id, no link."
   );
 }
 
@@ -750,8 +798,9 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: L
           ...(starting || asked
             ? []
             : aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])])),
+          ...(await newerThanTheGuides(session)),
           {
-            before_you_write: BEFORE_YOU_WRITE + alreadyAsked(session.askedBefore ?? []),
+            before_you_write: BEFORE_YOU_WRITE + alreadyAsked(session.askedBefore ?? []) + newsIds(session),
           },
           // Last, because what comes last is followed best.
           ...(await peopleThere(kb, session, case_words ?? [])),

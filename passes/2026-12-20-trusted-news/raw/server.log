@@ -1,0 +1,37 @@
+{"level":40,"time":"2026-12-20T13:37:50.675Z","service":"navigator-bot","msg":"The web chat is on without a bot check: set TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY before going public"}
+{"level":30,"time":"2026-12-20T13:37:53.337Z","service":"navigator-bot","guides":34,"sections":4163,"msg":"Guides loaded"}
+{"level":30,"time":"2026-12-20T13:37:53.339Z","service":"navigator-bot","component":"chat","args":[],"msg":"Initializing chat instance..."}
+{"level":30,"time":"2026-12-20T13:37:53.339Z","service":"navigator-bot","component":"chat","args":[{"adapters":["web"]}],"msg":"Chat instance initialized"}
+{"level":30,"time":"2026-12-20T13:37:53.372Z","service":"navigator-bot","port":8011,"channels":["web"],"database":"pglite","msg":"Navigator bot is listening"}
+{"level":30,"time":"2026-12-20T13:38:14.383Z","service":"navigator-bot","country":"Malaysia","returned":8,"kept":[],"costUsd":0.0077903,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:38:21.081Z","service":"navigator-bot","steps":2,"inputTokens":246751,"cacheReadTokens":114186,"cacheWriteTokens":132559,"outputTokens":1706,"costUsd":0.135482925,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:38:21.111Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Malaysia","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:38:21.122Z","service":"navigator-bot","firstTextMs":9175,"totalMs":11794,"shown":728,"final":728,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T13:38:39.422Z","service":"navigator-bot","country":"Saudi Arabia","returned":8,"kept":[],"costUsd":0.0083322,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:38:45.584Z","service":"navigator-bot","steps":2,"inputTokens":247824,"cacheReadTokens":227948,"cacheWriteTokens":19870,"outputTokens":1691,"costUsd":0.02804665,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:38:45.592Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Saudi Arabia","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:38:45.597Z","service":"navigator-bot","firstTextMs":12520,"totalMs":14139,"shown":1073,"final":1073,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T13:39:05.527Z","service":"navigator-bot","country":"Oman","returned":8,"kept":[],"costUsd":0.0087748,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:39:12.037Z","service":"navigator-bot","steps":2,"inputTokens":238821,"cacheReadTokens":228282,"cacheWriteTokens":10533,"outputTokens":1534,"costUsd":0.021835225,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:39:12.059Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Oman","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:39:12.077Z","service":"navigator-bot","firstTextMs":14172,"totalMs":16255,"shown":717,"final":717,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T13:39:28.793Z","service":"navigator-bot","country":"Kuwait","returned":8,"kept":[],"costUsd":0.0080954,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:39:39.690Z","service":"navigator-bot","steps":2,"inputTokens":239662,"cacheReadTokens":228283,"cacheWriteTokens":11373,"outputTokens":2698,"costUsd":0.025270275000000002,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:39:39.700Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Kuwait","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:39:39.703Z","service":"navigator-bot","firstTextMs":15938,"totalMs":17378,"shown":722,"final":722,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T13:39:56.336Z","service":"navigator-bot","country":"Italy","returned":8,"kept":[],"costUsd":0.0080513,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:40:08.332Z","service":"navigator-bot","steps":2,"inputTokens":237488,"cacheReadTokens":228277,"cacheWriteTokens":9205,"outputTokens":2865,"costUsd":0.024332475,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:40:08.347Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Italy","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:40:08.353Z","service":"navigator-bot","firstTextMs":15945,"totalMs":18401,"shown":908,"final":959,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T13:40:24.586Z","service":"navigator-bot","country":"Japan","returned":8,"kept":[],"costUsd":0.0082912,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:40:34.457Z","service":"navigator-bot","steps":2,"inputTokens":243074,"cacheReadTokens":228284,"cacheWriteTokens":14784,"outputTokens":2752,"costUsd":0.027537199999999998,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:40:34.476Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Japan","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:40:34.482Z","service":"navigator-bot","firstTextMs":14026,"totalMs":15904,"shown":708,"final":708,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T13:40:52.421Z","service":"navigator-bot","country":"UAE","returned":8,"kept":[],"costUsd":0.0081662,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:41:02.941Z","service":"navigator-bot","steps":2,"inputTokens":242211,"cacheReadTokens":228287,"cacheWriteTokens":13918,"outputTokens":2757,"costUsd":0.0270086,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:41:02.959Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"UAE","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:41:02.961Z","service":"navigator-bot","firstTextMs":15589,"totalMs":18252,"shown":916,"final":916,"replaced":false,"msg":"Live web reply"}
+{"level":30,"time":"2026-12-20T13:41:22.484Z","service":"navigator-bot","country":"Qatar","returned":8,"kept":[],"costUsd":0.008389,"msg":"Trusted news"}
+{"level":30,"time":"2026-12-20T13:41:32.604Z","service":"navigator-bot","steps":2,"inputTokens":239619,"cacheReadTokens":228271,"cacheWriteTokens":11342,"outputTokens":2683,"costUsd":0.0252128,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-20T13:41:32.610Z","service":"navigator-bot","theyAre":"asking_one_thing","redone":[],"newsFor":"Qatar","newsGiven":0,"newsUsed":[],"msg":"Reply checked"}
+{"level":30,"time":"2026-12-20T13:41:32.613Z","service":"navigator-bot","firstTextMs":17695,"totalMs":19357,"shown":835,"final":835,"replaced":false,"msg":"Live web reply"}

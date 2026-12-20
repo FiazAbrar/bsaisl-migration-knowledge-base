@@ -1,0 +1,17 @@
+-- B1 (spent so far 0.000)
+B1 phase4 t1: 200 15.6s
+B1 phase4 t2: 200 33.6s
+-- B2 (spent so far 0.054)
+B2 phase4 t1: 200 14.7s
+B2 phase4 t2: 200 24.9s
+-- B3 (spent so far 0.083)
+B3 phase4 t1: 200 25.6s
+B3 phase4 t2: 200 17.2s
+-- B4 (spent so far 0.157)
+B4 phase4 t1: 200 18.3s
+B4 phase4 t2: 200 47.7s
+-- B5 (spent so far 0.224)
+B5 phase4 t1: 200 21.5s
+-- B6 (spent so far 0.262)
+B6 phase4 t1: 200 25.3s
+DONE: spent 0.314

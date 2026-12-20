@@ -5,9 +5,15 @@
  */
 import type { Turn } from "../memory/store.ts";
 
-/** It goes through the whole way, to the clearance and the flight. */
+/**
+ * It goes through the whole way, to the clearance and the flight. In English too: without it every English reply to
+ * someone starting out was asked for again, and no later reply knew the way had been shown (20 Dec 2026).
+ */
 export function showsRoad(text: string): boolean {
-  return /ক্লিয়ারেন্স|ক্লিয়ারেন্স|ছাড়পত্র|ছাড়পত্র/u.test(text) && /ফ্লাইট|বিমান|উড়|উড়/u.test(text);
+  return (
+    /ক্লিয়ারেন্স|ক্লিয়ারেন্স|ছাড়পত্র|ছাড়পত্র|\bclearance\b/iu.test(text) &&
+    /ফ্লাইট|বিমান|উড়|উড়|\b(?:flight|fly|plane)\b/iu.test(text)
+  );
 }
 
 /** The way to the plane has been laid out in an earlier reply. */
@@ -39,8 +45,11 @@ const ALL_OF_IT =
  */
 export function asksForIt(message: string, turns: readonly Turn[]): boolean {
   if (PAPERS.test(message)) return !IS_IT_REAL.test(message);
-  if (!roadShown(turns) || ASKS_MONEY.test(message) || HAS_MORE.test(message)) return false;
-  return ALL_OF_IT.test(message) || (ASKS.test(message) && !WHAT_NEXT.test(message));
+  if (!roadShown(turns) || HAS_MORE.test(message)) return false;
+  // "Everything at once, with the costs" names money and is still a request for everything: taken for someone
+  // starting out, it got "first register on OEP" and no agency charge (test of 20 Dec 2026).
+  if (ALL_OF_IT.test(message)) return true;
+  return !ASKS_MONEY.test(message) && ASKS.test(message) && !WHAT_NEXT.test(message);
 }
 
 /** They were shown the steps, and this answers the question at the end of them ("I work in a shop in Cumilla"). */
@@ -56,7 +65,8 @@ export function wantsToGo(question: string): boolean {
 const ASKS_MONEY =
   /খরচ|বেতন|কত|koto|দাম|ধার|ঋণ|লোন|(?:টাকা|taka)\s*(?:lag|dit|dib|dei|লাগ|দিতে|দেব)|khoro?ch|beton|salary|cost|loan|\brin\b|dhar|lakh|lak\b/iu;
 const body = (reply: string) => reply.split(/^[ \t]*\**[ \t]*(?:সূত্র|Source)/mu)[0] ?? reply;
-const bullets = (text: string) => (text.match(/^\s*[-•*]\s/gm) ?? []).length;
+/** Lines of a list, numbered ones too: a reply may write its list either way. */
+const bullets = (text: string) => (text.match(/^\s*(?:[-•*]|\d+\.)\s/gm) ?? []).length;
 
 /** They want everything at once, so what it costs belongs in the reply too. */
 export function wantsAll(message: string): boolean {

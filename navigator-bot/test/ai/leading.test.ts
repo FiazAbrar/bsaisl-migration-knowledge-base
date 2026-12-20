@@ -54,6 +54,12 @@ describe("someone finding their way", () => {
     expect(asksForIt("visa r kagoj asol kina kivabe bujhbo?", shown)).toBe(false);
     expect(asksForIt("ami building dhalai er kaj kori", shown)).toBe(false);
     expect(asksForIt("ek dalal 5 lakh chay, dibo?", shown)).toBe(false);
+    // 20 Dec 2026: naming the costs made "everything at once" someone starting out.
+    expect(asksForIt("shob eksathe bolen, khoroch shoho", shown)).toBe(true);
+    expect(wantsAll("shob eksathe bolen, khoroch shoho")).toBe(true);
+    expect(asksForIt("koto khoroch hobe?", shown)).toBe(false);
+    const numbered = "কাগজের তালিকা:\n1. NID\n2. পাসপোর্ট\n3. সনদ\n4. চুক্তি\n5. মেডিকেল\n\nপাসপোর্ট আগে।";
+    expect(hasTheList("shob eksathe bolen, khoroch shoho", [turn("bot", numbered)])).toBe(true);
   });
 
   it("leads someone who has only heard that the money is good", () => {
