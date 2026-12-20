@@ -209,7 +209,7 @@ describe("MessageHandler", () => {
   it("posts an answer that offers numbered choices without buttons under it", async () => {
     const { handler, posted, thread } = setup(ai(CHOICES));
     await handler.answer(thread as never, msg(`h${n}`, "saudi"), `whatsapp:in-${n}`);
-    expect(posted).toHaveLength(1);
+    expect(JSON.stringify(posted)).not.toContain('"id":"choice"');
     // Sent without its source line (the heading path means nothing to the person); saved with it.
     expect((posted[0] as { markdown: string }).markdown).toBe(
       "উত্তর।\n\nমেডিকেল জানতে **1** লিখুন, ভিসা জানতে **2**।",
