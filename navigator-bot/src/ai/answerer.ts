@@ -58,6 +58,8 @@ export interface AiAnswererOptions {
   providerOptions?: Record<string, Record<string, unknown>>;
   /** How freely words are picked (models.ts); the provider's default when not given. */
   temperature?: number;
+  /** After reading guide text, the model must open a source or say why what it read is enough (factory.ts turns it on). */
+  decideSources?: boolean;
 }
 
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
@@ -179,6 +181,7 @@ export class AiAnswerer implements Answerer {
 
   async answer(input: AnswerInput): Promise<Answer> {
     const session: ToolSession = {
+      ...(this.opts.decideSources ? { decideSources: true } : {}),
       seen: [],
       startedAt: Date.now(),
       sections: [],
@@ -376,6 +379,15 @@ export class AiAnswerer implements Answerer {
         // A second try after a reply that opened nothing starts by opening sections: asked nicely, it didn't always.
         ...(mustRead && stepNumber === 0
           ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
+          : {}),
+        // Once guide text has been read, the model decides out loud whether to open a source behind it: offered as a
+        // choice, it never looked (20 Dec 2026). It may open one, or say in a line why what it read is enough.
+        ...(session.decideSources &&
+        !session.sourcesDecided &&
+        session.ids.length > 0 &&
+        stepNumber > 0 &&
+        stepNumber < MAX_STEPS - 2
+          ? { activeTools: ["open_source", "sources_enough"] as never, toolChoice: "required" as const }
           : {}),
       }),
       ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),

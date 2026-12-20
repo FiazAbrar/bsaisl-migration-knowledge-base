@@ -20,6 +20,10 @@ import { searchWeb, withoutPhones } from "./web-search.ts";
 import { isRare, whoHires } from "./who-hires.ts";
 
 export interface ToolSession {
+  /** Whether the model has decided, this answer, to open a source or that what it read is enough (answerer.ts). */
+  sourcesDecided?: boolean;
+  /** Whether this answer has the decision step, and so the sources_enough tool. */
+  decideSources?: boolean;
   /** Text of everything the tools returned for this question. */
   seen: string[];
   /** Heading paths of the sections opened, in order (for the logs). */
@@ -527,6 +531,7 @@ function sourceTool(kb: KnowledgeBase, session: ToolSession) {
         ),
     }),
     execute: async ({ ref }) => {
+      session.sourcesDecided = true;
       logger.info({ ref }, "open_source");
       session.sections.push(`source: ${ref}`);
       const source = await openSource(kb, ref).catch(() => ({ error: "This source can't be read now." }));
@@ -551,12 +556,28 @@ function sourceTool(kb: KnowledgeBase, session: ToolSession) {
   });
 }
 
+function sourcesEnoughTool(session: ToolSession) {
+  return tool({
+    description:
+      "Say that what you have read is enough to answer this person well, so no source needs opening: the facts that " +
+      "matter are official, clear and complete for their case. Call open_source instead when any fact that matters " +
+      "is thin, from news or a video, doubtful, conflicting, or missing its how.",
+    inputSchema: z.object({ why: z.string().min(3).max(300).describe("In one line, why it is enough.") }),
+    execute: async ({ why }) => {
+      session.sourcesDecided = true;
+      logger.info({ why }, "sources_enough");
+      return { ok: true };
+    },
+  });
+}
+
 /** The tools for one answer. `searcher` is the model that searches the web; without one, the web is closed. */
 export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: LanguageModel) {
   return {
     ...(kb.clearances.rows.length > 0 ? { who_hires: whoHiresTool(kb, session, searcher) } : {}),
     ...(kb.people.length > 0 ? { people_like_you: peopleTool(kb, session) } : {}),
     open_source: sourceTool(kb, session),
+    ...(session.decideSources ? { sources_enough: sourcesEnoughTool(session) } : {}),
     ...(searcher ? { web_search: webSearchTool(searcher, session), open_page: openPageTool(session) } : {}),
     read_sections: tool({
       description:

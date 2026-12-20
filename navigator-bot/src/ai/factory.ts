@@ -50,6 +50,7 @@ export function createAnswerer(config: Config, deps: { store: MemoryStore; guard
     search: openRouterSearchModel(apiKey, MODELS.search),
     timeoutMs: ai.timeoutMs,
     ...(ai.reasoningTokens > 0 ? {} : { temperature: ANSWER_TEMPERATURE }),
+    decideSources: true,
   });
   const afterAnswer = createMemoryUpdater({
     model: openRouterModel(apiKey, ai.smallModel),
