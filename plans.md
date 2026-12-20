@@ -57,6 +57,37 @@ The idea:
 
 To decide first: who makes the calls and walk-throughs, whether insider answers can be cited and how, which insiders we can reach (BRAC's Migration Programme first?), where the tracker lives, and how much must land before 3 December.
 
+## Bot: documents in and out
+
+People going abroad deal in papers (visas, demand letters, contracts, BMET permission letters, complaint letters), so the bot takes documents in and could give documents back.
+
+**Reading what people send (in use since 20 Dec 2026).** A photo, screenshot or PDF sent on the web page, WhatsApp or Telegram goes to the answering model as part of the person's message, with their caption and the conversation (LOG.md, 20 Dec). The file is never stored; the history keeps "[Sent a photo]" or "[Sent a PDF]". The older fixed document check (`navigator-bot/src/checks/documents/`) now runs only for the company and visa checks' screenshot steps and `POST /api/v1/document`. Open: not yet tried on real phone photos of real papers; a phone number read off a paper isn't checked.
+
+Still true on current code from the 6 Dec review of the fixed checks (`passes/2026-12-06-bot-review/` on the closed PR #19 branch `bot-ai`; rechecked 21 Dec):
+- A closed company is hidden when the typed name differs from the register's: `src/checks/company/service.ts` returns "couldn't confirm" on a name mismatch before it looks at the status.
+- Any HTTP 400 from the Belarus register counts as "no such company", a red flag (`src/checks/company/sources/by-grp.ts`).
+- In the fixed document check (`src/checks/documents/assess.ts`, behind `/api/v1/document`): every taka line on a paper is added up, so a receipt's "Total" line counts twice against the fee cap; a paper naming only the Bangladeshi agency gets the agency checked as the employer.
+
+**Giving documents back: paused since 18 Dec 2026, waiting for Abrar.** For example a filled complaint letter to BMET, or a one-page PDF of the person's own path (steps, costs, contacts). A PDF suits WhatsApp and Telegram and opens on a cheap phone without an account.
+
+**What people have to prepare, from the guides (4 Dec).** All 29 guides then on main were read for every document a worker or family must write, fill in, sign or get made: 1,497 mentions, merged into 100 kinds of document (`passes/2026-12-04-bot-documents/merged.md`, with the raw lists by region). Two kinds matter for the bot:
+
+- **Letters the bot could draft** (32 kinds), in the person's own words. Most common, with the number of guides that need it and whether a guide gives wording:
+  - Complaint to BMET (Bureau of Manpower, Employment and Training) about an agency or broker: 20 guides; sample in Kuwait (Scams).
+  - Family's application to bring a body home or bury abroad: 16; sample in Malaysia (If a worker dies).
+  - Request to the Bangladesh embassy's labour wing: 12; templates in Saudi Arabia, UAE, Maldives, Cambodia.
+  - Complaint to the Ministry of Expatriates' Welfare: 10; samples in Malaysia.
+  - Written wage demand to the employer: 8; full wording in Maldives and Italy.
+  - Wage Earners' Welfare Board application for unpaid wages: 5; templates in Saudi Arabia and UAE.
+  - Needed but with no wording in any guide yet: Welfare Board legal help (18 guides), police or court case in Bangladesh (16), guardian's no-objection letter for women (13), resignation or notice to the employer (12).
+- **Official forms the bot can only walk people through** (63 kinds): OEP (Overseas Employment Platform) registration, PKB (Probashi Kallyan Bank) loans, police clearance, visa and student applications, Travel Permits, Welfare Board membership and grants. The bot gives the steps and what to bring, not the form.
+
+To decide when documents back resumes: which letters first (the six with wording in a guide are the easy start), PDF or plain text to copy, and privacy (a drafted letter carries the person's name, passport number and employer: made on request and never stored, as with reading; what `docs/PRIVACY.md` must add).
+
+## Check a recruiting agency (idea, not built)
+
+A `check_agency` lookup: given an RL licence number or name from a paper or a message, return the agency's licence record from BMET's list (`data/oep-agency-list-2026-10-28.csv`: 2,859 agencies, status, expiry, address, phone) and its BMET permission letters (`agencies/activity.csv`: job orders by country and date, posted until December 2025), with the dates of both files. It would sit next to the company check in `navigator-bot/src/checks/` (an `agency/` folder importing nothing from the rest of the bot, worded by fixed templates like `company/`), and the answering model could call it as a tool when a paper or message names an agency. Rules: compare the name too, since an RL number printed on a paper can belong to another agency; an active licence only means the agency may recruit, not that it is honest; a cancelled or expired licence is a warning sign; never rate or recommend. The licence list needs refreshing from oep.gov.bd to stay useful. A version was built on 7 Dec on the closed PR #22 (branch `bot-agentic`, `src/agencies/registry.ts`) and can be a starting point.
+
 ## Repo size
 
 The repo is about 940 MB and grows with every country, mostly from saved sources (pages and PDFs kept as evidence). Everything ever pushed stays in history, so deleting files later doesn't shrink it. Options to decide before it gets much bigger: Git LFS for PDFs, or keeping saved sources outside the repo with a checksum list in it.
