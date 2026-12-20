@@ -11,19 +11,13 @@ import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
 import { LINK_SOURCE, linkFor } from "./links.ts";
 import { readReply } from "./stream.ts";
-import { CHECKS, type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
+import { type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
 import { type TypedView, typewriter } from "./typewriter.ts";
 
 const MIN_GAP_MS = 1500; // shortest time between two sends from this page
 const REQUEST_TIMEOUT_MS = 90_000;
 const TURNSTILE_SRC = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
 const SVG_NS = "http://www.w3.org/2000/svg";
-
-interface Country {
-  slug: string;
-  en: string;
-  bn: string;
-}
 
 interface TurnstileApi {
   render(el: HTMLElement, opts: Record<string, unknown>): string;
@@ -47,30 +41,20 @@ const form = el<HTMLFormElement>("composer");
 const input = el<HTMLTextAreaElement>("composer-input");
 const sendBtn = el<HTMLButtonElement>("send");
 const statusEl = el("status");
-const langBtn = el<HTMLButtonElement>("lang-toggle");
-const langLabel = el("lang-label");
-const themeBtn = el<HTMLButtonElement>("theme-toggle");
-const sidebar = el("sidebar");
-const scrim = el("scrim");
-const menuBtn = el<HTMLButtonElement>("menu-btn");
-const menuCloseBtn = el<HTMLButtonElement>("menu-close");
-const guideChip = el<HTMLButtonElement>("guide-chip");
-const themeIcon = document.getElementById("theme-icon") as unknown as SVGUseElement;
 const newChatBtn = el<HTMLButtonElement>("new-chat");
 const forgetBtn = el<HTMLButtonElement>("forget");
 const botCheckEl = el("bot-check");
 const welcomeTpl = el<HTMLTemplateElement>("tpl-welcome");
-const sideTopics = document.querySelector<HTMLElement>('[data-topics="list"]');
-const sideChecks = document.querySelector<HTMLElement>('[data-checks="list"]');
 const attachBtn = el<HTMLButtonElement>("attach");
 const micBtn = el<HTMLButtonElement>("mic");
 const fileInput = el<HTMLInputElement>("file-input");
 const attachmentEl = el("attachment");
+const composerHome = el("composer").parentElement as HTMLElement; // the footer the message box lives in during a chat
 
-let lang: Lang = loadLang();
+// The page is in Bangla only (no language button). STR.en stays as a fallback for any missing Bangla text.
+const lang = "bn" as Lang;
 let maxChars = 20_000;
 let siteKey = "";
-let countries: Country[] = [];
 let guidesUpdated = ""; // YYYY-MM-DD from /api/config
 let busy = false;
 let lastSend = 0;
@@ -99,16 +83,6 @@ function newId(): string {
 
 // ---------- language ----------
 
-function loadLang(): Lang {
-  try {
-    const saved = localStorage.getItem("navigator.lang");
-    if (saved === "en" || saved === "bn") return saved;
-  } catch {
-    // storage blocked: fall back to Bangla
-  }
-  return "bn";
-}
-
 function t(key: StrKey, vars?: Record<string, string | number>): string {
   let s = STR[lang][key] || STR.en[key] || "";
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
@@ -127,27 +101,9 @@ function applyLang(): void {
   for (const node of document.querySelectorAll<HTMLElement>("[data-i18n-placeholder]")) {
     node.setAttribute("placeholder", t(node.dataset.i18nPlaceholder as StrKey));
   }
-  langLabel.textContent = t("langButton");
-  langBtn.setAttribute("lang", lang === "bn" ? "en" : "bn");
-  langBtn.setAttribute("aria-label", t("langLabel"));
-  renderTopics(sideTopics, "row");
-  renderChecks(sideChecks, "row");
   renderAttachment();
   renderWelcome();
-  showTheme();
 }
-
-langBtn.addEventListener("click", () => {
-  lang = lang === "bn" ? "en" : "bn";
-  try {
-    localStorage.setItem("navigator.lang", lang);
-  } catch {
-    // not saved; still applies to this visit
-  }
-  applyLang();
-  langPending = true;
-  void syncLang();
-});
 
 // Answers follow the page's language button. The choice is sent when it changes and again after "New chat"
 // or "Delete my data" (which clear it on the server); if there is no chat yet, before the first message.
@@ -160,74 +116,7 @@ async function syncLang(): Promise<void> {
   if (res?.ok) langPending = false;
 }
 
-// ---------- colour theme: follow the phone, light or dark ----------
-
-type Theme = "system" | "light" | "dark";
-const THEMES: Theme[] = ["system", "light", "dark"];
-const THEME_ICON: Record<Theme, string> = { system: "i-auto", light: "i-sun", dark: "i-moon" };
-const THEME_LABEL: Record<Theme, StrKey> = { system: "themeSystem", light: "themeLight", dark: "themeDark" };
-
-function currentTheme(): Theme {
-  const theme = document.documentElement.getAttribute("data-theme");
-  return theme === "light" || theme === "dark" ? theme : "system";
-}
-
-function showTheme(): void {
-  const theme = currentTheme();
-  themeIcon?.setAttribute("href", `#${THEME_ICON[theme]}`);
-  themeBtn.setAttribute("aria-label", t(THEME_LABEL[theme]));
-  themeBtn.setAttribute("title", t(THEME_LABEL[theme]));
-}
-
-themeBtn.addEventListener("click", () => {
-  const next = THEMES[(THEMES.indexOf(currentTheme()) + 1) % THEMES.length] ?? "system";
-  if (next === "system") document.documentElement.removeAttribute("data-theme");
-  else document.documentElement.setAttribute("data-theme", next);
-  try {
-    if (next === "system") localStorage.removeItem("navigator.theme");
-    else localStorage.setItem("navigator.theme", next);
-  } catch {
-    // not saved; still applies to this visit
-  }
-  showTheme();
-});
-
-// ---------- menu (phones): the sidebar slides in ----------
-
-const narrow = window.matchMedia("(max-width: 1023px)");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-function openMenu(): void {
-  sidebar.classList.add("open");
-  scrim.hidden = false;
-  menuBtn.setAttribute("aria-expanded", "true");
-  menuCloseBtn.focus();
-}
-
-function closeMenu(returnFocus = true): void {
-  if (!sidebar.classList.contains("open")) return;
-  sidebar.classList.remove("open");
-  scrim.hidden = true;
-  menuBtn.setAttribute("aria-expanded", "false");
-  if (returnFocus) menuBtn.focus();
-}
-
-menuBtn.addEventListener("click", openMenu);
-menuCloseBtn.addEventListener("click", () => closeMenu());
-scrim.addEventListener("click", () => closeMenu());
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") closeMenu();
-});
-narrow.addEventListener("change", () => closeMenu(false));
-
-// ---------- the country list ----------
-
-guideChip.addEventListener("click", () => {
-  const section = feed.querySelector('[data-section="countries"]');
-  if (!section) return;
-  section.scrollIntoView({ block: "center" });
-  section.querySelector<HTMLElement>(".country")?.focus({ preventScroll: true });
-});
 
 // ---------- building blocks (text only, never HTML) ----------
 
@@ -249,69 +138,6 @@ function avatar(): HTMLElement {
   return a;
 }
 
-function renderTopics(container: HTMLElement | null, kind: "row" | "card"): void {
-  if (!container) return;
-  container.replaceChildren();
-  for (const topic of TOPICS) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = kind === "row" ? "topic-row" : "topic-card";
-    b.disabled = busy;
-    const ic = document.createElement("span");
-    ic.className = "topic-icon";
-    ic.appendChild(icon(topic.icon));
-    const label = document.createElement("span");
-    label.textContent = t(`topic_${topic.id}` as StrKey);
-    b.append(ic, label);
-    b.addEventListener("click", () => {
-      closeMenu(false);
-      void send(t(`topicq_${topic.id}` as StrKey));
-    });
-    container.appendChild(b);
-  }
-}
-
-/** The check buttons: the company and visa checks start with their words; "photo" opens the file picker. */
-function renderChecks(container: HTMLElement | null, kind: "row" | "card"): void {
-  if (!container) return;
-  container.replaceChildren();
-  for (const check of CHECKS) {
-    if (check.id === "photo" && !fileMaxBytes) continue;
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = kind === "row" ? "topic-row" : "topic-card";
-    b.disabled = busy;
-    const ic = document.createElement("span");
-    ic.className = "topic-icon";
-    ic.appendChild(icon(check.icon));
-    const label = document.createElement("span");
-    label.textContent = t(`check_${check.id}` as StrKey);
-    b.append(ic, label);
-    b.addEventListener("click", () => {
-      closeMenu(false);
-      if (check.id === "photo") fileInput.click();
-      else void send(t(`check_${check.id}_cmd` as StrKey));
-    });
-    container.appendChild(b);
-  }
-}
-
-function renderCountries(container: HTMLElement): void {
-  container.replaceChildren();
-  for (const c of countries) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "country";
-    b.disabled = busy;
-    const name = lang === "bn" ? c.bn : c.en;
-    b.textContent = name;
-    b.addEventListener("click", () => void send(name));
-    container.appendChild(b);
-  }
-  const section = container.closest<HTMLElement>(".welcome-section");
-  if (section) section.hidden = countries.length === 0;
-}
-
 function formatDate(iso: string): string {
   const [y = 0, m = 1, d = 1] = iso.split("-").map(Number);
   const date = new Date(Date.UTC(y, m - 1, d));
@@ -327,20 +153,98 @@ function formatDate(iso: string): string {
   }
 }
 
-// The welcome card sits at the top of the conversation; it is rebuilt when the language changes.
+// ---------- home screen: one message box in the middle, four tasks, a few example questions ----------
+
+/** The four big tasks under the message box. "Ask" only puts the cursor in the box; "photo" needs file reading. */
+const TASKS = [
+  { id: "ask", icon: "i-bot", label: "task_ask" },
+  { id: "visa", icon: "i-passport", label: "check_visa" },
+  { id: "company", icon: "i-building", label: "task_company" },
+  { id: "photo", icon: "i-camera", label: "task_photo" },
+] as const satisfies readonly { id: string; icon: string; label: StrKey }[];
+
+// Three topics as example questions, picked once per visit so they don't jump when the language changes.
+const EXAMPLES = [...TOPICS].sort(() => Math.random() - 0.5).slice(0, 3);
+
+function renderTasks(container: HTMLElement): void {
+  container.replaceChildren();
+  for (const task of TASKS) {
+    if (task.id === "photo" && !fileMaxBytes) continue;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "home-task";
+    b.disabled = busy;
+    const ic = document.createElement("span");
+    ic.className = "home-task-icon";
+    ic.appendChild(icon(task.icon));
+    const label = document.createElement("span");
+    label.textContent = t(task.label);
+    b.append(ic, label);
+    b.addEventListener("click", () => {
+      if (task.id === "ask") input.focus();
+      else if (task.id === "photo") fileInput.click();
+      else void send(t(`check_${task.id}_cmd` as StrKey));
+    });
+    container.appendChild(b);
+  }
+}
+
+function renderExamples(container: HTMLElement): void {
+  container.replaceChildren();
+  for (const topic of EXAMPLES) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "home-chip";
+    b.disabled = busy;
+    b.textContent = t(`topicq_${topic.id}` as StrKey);
+    b.addEventListener("click", () => void send(t(`topicq_${topic.id}` as StrKey)));
+    container.appendChild(b);
+  }
+}
+
+/** True while the home screen is up: before the first message, and again after "New chat". */
+function atHome(): boolean {
+  return feed.querySelector(".home") !== null;
+}
+
+/** The message box sits in the middle of the home screen and at the bottom during a chat. */
+function placeComposer(): void {
+  const slot = feed.querySelector<HTMLElement>('.home [data-slot="composer"]');
+  const home = slot !== null;
+  document.body.classList.toggle("is-home", home);
+  const target = slot ?? composerHome;
+  if (form.parentElement !== target) {
+    const hadFocus = document.activeElement === input;
+    target.appendChild(form);
+    if (hadFocus) input.focus();
+  }
+}
+
+function leaveHome(): void {
+  feed.querySelector(".home")?.remove();
+  placeComposer();
+}
+
+// The home screen; rebuilt when the language changes, if it is showing.
 function renderWelcome(): void {
+  const old = feed.querySelector(".home");
+  if (!old && feed.childElementCount > 0) return; // a chat is under way: no home screen
   const node = welcomeTpl.content.firstElementChild?.cloneNode(true) as HTMLElement | undefined;
   if (!node) return;
   for (const w of node.querySelectorAll<HTMLElement>("[data-w]")) w.textContent = t(w.dataset.w as StrKey);
   const dateEl = node.querySelector("[data-note-date]");
   if (dateEl) dateEl.textContent = guidesUpdated ? t("noteDate", { date: formatDate(guidesUpdated) }) : "";
-  const grid = node.querySelector<HTMLElement>("[data-countries]");
-  if (grid) renderCountries(grid);
-  renderTopics(node.querySelector<HTMLElement>('[data-topics="grid"]'), "card");
-  renderChecks(node.querySelector<HTMLElement>('[data-checks="grid"]'), "card");
-  const old = feed.querySelector(".welcome");
-  if (old) old.replaceWith(node);
-  else feed.prepend(node);
+  const tasks = node.querySelector<HTMLElement>("[data-tasks]");
+  if (tasks) renderTasks(tasks);
+  const examples = node.querySelector<HTMLElement>("[data-examples]");
+  if (examples) renderExamples(examples);
+  if (old) {
+    node.style.animation = "none"; // a rebuild (new language, settings) shouldn't fade in again
+    // keep the message box: move it out before the old screen goes
+    composerHome.appendChild(form);
+    old.replaceWith(node);
+  } else feed.prepend(node);
+  placeComposer();
 }
 
 // Bold, https links, and what a phone should open with a tap (links.ts).
@@ -538,7 +442,6 @@ function addMessage(
   time.textContent = formatTime(now);
   meta.append(who, document.createTextNode("·"), time);
   if (role === "bot" && !error && navigator.clipboard) meta.appendChild(copyButton(bubble));
-  if (role === "bot" && !error) meta.appendChild(shareButton(bubble));
   if (role === "bot" && !error && canSpeak()) meta.appendChild(listenButton(bubble));
   body.append(bubble, meta);
   if (role === "bot") row.appendChild(avatar());
@@ -562,22 +465,6 @@ function fileTag(file: PendingFile): HTMLElement {
   name.textContent = file.name;
   tag.appendChild(name);
   return tag;
-}
-
-/** "Send on WhatsApp": opens WhatsApp with the answer and this page's address, for the person to send on. */
-function shareButton(bubble: HTMLElement): HTMLButtonElement {
-  const b = document.createElement("button");
-  b.type = "button";
-  b.className = "copy-btn";
-  const label = document.createElement("span");
-  label.textContent = t("share");
-  b.append(icon("i-share"), label);
-  b.addEventListener("click", () => {
-    // biome-ignore lint/performance/useDomNodeTextContent: line breaks matter in the shared text
-    const text = `${bubble.innerText.slice(0, 1800)}\n\n${location.origin}`;
-    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
-  });
-  return b;
 }
 
 /**
@@ -923,7 +810,9 @@ function refreshInput(): void {
 function setBusy(on: boolean): void {
   busy = on;
   form.setAttribute("aria-busy", on ? "true" : "false");
-  for (const b of document.querySelectorAll<HTMLButtonElement>(".country, .topic-card, .topic-row"))
+  for (const b of document.querySelectorAll<HTMLButtonElement>(
+    ".country, .topic-card, .topic-row, .home-task, .home-chip, .shell-chip",
+  ))
     b.disabled = on;
   attachBtn.disabled = on;
   micBtn.disabled = on;
@@ -1080,18 +969,6 @@ function post(path: string, body: unknown, signal?: AbortSignal): Promise<Respon
   });
 }
 
-function validCountry(c: unknown): c is Country {
-  const x = c as Country;
-  return (
-    !!x &&
-    typeof x.slug === "string" &&
-    typeof x.en === "string" &&
-    typeof x.bn === "string" &&
-    x.en.length <= 60 &&
-    x.bn.length <= 60
-  );
-}
-
 async function loadConfig(): Promise<void> {
   try {
     const res = await fetch("/api/config", { credentials: "same-origin", cache: "no-store" });
@@ -1115,11 +992,7 @@ async function loadConfig(): Promise<void> {
       const fileMax = Number(data.file_max_bytes);
       if (Number.isInteger(fileMax) && fileMax >= 0 && fileMax <= 50 * 1024 * 1024) {
         fileMaxBytes = fileMax;
-        renderChecks(sideChecks, "row");
         renderAttachment();
-      }
-      if (Array.isArray(data.countries)) {
-        countries = data.countries.filter(validCountry).slice(0, 40);
         renderWelcome();
       }
     }
@@ -1249,6 +1122,7 @@ async function send(
   setStatus("");
   setBusy(true);
   if (!silent) {
+    if (atHome()) leaveHome();
     for (const old of feed.querySelectorAll(".choices")) old.remove();
     addMessage("user", text, file ? { file } : {});
   }
@@ -1350,11 +1224,11 @@ async function send(
 
 newChatBtn.addEventListener("click", async () => {
   if (busy) return;
-  closeMenu(false);
   await send("reset", { silent: true, noNewSession: true }); // clears the server-side memory, if any
   if (lang === "en") langPending = true;
   conversationId = newId();
   setStatus("");
+  composerHome.appendChild(form); // out of the old chat before it is cleared
   feed.replaceChildren();
   renderWelcome();
   chatEl.scrollTop = 0;
