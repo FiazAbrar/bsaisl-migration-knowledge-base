@@ -8,6 +8,7 @@
  *   POST /api/chat        one web message (AI SDK stream)
  *   POST /api/lang        answers in English or Bangla, from the page's language button
  *   POST /api/rate        👍/👎 on this chat's latest answer
+ *   GET  /admin           the admin dashboard, when ADMIN_TOKEN is set (src/admin/routes.ts)
  */
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -16,10 +17,13 @@ import { serveStatic } from "@hono/node-server/serve-static";
 import { type Context, Hono } from "hono";
 import { bodyLimit } from "hono/body-limit";
 import { getCookie, setCookie } from "hono/cookie";
+import { HTTPException } from "hono/http-exception";
 import { secureHeaders } from "hono/secure-headers";
+import { ADMIN_TOKEN_MIN, registerAdmin } from "./admin/routes.ts";
 import type { Bot } from "./channels/bot.ts";
 import { TELEGRAM_PATH } from "./channels/telegram-setup.ts";
 import { BOT_ROOT, type Config } from "./config.ts";
+import type { Db } from "./db/client.ts";
 import { evidenceSecret } from "./docs/evidence.ts";
 import type { DocReader } from "./docs/reader.ts";
 import { type Guard, MAX_CHARS } from "./guard/guard.ts";
@@ -61,6 +65,8 @@ export interface ServerDeps {
   guard: Guard;
   store: MemoryStore;
   database: string;
+  /** The database itself, for the read-only admin dashboard. */
+  db?: Db;
   /** Keeps background work (answers after the webhook returned) alive; awaited on shutdown. */
   waitUntil: (task: Promise<unknown>) => void;
   fetchFn?: typeof fetch;
@@ -152,9 +158,19 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
     if (c.res.headers.get("content-type")?.startsWith("text/html")) c.header("Content-Security-Policy", CSP);
   });
   app.onError((err, c) => {
+    // A refusal meant for the client (the admin page's password prompt): its own status and headers.
+    if (err instanceof HTTPException) return err.getResponse();
     logger.error({ err: describeError(err), path: c.req.path }, "Request failed");
     return c.json({ error: "server" }, 500);
   });
+
+  // ---------- admin dashboard (only with ADMIN_TOKEN set) ----------
+  const adminToken = config.adminToken;
+  if (adminToken && deps.db) {
+    if (adminToken.length >= ADMIN_TOKEN_MIN)
+      registerAdmin(app, { db: deps.db, token: adminToken, database: deps.database });
+    else logger.warn(`ADMIN_TOKEN is shorter than ${ADMIN_TOKEN_MIN} characters: the admin dashboard is off`);
+  }
 
   // ---------- employer-check API (only with keys set) ----------
   const apiKeys = parseApiKeys(config.verifyApi.keys);

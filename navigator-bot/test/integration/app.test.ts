@@ -73,6 +73,7 @@ beforeAll(async () => {
     WHATSAPP_PHONE_NUMBER_ID: "1234567890",
     WHATSAPP_VERIFY_TOKEN: VERIFY,
     TELEGRAM_BOT_TOKEN: TG_TOKEN,
+    ADMIN_TOKEN: "test-admin-token-0123456789",
   });
   app = await buildApp({ config, memoryDatabase: true, skipTelegramSetup: true, answerer });
 });
@@ -295,6 +296,16 @@ describe("web chat", () => {
     const setCookie = again.headers.get("set-cookie") ?? "";
     expect(setCookie.split(";")[0]?.split(".")[0]).toBe(cookie.split(".")[0]);
     expect(setCookie).toContain(`Max-Age=${30 * 24 * 3600}`);
+  });
+
+  it("asks for the admin password, then shows the dashboard", async () => {
+    const closed = await app.http.request("/admin");
+    expect(closed.status).toBe(401);
+    expect(closed.headers.get("www-authenticate")).toContain("Basic");
+    const pass = Buffer.from("admin:test-admin-token-0123456789").toString("base64");
+    const open = await app.http.request("/admin", { headers: { authorization: `Basic ${pass}` } });
+    expect(open.status).toBe(200);
+    expect(await open.text()).toContain("With a memory card");
   });
 
   it("lets the page itself use the microphone, for voice messages", async () => {

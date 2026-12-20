@@ -204,6 +204,16 @@ the `/start`, `/help`, `/reset` and `/delete` menu in English and Bangla. Then o
 - One token has one webhook address: whichever copy of the bot started last (a PC or the cloud) gets the
   messages. Use a second test bot on a PC if the cloud copy must keep running.
 
+## Admin dashboard
+
+`/admin`, read-only, on only when `ADMIN_TOKEN` is set (at least 16 characters); the browser asks for it, with
+the user name `admin` (`src/admin/`). It shows people, questions and new people per day, how many came back,
+what the memory cards hold (each field's fill rate, the countries asked about), company checks, AI spend per day
+and channel, and the answers rated 👎 with their question. Under **People**, each person (by scrambled code)
+has their memory card, the summary of older messages and every message kept. It reads the bot's own database,
+so set `DATABASE_URL` to a Neon test branch to try it without touching the live data. The privacy policy says
+the team can read these.
+
 ## Web chat
 
 A chat page at `https://<PUBLIC_DOMAIN>/` with no login, for people who use neither WhatsApp nor Telegram.

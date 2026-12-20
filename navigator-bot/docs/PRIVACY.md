@@ -27,7 +27,7 @@ Using the bot means you agree to this. The bot's "help" message and the web page
 
 ## How we use it
 - To answer your questions and keep the context of your conversation.
-- To test and improve the accuracy of the answers.
+- To test and improve the accuracy of the answers. Members of the BSAISL team can read the stored messages, the note about your situation and the ratings on a password-protected page, to check the answers and how the bot works. They see only the scrambled code, never your number.
 
 ## Who it is shared with
 - **Meta (WhatsApp)** and **Telegram**, which carry the messages on those apps.
