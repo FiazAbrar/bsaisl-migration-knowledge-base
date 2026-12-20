@@ -26,6 +26,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Tried and dropped:** handing the choice to the model alone; the code's choice also sets the language of the bot's own texts (privacy notice, menus), so a guess is still needed.
 - **Open:** choosing Bangla is stored as "no choice" (`setReplyLang(null)`), so a person who picked Bangla and then writes a clearly English sentence gets English; fixing it means storing "bn" in `src/memory/` and `src/server.ts`, left to the backend owner.
 
+## 2026-12-21 · Check text: English digits · agent for Abrar
+
+- **Done:** the Bangla check text people read now uses English digits (89/2 Kakrail, 3 and 30 working days, 2,000 dinar, 3,75,000 riyal), as the page rule says. Digit handling in parsing code is untouched.
+- **Checked by:** npm run check (803).
+- **Open:** none.
+
+## 2026-12-21 · Bot checks: advice lines say how, or go · agent for Abrar Fiaz
+
+- **Done:** advice in the checks' fixed text (English and Bangla), as Abrar approved: "take your time" (urgent pressure) became "don't pay before the visa is checked" plus BMET's free visa check (where, what to bring, 3 working days); "check the original with the issuer" (looks edited) is gone, and for a visa the country's official visa check from the catalogue is named; "unusual promise" keeps only the fact; "ask the embassy or issuing office" on work permits became the country's official visa or permit check from the catalogue, or is dropped (the nulla osta keeps its catalogue how); "contact BMET / helpline / embassy labour wing" on red flags (employer result, visa result, visa screenshot) became "don't pay, don't hand over your passport" plus how to complain to BMET (OEP or Form Ka at BMET or the DEMO, free, 30 working days; from the Dalal scams guide, "Complain to BMET") and the helpline; the "labour wing" lines at the country question (employer and visa checks) became the agency's papers and BMET's letter, and BMET's free visa check. Verdicts, the "not proof" line, fee, cash, receipt, visit-visa, passport and hours lines, COMMON_FALLBACK and country warnings are unchanged. Angkon's Bangla endings and not-covered reply kept.
+- **Where:** `navigator-bot/src/checks/` (visa/catalog.ts `BMET_COMPLAINT`, company/answer.ts, visa/answer.ts, visa/screenshot.ts, documents/assess.ts, chat/company-flow.ts, chat/visa-flow.ts, README.md rule); tests `test/checks/advice-lines.test.ts` (10).
+- **Checked by:** 803 tests, tsc, Biome, kb:check. No model was called.
+- **Tried and dropped:** a model-written follow-up after each result with a contradiction rule: no code built; Abrar narrowed the job to the text cleanup.
+- **Open:** whether the BMET complaint line is too long for a chat reply; Abrar's read.
 
 ## 2026-12-21 · Bot checks: correct Bangla country endings; a fuller "can't check employers here" reply · agent for Angkon-Dutta-Joy
 

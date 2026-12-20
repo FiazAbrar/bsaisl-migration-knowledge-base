@@ -17,6 +17,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 import { generateText, type LanguageModel, Output } from "ai";
 import { z } from "zod";
 import { HELP } from "./answer.ts";
+import { BMET_COMPLAINT } from "./catalog.ts";
 import type { VisaCatalogEntry } from "./catalog-types.ts";
 import { plain } from "./sources/read.ts";
 import type { Lang, VisaVerdict } from "./types.ts";
@@ -271,7 +272,7 @@ const T = {
     notProof:
       "This doesn't prove the job is real: match the employer, job and salary with your BMET permission letter and contract.",
     redNext: (help: string) =>
-      `**Don't pay anyone and don't hand over your passport.** Contact BMET, the ${help}, or the Bangladesh embassy's labour wing.`,
+      `**Don't pay anyone and don't hand over your passport.** ${BMET_COMPLAINT.en} Help: the ${help}.`,
   },
   bn: {
     unreadable: "স্ক্রিনশটটি পড়তে পারিনি। ওয়েবসাইটের ঠিকানা দেখা যায় এমন একটি পরিষ্কার স্ক্রিনশট পাঠান।",
@@ -303,8 +304,7 @@ const T = {
     shown: "দেখা যাচ্ছে",
     editable: "স্ক্রিনশট বদলানো যায়। শুধু নিজের ফোনে, সরকারি পেজে নিজে যা দেখেছেন সেটিই বিশ্বাস করুন।",
     notProof: "এতে চাকরি সত্যি কি না প্রমাণ হয় না: বিএমইটি অনুমতিপত্র ও চুক্তির সঙ্গে নিয়োগকর্তা, কাজ ও বেতন মিলিয়ে নিন।",
-    redNext: (help: string) =>
-      `**কাউকে টাকা দেবেন না, পাসপোর্টও দেবেন না।** বিএমইটি, ${help}, অথবা বাংলাদেশ দূতাবাসের শ্রম উইংয়ে যোগাযোগ করুন।`,
+    redNext: (help: string) => `**কাউকে টাকা দেবেন না, পাসপোর্টও দেবেন না।** ${BMET_COMPLAINT.bn} সাহায্য: ${help}।`,
   },
 };
 

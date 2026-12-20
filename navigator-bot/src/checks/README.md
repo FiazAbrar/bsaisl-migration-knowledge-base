@@ -20,6 +20,7 @@ Rules that hold for every check:
 
 - `company/` and `visa/` import nothing from the rest of the bot (logging is passed in), so either can become its own service.
 - A result is worded by fixed templates, never by the AI: a person may decide whether to pay lakhs of taka on it.
+- Advice in a template says how (where, what to bring, cost, time), taken from the catalogues or the guides, or it is left out: no "take your time", no bare "ask the embassy" or "contact BMET". "Don't pay" and "don't hand over your passport" stay.
 - The worst mistake is a false "valid". A site that fails or changed is "couldn't check", never "not found".
 - A person's own details (a visa or permit number, a name) go only to the official site, and are never stored, cached or logged.
 - The bot never solves a CAPTCHA. Where one stands in the way, the person checks the official page and sends a screenshot.

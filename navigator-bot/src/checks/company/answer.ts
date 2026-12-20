@@ -6,6 +6,7 @@
  * Every answer names the register, links to it, gives the date, quotes the register's own status words, and
  * says what the check does not prove. It never says "safe" or "the job is real".
  */
+import { BMET_COMPLAINT } from "../visa/catalog.ts";
 import type { CheckResult, Lang, RegistryRecord, SourceManifest } from "./types.ts";
 
 export const HELP: Record<Lang, string> = {
@@ -50,7 +51,7 @@ const T = {
       "This only shows whether the company is in the register. It does not prove the job offer is real. " +
       "Also check the BMET permission letter for your job: the employer's name, number and city must match.",
     redFlagSteps: (help: string) =>
-      `Don't pay anyone until this is cleared up. Ask the agency to explain, and report it to BMET or the ${help}.`,
+      `**Don't pay anyone and don't hand over your passport until this is cleared up.** Ask the agency to explain. ${BMET_COMPLAINT.en} Help: the ${help}.`,
     register: (name: string, url: string, date: string) => `Register: ${name} – ${url} (checked ${date})`,
   },
   bn: {
@@ -87,7 +88,7 @@ const T = {
       "এটি শুধু দেখায় কোম্পানিটি নিবন্ধন তালিকায় আছে কি না। চাকরির প্রস্তাবটি সত্যি কি না, তা প্রমাণ করে না। " +
       "আপনার চাকরির বিএমইটি অনুমতিপত্রও মিলিয়ে দেখুন: নিয়োগকর্তার নাম, নম্বর ও শহর মিলতে হবে।",
     redFlagSteps: (help: string) =>
-      `বিষয়টি পরিষ্কার না হওয়া পর্যন্ত কাউকে টাকা দেবেন না। এজেন্সির কাছে ব্যাখ্যা চান, এবং বিএমইটি বা ${help}-এ জানান।`,
+      `**বিষয়টি পরিষ্কার না হওয়া পর্যন্ত কাউকে টাকা দেবেন না, পাসপোর্টও দেবেন না।** এজেন্সির কাছে ব্যাখ্যা চান। ${BMET_COMPLAINT.bn} সাহায্য: ${help}।`,
     register: (name: string, url: string, date: string) => `তালিকা: ${name} – ${url} (যাচাইয়ের তারিখ ${date})`,
   },
 };
