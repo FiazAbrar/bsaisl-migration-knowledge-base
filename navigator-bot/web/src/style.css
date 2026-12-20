@@ -448,6 +448,7 @@ html:lang(bn) .section-label { text-transform: none; letter-spacing: 0; font-siz
 .msg-error .bubble { background: var(--danger-tint); border-color: var(--danger-line); color: var(--danger); }
 .msg-error .avatar { background: var(--danger); box-shadow: none; }
 
+.meta .corrected { font-style: italic; }
 .meta { margin-top: 5px; padding: 0 6px; font-size: 0.72rem; color: var(--ink-muted); display: flex; align-items: center; gap: 6px; }
 .copy-btn {
   display: inline-flex; align-items: center; gap: 4px;
@@ -459,6 +460,7 @@ html:lang(bn) .section-label { text-transform: none; letter-spacing: 0; font-siz
 .copy-btn:hover { border-color: var(--line); color: var(--magenta-ink); }
 
 .typing { display: inline-flex; gap: 5px; align-items: center; padding: 15px 18px; }
+.typing .typing-step { width: auto; height: auto; margin-left: 6px; background: none; border-radius: 0; animation: none; opacity: 1; font-size: 0.85rem; color: var(--ink-muted); }
 .typing span {
   width: 7px; height: 7px; border-radius: 50%;
   background: var(--magenta); opacity: 0.3;

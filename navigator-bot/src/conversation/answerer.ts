@@ -12,6 +12,20 @@ export interface AnswerInput {
   lang: Lang;
   kb: KnowledgeBase;
   context: ConversationContext;
+  /** The web page's live view while the reply is worked out. */
+  live?: LiveView;
+}
+
+/** What the bot is doing while it works out a reply, shown on the web page until the reply's text comes. */
+export type LiveStep = "reading" | "employers" | "searching" | "people" | "writing" | "checking";
+
+export interface LiveView {
+  step: (step: LiveStep) => void;
+  /**
+   * The reply so far, each time a checked sentence is added (ai/live-gate.ts). The returned answer is still the final
+   * word. Absent when the reply will start with something else (what was heard, "personal numbers removed").
+   */
+  text?: (textSoFar: string) => void;
 }
 
 export interface Answer {
