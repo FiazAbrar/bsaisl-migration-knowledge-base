@@ -4,10 +4,17 @@
  * Ids and prices: openrouter.ai/models.
  */
 export const MODELS = {
-  /** Answers people. 17 Dec 2026: about 20 times cheaper than Sonnet 5.5, close on two real questions. */
-  answer: process.env.TEST_MODEL ?? "anthropic/claude-haiku-5.5", // TEST_MODEL: for comparing models on a PC only
-  /** Answers when the one above is rate-limited or down: dearer, so only then. */
-  answerFallback: "anthropic/claude-sonnet-5.5",
+  /**
+   * Answers people. 21 Dec 2026: Haiku 5.5 misread casual Bangla, Banglish and dialect (71% in a blind test of 26
+   * real-style messages x 3, e.g. "mamur beta" as a real cousin); Sonnet 5.5 scored 98% and answered well through the
+   * whole bot, a crisis message included. Gemini Helium read the messages well on its own (92%); once it could run our
+   * tools (it refused a forced tool choice: answerer.ts canForceTools), its answers through the whole bot were about
+   * twice as long as Sonnet's, piled on statistics nobody asked for, cited a source for a figure the source doesn't
+   * give, and cost about as much (24 cents a reply). bot-sessions/model-e2e/helium-real/.
+   */
+  answer: process.env.TEST_MODEL ?? "anthropic/claude-sonnet-5.5", // TEST_MODEL: for comparing models on a PC only
+  /** Answers when the one above is rate-limited or down: a different model, so one outage doesn't stop both. */
+  answerFallback: "anthropic/claude-haiku-5.5",
   /** The profile card and the running summary. */
   memory: "anthropic/claude-haiku-5.5",
   /**
