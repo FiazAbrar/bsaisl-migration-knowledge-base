@@ -220,11 +220,13 @@ interface Generated {
 /**
  * Whether a tool may be forced on this model. Anthropic refuses a forced tool choice ("required" or one named tool) when
  * the model is thinking, and Sonnet and Opus 5.5 think by default: forced, every answer from Sonnet, the fallback
- * model, failed (local test, 20 Dec 2026). Those are left to choose for themselves (toolChoice auto).
+ * model, failed (local test, 20 Dec 2026). Gemini thinks by default too, and every Gemini Helium and 3.8 Flash answer
+ * failed the same way with a 400 at the forced step, so the fallback wrote them all (21 Dec 2026). Those are left to
+ * choose for themselves (toolChoice auto).
  */
 export function canForceTools(model: LanguageModel, thinks = false): boolean {
   const id = typeof model === "string" ? model : ((model as { modelId?: string }).modelId ?? "");
-  return !thinks && !/claude-(sonnet|opus)/i.test(id);
+  return !thinks && !/claude-(sonnet|opus)|gemini/i.test(id);
 }
 
 export class AiAnswerer implements Answerer {

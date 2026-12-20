@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Probash answers with Sonnet 5.5 · agent for Abrar
+
+- **Done:** the answering model is now anthropic/claude-sonnet-5.5 (src/ai/models.ts). Haiku 5.5 misread casual Bangla and dialect (71% in a blind understanding test of 26 real-style messages x 3); Sonnet scored 98% and answered well through the whole bot on 5 real messages, the crisis line included.
+- **Checked by:** npm run check; paid tests in bot-sessions/understanding-test/ and bot-sessions/model-e2e/ (approved).
+- **Tried and dropped:** Gemini Helium. Its first full-bot run failed every call with a 400 at our forced tool step (Gemini, like Sonnet, refuses a forced tool while thinking), so Sonnet wrote those replies; canForceTools now never forces Gemini. Run again for real (6 replies, no fallback): answers about twice Sonnet's length, statistics nobody asked for, one figure cited to a source that doesn't give it, about 24 cents a reply, so no saving over Sonnet. GPT-6.2 Sol misread a message; Luna Pro fell back twice and glitched once.
+- **Open:** Sonnet costs ~20-28 cents a reply against Haiku's ~4. The fallback is now Haiku 5.5, so a Sonnet outage still gets an answer.
 ## 2026-12-21 · How going abroad really works: four lines brought in line with the Departure, Kuwait and Malaysia docs · agent for Angkon-Dutta-Joy
 
 - **Why:** the bot answers from this guide, and four of its lines contradicted the docs that had settled the same point (CLAUDE.md: global and country docs must not contradict each other). Found in the PR 57 review on 20 Dec; it was never posted, and the guide was merged as it was.
