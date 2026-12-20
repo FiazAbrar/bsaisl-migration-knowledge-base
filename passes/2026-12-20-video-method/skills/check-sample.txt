@@ -1,0 +1,31 @@
+# skills: 59 changed/new sentences; 8 with a count
+S01: In Singapore it is different: he thinks pay hardly rises without certificates, says a worker there who runs the channel Younus Ahmed Sami (April 2025) [TR0091].
+
+S02 [count]: One trainee wrote to him that his company sent 10 to 15 men home for failing its welding test [TR0085]; the welder didn't see it himself.
+
+S03: A Pakistani on a pipe crew said its helpers got SR 110 a day and its master SR 150 (December 2021) [TR0078].
+
+S04 [count]: Bhorosha's institute trained 2,049 people in several jobs in five years and placed 352 of them in work, The Business Standard reported [TR0119].
+
+S05: **What an advert sounds like.** New Life Welding Training Center, which sells its course on its own channel with a phone number to call (May 2024): spend Tk 50,000 on training and we will try to arrange a job paying over Tk 1 lakh [TR0144].
+
+S06: **Three things can undo a trade.** The first two are one man's case and one man's view, not rules:
+
+S07: A new welder in a company gets SR 1,200 to 1,400 in all, he says, and one on a free visa, working outside his sponsor, SR 2,400 to 2,500 [TR0060, SK0001]; that is his reckoning, not his own pay, and working outside your sponsor is illegal (Saudi Arabia guide, What ties you to the employer).
+
+S08: He says he once kept a complete beginner with him for a few days, taught him, and got him in as an electrician (August 2024) [TR0071].
+
+S09: "Skill or certificate?" Mohammad Hasan, the welder on The Rahmat Hub, was asked.
+
+S10: - All three kinds (arc, MIG and TIG): Tk 80,000 to 90,000, and up to Tk 1.2 lakh at well-known centres, says a Bangladeshi welder abroad (Global Welder Bangladesh, March 2026) [TR0080, TR0081].
+
+S11 [count]: It isn't a plan you can count on.** Three Bangladeshis in Saudi Arabia, two who learned there and one who went as a tradesman:
+
+S12: The video that says so (JMS Study Center, August 2025) reads a notice whose closing date, 10 September, has passed [SK0013], so ask if it still runs.
+
+S13 [count]: - **Some learn after they go, but don't plan on it.** Zakir, a tile layer from Bhanga, Faridpur, went to Saudi Arabia in 2024 and was a helper for 10 of his first 15 months before he became a welder (Fruit World Bost, September 2025) [TR0128, TR0129, SK0004, SK0005].
+
+S14: Private courses cost Tk 20,000 to 25,000, and Tk 30,000 to 35,000 at some places, says the presenter of the channel JMS Study Center (August 2025) [TR0122, TR0193]; he names no centre.
+
+S15: Each NID can take SICIP once, says a channel about TTC courses (Ttc and Electronics, August 2025) [TR0123], which fits BKTTC's own notice [TR0041].
+

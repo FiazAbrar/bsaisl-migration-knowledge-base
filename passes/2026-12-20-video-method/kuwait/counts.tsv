@@ -1,0 +1,13 @@
+count_id	doc	phrase
+kw-told	countries/kuwait/doc.md	We counted {n} people who told their own story of work in Kuwait on video
+kw-told	countries/kuwait/doc.md	All {n} were in Kuwait when filmed
+jobs-kwc-told	countries/kuwait/doc.md	{W} Bangladeshi men who clean in Kuwait told their own case
+kw-newcomers	countries/kuwait/doc.md	and {w} men who came together in 2025
+jobs-kwc-cost	countries/kuwait/doc.md	{n} of the 11 cleaners who told their own case said what they paid
+jobs-kwc-cost	countries/kuwait/doc.md	**Cost:** {n} of the 11 said what they paid
+kw-cleaners-pay	countries/kuwait/doc.md	**Pay:** {n} of the 11 gave their own pay
+kw-cleaners-pay75	countries/kuwait/doc.md	It was KD 75 for {n} of them
+jobs-kwc-promised	countries/kuwait/doc.md	**Promise and pay:** {n} of the 4 newcomers
+jobs-kwc-known	countries/kuwait/doc.md	**Who brought them:** {n} of the 11 came through someone they knew
+kw-cleaners-sent	countries/kuwait/doc.md	**Money sent home:** {n} of the 11 said what they send home
+kw-cleaners-years	countries/kuwait/doc.md	**Earning back:** {n} of the 11 said how long

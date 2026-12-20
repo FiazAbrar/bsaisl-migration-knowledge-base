@@ -289,7 +289,7 @@ An apostille is a single certificate from the Ministry of Foreign Affairs (MoFA)
 
 ### How do I register on OEP?
 
-OEP (the Overseas Employment Platform) is BMET's website for workers. Registering there is what people call "BMET registration", and it comes first: agencies must pick workers from BMET's database, and BMET clears no one outside it [F0248, F0249]. You can do it yourself on a phone for Tk 202 [PV0011].
+OEP (the Overseas Employment Platform) is BMET's website for workers. Registering there is what people call "BMET registration", and it comes first: agencies must pick workers from BMET's database, and BMET clears no one outside it [F0248, F0249]. You can do it yourself on a phone for the Tk 200 government fee [F0215]; a September 2026 screen recording shows Tk 2 added for the payment, Tk 202 in all [PV0011].
 
 **Have ready:** your NID (national ID card), a phone that can receive codes, Tk 202 in bKash, Nagad or another mobile wallet, and, if you have a passport, a clear scan of its photo page [F0251] [PV0004].
 
@@ -301,15 +301,15 @@ OEP (the Overseas Employment Platform) is BMET's website for workers. Registerin
 6. Press "সংরক্ষণ করুন ও এগিয়ে যান" (Save and continue) and check every line. Press "পেমেন্ট করতে এগিয়ে যান" (Proceed to payment), "পেমেন্ট করুন" (Pay), then Mobile Banking [F0250, F0251]. The fee is Tk 200, plus Tk 2 for the payment [F0215] [PV0011].
 7. Press "রেজিস্ট্রেশন কার্ড ডাউনলোড" and keep the card. Then give your fingerprints (see Where do I give BMET fingerprints and check they were taken?).
 
-**If money is taken but the payment shows "pending",** check the status again later and don't pay twice [PV0010]. Problems: OEP hotline 09614445271 [F0252].
+**If money is taken but the payment shows "pending",** check the status again later and don't pay twice, a how-to video by Techno Mahin advises (November 2026) [PV0010]. Problems: OEP hotline 09614445271 [F0252].
 
-**This card is not the smart card.** It only puts you in the database. The clearance smart card comes after the visa [PV0019] (see What is the smart card, and do I need it?).
+**This card is not the smart card.** It only puts you in the database. The clearance smart card is downloaded from OEP once BMET clears you, after the visa [CQ0226] [PV0019] (see What is the smart card, and do I need it?).
 
-**If someone asks thousands of taka** to register you, it is a cheat: the fee is Tk 200 [F0215] [PV0018].
+**If someone asks thousands of taka** to register you, he is charging many times the Tk 200 fee [F0215]; the how-to channel Sahajjo BD (December 2026) calls that cheating [PV0018].
 
 **A mistake in your registration.** Since 16 October 2026 you can have it corrected at your district employment and manpower office (DEMO) instead of going to Dhaka; bring the original papers [PV0012]. If your passport was made on a birth certificate, the office itself corrects a small spelling mistake in your name or your father's [PV0013]. For a full change of name, or any correction when the passport was made on an NID, the office opens a "support ticket" on OEP and BMET's head office approves it [PV0014].
 
-**The Ami Probashi app no longer does this.** Its contract with BMET ended in April 2025, and registration, training bookings and clearance through it stopped [PV0015, PV0016]. On 17 December 2026 its Google Play page still offered BMET registration [PV0017]. Use employee.oep.gov.bd.
+**The Ami Probashi app no longer does this.** The interim government scrapped it, and OEP has run in its place since 19 April 2025 [CQ0224]. The how-to channel Sahajjo BD (December 2026) says its contract with BMET ended in April 2025 and that registration, training bookings and clearance through it stopped [PV0015, PV0016]. On 17 December 2026 its Google Play page still offered BMET registration [PV0017]. Use employee.oep.gov.bd.
 
 The DEMO also gives a three-day pre-decision training on legal migration, avoiding brokers and safety. Sylhet's DEMO said in April 2026 it had registered and fingerprinted 35,290 people in 2025 and 6,290 up to March 2026, and that many people fall in with brokers before the training [LB0232, LB0233].
 
@@ -317,10 +317,10 @@ The DEMO also gives a three-day pre-decision training on legal migration, avoidi
 
 ### Where do I give BMET fingerprints and check they were taken?
 
-At the employment and manpower office (DEMO) of your own district [PV0020]. BMET approved fingerprint machines for the training centres (TTCs) too in 2023 [PV0065], so ask at yours. This is BMET's own fingerprint, also called "bio finger". It is separate from the fingerprints some countries take for the visa. Without it there is no clearance [PV0024].
+At the employment and manpower office (DEMO) of your own district: Sylhet's DEMO says it fingerprints people [LB0232, F0215] [PV0020]. BMET approved fingerprint machines for the training centres (TTCs) too in 2023 [PV0065], so ask at yours. This is BMET's own fingerprint, also called "bio finger". It is separate from the fingerprints some countries take for the visa. Without it there is no clearance, a training-centre teacher told his class in November 2026 (TTC Training) [PV0024].
 
 1. Register on OEP first and print two copies of the registration card. Take both [F0215].
-2. Go before or after the visa. A training-centre teacher told his class in November 2026 (TTC Training) that any time will do [PV0021]. But some centres won't take a Malaysia worker's fingerprints until the calling visa has come, says Rakib Khan, who sends workers abroad (his channel Rakib On Camera, November 2026) [PV0022], so phone yours before you travel.
+2. Go before or after the visa. The same teacher said any time will do [PV0021]. But some centres won't take a Malaysia worker's fingerprints until the calling visa has come, says Rakib Khan on his channel Rakib On Camera (November 2026), which he says offers no visas; a Rakib Khan who heads the licensed recruiting agency Fayaz International (RL 2824) presents the channel tGal, very likely the same man [PV0022, VF0008], so phone yours before you travel.
 3. **Check it was recorded.** Open www.oep.gov.bd, then Download, then Employee Card [PV0025, PV0027]. Type the BMET number printed on your registration card, do the sum on the page and press Search. The card must say the bio finger is "completed". If it says "not complete", it hasn't been recorded [PV0023, PV0026].
 
 The channel Dhoom Tech Bangla says (August 2026) the fingerprint stays valid for about a year [PV0028].
@@ -360,7 +360,7 @@ Log in on OEP, open Training portal, then Training, then Trade/Skills, choose yo
 
 ### What is the pre-departure orientation (PDO)?
 
-It is a compulsory 3-day course at one of 70 training institutes, booked on OEP [F0094, F0099]. You need its certificate for BMET clearance [PV0043]. People also call it "the TTC training" or "the three-day training". The fee is Tk 200, plus Tk 2 for the payment [PV0034, PV0035].
+It is a compulsory 3-day course at one of 70 training institutes, booked on OEP [F0094, F0099]. You need its certificate for BMET clearance, a training-centre teacher told his class in November 2026 (TTC Training) [PV0043]. People also call it "the TTC training" or "the three-day training". The fee is Tk 200, as BOESL's November 2026 notice for a Jordan factory job puts it [F0206]; two screen recordings of September 2026 show Tk 200 asked and Tk 202 taken with the payment charge [PV0034, PV0035].
 
 **Book it** (register on OEP and take the live photo first: see How do I register on OEP?):
 1. Log in at employee.oep.gov.bd. Open "প্রশিক্ষণ" (Training), then "পিডিও" (PDO) [PV0029].
@@ -369,7 +369,7 @@ It is a compulsory 3-day course at one of 70 training institutes, booked on OEP 
 4. Type your passport number, choose the country you are going to, press "Add for PDO", then Confirm [PV0032]. The place is cancelled if you don't finish paying [PV0033].
 5. Pay by bKash, Nagad or another wallet. Then download the enrolment card yourself, because the payment page doesn't give it: www.oep.gov.bd, Download, PDO Enrollment Card [PV0036]. Take it on the first day.
 
-**Get the certificate.** It appears online one or two days after the course ends [PV0037]. Open www.oep.gov.bd, Download, PDO Certificate, type your passport number and the captcha and press Search, then View [PV0042]. It is free, and you don't need a shop [PV0039]. If it comes out without your passport number or roll number, the server is busy: try again later [PV0038].
+**Get the certificate.** It appears online one or two days after the course ends, the training-centre teacher told his class (TTC Training, November 2026) [PV0037]. Open www.oep.gov.bd, Download, PDO Certificate, type your passport number and the captcha and press Search, then View [PV0042]. You can do it yourself, free, without a shop, he said [PV0039]. If it comes out without your passport number or roll number, he puts it down to a busy server: download it again later [PV0038].
 
 **How long it lasts.** One year. It used to be three months, said a training-centre teacher (TTC Training, November 2026) and the presenter of Dhoom Tech Bangla (August 2026) [PV0040, PV0041].
 
@@ -391,7 +391,7 @@ The smart card is BMET's emigration clearance, and welfare desks at Dhaka, Chatt
 
 ### How do I get BMET clearance?
 
-**Have ready:** your original passport, a copy of the visa, the PDO certificate, your registration card after the fingerprint, and a bank account in your own name or your nominee's [PV0043, PV0044]. Some countries need more, such as the work contract or, for Saudi Arabia, the skill certificate.
+**Have ready,** by the list a training-centre teacher gave his class in November 2026 (TTC Training): your original passport, a copy of the visa, the PDO certificate, your registration card after the fingerprint, and a bank account in your own name or your nominee's [PV0043, PV0044]. Some countries need more, such as the work contract or, for Saudi Arabia, the skill certificate.
 
 **Through an agency** (how most people go). The agency applies after the visa, with the visa copy, the attested contract, your registration card and the fees; BMET clears within 3 working days [F0105, F0194]. You can follow it on your own phone (see How do I see whether my agency has applied for my clearance?).
 
@@ -401,7 +401,7 @@ The smart card is BMET's emigration clearance, and welfare desks at Dhaka, Chatt
 3. The form asks whether you used a recruiting agent. Tick that you used none only if that is true; if you used one, give its licence number [PV0048].
 4. It then asks for the job and your papers, and for an appointment. Bring the passport and printed copies of everything you uploaded [PV0049].
 
-**The sources disagree on whether this works.** BMET's charter (September 2026) and the International Labour Organization, which helped build OEP (December 2025), say a worker can apply directly [F0106, PV0045]. A worker who showed how to check his own card said in July 2026 (BM Move On) that it used to be possible and no longer is, because an agency's licence (RL) number is needed [PV0050]. Wonderland IT Consultancy, a firm that sells Italy visa services, said in October 2026 that clearance must be done under a recruiting licence [PV0051]. We found nobody who got clearance alone in 2026.
+**The sources disagree on whether this works.** BMET's charter (September 2026) and the International Labour Organization, which helped build OEP (December 2025), say a worker can apply directly [F0106, PV0045]. A worker whose own clearance application was pending when he filmed it in July 2026 (BM Move On) said applying alone used to be possible and no longer is, because an agency's licence (RL) number is needed [VF0001, PV0050]. Wonderland IT Consultancy, a firm that sells Italy work, family, tourist and student visa processing, said in October 2026 that clearance must be done under a recruiting licence [VF0002, PV0051]. We found no video by anyone who got clearance alone in 2026.
 
 **Ask BMET first,** before you buy a ticket and before you pay an agency to "lend" you its licence: will it take your own application, for your country and your visa? Director (Emigration), +8802222222415 or 01711-135901, diremi@bmet.gov.bd [F0110]. If BMET says you need an agency, use one whose licence is Active on www.oep.gov.bd/agencies [F0046], pay into its bank account and get a receipt that says what the money is for. For a Saudi visa don't plan on applying alone: an agency approved by the Saudi embassy has to carry the visa (see "Get BMET clearance" in the Saudi Arabia doc).
 
@@ -422,7 +422,7 @@ Look in your own OEP account. You don't have to ask the agency. The steps are as
 3. If the agency has applied, you see a reference number, the agency's name, the status and the date [PV0053]. If the list is empty, ask the agency for the reference number of its application and look again. Don't pay the rest on its word alone.
 4. When it is approved and the agency has paid the fees, a download button appears. Download the card there [PV0054]. "Approved" with the payment still "Pending" is not a finished card.
 
-Two warnings. The page goes on saying "approved" if the clearance is cancelled later [PV0055], so check the card itself before you fly (see How do I check that my smart card is real?). And if the agency's name is not the one you dealt with, ask why before you pay the rest.
+Two warnings. The page goes on saying "approved" if the clearance is cancelled later, says the man who runs With Anik Go [PV0055], so check the card itself before you fly (see How do I check that my smart card is real?). And if the agency's name is not the one you dealt with, ask why before you pay the rest.
 
 ### How much does clearance cost?
 
@@ -437,7 +437,7 @@ BMET's charter promises clearance within 3 working days of a complete applicatio
 
 ### How do I check that my smart card is real?
 
-Open portal.wewb.gov.bd/bmet-wewbm-check, type the passport number (or the Welfare Board membership number) and the code in the picture, and press "যাচাই করুন" (Verify) [F0108, PV0060]. A real clearance also shows in your own OEP account (see How do I see whether my agency has applied for my clearance?). Scanning the card's QR code proves nothing by itself, because forgers build their own websites that show a fake paper as genuine; a training-centre teacher says they do it with visas (TTC Training, November 2026) [PV0061]: look at the address, which must end in **.gov.bd**. Airport welfare desks checked 1,391,988 cards in 2023-24 and stopped 1,098 travellers with no or a fake clearance [F0109]. If something is wrong, contact BMET's Director (Emigration), 01711-135901, diremi@bmet.gov.bd [F0110].
+Open portal.wewb.gov.bd/bmet-wewbm-check, type the passport number (or the Welfare Board membership number) and the code in the picture, and press "যাচাই করুন" (Verify) [F0108, PV0060]. A real clearance also shows in your own OEP account (see How do I see whether my agency has applied for my clearance?). Scanning the card's QR code proves nothing by itself: a training-centre teacher told his class (TTC Training, November 2026) that agencies and brokers who sell fake visas build their own websites, so the fake visa or its QR code shows as genuine there [PV0061]: look at the address, which must end in **.gov.bd**. Airport welfare desks checked 1,391,988 cards in 2023-24 and stopped 1,098 travellers with no or a fake clearance [F0109]. If something is wrong, contact BMET's Director (Emigration), 01711-135901, diremi@bmet.gov.bd [F0110].
 
 ### Do I have to pay a bribe to get clearance?
 
@@ -463,7 +463,7 @@ Many borrowers have to take Tk 3 to 4 lakh, with a monthly instalment of about T
 
 ### When can I apply for the PKB loan?
 
-Only once you hold the visa and the BMET smart card, near the end of the process [F0118]. The bank doesn't arrange visas, and finding guarantors stops many people from borrowing [F0119, F0120]. Branches are few: Cumilla's 17 upazilas (sub-districts) have 4 PKB branches, and the Tomson Bridge branch serves 9 upazilas with three officers, a senior PKB officer said in April 2026; she said staff shortages make giving and recovering loans hard, people often complain that the bank won't lend or asks for extra papers, and some borrowers' late repayment makes new lending harder [AA0238, AA0239, AA0240, OA0183, OA0184]. Apply the day you have the card: Aslam, who got his loan in April 2026, says it takes 12 to 13 working days from the application to the money (his channel Aslam pro 0.2, June 2026), and the visa of a man from Chandpur was to run out before the bank's payment date, he told the channel Visa Information (July 2026) [PV0063, PV0064] (see "What borrowers say" in the Services for migrants and their families doc). You can apply at the branch or online on mygov.bd, paying nothing when you submit; processing and documentation fees of 0.5% each come after the decision [F0121, F0122].
+Only once you hold the visa and the BMET smart card, near the end of the process [F0118]. The bank doesn't arrange visas, and finding guarantors stops many people from borrowing [F0119, F0120]. Branches are few: Cumilla's 17 upazilas (sub-districts) have 4 PKB branches, and the Tomson Bridge branch serves 9 upazilas with three officers, a senior PKB officer said in April 2026; she said staff shortages make giving and recovering loans hard, people often complain that the bank won't lend or asks for extra papers, and some borrowers' late repayment makes new lending harder [AA0238, AA0239, AA0240, OA0183, OA0184]. Apply the day you have the card. The man behind the channel Aslam pro 0.2, who took a Tk 2 lakh loan in April 2026, says it takes 12 to 13 working days from the application to the money (June 2026) [VF0005, PV0063]. Mohammad Saiful Islam of Chandpur Sadar, who had been in Saudi Arabia, told the channel Visa Information (July 2026) that the bank said it would pay on the 15th while his visa ran out on the 10th [VF0004, PV0064] (see "What borrowers say" in the Services for migrants and their families doc). You can apply at the branch or online on mygov.bd, paying nothing when you submit; processing and documentation fees of 0.5% each come after the decision [F0121, F0122].
 
 ### Should I borrow from a moneylender?
 
@@ -549,7 +549,7 @@ When you can leave him for another employer depends on the country (see Can I ch
 
 - **Qatar:** since 2020 the law lets you move without the employer's consent, under the labour ministry's rules [F0289].
 - **Saudi Arabia:** a company worker can move after 12 months, with the notice written in his contract on Qiwa, the labour ministry's platform (90 days if no contract is recorded) [SV0004]; sooner if you go 3 months unpaid or your work permit or visa expires [F0290, F0279]. One worker wrote in 2025 that he found out how for himself, moved to another company and had worked there about four years on good pay [AA0166].
-- **The UAE:** transfers between companies have been restricted for Bangladeshis since July 2024 [F0291]. In October 2026 two Bangladeshis who make videos there (Zerolife 0.0yt and Sohel Khan Vlogs) said renewals were being refused too, even with every paper in order [WO0004, WO0005].
+- **The UAE:** transfers between companies have been restricted for Bangladeshis since July 2024 [F0291]. In October 2026 two Bangladeshis there who make videos, the man who speaks on Zerolife 0.0yt and Shahidur Islam on the channel sohel khan vlogs, each said renewals were being refused too, even with every paper in order [WO0004, WO0005]. Each gave one case he knew: the first, a man with him refused five times, who stopped applying and is running up fines; Shahidur, an employee of a shop whose papers, he said, were all in order, whose visa application was refused [VF0006, VF0007].
 - **Kuwait:** normally after one year and with the employer's consent [F0292].
 - **Malaysia:** the PLKS (Temporary Employment Visit Pass, the work pass) doesn't let you change employer or sector [F0293].
 - **Singapore:** you may work only for the employer and in the job on your Work Permit [F0294].

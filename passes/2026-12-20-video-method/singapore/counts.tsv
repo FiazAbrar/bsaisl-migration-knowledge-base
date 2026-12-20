@@ -1,0 +1,7 @@
+count_id	doc	phrase
+jobs-sg-told	countries/singapore/doc.md	{W} people's Singapore cases were told
+jobs-sg-cost	countries/singapore/doc.md	**Cost:** {n} of the 9 said what they paid
+jobs-sg-start	countries/singapore/doc.md	**Starting pay:** {n} of the 9 gave it
+sg-supply	countries/singapore/doc.md	**Supply companies:** {n} of the 9 said plainly
+jobs-sg-senthome	countries/singapore/doc.md	**Sent home:** {n} of the 9 was sent home
+jobs-sg-tested	countries/singapore/doc.md	**The test:** {n} of the 9 were tested in Bangladesh

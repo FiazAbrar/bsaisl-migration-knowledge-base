@@ -1,0 +1,4 @@
+count_id	doc	phrase
+kg-workers	countries/kyrgyzstan/doc.md	{n} Bangladeshi workers in Kyrgyzstan told their own case
+kg-workers	countries/kyrgyzstan/doc.md	Of the {n} workers who told their own case
+kg-workers-unpaid	countries/kyrgyzstan/doc.md	who told their own case, {n} said they were not paid properly

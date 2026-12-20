@@ -1,0 +1,13 @@
+count_id	doc	phrase
+kh-people	countries/cambodia/doc.md	We counted {n} people who told a Cambodia story first-hand
+kh-people	countries/cambodia/doc.md	For 6 of the {n} the video gives what was paid to send them
+kh-people	countries/cambodia/doc.md	Of the {n} people on video, 1 got ordinary work
+kh-own-story	countries/cambodia/doc.md	{n} their own, and 3 a son's or a brother's
+kh-relative	countries/cambodia/doc.md	and {n} a son's or a brother's
+kh-scam	countries/cambodia/doc.md	{n} of them were held in scam compounds
+kh-scam	countries/cambodia/doc.md	2 of the {n} people held in compounds
+kh-ordinary-job	countries/cambodia/doc.md	Only {n} got ordinary work
+kh-ordinary-job	countries/cambodia/doc.md	people on video, {n} got ordinary work
+kh-paid	countries/cambodia/doc.md	For {n} of the 12 the video gives what was paid to send them
+kh-typing	countries/cambodia/doc.md	{n} of the 5 people held in compounds said they were given typing
+kh-price	countries/cambodia/doc.md	{W} were told the price paid for them

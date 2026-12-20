@@ -7,6 +7,13 @@ Every change to a doc, the tools, the agency list or the datasets gets an entry 
 How to write an entry: add it at the top, under this line, in this shape. Keep it short; link to `passes/` for the full trace of a large pass.
 
 ```
+## 2026-12-20 · Video method on the other 25 guides · agent for Abrar
+
+- **Done:** the video method (METHOD-videos.md: principles with reasons, three hard lines, counts from `tools/video_counts.py`) applied to Kuwait, Qatar, UAE, Oman, Lebanon, Malaysia, Singapore, Brunei, Cambodia, Japan, Italy, Greece, UK, Canada, US, South Korea, Kyrgyzstan, Jordan and the shared guides Services, Skills, Women, Money, Coming home, Departure and FAQ. About 1,400 sentences reworded or added; every count matches `video_counts.py` (286 phrases across all guides).
+- **Where:** each guide's doc.md, README.md, .docx, facts.csv, sources; trails in `passes/2026-12-20-video-method/<guide>/` (claims.csv, before-after.md, doc-before.md) and `check-*.md`.
+- **Checked by:** a fresh checker per batch, 15 sentences per guide weighted to counts, against the transcripts; errors 0 to 1 in 15 for all but Departure (5 of 15, the 2020-21 airport-bribe cases: wrong years, one man counted twice), all fixed. Builds pass, `facts.py cited` shows no MISSING.
+- **Open:** Kuwait (9 and 4) and Jobs (8 and 3) count Kuwait cleaners differently (Jobs misses Riyad); the Saudi house-women count in Women may miss three; Qatar residence-card cost, transcript QR 2,500-3,000 against captions 3,500 (listen at 2:02); Japan's 28-hour rules and the disability-allowance rules and SR 5,000 body deposit rest on videos only (now "Need to know"); "our guess" sums kept in Greece, Canada, Lebanon and Kyrgyzstan but dropped in Italy and UK; Malaysia fine unit unclear.
+
 ## YYYY-MM-DD · <what, in a few words> · <who: name or GitHub account; "agent for <name>" if an agent did it>
 
 - **Done:** what changed, with numbers (articles read, facts added, sections, docs).

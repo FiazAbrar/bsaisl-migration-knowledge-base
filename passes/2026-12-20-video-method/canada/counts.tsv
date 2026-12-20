@@ -1,0 +1,6 @@
+count_id	doc	phrase
+ca-workers	countries/canada/doc.md	are {w} men on work permits, Sayem in Edmonton and Masud
+ca-students	countries/canada/doc.md	{w} students, in Winnipeg, Toronto and Montreal
+ca-toronto-newcomers	countries/canada/doc.md	and {w} newcomers filmed by Deepto News on a Toronto street
+ca-toronto-newcomers	countries/canada/doc.md	Deepto News filmed {w} newcomers on a Toronto street in March 2024
+ca-toronto-nowork	countries/canada/doc.md	{W} of them said they had no steady work

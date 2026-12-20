@@ -24,7 +24,7 @@ Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 
 
 ### What it really costs
 
-The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 [R0191, R0192, R0194, R0283, R0036, R0033, R0038, R0037, C0119]. Four channels, in videos from 2025 and 2026 (Japan Bangladesh Vlog, Medul From Zero, Real Japan Experience and Abdexplores), speak of Tk 5 to 11 lakh for work visas and at most Tk 12 to 14 lakh for the student road; few of them paid it themselves (see What people who went say) [YT0001, YT0002, YT0003, YT0004, YT0005, YT0006]. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person [C0146]. Pay agencies only by bank, into their own account, and keep receipts [R0046].
+The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 [R0191, R0192, R0194, R0283, R0036, R0033, R0038, R0037, C0119]. On video, nobody who went to Japan said what he paid to get there, but a new technical intern told Hamid Azad, who runs Japan Bangladesh Vlog and an agency in Uttara and Narayanganj, that he had spent Tk 5 lakh in all (September 2026) [YT0001]. The other figures are estimates: Tk 7 to 10 lakh for an intern (the presenter of Medul From Zero, June 2026), Tk 5 to 7 lakh for SSW (an engineer in Japan, Real Japan Experience, July 2025), Tk 6 to 7 lakh for SSW and Tk 11 lakh for interns as reported in the news (Hamid Azad), and at most Tk 12 to 14 lakh for the student road (the host of Abdexplores, who came as a student, April 2026) (see What people who went say) [YT0004, YT0005, YT0003, YT0002, YT0006]. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person [C0146]. Pay agencies only by bank, into their own account, and keep receipts [R0046].
 
 ### Three scams to watch for
 
@@ -251,15 +251,15 @@ The problems Bangladeshis meet are paying brokers for jobs that do not exist, in
 
 ### What people who went say
 
-This comes from 21 YouTube videos on 15 channels, January 2024 to November 2026. Seven people tell their own story: six came as students, one works in a care house. The rest are presenters and sellers. No technical intern or SSW worker here tells us their own pay, and nobody who was sent home speaks. It can't show how often things happen.
+This comes from YouTube videos of January 2024 to November 2026. People on video are not a sample: those who film themselves are mostly still in Japan, sellers film to find customers, and people who failed quietly or were sent home rarely film at all, so the counts here describe the people we found, never everyone. We counted 8 people who told their own story of life in Japan: 6 who came as students, Jannat, a carer in a care house, and Sharif, who lives in Japan, quotes Tokyo pay and doesn't say his visa [YT0051, VY0005, YT0026, VY0010, VY0001, VY0002, VY0011, VY0015]. The students are Tanvir Hasan, who came in 2018 (Tanbeers Tabi), Mahabub, who came in 2023 (Mahabub IN Japan), Mahedi in his first month (Resist Mahedi, August 2025), Moazz at a language school in Osaka (Moazz in japan, January 2024), and two men about four years in Japan by April 2026 on Abdexplores, its host, whose student life is over, and Piyash, at university [YT0051, VY0005, YT0026, VY0010, VY0001, VY0002]. Only 1 of the 6 gave his own pay, and none said what he paid to come [YT0026]. No technical intern or SSW worker tells their own story, and nobody who was sent home or refused a renewal speaks. One man who learned Japanese never went: Kamrul, now a shop owner in Portugal, studied six or seven months in Dhaka, passed at the second try, and his COE for a Tokyo school was not issued in 2018 (Ashraful's Vlog, July 2025) [VY0014].
 
-"The agency owner" is one Bangladeshi in Japan, who runs the channel Japan Bangladesh Vlog (videos of September and October 2026) and has two Japanese centres in Bangladesh. He sells the student road and work-visa courses, and still warns against borrowing for the student road.
+"The agency owner" below is Hamid Azad, a Bangladeshi in Sendai who runs the channel Japan Bangladesh Vlog (videos of February 2025 to October 2026). In September 2026 he says he opened an agency about seven or eight months before, with branches in Uttara and Narayanganj that teach Japanese and send students, and that it charges Tk 80,000 after the visa [YT0007, VZ0002, VZ0001]. He sells the student road and Japanese courses for the work visas, and still warns against borrowing for the student road [YT0007, VY0008].
 
 **What it costs now**
 
-- **Student:** at most Tk 12 to 14 lakh with the first year's fees, say two Bangladeshis who came as students about four years ago (Abdexplores, April 2026) [YT0006]. The agency owner's own charge is Tk 80,000, after the visa [YT0007].
-- **Technical intern:** a new intern told the agency owner he had spent Tk 5 lakh in all [YT0001]. The presenter of Medul From Zero says Tk 7 to 10 lakh (June 2026) [YT0004]. The agency owner has heard of Tk 11 lakh [YT0002]. The government's 2019 rule for interns was no cost at all [C0129].
-- **SSW:** Tk 5 to 7 lakh, says an engineer in Japan who makes videos (Real Japan Experience, July 2025); at least Tk 6 to 7 lakh, says the agency owner [YT0005, YT0003]. Neither man paid it himself.
+- **Student:** at most Tk 12 to 14 lakh with the first year's fees, says the host of Abdexplores, who came as a student about four years before (April 2026); he gives it as a general figure, not what he paid [YT0006]. The agency owner, who sells the student road, gives his own charge as Tk 80,000 after the visa; we have no independent check of it [YT0007].
+- **Technical intern:** a new intern the agency owner met at the airport on his latest flight to Japan told him he had spent Tk 5 lakh in all, ticket included (September 2026) [YT0001]. The presenter of Medul From Zero, who doesn't say he has been to Japan, says Tk 7 to 10 lakh (June 2026) [YT0004]. The agency owner says you will hear in the news of interns going for Tk 11 lakh, which he finds strange [YT0002, VZ0004]. The government's 2019 rule for interns was no cost at all [C0129].
+- **SSW:** Tk 5 to 7 lakh, says an engineer in Japan who makes videos (Real Japan Experience, July 2025); at least Tk 6 to 7 lakh, says the agency owner, who sells courses for SSW [YT0005, YT0003]. Neither man paid it himself.
 
 In June 2026 the head of a government training centre gave Tk 1,48,500 as the approved cost for workers [C0119]. If you are asked for more, don't pay until BMET has checked it.
 
@@ -267,26 +267,23 @@ In June 2026 the head of a government training centre gave Tk 1,48,500 as the ap
 
 - **How many pass:** in August and September 2026, 1,209 of 2,891 JFT-Basic tests in Bangladesh reached the SSW level, about the same share as in all countries together [YT0058, YT0081]. In the JLPT N4 of December 2024, a different test, 511 of 3,091 passed, a newspaper reported [R0255]. These count tests, not people: someone who fails can sit again after 45 days [R0180]. They don't show how many who start a course ever pass, or get a job.
 - **Who teaches you:** many teachers outside the universities are only at N4 to N5 themselves (2025) [YT0062]. Ask to see your teacher's certificate.
-- **How long:** about ten months for the language and skills tests, and one to one and a half years in all, says the agency owner, who sells the course [YT0040, YT0041]. You may still not go [YT0042].
+- **How long:** about ten months for the language and skills tests, and one to one and a half years in all, says the agency owner, who sells the course [YT0040, YT0041]. He says you may still not go [YT0042].
 
 **What students found**
 
-It can go well. A Bangladeshi (Tanbeers Tabi, February 2024) came in 2018 after a polytechnic diploma, studied Japanese and then cars, and now works for a car company [YT0051, YT0052]. Fees and rules were different then. After HSC, expect at least four years of study, says the agency owner [YT0063].
+It can go well. Tanvir Hasan (Tanbeers Tabi, February 2024) came in 2018 after a polytechnic diploma, studied Japanese and then cars, and now works for a car company [YT0051, YT0052]. Fees and rules were different then. A man on Abdexplores now at a Japanese school says he has not heard of anyone at his school going home (April 2026) [VY0004, YT0050]. Piyash, at university there, works 40 hours a week while the university is closed [VY0002]. The view of the agency owner, who sells the student road, is that someone who comes after HSC must study at least four years in Japan [YT0063].
 
-Some find work within a month, but many need three or four, the agency owner says [YT0014]. With N5 you can do almost nothing, says a language student in Osaka (Moazz in japan, January 2024) [YT0029]. New workers don't get the full 28 hours: a new student in a restaurant (Resist Mahedi, August 2025) earned ¥50,000 in his first month and paid ¥35,000 rent [YT0028, YT0026, YT0027].
+The agency owner, who sells the student road, says many new students need three or four months to find work and some less than a month; he gives no count [YT0014]. With N5 you can do almost nothing, says Moazz, the language student in Osaka [YT0029]. Mahedi, new in a restaurant, wasn't given the full 28 hours: he earned ¥50,000 in his first month and paid ¥35,000 rent [YT0028, YT0026, YT0027]. His pay was due on the 10th, came on the 12th because the bank was closed, and he drew ¥42,000 of it in cash [VY0006, VY0007].
 
-The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owner [YT0016, YT0017]. Mahabub, a student there since 2023, says (Mahabub IN Japan, June 2025) ¥130,000 to 150,000 [YT0024]. Living in a shared room costs ¥50,000 to 70,000 [YT0018, YT0023].
+The full 28 hours by day pays ¥115,000 to 125,000 a month outside the cities and ¥130,000 to 140,000 in a city, says the agency owner, who sells the student road [YT0016, YT0017]. Mahabub works it out at ¥130,000 to 150,000 from ¥1,100 to 1,300 an hour (June 2025); he doesn't give his own pay [YT0024]. Living in a shared room costs ¥50,000 to 60,000 a month in all, says the agency owner, and ¥60,000 to 70,000, says Mahabub [YT0018, YT0023]. His own first room in 2023 was rented at ¥58,000, shared by three, about ¥20,000 each [VY0005].
 
 **A student's first year** (¥1,000 is about Tk 782 [KA0001]; the months of work are our guess)
 
-| | Best case | A common start | Goes badly |
-|---|---|---|---|
-| Work | 11 months at ¥130,000 | first pay in month 4 (¥50,000), then 8 months at ¥120,000 | first pay in month 5 (¥50,000), then 7 months at ¥120,000 |
-| Living, 12 months | ¥780,000 | ¥780,000 | ¥840,000 |
-| Second year's fee [YT0020] | ¥750,000 | ¥750,000 | ¥800,000 |
-| Short | ¥100,000 (Tk 78,000) | ¥520,000 (Tk 4.1 lakh) | ¥750,000 (Tk 5.9 lakh) |
+- **Best case:** work 11 months at ¥130,000; living for 12 months ¥780,000; second year's fee ¥750,000; short by ¥100,000 (Tk 78,000).
+- **A common start:** first pay in month 4 (¥50,000), then 8 months at ¥120,000; living for 12 months ¥780,000; second year's fee ¥750,000; short by ¥520,000 (Tk 4.1 lakh).
+- **Goes badly:** first pay in month 5 (¥50,000), then 7 months at ¥120,000; living for 12 months ¥840,000; second year's fee ¥800,000; short by ¥750,000 (Tk 5.9 lakh).
 
-Most of these figures come from one man, the agency owner. Health insurance and setting up a room are not counted, so the real gap is bigger. Mahabub, the student there since 2023, is more hopeful, but he counts no months without work.
+The pay comes from the agency owner's and Mahabub's sums for 28 hours, the first month's ¥50,000 from Mahedi, the living from ¥65,000 to 70,000 a month, and the fees from the agency owner's advice to pick a school at ¥700,000 to 750,000 a year, or up to ¥800,000 in a city [YT0016, YT0017, YT0024, YT0026, YT0018, YT0023, YT0020]. JASSO (the Japan Student Services Organization, a government body) puts first-year fees at language schools at about ¥610,000 to 1,900,000 [V0120]. Most of these figures come from one man, the agency owner. Health insurance and setting up a room are not counted, so the real gap is bigger. Mahabub, the student there since 2023, is more hopeful, but he counts no months without work.
 
 After language school it gets harder. A vocational college costs about ¥1,300,000 in the first year [V0121]. Twelve months at ¥130,000, less your living, leaves about ¥780,000. You would be about ¥520,000 (Tk 4.1 lakh) short again.
 
@@ -302,32 +299,28 @@ Outside the school's long holidays, more than 28 hours a week is a crime, howeve
 
 - **The penalty:** up to a year in prison, a fine of up to ¥2 million, or both [V0125]. If work is clearly your main activity, it is up to three years, ¥3 million, or both [V0124].
 - **You can be deported** if work is clearly your main activity, or if you are sentenced to prison for this [YT0079, YT0080]. After a first deportation you can't come back for five years [E0174].
-- **You are likely to be found:** your school checks your hours every three months, and immigration compares employers' reports [V0106, V0108]. It uses this when you ask to renew [C0175]. The agency owner says students are losing their visas for it now (October 2026) [YT0022].
+- **You are likely to be found:** your school checks your hours every three months, and immigration compares employers' reports [V0106, V0108]. It uses this when you ask to renew [C0175]. The agency owner says, without naming a case, that students are now losing their visas for it (October 2026) [YT0022].
 
 Then the fee is lost and the debt stays. If your sum only works with more hours, don't go as a student.
 
 **What interns keep**
 
-**This sum rests on one engineer's talk with four or five interns (Real Japan Experience, May 2025), and on prices told second-hand. Use it to test your own numbers, not as what will happen.** The interns told him that they save ¥50,000 to 80,000 a month [YT0035].
+This sum rests on one engineer's talk with four or five interns (Real Japan Experience, May 2025), and on prices told second-hand, so it shows only what those figures would mean. The interns told him that they save ¥50,000 to 80,000 a month [YT0035].
 
-| | Goes well | Goes badly |
-|---|---|---|
-| Price, all borrowed at 24% | Tk 8.5 lakh | Tk 11 lakh |
-| Saved each month, after month 6 | ¥70,000 (Tk 54,700) | ¥50,000 (Tk 39,100) |
-| To repay, family gets nothing | 28 months | 61 months |
-| To repay, family gets Tk 20,000 a month | 54 months | never |
+- **Goes well:** price Tk 8.5 lakh, all borrowed at 24%; ¥70,000 (Tk 54,700) saved each month after month 6; repaid in 28 months if the family gets nothing, or 54 months if the family gets Tk 20,000 a month.
+- **Goes badly:** price Tk 11 lakh, all borrowed at 24%; ¥50,000 (Tk 39,100) saved each month after month 6; repaid in 61 months if the family gets nothing, and never if the family gets Tk 20,000 a month.
 
-You may save little for the first six months to a year, says the agency owner [YT0077]. The first month is training, on about ¥60,000 [YT0038]. So we count six months of interest before you fly, nothing saved in month 1, and half the usual saving until month 6 (our guesses). An intern's first two stages last three years, 36 months [C0084]. Only one of these four ends in time: a lower price, and nothing sent home.
+The two prices sit within the Tk 5 to 11 lakh that the agency owner and the presenter of Medul From Zero speak of, and 24% is the most a microcredit NGO may charge [YT0001, YT0004, YT0002, YT0065]. You may save little for the first six months to a year, says the agency owner, who sells courses for the work visas [YT0077]. The first month is training, with a dormitory and about ¥60,000, says the presenter of Medul From Zero (June 2026) [YT0038]. So we count six months of interest before you fly, nothing saved in month 1, and half the usual saving until month 6 (our guesses). An intern's first two stages last three years, 36 months [C0084]. Only one of these four ends in time: a lower price, and nothing sent home.
 
 Check the pay you are offered: 160 hours at the lowest minimum wage is about ¥174,000 before deductions [C0094].
 
-**The intern road is closing.** A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 [YT0074]. The COE alone takes four to five months after the contract, says the presenter of Medul From Zero (June 2026) [YT0078]. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. If you are only starting Japanese, plan for SSW or the new system, ESD, where fees to the sending organisation may not pass two months' basic pay [R0119, C0074].
+**The intern road is closing.** A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 [YT0074]. ISA's standard time for a COE is 1 to 3 months from the application [V0198]; the presenter of Medul From Zero says the COE comes four to five months after the contract (June 2026) [YT0078]. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. If you are only starting Japanese, plan for SSW or the new system, ESD, where fees to the sending organisation may not pass two months' basic pay [R0119, C0074].
 
 **What decides it**
 
-We think two things: how well you speak before you fly, and whether the money is borrowed. A student with family money and good Japanese may manage. Don't borrow for the student road.
+The agency owner, who sells the student road, says to come as a student only with money nobody will claim back, such as Tk 12 lakh lying in an account [VY0008]. Piyash says that if you borrow the whole cost it will be very hard, and Mahabub says to borrow, if at all, from relatives [VY0003, VY0009]. Moazz says N5 from Bangladesh is no use once you are in Japan, and Jannat, the carer, didn't speak Japanese well when she came and says to learn as much as you can in Bangladesh [YT0029, VY0011, YT0053].
 
-A worker road has no school fee and allows full-time work. But you first study for a year or more without pay and may still not go [YT0041, YT0042], and may save little in the first months. It makes sense only at a price near the approved one, and only if you borrow after you have passed the tests. The agency owner also sends people without money to the worker roads, and he sells courses for both. This rests on few people and our sums.
+A worker road has no school fee and allows full-time work. But the agency owner, who sells the courses, says you first study for a year or more without pay and may still not go [YT0041, YT0042], and may save little in the first months [YT0077]. It makes sense only at a price near the approved one, and only if you borrow after you have passed the tests. The agency owner also sends people without money to the worker roads, and he sells courses for both. This rests on few people and our sums.
 
 **Before you pay**
 
@@ -336,11 +329,11 @@ A worker road has no school fee and allows full-time work. But you first study f
    - The restaurant test for SSW (i) is not being held in any country, and no date is set for either to start again [YT0066, YT0067].
    - If you applied before 13 April, you aren't refused, but you may wait long. On 10 December 2026 Japan was at those received by 4 March [YT0069].
    - If you already hold SSW for restaurant work, you can renew and change to another restaurant [YT0071, YT0072].
-2. **Don't hand over your passport, certificates or money for an interview.** Some agencies take them, with Tk 50,000, and no interview comes, says the man in Japan who runs Mirza no Nikki and follows the trade (March 2026) [YT0044].
-3. **Pay an SSW agency after the visa, not before.** The man who runs Mirza no Nikki says money normally changes hands after the COE or the visa [YT0048]. A COE doesn't guarantee a visa [V0050]. If the agency wants money at the COE, first get the contract, the amount and the refund rule in writing. Pay by bank into the agency's own account and keep receipts [R0046].
-4. **Never use a made-up bank statement.** A Bangladeshi wrote in 2024 that he was asked Tk 30,000 for one; the channel Just Bidyut read it out (October 2024) [YT0008]. Tanvir, who teaches Japanese in Japan, said in November 2026 (Tanvir Sensei) that seven students had just lost their visas over their papers; we couldn't check it [YT0010]. Japan can cancel your visa for it [V0127].
-5. **Student:** choose a fee of ¥700,000 to 750,000 a year [YT0020]. Carry living money for four months, about ¥280,000 (Tk 2.2 lakh). Have someone who can pay up to ¥520,000 (Tk 4.1 lakh) of the second year's fee without a loan.
-6. **Don't go on a tourist visa to work.** It is illegal [V0037]. One of the two men on Abdexplores (April 2026) tells of a young man he knows who paid over Tk 15 lakh and is stuck [YT0049].
+2. **Agencies that take papers and money for an interview.** Some agencies take your passport and certificates, with Tk 50,000, and no interview comes, says the man in Japan who runs Mirza no Nikki and follows the trade (March 2026) [YT0044].
+3. **When money changes hands for SSW.** The man who runs Mirza no Nikki says money normally changes hands after the COE or the visa [YT0048]. A COE doesn't guarantee a visa [V0050]. If the agency wants money at the COE, first get the contract, the amount and the refund rule in writing. Pay by bank into the agency's own account and keep receipts [R0046].
+4. **Never use a made-up bank statement.** Japan can cancel your visa for it [V0127]. A Bangladeshi wrote in 2024 that he was asked Tk 30,000 for one; the channel Just Bidyut read it out (October 2024) [YT0008]. Tanvir, who teaches Japanese in Japan, said in November 2026 (Tanvir Sensei) that seven students had just lost their visas over their papers; we couldn't check it [YT0010].
+5. **Student:** JASSO puts first-year fees at language schools at about ¥610,000 to 1,900,000 [V0120]; the agency owner, who sells the student road, advises a school at ¥700,000 to 750,000 a year, or up to ¥800,000 in a city [YT0020]. Carry living money for four months, about ¥280,000 (Tk 2.2 lakh). Have someone who can pay up to ¥520,000 (Tk 4.1 lakh) of the second year's fee without a loan.
+6. **Don't go on a tourist visa to work.** It is illegal [V0037]. Piyash, on Abdexplores (April 2026), says a young man messaged him that a relative had taken over Tk 15 lakh to bring him on a tourist visa, and now he can't do anything [YT0049].
 
 **If you have already paid or gone**
 
@@ -429,7 +422,7 @@ Pay any agency only through the bank, into the agency's own account, and keep ev
    - wood industry;
    - linen supply (added in January 2026) [R0065, KB0005];
    - warehousing and resource circulation (added in January 2026; they start only once preparations are complete) [R0065, R0066, KB0003, KB0004].
-3. **Extra rules in some fields:** nursing care needs the Nursing Care Japanese Language Evaluation Test as well as JLPT N4 or JFT-Basic; taxi and bus drivers and train operators need JLPT N3 or higher [R0070, R0152, R0153].
+3. **Extra rules in some fields:** nursing care needs the Nursing Care Japanese Language Evaluation Test as well as JLPT N4 or JFT-Basic; taxi and bus drivers and train operators need JLPT N3 or higher [R0070, R0152, R0153]. Care work runs on Japanese beyond the test: Jannat, a Bangladeshi carer in a care house (JAPAN SECRET UNLOCK, February 2025), says every call, from residents among others, comes to the carer's small phone, the pitchi, and that she didn't speak Japanese well herself when she came [VY0012, VY0011].
 4. **Which tests are held in Bangladesh:** Bangladesh had November 2026 dates for JFT-Basic and the SSW (i) tests in long-term care, building cleaning, construction, automobile transportation and agriculture, and December dates for all of these tests except agriculture [R0146, R0147, R0148, R0149, R0208]. JFT-Basic runs again in Bangladesh from 1 December 2026 to 15 January 2027 [R0183]. For other fields, ISA says you can enter Japan on a Temporary Visitor (short-stay) visa and take the test there, or take it in another country that holds it [R0166]. You can't work on that visa, and a pass doesn't promise a job [V0037, R0184]. Sellers also offer test trips to other countries, such as Nepal, Vietnam, Pakistan or India, for Tk 1.5 to 3 lakh, says the man in Japan who runs Mirza no Nikki and follows the trade (March 2026) [YT0045].
 5. **What SSW (i) does not allow:** no side jobs, no family on SSW (i), and no move to a different field without passing that field's skills test [R0165, R0071, R0160, R0145].
 
@@ -469,7 +462,7 @@ You'll need:
 - a Prometric ID, with your name, passport number and date of birth entered exactly as in the passport [R0186].
 
 1. Create a Prometric ID on Prometric's registration website; one person may hold only one [R0179, R0186]. The teacher of Mizu Sensei Nihongo Hub shows it on a phone (August 2026): choose "Others" for nationality, and "No" to taking the exam in Indonesia [EV0011]. Then type the two lines of letters and numbers at the bottom of your passport exactly as printed [EV0008]. An expired, damaged or dirty passport isn't accepted [EV0009]. The ID comes by email [EV0012]. If you have an older ID, the site may ask you to add your passport details first [EV0013].
-2. Choose the date, venue and start time, and pay [R0179]. Book by three business days before the test, or four if the test is on a Saturday, Sunday or public holiday [R0179]. Bookings for tests from 1 December 2026 to 15 January 2027 open on 25 November 2026 and close on 12 January 2027 [R0182, R0183]. Seats are limited and the site may put you in a virtual waiting room [R0199]. Don't refresh or leave that page: you go to the back of the queue [EV0005]. Once inside you have about 20 minutes to finish [EV0006]. The site is closed every Thursday from 3:30 to 7:00 pm Bangladesh time [EV0007]. On the site a light blue time is free, light green has few places left, red is full and grey can't be booked [EV0045, EV0014].
+2. Choose the date, venue and start time, and pay [R0179]. Book by three business days before the test, or four if the test is on a Saturday, Sunday or public holiday [R0179]. Bookings for tests from 1 December 2026 to 15 January 2027 open on 25 November 2026 and close on 12 January 2027 [R0182, R0183]. Seats are limited and the site may put you in a virtual waiting room [R0199]. The candidate who runs Medul From Zero says not to refresh or leave that page, or you go to the back of the queue (September 2026) [EV0005]; he was once on the site from 6:30 and lost the date he wanted that way [VY0013]. Once inside you have about 20 minutes to finish [EV0006]. The site is closed every Thursday from 3:30 to 7:00 pm Bangladesh time [EV0007]. On the site a light blue time is free, light green has few places left, red is full and grey can't be booked [EV0045, EV0014].
 3. On the day arrive 30 minutes early with your original passport and the Confirmation Letter; late arrivals cannot sit and there is no refund [R0188, R0187].
 4. The score shows on screen at the end; the official result notification is on your Prometric "My Page" within 5 business days, and does not expire [R0190, R0175].
 5. If you fail, you cannot sit again for 45 days; once you score 200 or more you cannot retake [R0180, R0181].
@@ -490,7 +483,7 @@ The JLPT is held in Dhaka twice a year, in July and December by the Japanese Uni
 
 Each field has its own skills test, run by the body the field's ministry appoints [R0083]. Prometric runs the SSW (i) tests for long-term care, agriculture, food and beverage manufacturing, automobile repair, fishery, construction and accommodation [R0201]. The SSW (i) food-service test is not being held in any country for now, and no date is set for it to restart [YT0066, YT0067]. In Bangladesh, the long-term care, construction and agriculture tests are taken at the same Prometric centres and booked the same way as JFT-Basic (see JFT-Basic in Dhaka) [R0147, R0208, R0196]. You choose the test from the list on Prometric's page for your field.
 
-**Care is two tests, so book both** [EV0016]. In the list choose the 60-minute test marked "Bengali" [EV0018], and later the 30-minute Japanese-language test [EV0020]. Their codes are JH0-G11J and JH0-J12J [EV0044, EV0043]. Prometric's price list has one line for both, "Skills/Japanese", Tk 1,600 [R0192]. You book and pay for them one at a time, so count on Tk 3,200 and look at the price on the screen before you pay. The Bengali test was Tk 1,600 in May 2026 [EV0040]. We haven't seen the price of the 30-minute one. Many choose the 60-minute test marked "Japanese" by mistake, say two teachers, Mahim (Learn Nihongo with Mahim Academy, May 2026) and the teacher of Japan SSW Preparation (October 2026) [EV0017, EV0019]. JFT Bangladesh Japan, a channel that books tests for money, does it to its own client in its video (April 2026) [EV0041]. Prometric won't change or cancel a wrong choice, and doesn't return the fee [EV0010]. The skills test in Japanese counts as the same exam as the one in Bengali, so if you fail it you wait 45 days [EV0047].
+**Care is two tests, so book both** [EV0016]. In the list choose the 60-minute test marked "Bengali" [EV0018], and later the 30-minute Japanese-language test [EV0020]. Their codes are JH0-G11J and JH0-J12J [EV0044, EV0043]. Prometric's price list has one line for both, "Skills/Japanese", Tk 1,600 [R0192]. You book and pay for them one at a time, so count on Tk 3,200 and look at the price on the screen before you pay. Mahim paid Tk 1,600 for the Bengali test in May 2026 [EV0040]. We haven't seen the price of the 30-minute one. Many choose the 60-minute test marked "Japanese" by mistake, say two teachers, Mahim (Learn Nihongo with Mahim Academy, May 2026) and the teacher of Japan SSW Preparation (October 2026) [EV0017, EV0019]. JFT Bangladesh Japan, a channel whose owner books tests for people who contact him and calls them clients, does it to a client in its video (April 2026) [EV0041]. Prometric won't change or cancel a wrong choice, and doesn't return the fee [EV0010]. The skills test in Japanese counts as the same exam as the one in Bengali, so if you fail it you wait 45 days [EV0047].
 
 Building cleaning and automobile transportation tests, which are not on Prometric's list, had dates in Bangladesh in November and December 2026 [R0148, R0149, R0201]. ISA's SSW portal lists every test with its organiser's website [R0150]. SSW (ii) needs a separate SSW (ii) test, which may require work experience [R0151].
 
@@ -562,7 +555,7 @@ The Certificate of Eligibility (COE) is ISA's certificate that you meet the cond
 5. **If it is refused:** there is no appeal [R0287].
 6. **It is good for three months** from the date printed on it, not from the day you get it [EV0046]. Land in Japan within that time. Book VFS as soon as you have it.
 
-**Check it is real:** we found no public website where you can check a COE by its number. Ask the company itself, with a phone number or email from its own website, if it applied for you and when. **For work or study: no COE, no visa.** Mithun, a Bangladeshi in Japan (Japan & Technology, January 2025), tells of a friend who left school after the primary classes and was sent a picture of a Japan visa. It was false [EV0021, EV0022]. He had no COE and had never been to the embassy [EV0023]. A Japan visa has nothing on it that you can scan to see at once if it is real [EV0024]. BMET checks a visa free (see Through BMET and licensed agencies) [R0044, R0045].
+**Check it is real:** we found no public website where you can check a COE by its number. Ask the company itself, with a phone number or email from its own website, if it applied for you and when. **For work or study: no COE, no visa.** Mithun, a Bangladeshi in Japan (Japan & Technology, January 2025), tells of a friend who left school after the primary classes and was sent a picture of a Japan visa. Mithun judged it false [EV0021, EV0022]. He had no COE and had never been to the embassy [EV0023]. An immigration officer he knows told him a Japan visa has nothing on it that you can scan to see at once if it is real [EV0024]. BMET checks a visa free (see Through BMET and licensed agencies) [R0044, R0045].
 
 > **Need to know**
 > - What happens if a COE expires before the visa is issued?
@@ -1478,11 +1471,11 @@ Documents in Bengali or English need a Japanese translation attached [V0101]. Th
 2. **Wait 1 to 3 months** (ISA's standard) [V0198].
 3. **Receive the COE by email** or on paper from the school; a printed copy or the email is accepted for the visa [V0051].
 
-A COE does not guarantee the visa [V0050]. Hamid Azad, a Bangladeshi in Sendai (Japan Bangladesh Vlog, February 2025), tells what comes next:
+A COE does not guarantee the visa [V0050]. Hamid Azad, a Bangladeshi in Sendai who by 2026 ran a student agency (Japan Bangladesh Vlog, February 2025), tells what comes next, without sources:
 
-- Most schools give 7 to 10 days to pay the tuition after the COE, so talk to the bank before it comes [EV0036]. The COE is good for three months from the date printed on it, for landing in Japan [EV0046, EV0037]. The visa took some people 7 to 25 days, and many a month to a month and a half [EV0042]. So pay and book VFS at once.
-- The embassy phones the bank to ask if the money is really in the account [EV0038]. A false statement ends there.
-- One student with a good bank statement but no language certificate was refused without a question [EV0039].
+- He says most schools give 7 to 10 days to pay the tuition after the COE, so talk to the bank before it comes [EV0036]. The COE is good for three months from the date printed on it, for landing in Japan [EV0046, EV0037]. The embassy's standard is at least 7 working days from VFS to getting the passport back [V0006]; he says the visa took some people 7 to 25 days, and many a month to a month and a half [EV0042]. So pay and book VFS at once.
+- He says the embassy phones the bank to ask if the money is really in the account [EV0038].
+- He tells of one applicant with a good bank statement but no language certificate who was refused without a question [EV0039].
 
 If ISA has refused you a COE or residence permission before, the new application must explain and remove the reason [V0114].
 
@@ -1515,12 +1508,12 @@ ISA sets the period of stay for each student, up to 4 years and 3 months [V0199]
 
 You may not work on student status unless you hold "permission to engage in activity other than that permitted" (*shikakugai katsudo kyoka*) [V0194, V0084].
 
-- **Hours:** up to 28 hours a week, and up to 8 hours a day during the school's long holidays [V0089]. All your jobs count together: with 15 hours in one shop, only 13 are left for another [EV0030]. Any seven days in a row must stay within 28, whichever day you start counting (チサータチャンネル, a Japanese channel for employers, November 2020) [EV0031].
+- **Hours:** up to 28 hours a week, and up to 8 hours a day during the school's long holidays [V0089]. A Japanese channel for employers (チサータチャンネル, November 2020) explains two points we haven't found on ISA's pages: all your jobs count together, so with 15 hours in one shop only 13 are left for another, and any seven days in a row must stay within 28, whichever day you start counting [EV0030, EV0031].
 - **How to get it:** the application form only, at the airport on arrival or at the immigration office for your address, weekdays 9:00 to 12:00 and 13:00 to 16:00; no fee; 2 weeks to 2 months; no appeal if refused [V0090, V0192, V0085, V0200, V0087].
 - **Never in the adult entertainment trade:** work in bars, clubs and other businesses under the adult entertainment law (*fuzoku*) cannot be permitted [V0086].
 - **Delivery and freelance work:** if your hours can't be checked objectively, you need an individual permission [V0091].
 - **Work must not get in the way of study** [V0088].
-- **Cash in hand is no way round it.** Sharif, a Bangladeshi student in Tokyo (vanish man sharif, April 2025), thinks 80 to 90% of students take cash jobs, and says himself that it isn't legal [EV0033, EV0032]. Hours above 28 break the rule however they are paid, with the punishment below.
+- **Cash in hand is no way round it.** Sharif, a Bangladeshi in Japan who quotes Tokyo pay (vanish man sharif, April 2025), thinks 80 to 90% of students take cash jobs, and 80 to 85% a moment later; he says that it isn't legal, and he has had such offers himself [EV0033, VZ0003, EV0032, VY0015]. Hours above 28 break the rule however they are paid, with the punishment below.
 
 **How you get caught.** Every three months your school checks whether you have permission, where you work, what you do and how many hours; ISA uses employers' reports of foreign staff to find students working in several places and tells the school [V0106, V0108]. The school must report a student who keeps breaking the rules, and any student who says an employer forces them to work more than 28 hours a week; ISA investigates and reflects the findings in its residence screening [V0107]. The school also reports any student whose monthly attendance falls below 50%, together with the name of their part-time employer, and any student who drops out [V0118, V0117].
 
@@ -1538,7 +1531,7 @@ ISA's April 2026 rules name the case of an employer forcing a student to work mo
 The law caps work at 28 hours a week, and the school reports breaches to immigration (see Part-time work) [V0089, V0107]. ISA asks for the sponsor's bank balance, how it was built up over a year, and their income, not the student's expected earnings (Step 3) [V0112, V0113].
 
 > **Need to know**
-> - What do Bangladeshi language students in Japan earn from 28 hours a week, shown by payslips? An agency owner in Japan (Japan Bangladesh Vlog, October 2026) and a student there since 2023 (Mahabub IN Japan, June 2025) say ¥115,000 to 150,000 a month for full hours by day (see What people who went say) [YT0016, YT0017, YT0024].
+> - What do Bangladeshi language students in Japan earn from 28 hours a week, shown by payslips? An agency owner in Japan who sells the student road (Japan Bangladesh Vlog, October 2026) works out ¥115,000 to 140,000 a month for full hours by day, and a student there since 2023 (Mahabub IN Japan, June 2025) ¥130,000 to 150,000; only 1 of the 6 students on video gave his own pay (see What people who went say) [YT0016, YT0017, YT0024, YT0026].
 > - Which Dhaka agencies have been prosecuted for Japan student-visa fraud?
 
 ### After graduation: job-hunting visa

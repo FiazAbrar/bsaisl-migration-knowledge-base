@@ -1,0 +1,5 @@
+count_id	doc	phrase
+kr-workers	countries/south-korea/doc.md	2022 to 2026: {n} workers in Korea who spoke of their own work
+kr-roster-own	countries/south-korea/doc.md	{n} people on the roster who told their own wait
+kr-workers	countries/south-korea/doc.md	Of the {n} workers on video
+kr-ownpay	countries/south-korea/doc.md	workers on video, {w} gave their own pay

@@ -1,0 +1,6 @@
+count_id	doc	phrase
+bn-workers	countries/brunei/doc.md	We counted {n} Bangladeshis who told their own story of work in Brunei on video
+bn-workers	countries/brunei/doc.md	of the {n} workers who told their own story on video gave his own pay
+bn-workers	countries/brunei/doc.md	None of the {n} workers on video said what he paid to go
+bn-workers-pay	countries/brunei/doc.md	Only {n} of the 3 workers who told their own story
+bn-boesl	countries/brunei/doc.md	We found {n} people on video who applied to BOESL for Brunei

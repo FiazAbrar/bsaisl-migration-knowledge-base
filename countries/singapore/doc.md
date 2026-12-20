@@ -101,7 +101,7 @@ About 135,000 Bangladeshis work in Singapore by BMET's count, mostly in construc
 
 #### Where they live
 
-About 1,600 dormitories held about 467,000 beds for migrant workers in June 2026, and MOM is studying a temporary relaxation of the occupancy limits while new dormitories are built [C0013, C0014]. On Sundays Bangladeshi workers crowd the field in front of the Mustafa Centre in Little India [C0061].
+About 1,600 dormitories held about 467,000 beds for migrant workers in June 2026, and MOM is studying a temporary relaxation of the occupancy limits while new dormitories are built [C0013, C0014]. Ripon, a Bangladeshi shipyard worker there for 14 years, told the channel Max Chernov in October 2024 that 16 or more men share a room in bunks in most dormitories, and that with no air conditioning it is hard to sleep [WK0005, WK0006]. On Sundays Bangladeshi workers crowd the field in front of the Mustafa Centre in Little India [C0061].
 
 #### What has closed it before
 
@@ -196,6 +196,15 @@ What workers say they paid, what they lost when they failed the test, and how lo
 
 MOM's own survey puts typical 2024 fees for first-time workers who paid far lower (construction S$1,000 to 7,800; shipyard S$1,200 to 4,800; process S$600 to 7,200), and MOM does not publish them by nationality [C0073, C0074]. Workers going back for a second or later job pay less, and some eventually pay nothing [C0064]. Hiring workers already in Singapore often involves no fee, because employers interview them directly [C0090].
 
+**What workers on video said.** From YouTube, 2014 to 2026. Video is not a sample: people who film themselves in Singapore are mostly still working there, and people who failed the test, were refused an IPA or came home quietly rarely film at all. Nine people's Singapore cases were told, eight of them by the man himself: Tuhin, who films as Bs Tuhin [VY0019]; a man tested in Bangladesh in 2014 (Hello Visa BD) [VY0009]; a steel fixer who came untested (interviewed by TasiN joy) [VY0011]; a 20-year-old from Rajbari who came untested (Younus Ahmed Sami) [VY0017]; Shakil, a door installer (MX Saidur Rahman) [VY0024]; Nuruzzaman, who films as nuruzzaman bd [VY0026]; Ripon, the shipyard worker [WK0001]; Misir Ali, home after about five years of building work (NZ TV BANGLA, June 2019) [VY0027, VY0028]; and the brother of Technical Tauhid, about to go in 2026, whose IPA Tauhid showed [VY0001].
+- **Cost:** 3 of the 9 said what they paid: Tk 10 lakh in all for the man tested in 2014 [VY0009], Tk 9.5 lakh for the steel fixer, who came in about 2023 [VY0011], and Tk 10 lakh for the man from Rajbari in 2024 [VY0017].
+- **Starting pay:** 4 of the 9 gave it, not all on the same basis: S$18 a day basic for the man from Rajbari (2024) [VY0018], S$16 a day plus a S$2 allowance for Tuhin at his first company [VY0020], S$22 a day basic for Shakil, who arrived in November 2022 [VY0024, VY0025], and S$650 a month as the basic printed on the 2026 IPA of Tauhid's brother, as Tauhid showed it before he went [VY0001].
+- **Supply companies:** 2 of the 9 said plainly that their company was a labour-supply company, one with no sites of its own that hires its men out to other firms. Tuhin was sent to one when he first came through a training centre, he said in October 2022 [VY0019]. Finishing at 10 pm meant reaching his room at midnight, about S$100 a month was cut for washing, laundry and rent, and he says the IPA gives no way to tell a supply company [VY0021, VY0022, VY0023]. The steel fixer praises his: S$1,100 to 1,200 a month when he works the full month, a S$70 bonus for 28 days' work and double pay on Sundays and public holidays (May 2025) [VY0012, VY0013, VY0014].
+- **Sent home:** 1 of the 9 was sent home: Nuruzzaman, after his first year, because his company had no quota and no new tender (told in April 2025); he later got back into the same company [VY0026].
+- **The test:** 2 of the 9 were tested in Bangladesh: the man tested in 2014, who says 9 of the 30 in his group passed, and Tuhin, who says only that he first came through a training centre [VY0010, VY0019]. The steel fixer's company had him tested in Singapore after 16 months and took S$300 a month from his pay for five months, S$1,500 in all, for it [VY0015, VY0016]; an employer may not take employment costs from pay or take money in connection with a worker's job [R0181, C0148] (see What may and may not be deducted).
+
+No woman, nobody who failed the test and lost the money, and nobody refused an IPA told their own story on video; what happens to them comes second-hand.
+
 #### How they pay
 
 Most of the 114 workers described under Down the chain had paid in taka to an agent in Bangladesh; a few paid the Singapore boss directly, one into his bank account in instalments [C0080]. Training centres have demanded more after the test without giving receipts, and one worker believes his centre failed him on purpose because it had no visa for him yet [C0110, C0111]. In the 2020 survey of all destinations, 78% of migration costs were borrowed from relatives, NGOs, moneylenders and microcredit lenders [C0120]. One worker who lost his job in 2026 still owed a S$6,000 loan for his trip [C0018]. A welder from Fulbaria, Mymensingh, who went in 2015 paid with loans and by mortgaging land, according to his family [PS0023].
@@ -210,13 +219,13 @@ Most of the 114 workers described under Down the chain had paid in taka to an ag
 - *Process.* S$771 a month on average [C0065].
 - *All sectors, by experience.* Bangladeshi newcomers (under 2 years) averaged S$526 a month in 2026, and those with more than 10 years S$1,044 [R0223].
 
-**What is left.** Ripon, a Bangladeshi shipyard worker and activist there for 14 years, earned under S$1,000 in October 2024. The dormitory took nearly S$200 and food S$200 to 250 when he cooked, and S$400 to 500 was left (Max Chernov) [WK0001, WK0002, WK0003, WK0004].
+**What is left.** One worker's month: Ripon, the shipyard worker and activist there for 14 years, told Max Chernov in October 2024 that he earned under S$1,000 a month. The dormitory took nearly S$200 and food S$200 to 250 when he cooked, and S$400 to 500 was left, more with overtime [WK0001, WK0002, WK0003, WK0004].
 
 Overtime comes on top; in 2015-18 Singapore was the best-paid destination, at Tk 46,895 a month on average [C0072, C0118]. The salary the employer must pay is the one on the IPA (basic plus fixed allowances minus monthly deductions), and the courts enforce it unless it is shown that something else was genuinely agreed [C0072, C0192]. About one in ten Work Permit holders told MOM's 2024 survey they had not received an IPA for their current job, many have no written contract, and some employers agree a salary with the worker but declare a lower one to MOM [C0190, C0071, C0191]. About two in three workers TWC2 surveyed in 2026 could not correctly state the salary components on their own IPA [C0070].
 
 #### How long the debt takes
 
-At 2026 averages a worker needs about 2.9 months of salary to recover what he paid for his current job in construction, 7.2 months in shipyards and 8.6 months in process plants, but that sample includes many long-serving workers who paid little [C0065, C0063]. A first-timer who pays S$10,000 on an S$820 basic needs about a year of basic pay [C0079, C0068]. In 2011, when the average fee was S$7,256, Bangladeshis needed 17.5 months to recover it; workers said in 2021 that it took at least four to five years [C0093, C0112]. Workers who have not recovered their costs feel unable to complain about unpaid salary, unsafe work or housing, because losing the job means going home and paying an agent again [C0094].
+At 2026 averages a worker needs about 2.9 months of salary to recover what he paid for his current job in construction, 7.2 months in shipyards and 8.6 months in process plants, but that sample includes many long-serving workers who paid little [C0065, C0063]. A first-timer who pays S$10,000 on an S$820 basic needs about a year of basic pay [C0079, C0068]. In 2011, when the average fee was S$7,256, Bangladeshis needed 17.5 months to recover it; workers said in 2021 that it took at least four to five years [C0093, C0112]. Workers who have not recovered their costs feel unable to complain about unpaid salary, unsafe work or housing, because losing the job means going home and paying an agent again [C0094]. Islam Mahbub, filmed by TWC2 in June 2016, paid Tk 3.5 lakh for his skills certificate and Tk 3.5 lakh to the agent, Tk 7 lakh in all, for a first job at about S$700 a month that lasted one year, so he never earned it back [VY0029, VY0030]. He paid an agent in Bangladesh Tk 3 lakh more for a second job and was injured after three and a half months, with no pay and no money for treatment [VY0031, VY0032].
 
 #### Sending money home
 
@@ -406,7 +415,7 @@ Get these ready before the employer applies: the Work Permit can't outlast your 
 
 What private training centres promise, and how to check one: Skills and training guide, Private centres.
 
-Before you pay a training centre, read "Building work in Singapore" in the Jobs abroad guide: in September and October 2026 a door installer in Singapore (MX Saidur Rahman) and Nuruzzaman, a Bangladeshi there who makes videos (nuruzzaman bd), said that tests in Bangladesh were stopped or had almost no places. We could not confirm this officially.
+Before you pay a training centre, read "Building work in Singapore" in the Jobs abroad guide. In September 2026 a door installer in Singapore, interviewed by MX Saidur Rahman, said skills tests in Bangladesh were "off for now" [VY0006]. In October 2026 Nuruzzaman, a Bangladeshi there who makes videos (nuruzzaman bd), said the main training centres had no places and most sub-centres had shut, from what several people told him on Messenger [VY0007, VY0008]. Neither gave a source; by Singapore's rule, testing in Bangladesh goes on until January 2028 [C0036].
 
 #### Construction: the SEC(K)
 
@@ -520,15 +529,16 @@ Employers often hire on the recommendation of migrant workers [R0231], and worke
    1. Enter your date of birth and passport number, or the FIN (Foreign Identification Number) printed on the IPA [R0238, R0244].
    2. Read the status of applications made in the last 6 months; to see the salary MOM holds for you, enter the Date of Application from the IPA [R0243, R0239].
 
-      **What you see.** Choose বাংলা, then "Start". The man behind the YouTube channel Technical Tauhid checked his brother's IPA this way in May 2026. A real one shows a green "Valid" and "Your application has been approved" [AV0001]. The expiry date there is the last day to enter Singapore [AV0002]. The Date of Application is at the top of the IPA [AV0003]. After you type it, the page shows the basic salary, the employer's name and the job [AV0004]. All three must match what you were promised.
+      **What you see.** Choose বাংলা, then "Start". The man behind the YouTube channel Technical Tauhid checked his brother's IPA this way in May 2026; the company had applied on 24 April 2026, and the IPA showed a basic salary of S$650 a month for a construction worker [VY0002, VY0001]. A real one shows a green "Valid" and "Your application has been approved" [AV0001]. The expiry date there is the last day to enter Singapore [AV0002]. The Date of Application is at the top of the IPA [AV0003]. After you type it, the page shows the basic salary, the employer's name and the job [AV0004]. All three must match what you were promised.
    3. Save the result as a PDF; it is stamped with the date and time of your check [R0243].
    4. For a second check, go to BMET in Dhaka or your DEMO: BMET checks job visas free within 3 working days and checks Singapore's online [B0045, B0047]. BMET's charter of September 2026 says it has a visa-check app on Google Play [B0045], but on 17 December 2026 we found none by BMET there [PV0001]. The apps called "BMET" and "BMET Check" belong to private firms in India and the UAE: don't type your passport number into them. Bring the visa (for Singapore, the IPA) and, where it applies, a copy of the passport page with the visa stamp [B0046].
 5. **If the job or salary differs from what you were promised,** contact the employer or EA before you travel; you may refuse the offer [R0240, R0241]. Your name and passport details on the IPA must match your passport exactly, or you will be refused entry; the employer must correct any error [R0073].
 6. **Mind the deadline.** The IPA states how long it is valid: the window to enter Singapore [R0089]. The employer can extend it once, by up to 1 month, at least 1 week before it expires [R0090].
-7. **If MOM rejects the application,** only the employer or the EA that applied can appeal, in myMOM Portal, within 30 days of the rejection; MOM won't take an appeal from you, and 90% of appeals are decided within 3 weeks [KG0038, KG0040, KG0039, KG0041]. Ask for a copy of MOM's "rejection advisory", which gives the reason; the employer or EA sees it in myMOM Portal [AV0009]. An appeal with the same information changes nothing, says Amader Khobor 24 TV (September 2026) [AV0010]. Don't pay for one application after another until you know the reason.
+7. **If MOM rejects the application,** only the employer or the EA that applied can appeal, in myMOM Portal, within 30 days of the rejection; MOM won't take an appeal from you, and 90% of appeals are decided within 3 weeks [KG0038, KG0040, KG0039, KG0041]. Ask for a copy of MOM's "rejection advisory", which gives the reason and which the employer or EA sees in myMOM Portal, says the YouTube channel Amader Khobor 24 TV (September 2026) [AV0009]. An appeal with the same information changes nothing, the channel says [AV0010]. Don't pay for one application after another until you know the reason.
 
 > **Need to know**
 > - How long is a Work Permit IPA usually valid from its date of issue?
+> - Does MOM give the employer the reason for a Work Permit rejection in a "rejection advisory", and can the worker get a copy?
 
 ### Step 6: Before you fly
 
@@ -996,10 +1006,10 @@ You'll need:
 
 **Before the first meeting,** from TWC2's advice video in Bangla (2018):
 
-- A salary claim covers basic pay, overtime and money wrongly taken from your pay, such as "renewal money" or "savings money" [AV0038]. Money you paid an agent is not part of it. Complain about that separately: another department of MOM handles it [AV0022, AV0023].
+- A salary claim covers basic pay, overtime and money wrongly taken from your pay, such as "renewal money" or "savings money" [AV0038]; by MOM's rules the cost of renewing your work pass may never be taken from your pay [E0017]. Money you paid an agent is not part of it, TWC2 said; complain about that separately, to another department of MOM [AV0022, AV0023]. A Singapore agency may take at most one month's salary per year of service, two months' at most, and a worker charged more can contact MOM in confidence [C0195, D0262].
 - Go to TWC2 before the TADM meeting. It works out with you exactly how much you are owed [AV0024].
 - If the employer shows a paper you have never seen, such as a contract with your signature, ask for a copy [AV0025].
-- TADM and the ECT have Bangla interpreters. Use them [AV0026].
+- The ECT gives free Bengali interpretation [E0275, KC0019], and TWC2 said in 2018 that TADM has Bangla interpreters too [AV0026]. Use them.
 
 In June 2026 over 100 men of KPA Engineering and SK Industries went together to MOM's centre in Bendemeer about unpaid pay. MOM investigated both firms and let the men change employer while it handled their claims, CNA reported; a box with more than 30 Bangladeshi passports stood open outside the firms' registered unit [WK0007, WK0008, WK0009].
 
@@ -1086,14 +1096,14 @@ You can move to a new employer without leaving Singapore only within your own se
 
 **How one worker did it without his company's consent.** Siraj, a Bangladeshi worker in Singapore, showed his papers on his channel Siraj vlog in June 2026. His permit ended on 6 June; his new company applied on 15 May [AV0014, AV0013]. What he says to watch:
 
-- You have only 19 days to apply, not 40 [AV0015]. The new company must apply no later than 21 days before your permit ends [E0351]. Siraj's was close to the edge. Find the new company before the 40th day.
-- Companies bring the renewal paper six weeks to two months before the permit ends [AV0016]. If you sign it, you can't move, he says [AV0017]. You may ask for time to think; read what you sign.
-- Your company gets a message as soon as the new one applies [AV0018]. If it cancels your permit before the new IPA is approved, you must go home [AV0019]. So ask the new company to have every paper ready before it applies.
-- Once the new IPA is approved, the old company can no longer stop you, he says [AV0037]. If it takes you to the airport anyway, see If your employer tries to send you home early.
-- When 10 to 12 days are left, he says, write to the office that you have a new IPA and ask for the pay you are owed [AV0020].
-- The new company takes you for a medical first [AV0021].
+- You have only 19 days to apply, not 40, he says [AV0015]. The new company must apply no later than 21 days before your permit ends [E0351]. Siraj's was close to the edge. Find the new company before the 40th day.
+- Companies bring the renewal paper six weeks to two months before the permit ends, and most press you to sign it, he says [AV0016, VY0003]. If you sign it, you can't move, he says [AV0017]; once the permit is renewed, a move without the company's consent waits until the renewed permit is 40 to 21 days from its end [E0351]. His advice is not to sign, and to say you will answer after discussing it with your family [VY0004].
+- Your company gets a message as soon as the new one applies, he says [AV0018]. If it cancels your permit before the new IPA is approved, you must go home, he says [AV0019]. So he tells the new company beforehand to approve the IPA within one to five hours of applying [VY0005].
+- Once the new IPA is approved, the old company can no longer stop you, he says [AV0037]. MOM's rules back the part that matters: in that window the move needs no consent from the old company, and the new permit is issued when the old one is cancelled or ends [E0351, E0352]. If it takes you to the airport anyway, see If your employer tries to send you home early.
+- When 10 to 12 days are left, he says, write to the office that you have a new IPA and ask for the pay you are owed [AV0020]. The old company stays responsible for pay owed for the time you worked for it [E0354].
+- His new company was to send a driver for him and take him straight to a medical [AV0021].
 
-Two more points from the channel Amader Khobor 24 TV (October 2026): don't stop work before you hold the new IPA [AV0011], and if you find the new company yourself, you need pay no broker anything [AV0012].
+Two more points from the channel Amader Khobor 24 TV (October 2026): don't stop work before you hold the new IPA [AV0011], and if you find the new company yourself, you need pay no broker anything [AV0012]. An employer may not take money from anyone in connection with hiring you or your change of employer [C0148].
 
 If MOM has approved a new employer and tells your current employer not to send you home, it must not [E0358]. Moving to a related company (such as a subsidiary) also needs your employer's consent and must stay within the sector [E0357].
 
@@ -2436,12 +2446,12 @@ You'll need:
    **From the DBS/POSB app to bKash,** as Siraj showed on Siraj vlog in August 2026:
 
    1. Log in and tap "Overseas transfer" (if you don't see it, tap "More") [AV0027]. Tap "+", and choose Bangladesh and "To bKash wallet".
-   2. Type the personal bKash number without the first 0, the name on that account, your relationship and the district. An agent's number doesn't work [AV0030].
+   2. Type the personal bKash number without the first 0, the name on that account, your relationship and the district. An agent's number doesn't work, he says [AV0030].
    3. A new receiver is added only after 12 hours, for your safety [AV0031]. So add your family before payday.
    4. Choose the receiver, type the amount and choose "Family Maintenance". The app shows the rate first: S$1 was Tk 95.13 on 2 August 2026 [AV0032].
    5. You can send from S$10; his daily limit was S$2,000 [AV0033]. The app says whether it arrives the same day or the next working day [AV0034].
 
-   The app charged no fee [AV0028]. A remittance booth takes S$5, he says [AV0029]. Compare the rate too: a worse rate can cost more than the fee.
+   His app showed no fee for sending to Bangladesh [AV0028]. A remittance booth takes S$5, he says [AV0029]. Compare the rate too: a worse rate can cost more than the fee.
 5. **The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATM booths for Tk 7 per thousand [B0215].
 
 > **Need to know**
@@ -2704,7 +2714,9 @@ Up to USD 10,000 in foreign currency comes in without declaring, and the same pe
    > **Need to know**
    > - Which RAISE services continue after June 2026 [B0161, B0162]?
 3. **BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972, runs a Migration Programme that gives returnees airport help, counselling, help to start earning, and legal assistance [B0163, B0164].
-4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [B0165, B0166]. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child [PV0002], at most 2 children per worker [PV0003] (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [B0165, B0166]. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child [PV0002], at most 2 children per worker, by the Board's notice as read out and shown on screen in a March 2026 video by Neel Official, a YouTube channel on migrants' benefits [PV0003, VZ0001] (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+   > **Need to know**
+   > - Does the Board's current notice on wewb.gov.bd still limit the disabled-child allowance to 2 children of one worker, as the notice shown in Neel Official's March 2026 video does?
 5. **If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the district Deputy Commissioner's (DC's) office or the DEMO (district employment and manpower office); WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police [B0167, B0168].
 6. **Savings.** An NRCTA can be kept after coming home for good, and Probash pension contributions can continue in taka (Sending money home) [B0081, B0089].
 

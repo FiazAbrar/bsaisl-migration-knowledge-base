@@ -477,7 +477,7 @@ What workers say is left at month end, and how long the money takes to come back
   - March 2025, Tusker: Tk 21,311 <sup>[N36](#n36)</sup>;
   - July 2026, Tusker: Tk 22,500 <sup>[N32](#n32)</sup>;
   - September 2026: USD 183.61, about Tk 22,587 <sup>[N37](#n37)</sup>.
-- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) <sup>[N31 (2023)](#n31)</sup>. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) <sup>[N12 (2023)](#n12)</sup>. A sewing worker from Narail, a year in Jordan, said Tk 26,000, and up to Tk 30,000 with more overtime (Somota Global Vlogs, May 2024) <sup>[N38 (2024)](#n38), [1:09](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=69s)</sup>.
+- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) <sup>[N31 (2023)](#n31)</sup>. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) <sup>[N12 (2023)](#n12)</sup>. A garment worker from Narail, a year in Jordan when Somota Global Vlogs filmed her in May 2024, said she gets about Tk 26,000, and Tk 28,000 to 30,000 when there is more overtime <sup>[N38 (2024)](#n38), [1:09](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=69s)</sup>.
 
 At JD 130, about Tk 22,000, a Tk 40,000 to 60,000 recruitment cost equals two to three months' cash pay <sup>[N9](#n9), [4](#o4), [N31 (2023)](#n31)</sup>.
 
@@ -500,7 +500,7 @@ Wage information, use and deductions was the most common pay violation in 2024, 
 Factories must house all migrant workers, mostly in dormitories <sup>[N9](#n9)</sup>. In 2024, 66% of factories were cited on dormitory safety and health, and 36% for lacking cooking space, so workers cook in their rooms, a practice linked to dissatisfaction with factory food <sup>[N9](#n9)</sup>.
 
 > **Need to know**
-> - How many women share a dormitory room in 2026? A sewing worker from Narail said ten (Somota Global Vlogs, May 2024) <sup>[N38 (2024)](#n38), [2:56](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=176s)</sup>.
+> - How many women share a dormitory room in 2026? A garment worker from Narail said ten shared her room (Somota Global Vlogs, May 2024) <sup>[N38 (2024)](#n38), [2:56](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=176s)</sup>.
 > - Is the food given in kind or as an allowance?
 
 <a id="money-sent-home"></a>
@@ -778,14 +778,14 @@ This happens in Jordan, between the factory, MOL and MOI <sup>[39](#o39)</sup>.
 2. <a id="step-3-the-factory-gets-the-approval-pays-the-permit-fee-and-gets-the-visa-item-2"></a>**It pays the work permit fee in advance.** After approval it pays the fee (JD 225 plus JD 50, Who pays what); the approval lasts four months, and the permit's year starts from your entry into Jordan <sup>[39](#o39)</sup>.
 3. <a id="step-3-the-factory-gets-the-approval-pays-the-permit-fee-and-gets-the-visa-item-3"></a>**It gets your entry visa from MOI.** Jordan's visas are issued only through MOI's e-services, eservices.moi.gov.jo, and since July 2023 work visas and work residence are applied for online there <sup>[40 (2023)](#o40), [N46 (2023)](#n46)</sup>. BMET's letter records the factory's block visa number, the number of visas and their issue date <sup>[20](#o20)</sup>.
 
-   **Check your visa yourself, free.** ITBD.Canada, a visa company, showed this with a Jordan group visa in October 2025 <sup>[N47](#n47), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s)</sup>:
+   **Check your visa yourself, free.** The YouTube channel ITBD.Canada showed how, with a Jordan group visa, in October 2025 <sup>[N47](#n47), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s)</sup>:
 
    1. Open the Ministry of Interior's e-services site, [eservices.moi.gov.jo](https://eservices.moi.gov.jo/MOI_EVISA/), and press "Visa Search" <sup>[N47](#n47), [0:17](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=17s)</sup>. On 17 December 2026 it didn't open for us from outside Jordan; if that happens, try again later.
    2. Search in one of two ways: by the visa or application number on your visa copy <sup>[N47](#n47), [0:33](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=33s)</sup>, or by your passport number and date of birth <sup>[N47](#n47), [1:27](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=87s), [N48](#n48)</sup>.
    3. Answer the small question on the page (a sum, or which number is lowest) and press "Search" <sup>[N47](#n47), [1:27](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=87s), [1:01](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=61s)</sup>.
    4. A real visa shows its number, your name, your nationality and how long it is valid <sup>[N47](#n47), [1:13](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=73s)</sup>.
 
-   If nothing comes up, it isn't proof that the visa is false. The YouTube channel Ctq360 said in January 2025 that only BOESL can check the visas of the workers it sends <sup>[N49](#n49), [0:31](https://www.youtube.com/watch?v=gswytV5oIhA&t=31s)</sup>; ITBD.Canada found a group visa online in October 2025 <sup>[N47](#n47), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s)</sup>. If BOESL is sending you, ask BOESL. If anyone else is, ask before you pay or fly.
+   If nothing comes up: the presenter of the YouTube channel Ctq360 said in January 2025 that many people tell him they search online for their Jordan visa and don't find it <sup>[N49](#n49), [0:05](https://www.youtube.com/watch?v=gswytV5oIhA&t=5s)</sup>, and that only BOESL can check the visa of anyone coming to Jordan, so ask BOESL rather than search online <sup>[N49](#n49), [0:31](https://www.youtube.com/watch?v=gswytV5oIhA&t=31s)</sup>. He gave no source, and private agencies also send workers to Jordan <sup>[19 (2023)](#o19)</sup>. ITBD.Canada's video of October 2025 shows the search returning a visa record (number, name, nationality, how long it is valid) <sup>[N47](#n47), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s), [1:13](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=73s)</sup>.
 
    > **Need to know**
    > - If MOL refuses the factory's recruitment approval or MOI the visa, is there an appeal, and is the worker told?
@@ -2870,7 +2870,11 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
    > **Need to know**
    > - What phone number or office does a returnee from Jordan use to reach BRAC's Migration Programme <sup>[146](#o146)</sup>?
-4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them <sup>[66 (2024)](#o66)</sup>. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child <sup>[147](#o147)</sup>, at most 2 children per worker <sup>[N135](#n135), [1:32](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=92s)</sup> (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them <sup>[66 (2024)](#o66)</sup>. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child <sup>[147](#o147)</sup>; the Welfare Board's notice, as shown in a Neel Official video of March 2026, allows at most 2 children per worker <sup>[N135](#n135), [0:51](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=51s)</sup> (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+
+   > **Need to know**
+   > - Where is the Welfare Board's 2026 notice on the disabled-child allowance published, and does it cap the allowance at 2 children per worker?
+
 5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the DC's office or the DEMO; WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police <sup>[148](#o148), [66 (2024)](#o66)</sup>.
 6. <a id="support-after-return-item-6"></a>**Savings.** An NRCTA can be kept after coming home for good, and Probash pension contributions can continue in taka ([Sending money home](#sending-money-home)) <sup>[113](#o113), [115](#o115)</sup>.
 
@@ -3213,7 +3217,7 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n107"></a>N107. Jordan Lawyer (law firm guide), 31 Dec 2024. [Safe Haven for Your Savings: Jordan Citizenship by Investment](https://jordan-lawyer.com/2024/12/31/safe-haven-for-your-savings-jordan-citizenship-by-investment/). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n108"></a>N108. Jordan News, 8 Aug 2026. [Labor: 58 days remaining to rectify status for non-Jordanian workers in violation](https://www.jordannews.jo/Section-109/News/Labor-58-days-remaining-to-rectify-status-for-non-Jordanian-workers-in-violation-53935). Accessed 9 Nov 2026.
 - <a id="n109"></a>N109. UNHCR Jordan, 19 May 2026. [Registration - UNHCR Jordan](https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 18 Jun 2026: [https://web.archive.org/web/20260618150604/https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/](https://web.archive.org/web/20260618150604/https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/).
-- <a id="n110"></a>N110. Refugee Law Initiative, University of London, 19 Dec 2025. [Ten years later: the impact of Sudanese deportations from Jordan](https://rli.blogs.sas.ac.uk/2025/12/19/ten-years-later-the-impact-of-sudanese-deportations-from-jordan/). Accessed 9 Nov 2026.
+- <a id="n110"></a>N110. Refugee Law Initiative, University of London, 19 Dec 2025. [Ten years later: the impact of Sudanese deportations from Jordan](https://rli.blogs.sas.ac.uk/2025/12/19/ten-years-later-the-impact-of-sudanese-deportations-from-jordan/). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n111"></a>N111. Immigration and Refugee Board of Canada (via ecoi.net), 1 May 2016. [Jordan: Whether a child born abroad to a Jordanian father is a Jordanian citizen](https://www.ecoi.net/en/document/1007367.html). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n112"></a>N112. UK Home Office / HM Passport Office, 22 Sep 2026. [Jordan: knowledge base profile](https://www.gov.uk/government/publications/jordan-knowledge-base-profile/jordan-knowledge-base-profile). Accessed 9 Nov 2026.
 - <a id="n113"></a>N113. Pressenza, 1 Oct 2026. [Children of Returned Migrant Mothers: Birth Registration and Education Halted Without Paternal Identity](https://www.pressenza.com/2026/10/children-of-returned-migrant-mothers-birth-registration-and-education-halted-without-paternal-identity/). Accessed 9 Nov 2026.
