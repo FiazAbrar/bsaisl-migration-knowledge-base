@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Five check and message bugs fixed · agent for Abrar
+
+- **Done:** (1) employer check: a closed or failing company is now a red flag before the name is compared, so a name mismatch can't hide it (src/checks/company/service.ts). (2) Belarus: only the register's own "Нет данных по запросу" 400 means "not in the register"; any other 400 is "couldn't check" (by-grp.ts; the HTTP client now keeps the start of an error reply). (3) /api/v1/document: a receipt's total line (labelled total/মোট, or equal to the other lines together) is no longer added on top of its items. (4) /api/v1/document: the Bangladeshi recruiting agency is never checked as the employer on a paper document. (5) web page: the busy, daily-budget and other limit messages, and "help", drop the 16135 sentence on the web only; WhatsApp and Telegram keep it (forChannel in src/conversation/i18n.ts).
+- **Checked by:** a unit test for each; npm run check and kb:check pass. No model called.
+- **Open:** company, visa and document check answers still print the helpline on the web.
+
 ## 2026-12-21 · Probash answers with Sonnet 5.5 · agent for Abrar
 
 - **Done:** the answering model is now anthropic/claude-sonnet-5.5 (src/ai/models.ts). Haiku 5.5 misread casual Bangla and dialect (71% in a blind understanding test of 26 real-style messages x 3); Sonnet scored 98% and answered well through the whole bot on 5 real messages, the crisis line included.
