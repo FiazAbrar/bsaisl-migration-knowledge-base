@@ -25,6 +25,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Checked by:** three verifier agents checked every changed line against the cited facts and saved sources, and against the newer text around it. They found 13 failures: splice errors, a checker note pasted in, two lost source years, Oman's ILO RO 90 wage stated as current, "Two" rules left after a third was added, SAVE's definition dropped, and a misdated Singapore group. All 13 fixed. Build passes for all three docs.
 - **Tried and dropped:** applying the fixes blind. Some of the verifier files had trailing notes that ended up in the doc text, and some fixes assumed PR #2's flattened headings.
 - **Open:** cross-references with commas in the heading (for example "If a worker dies, is injured or loses the job") still don't link in the build. That is a limit of build.py, not of these docs.
+## 2026-12-21 · Probash answers with Sonnet 5.5 · agent for Abrar
+
+- **Done:** the answering model is now anthropic/claude-sonnet-5.5 (src/ai/models.ts). Haiku 5.5 misread casual Bangla and dialect (71% in a blind understanding test of 26 real-style messages x 3); Sonnet scored 98% and answered well through the whole bot on 5 real messages, the crisis line included.
+- **Checked by:** npm run check; paid tests in bot-sessions/understanding-test/ and bot-sessions/model-e2e/ (approved).
+- **Tried and dropped:** Gemini Helium. Its first full-bot run failed every call with a 400 at our forced tool step (Gemini, like Sonnet, refuses a forced tool while thinking), so Sonnet wrote those replies; canForceTools now never forces Gemini. Run again for real (6 replies, no fallback): answers about twice Sonnet's length, statistics nobody asked for, one figure cited to a source that doesn't give it, about 24 cents a reply, so no saving over Sonnet. GPT-6.2 Sol misread a message; Luna Pro fell back twice and glitched once.
+- **Open:** Sonnet costs ~20-28 cents a reply against Haiku's ~4. The fallback is now Haiku 5.5, so a Sonnet outage still gets an answer.
+## 2026-12-21 · How going abroad really works: four lines brought in line with the Departure, Kuwait and Malaysia docs · agent for Angkon-Dutta-Joy
+
+- **Why:** the bot answers from this guide, and four of its lines contradicted the docs that had settled the same point (CLAUDE.md: global and country docs must not contradict each other). Found in the PR 57 review on 20 Dec; it was never posted, and the guide was merged as it was.
+- **Done:** (1) clearance fee: "Tk 250 for clearance" now says the smart card fee was abolished on 1 December 2024 and reported free in September 2026, though BMET's charter still lists it, as `global/departure` has it. (2) Kuwait: "a visa that costs KD 6 to obtain" (a July 2025 news line) is now the KD 150 first work-permit fee and KD 10 entry visa that `countries/kuwait` uses; the broker price stays. (3) Kuwait "every category is open again" now adds the June 2026 circular that takes new domestic workers from 10 countries, not Bangladesh. (4) Malaysia "few since" now adds the ministry's October 2026 word that Malaysia agreed to list 338 Bangladeshi agencies. Seven facts (HF0001 to HF0007), each the same quote as the fact in the doc it came from, checked by `facts.py` against the source copied into this guide's `sources/`.
+- **Where:** `global/how-it-works/` (doc, facts, sources, rebuilt README and .docx).
+- **Checked by:** `build.py` (every citation has a fact), `npm run kb:check` (every guide still readable by the bot). Not yet seen by Abrar, who wrote the guide.
+- **Open:** whether the clearance fee is still charged in practice: BMET's charter says Tk 250, two news reports say free. The Departure doc has the same open point.
 
 ## 2026-12-21 · Bot: Bangla unless the message is clearly English · agent for FiazAbrar
 
