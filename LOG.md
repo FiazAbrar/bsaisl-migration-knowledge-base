@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Germany: weighing what people say in videos (trial of a method for every guide) · agent for Abrar
+
+- **Why:** the guides turned one person's video into general claims ("A computing degree brings no quick job" on one team leader's word).
+- **Done:** every video claim about Germany in one table: 350 claims, 27 people, 38 videos, each read against its transcript and sorted as own, saw, heard, opinion or official, with what the speaker sells (`claims.csv`). A track record and trust note for every channel with three or more checkable claims (`creators.csv`: Rokon, Asif Rahaman and Bindu high; MK Haque, Rakibul on Point, Sajjadur, Bristy & Baker medium; Life360's host, Aim Genius, Mithila, Nurse Cosmos, Bengal to Germany low). Rules in `METHOD-videos.md`. The Germany guide's video lines rewritten by them: headlines and "expect", "many", "don't believe" lines from one case became that person's case or a count; our own advice from one case went; hearsay and sellers are named as such. "What people who went found" added for study (3 people), training (6), nursing (3) and skilled work (2), with official numbers and who is missing; the Opportunity Card, delivery and asylum say they rest on one account. Six facts added (GW0001 to GW0006), all from saved transcripts.
+- **Where:** `METHOD-videos.md`, `countries/germany/`, `passes/2026-12-18-germany-videos/` (claims, creators, briefs, scripts, `before-after.md`).
+- **Checked by:** three readers classified the claims against the transcripts (no paid API); build and `facts.py cited` show no MISSING. The readers' verdicts were not checked by a second reader.
+- **Open:** for Abrar: does the method go to every guide? 50 checkable claims have no official fact in the guide. Seasonal and family roads have no first-hand video.
+
 ## 2026-12-19 · Bot: money sums, legal certainty, visa checks, questions asked, sources; faster replies · agent for Angkon-Dutta-Joy
 
 - **Why:** an 11-question manual test of the merged bot (Oman and Saudi, English, Bangla, Banglish) gave invented salary ranges, an agreement called "the law", a police clearance said to be needed when Oman asks for it only if someone wants it, a visa said to be fake on a failed lookup, the same question asked three times, and 7 of 11 replies took a second try.
