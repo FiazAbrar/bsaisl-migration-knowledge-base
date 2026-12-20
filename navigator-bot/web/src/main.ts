@@ -54,7 +54,6 @@ const form = el<HTMLFormElement>("composer");
 const input = el<HTMLTextAreaElement>("composer-input");
 const sendBtn = el<HTMLButtonElement>("send");
 const statusEl = el("status");
-const newChatBtn = el<HTMLButtonElement>("new-chat");
 const forgetBtn = el<HTMLButtonElement>("forget");
 const botCheckEl = el("bot-check");
 const welcomeTpl = el<HTMLTemplateElement>("tpl-welcome");
@@ -122,8 +121,8 @@ function applyLang(): void {
   renderWelcome();
 }
 
-// Answers follow the page's language button. The choice is sent when it changes and again after "New chat"
-// or "Delete my data" (which clear it on the server); if there is no chat yet, before the first message.
+// Answers follow the page's language button. The choice is sent when it changes and again after "Delete my data"
+// (which clears it on the server); if there is no chat yet, before the first message.
 let langPending = false;
 
 /** Tells the bot which language to answer in (POST /api/lang), once. A failure tries again next message. */
@@ -226,7 +225,7 @@ function renderExamples(container: HTMLElement): void {
   }
 }
 
-/** True while the home screen is up: before the first message, and again after "New chat". */
+/** True while the home screen is up: before the first message, and again after "delete my data". */
 function atHome(): boolean {
   return feed.querySelector(".home") !== null;
 }
@@ -960,7 +959,6 @@ function setBusy(on: boolean): void {
     b.disabled = on;
   attachBtn.disabled = on;
   micBtn.disabled = on;
-  newChatBtn.disabled = on;
   forgetBtn.disabled = on;
   refreshInput();
 }
@@ -1365,19 +1363,6 @@ async function send(
 }
 
 // ---------- buttons ----------
-
-newChatBtn.addEventListener("click", async () => {
-  if (busy) return;
-  await send("reset", { silent: true, noNewSession: true }); // clears the server-side memory, if any
-  if (lang === "en") langPending = true;
-  conversationId = newId();
-  setStatus("");
-  composerHome.appendChild(form); // out of the old chat before it is cleared
-  feed.replaceChildren();
-  renderWelcome();
-  chatEl.scrollTop = 0;
-  input.focus();
-});
 
 forgetBtn.addEventListener("click", async () => {
   if (busy) return;

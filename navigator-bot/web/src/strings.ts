@@ -21,7 +21,6 @@ export const TOPICS = [
 const STRINGS = {
   en: {
     title: "Probash",
-    newChat: "New chat",
     skip: "Skip to the message box",
     langButton: "বাংলা",
     langLabel: "Switch to Bangla",
@@ -40,7 +39,6 @@ const STRINGS = {
     typing: "Probash is writing a reply",
     noteDate: "Information updated {date}",
     noteTitle: "Rules and fees can change, and I can get things wrong.",
-    note: "Before you pay or sign anything, check the important steps with BMET.",
     tasksTitle: "What you can do here",
     taskd_ask: "Costs, steps, agencies, what to do in trouble",
     taskd_visa: "Which site checks a visa for your country",
@@ -155,7 +153,6 @@ const STRINGS = {
   },
   bn: {
     title: "প্রবাস",
-    newChat: "নতুন চ্যাট",
     skip: "বার্তা লেখার জায়গায় যান",
     langButton: "English",
     langLabel: "ইংরেজিতে দেখুন",
@@ -173,7 +170,6 @@ const STRINGS = {
     typing: "প্রবাস উত্তর লিখছে",
     noteDate: "তথ্য হালনাগাদ {date}",
     noteTitle: "নিয়ম ও খরচ বদলাতে পারে, আর আমারও ভুল হতে পারে।",
-    note: "টাকা দেওয়া বা কিছুতে সই করার আগে গুরুত্বপূর্ণ ধাপগুলো বিএমইটিতে যাচাই করে নিন।",
     tasksTitle: "এখানে যা করতে পারেন",
     taskd_ask: "খরচ, ধাপ, এজেন্সি, বিপদে কী করবেন",
     taskd_visa: "কোন দেশের ভিসা, কোন সাইটে মেলাবেন",

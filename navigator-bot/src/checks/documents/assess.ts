@@ -166,7 +166,7 @@ const T = {
         "Parts of it may have been changed (different fonts or edits on names or numbers). Check the original with the issuer.",
       urgent_pressure: "It pushes you to pay or decide fast. Real employers don't need that; take your time.",
       unrealistic_promise:
-        "It promises something unusual (guaranteed visa, very high pay). Be careful and check with BMET.",
+        "It promises something unusual (guaranteed visa, very high pay). Don't pay anything because of a promise.",
       passport_kept_by_employer:
         "It says the employer or agency will keep your passport. Your passport stays with you: don't sign until this is taken out.",
       no_receipt:
@@ -276,7 +276,7 @@ const T = {
         "এর কিছু অংশ বদলানো হয়ে থাকতে পারে (নাম বা নম্বরে ভিন্ন ফন্ট বা কাটাকাটি)। যে প্রতিষ্ঠান দিয়েছে, তাদের কাছে আসলটি যাচাই করুন।",
       urgent_pressure: "দ্রুত টাকা দিতে বা সিদ্ধান্ত নিতে চাপ দেওয়া হচ্ছে। আসল নিয়োগকর্তার এর দরকার হয় না; সময় নিন।",
       unrealistic_promise:
-        "অস্বাভাবিক প্রতিশ্রুতি দেওয়া হয়েছে (নিশ্চিত ভিসা, অনেক বেশি বেতন)। সাবধান থাকুন এবং বিএমইটিতে যাচাই করুন।",
+        "অস্বাভাবিক প্রতিশ্রুতি দেওয়া হয়েছে (নিশ্চিত ভিসা, অনেক বেশি বেতন)। শুধু প্রতিশ্রুতির কারণে কোনো টাকা দেবেন না।",
       passport_kept_by_employer:
         "এতে লেখা আছে, নিয়োগকর্তা বা এজেন্সি আপনার পাসপোর্ট রেখে দেবে। পাসপোর্ট আপনার কাছেই থাকবে: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।",
       no_receipt:
