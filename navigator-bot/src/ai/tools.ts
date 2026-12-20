@@ -8,6 +8,7 @@
 
 import { type LanguageModel, tool } from "ai";
 import { z } from "zod";
+import type { CheckStart } from "../conversation/answerer.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import { type OpenedSource, openSource, openTranscript, SOURCE_WORDS } from "../kb/open-source.ts";
 import type { PersonNote } from "../kb/people.ts";
@@ -22,6 +23,9 @@ import { searchWeb, withoutPhones } from "./web-search.ts";
 import { isRare, whoHires } from "./who-hires.ts";
 
 export interface ToolSession {
+  /** The checks switched on here (start_check is offered only then), and the one the AI asked to start. */
+  checks?: { company?: boolean; visa?: boolean };
+  startCheck?: CheckStart;
   /** Whether the model has decided, this answer, to open a source or that what it read is enough (answerer.ts). */
   sourcesDecided?: boolean;
   /** Whether the decision step has been asked for this answer: it is forced once at most, so it can't loop. */
@@ -682,8 +686,51 @@ function sourcesEnoughTool(session: ToolSession) {
 }
 
 /** The tools for one answer. `searcher` is the model that searches the web; without one, the web is closed. */
+/**
+ * Hands the message to the visa or employer check when the person wants one, in whatever words they use: "ei visa
+ * ta ki asol?", "is this company real?", a permit number with "check it". The AI only understands the wish and
+ * passes on the country and the company's name; the check then asks for what it needs and words every result
+ * from fixed templates, or says at once that the country can't be checked. Calling it ends the AI's turn.
+ */
+function startCheckTool(session: ToolSession) {
+  const kinds = (["visa", "company"] as const).filter((k) => session.checks?.[k]);
+  return tool({
+    description:
+      "Start the bot's official check when the person wants to know whether THEIR visa or work permit is real or " +
+      "valid" +
+      (session.checks?.company ? ", or whether an employer or company abroad is real or registered" : "") +
+      ": for example 'is this visa real?', 'ei company ta ki asol?', 'amar visa check kore den', a visa number with " +
+      "'check it'. Call it as your first and only step, before opening any guide, and write no reply: the check " +
+      "takes over, asks for what it needs, checks the official site, and says at once if that country can't be " +
+      "checked. Not for general questions about visas, costs or finding a job, and not when they only mention a " +
+      "visa or company in passing.",
+    inputSchema: z.object({
+      kind: z.enum(kinds as unknown as [CheckStart["kind"], ...CheckStart["kind"][]]),
+      country: z
+        .string()
+        .max(60)
+        .optional()
+        .describe("The destination in English, if they named it or the conversation makes it clear."),
+      company_name: z
+        .string()
+        .max(120)
+        .optional()
+        .describe("The company's name, if they gave it (company checks only). Never a person's name."),
+    }),
+    execute: async ({ kind, country, company_name }) => {
+      session.startCheck = {
+        kind,
+        ...(country?.trim() ? { country: country.trim() } : {}),
+        ...(kind === "company" && company_name?.trim() ? { company: company_name.trim() } : {}),
+      };
+      return "The check has started. Write nothing.";
+    },
+  });
+}
+
 export function guideTools(kb: KnowledgeBase, session: ToolSession, searcher?: LanguageModel) {
   return {
+    ...(session.checks?.company || session.checks?.visa ? { start_check: startCheckTool(session) } : {}),
     ...(kb.clearances.rows.length > 0 ? { who_hires: whoHiresTool(kb, session, searcher) } : {}),
     ...(kb.people.length > 0 ? { people_like_you: peopleTool(kb, session) } : {}),
     open_source: sourceTool(kb, session),

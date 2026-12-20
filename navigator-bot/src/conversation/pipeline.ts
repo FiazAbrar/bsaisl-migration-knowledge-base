@@ -4,33 +4,33 @@
  *   → too long → abuse limits → personal numbers removed → remember → answer → remember.
  * A refused message gets a reply only the first time in a window (Decision.notify), so a flood gets
  * silence. Channels turn the reply's *bold* into their own format.
- * An employer check ("check company", src/conversation/check-flow.ts) takes over after the abuse limits
+ * An employer check ("check company", src/checks/chat/company-flow.ts) takes over after the abuse limits
  * while it lasts; it may send one "checking…" message (`progress`) before its reply.
- * A visa check ("check visa", src/conversation/visa-flow.ts) works the same way and comes first; a
- * screenshot sent while its screenshot session is open goes to it (src/visa/screenshot.ts).
- * A photo, screenshot or PDF goes to the document check (src/docs/flow.ts) when it is on.
+ * A visa check ("check visa", src/checks/chat/visa-flow.ts) works the same way and comes first; a
+ * screenshot sent while its screenshot session is open goes to it (src/checks/visa/screenshot.ts).
+ * A photo, screenshot or PDF goes to the document check (src/checks/documents/flow.ts) when it is on.
  * A voice note is transcribed (src/voice/flow.ts) when voice is on, then answered exactly as if it had been
  * typed, with a "🎤 I heard: …" echo on top so the person can correct a misheard number or name.
  */
 
 import { hasSourceLine, withoutSourceLine } from "../ai/source-line.ts";
-import { evidenceState, openEvidence } from "../docs/evidence.ts";
-import type { DocFlow, IncomingFile } from "../docs/flow.ts";
+import type { CheckFlow } from "../checks/chat/company-flow.ts";
+import type { VisaFlow } from "../checks/chat/visa-flow.ts";
+import { evidenceState, openEvidence } from "../checks/documents/evidence.ts";
+import type { DocFlow, IncomingFile } from "../checks/documents/flow.ts";
+import { openVisaEvidence } from "../checks/visa/screenshot.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
-import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import type { Answerer, LiveView } from "./answerer.ts";
+import type { Answerer, CheckStart, LiveView } from "./answerer.ts";
 import type { Buttons, MenuItem, RatingSampler } from "./buttons.ts";
-import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { type Abilities, bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
 import { languageAsked, onlyAsksLanguage, replyLanguage, writtenIn } from "./language.ts";
 import { charCount, cleanText, maskPersonal } from "./safeguards.ts";
-import type { VisaFlow } from "./visa-flow.ts";
 
 export interface IncomingMessage {
   channel: Channel;
@@ -295,6 +295,8 @@ export class Conversation {
     const context = await buildContext(store, user, this.deps.contextTokenBudget);
     await store.addTurn(msg.userKey, "user", safeText);
     let answerText: string;
+    let check: CheckStart | undefined;
+    const checks = { company: Boolean(this.deps.checkFlow), visa: Boolean(this.deps.visaFlow) };
     try {
       const answer = await this.deps.answerer.answer({
         channel: msg.channel,
@@ -303,6 +305,7 @@ export class Conversation {
         lang,
         kb,
         context,
+        ...(checks.company || checks.visa ? { checks } : {}),
         ...(opts.live
           ? {
               live: {
@@ -314,10 +317,36 @@ export class Conversation {
           : {}),
       });
       answerText = answer.text;
+      check = answer.check;
       if (answer.costUsd) await guard.addCost(msg.channel, answer.costUsd);
     } catch (err) {
       logger.error({ err: describeError(err), channel: msg.channel }, "Answering failed");
       return out({ text: m.error, lang }, safeText);
+    }
+
+    // The AI understood they want a visa or employer check: the check answers, in its own fixed words.
+    if (check) {
+      const turn = {
+        channel: msg.channel,
+        userKey: msg.userKey,
+        text: safeText,
+        lang,
+        user,
+        ...(opts.progress ? { progress: opts.progress } : {}),
+      };
+      let started: string | undefined;
+      try {
+        started =
+          check.kind === "visa"
+            ? (await this.deps.visaFlow?.start(turn, check.country))?.text
+            : await this.deps.checkFlow?.start(turn, check.country, check.company);
+      } catch (err) {
+        logger.error({ err: describeError(err), kind: check.kind }, "Starting a check failed");
+      }
+      if (!started) return out({ text: m.error, lang }, safeText);
+      await store.addTurn(msg.userKey, "bot", maskPersonal(started).text);
+      const startedParts = [masked ? m.personalRemoved : "", started];
+      return out({ text: startedParts.filter(Boolean).join("\n\n"), lang }, safeText);
     }
 
     // Saved with its source line (the bot reads it next time); sent without it.
@@ -369,7 +398,7 @@ export class Conversation {
     return { kind: "menu", items };
   }
 
-  /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/docs/flow.ts). */
+  /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/checks/documents/flow.ts). */
   private async handleFile(
     msg: IncomingMessage,
     file: IncomingFile,

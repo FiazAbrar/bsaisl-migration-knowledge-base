@@ -1,5 +1,5 @@
 name: Employer check health
-# Every day, search each official register the employer check uses (navigator-bot/src/verify/sources/)
+# Every day, search each official register the employer check uses (navigator-bot/src/checks/company/sources/)
 # for its known company, which must come back active with every status value understood. On failure this
 # opens (or comments on) a GitHub issue titled "Employer check health failed": a register changed or is
 # down. Fix the source file, or switch it off (enabled: false) until it is fixed.
@@ -42,5 +42,5 @@ jobs:
             gh issue comment "$open" --repo "$GITHUB_REPOSITORY" --body "Failed again: $RUN_URL"
           else
             gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" \
-              --body "The daily employer-check health run failed: $RUN_URL. A register changed or is down; see navigator-bot/src/verify/sources/."
+              --body "The daily employer-check health run failed: $RUN_URL. A register changed or is down; see navigator-bot/src/checks/company/sources/."
           fi

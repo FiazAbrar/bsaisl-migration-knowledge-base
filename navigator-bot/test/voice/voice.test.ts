@@ -1,9 +1,10 @@
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { MODELS } from "../../src/ai/models.ts";
 import { audioFile, toIncoming } from "../../src/channels/handler.ts";
+import { CheckFlow } from "../../src/checks/chat/company-flow.ts";
+import { createVerifier } from "../../src/checks/company/index.ts";
 import { loadConfig } from "../../src/config.ts";
 import type { AnswerInput } from "../../src/conversation/answerer.ts";
-import { CheckFlow } from "../../src/conversation/check-flow.ts";
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
 import { REMOVED } from "../../src/conversation/safeguards.ts";
@@ -11,7 +12,6 @@ import type { Database } from "../../src/db/client.ts";
 import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
-import { createVerifier } from "../../src/verify/index.ts";
 import {
   heard,
   type IncomingAudio,
@@ -27,11 +27,11 @@ import {
   type Transcript,
   TranscriptTooLongError,
 } from "../../src/voice/transcriber.ts";
+import { frenchFetch } from "../checks/company/helpers.ts";
 import { StandInAnswerer } from "../helpers/answerer.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 import { askedForEnglish } from "../helpers/people.ts";
-import { frenchFetch } from "../verify/helpers.ts";
 
 /** One Ogg page: header, one segment table entry per 255 bytes, then the body (CRC not checked). */
 function oggPage(granule: bigint, body: Uint8Array): Uint8Array {

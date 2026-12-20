@@ -19,18 +19,21 @@ import { getCookie, setCookie } from "hono/cookie";
 import { secureHeaders } from "hono/secure-headers";
 import type { Bot } from "./channels/bot.ts";
 import { TELEGRAM_PATH } from "./channels/telegram-setup.ts";
+import { parseApiKeys, registerVerifyApi } from "./checks/api/company-api.ts";
+import { registerCoverageApi } from "./checks/api/coverage-api.ts";
+import { registerVisaApi } from "./checks/api/visa-api.ts";
+import { CATALOG } from "./checks/company/catalog.ts";
+import type { VerifyService } from "./checks/company/service.ts";
+import { evidenceSecret } from "./checks/documents/evidence.ts";
+import type { DocReader } from "./checks/documents/reader.ts";
+import { VISA_CATALOG } from "./checks/visa/catalog.ts";
+import { type VisaReader, visaEvidenceSecret } from "./checks/visa/screenshot.ts";
+import type { VisaService } from "./checks/visa/service.ts";
 import { BOT_ROOT, type Config } from "./config.ts";
-import { evidenceSecret } from "./docs/evidence.ts";
-import type { DocReader } from "./docs/reader.ts";
 import { type Guard, MAX_CHARS } from "./guard/guard.ts";
 import type { KbService } from "./kb/service.ts";
 import { type MemoryStore, userKey } from "./memory/store.ts";
 import { describeError, logger } from "./ops/logger.ts";
-import { CATALOG } from "./verify/catalog.ts";
-import type { VerifyService } from "./verify/service.ts";
-import { VISA_CATALOG } from "./visa/catalog.ts";
-import { type VisaReader, visaEvidenceSecret } from "./visa/screenshot.ts";
-import type { VisaService } from "./visa/service.ts";
 import {
   COOKIE,
   clientIp,
@@ -43,8 +46,6 @@ import {
   trustedProxies,
   verifyTurnstile,
 } from "./web/security.ts";
-import { parseApiKeys, registerVerifyApi } from "./web/verify-api.ts";
-import { registerVisaApi } from "./web/visa-api.ts";
 
 export const WEB_DIST = path.join(BOT_ROOT, "web", "dist");
 const MAX_WEB_IN_FLIGHT = 4; // web answers worked on at once, so the open page can't starve WhatsApp
@@ -176,6 +177,10 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         evidenceSecret: visaEvidenceSecret(config.userHashSecret),
         ...(deps.visaReader ? { reader: deps.visaReader } : {}),
       });
+    registerCoverageApi(app, {
+      verifier: deps.verifier,
+      ...(deps.visaChecker ? { visa: deps.visaChecker } : {}),
+    });
   }
 
   // ---------- health ----------

@@ -14,6 +14,17 @@ export interface AnswerInput {
   context: ConversationContext;
   /** The web page's live view while the reply is worked out. */
   live?: LiveView;
+  /** The checks switched on here: the AI may hand a message to one instead of answering (ai/tools.ts, start_check). */
+  checks?: { company?: boolean; visa?: boolean };
+}
+
+/** A check the AI understood the person wants, handed to the check's own fixed conversation (src/checks/chat). */
+export interface CheckStart {
+  kind: "visa" | "company";
+  /** The destination, in English, if they named it or it is clear from the conversation. */
+  country?: string;
+  /** The company's name, if they gave it (employer check only). */
+  company?: string;
 }
 
 /** What the bot is doing while it works out a reply, shown on the web page until the reply's text comes. */
@@ -34,6 +45,8 @@ export interface Answer {
   costUsd?: number;
   /** How the AI reached the answer (for the logs; never shown to people). */
   trace?: AnswerTrace;
+  /** Instead of a reply: the check to start. The check words its own answer, never the AI. */
+  check?: CheckStart;
 }
 
 export interface AnswerTrace {

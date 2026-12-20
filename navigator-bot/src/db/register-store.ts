@@ -5,8 +5,8 @@
  * names, so they never see half a load, and a failed load leaves the old copy in use.
  */
 import { type SQL, sql } from "drizzle-orm";
-import { searchKey } from "../verify/core/fold.ts";
-import type { RegisterStore, StoredRow } from "../verify/types.ts";
+import { searchKey } from "../checks/company/core/fold.ts";
+import type { RegisterStore, StoredRow } from "../checks/company/types.ts";
 import type { Db } from "./client.ts";
 
 const INSERT_BATCH = 500;
