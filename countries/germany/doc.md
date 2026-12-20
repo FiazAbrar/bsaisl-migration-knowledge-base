@@ -315,7 +315,7 @@ Read the university's own fee page for the semester you start. If your course ha
 
 1. **Course in English:** take IELTS or TOEFL. You are excused only if your bachelor's is from Australia, the UK or the US [GC0017]. A letter saying you studied in English may win you admission, but it is not on the embassy's list. MK Haque, who prepares students for applications, says the same (his own channel, November 2026) [GV0049].
 2. **Course in German:** the embassy recommends at least a B1 certificate with a good result [GC0018]. B1 is the level where you manage everyday talk. Your course may ask for more, so read its page.
-3. **Which tests count:** TELC, TOEFL, IELTS and other tests certified by ALTE, a European group of testing bodies. You must sit them in person. Tests taken online at home are normally refused [GC0037].
+3. **Which tests count:** TELC, TOEFL, IELTS and other tests certified by ALTE, a European group of testing bodies. You must sit them in person. Tests taken online at home are normally refused [GC0037]. PTE is not named; Rakibul on Point, a Bangladeshi in Germany who sells services, says he found it is not ALTE-certified (November 2026) [HW0002]. Ask the embassy before you book PTE.
 4. **How old:** as a rule, no more than one year [GC0038]. If you retook one part, the date of the oldest part counts [GC0250]. The queue in the portal can be longer than that, so ask the embassy before you pay for a second test. If you already used a certificate to enrol at the university, bring that one, even if it has run out since [GC0039]. The embassy can ask for a new one if it doubts your level [GC0219].
 
 ### Step 4: Apply to universities
@@ -698,6 +698,8 @@ In a hotel or restaurant you may have to serve alcohol and meat that isn't halal
 So a nurse trainee on public-hospital pay with a cheap room pays it back in about a year. A cook or an electrician in a small firm hardly saves at first. The small-firm electrician is also below the visa line. He must show about EUR 54 a month more, about Tk 92,000 for a year.
 
 **The room decides.** Both living costs suppose a room for EUR 400 or less. In student cities a room in a shared flat costs about EUR 510 on average [GC0174], and EUR 850 in Munich [GC0175]. At Munich rent even a nurse trainee saves almost nothing.
+
+**Travel to work.** Sajjadur's company pays his Deutschlandticket, the monthly pass for local trains and buses across Germany, but he says most companies don't, and then the trainee pays it himself [HW0001]. Ask the company in writing before you sign.
 
 These sums are ours. They leave out loan interest, trips home, and the year or more in Bangladesh with lessons, exams and little or no pay.
 

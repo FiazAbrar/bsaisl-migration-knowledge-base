@@ -338,8 +338,15 @@ A worker with a company room spends less, two men there say (2025):
 - **Shuvo (Shuvo Bangla Khan, August):** SR 500 if you buy all your food and live hard, SR 600 with internet and a cold drink [WK0005, WK0006]. On SR 1,000 that leaves SR 400 to 500.
 - **Sabbir, two years in a restaurant (Sabbir On The Way, September):** SR 300 at most for food [WK0028, WK0003]. He got SR 1,844 and keeps SR 1,400; anyone in a restaurant who works normally gets almost SR 2,000 with overtime, he says [WK0001, WK0004, WK0029]. It was SR 350 to 400 less than the month before, because he overslept and missed overtime [WK0027, WK0002].
 
+A man on a free visa who lives outside spends more, because he also pays for his own iqama. Ujjal, out of work for 20 to 22 days when he filmed it (Real Life Ujjal, September 2025) [HW0035]:
+
+- **bed:** SR 200 a month, in a room of 12 to 13 men [HW0026, HW0025]. An ordinary worker can't take a room on his own; the room is in one man's name, and that man could set what the others pay [HW0027, HW0028];
+- **food from the shared mess:** SR 250 to 300 [HW0029];
+- **iqama:** SR 700 to 800 a month put aside, rising after a few years because the sponsor asks a bigger cut ("faida") [HW0030, HW0031];
+- **in all:** about SR 1,500, about Tk 50,000 a month [HW0032].
+
 > **Need to know**
-> - What does a share of a camp mess cost a month in 2026, when the contract gives no food?
+> - What does a share of a camp mess cost a month in 2026, when the contract gives no food? One man on a free visa, outside a camp, pays SR 250 to 300 (2025) [HW0029].
 
 #### What reaches home, and how long the debt takes
 
@@ -753,16 +760,17 @@ Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA
 
    Check the agency's RL number on OEP: "Active", with a validity date not passed (see Step 1, item 1) [A0089]. Then, before paying the agency anything, get it to confirm in writing, or by a screenshot from its own login on the Saudi visa platform, that it holds the okala for your visa number [SI0003, A0076]. Later, check that the same agency appears on your MOFA printout (see item 5.2).
 
-   *The trap:* once the okala is filed you are stuck with that agency. Moving means the first agency cancels both the okala and the MOFA, which costs money and time and doesn't always work, says the technician who runs Basic Bangla Tech and says he does visa work (March 2025); he can't promise the passport can be used for a new visa afterwards, and if not you need a new one [RB0041, RB0042].
+   *The trap:* once the okala is filed you are stuck with that agency. Moving means the first agency cancels both the okala and the MOFA, which costs money and time and doesn't always work, says the technician who runs Basic Bangla Tech and says he does visa work (March 2025); he can't promise the passport can be used for a new visa afterwards, and if not you need a new one [RB0041, RB0042]. Even when it can, he says, there is often trouble at the airport, mostly in Bangladesh, so he would cancel the MOFA, make a new passport and process the visa on that [HW0037, HW0038, HW0039].
 
    > **Need to know**
    > - What does it cost in 2026 to cancel an okala and MOFA and move to another agency?
    > - Is the office that "processes" a single visa often a sub-agent's, not the agency named on the okala?
 
-3. **Make sure the demand letter will be attested.** Since 22 December 2024 the employer's demand letter must be attested by the Bangladesh Embassy in Riyadh if it is for more than one worker, whether a group visa or a single visa for a few workers; a demand letter for one worker needs no embassy attestation (see The Bangladesh embassy's attestation, and the missing contract) [SP0254, SP0255, SP0247, SP0248, A0087]. The embassy attests online on beriyadh.org for registered companies (see Step 2) [A0102]. The technician who runs Basic Bangla Tech, who says he does visa work, says companies that bring workers only to let them loose without an iqama are slow to give a demand letter (February 2025); that is his view, with no count [RB0033].
+3. **Make sure the demand letter will be attested.** Since 22 December 2024 the employer's demand letter must be attested by the Bangladesh Embassy in Riyadh if it is for more than one worker, whether a group visa or a single visa for a few workers; a demand letter for one worker needs no embassy attestation (see The Bangladesh embassy's attestation, and the missing contract) [SP0254, SP0255, SP0247, SP0248, A0087]. The embassy attests online on beriyadh.org for registered companies (see Step 2) [A0102]. The technician who runs Basic Bangla Tech, who says he does visa work, says companies that bring workers only to let them loose without an iqama are slow to give a demand letter (February 2025); that is his view, with no count [RB0033]. Before you take the visa, he says, ask the agency two things: will the clearance need a demand letter, and is this a single visa or one of several, with other passengers [HW0040, HW0041]. He says dishonest agencies use the rule to put pressure on single-visa holders too, for example when they want to buy the ticket through that agency [HW0043, HW0044], and that if clearance waits one or two months for a demand letter he would not go on that visa [HW0046, HW0045].
 
    > **Need to know**
    > - In November 2026, does BMET clear a one-person Saudi visa without the attested demand letter?
+   > - Does a one-person visa need the attested demand letter when the same company holds other visas? The technician on Basic Bangla Tech says it does (February 2025) [HW0042].
    > - How does a household sponsor, who can't register on beriyadh.org as a company, get one attested?
 
 4. **Pay in stages you can check, and so you can prove it.** The relative will usually want money first, because he has already paid the kafil in riyals; your family pays taka at home to his family, outside the banks, and part leaves by hundi (হুন্ডি, informal money transfer) [RA0018, SB0010]. Tie each payment to something you have checked yourself: nothing until the visa and sponsor check out (item 1) and the agency confirms it holds the okala (item 2); a part once the MOFA printout shows the promised sponsor and agency (item 5.2); the rest only once the e-visa is issued and checked (see Step 7). Pay by bank or bKash to a named account, never cash: in a Banshkhali case a Saudi-based man took Tk 3.58 lakh through his wife for a visa he never sent, and police confirmed the fraud from the bank and bKash records [RA0031, RA0032].
@@ -773,18 +781,19 @@ Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA
 
 5. **Let the agency carry the file, in this order.** A Dhaka agency, Fayaz International, puts medical to flight at a month at the fastest and normally up to 1.5-2 or 2-2.5 months, sometimes three (tGal, May 2025) [RB0031].
 
-   1. *Medical:* book the Wafid slip yourself (see Step 4). Agencies say you can't, and take it for about Tk 1,500 (USD 10 plus about Tk 200 for the shop) [RB0044, RB0021].
-   2. *MOFA (মোফা):* after a fit result the agency files your visa application on Enjaz with your passport and photo; from then a search by your passport number shows the sponsor's name, your job and the application number (see Step 7, item 2) [RB0023, SI0006, SV0091]. Check the sponsor and agency on it before paying the next part. Drop out after MOFA and the agency charges a "MOFA fine", usually Tk 3,000 [RB0023]. Some agencies won't file until you bring police clearance, so apply early (see Step 6) [RB0025].
+   1. *Medical:* book the Wafid slip yourself (see Step 4). Agencies say you can't, and take it for about Tk 1,500 (USD 10 plus about Tk 200 for the shop) [RB0044, RB0021]. On a company visa an interview usually comes first, on a date the agency gives you, and with a direct company you don't go to the medical until you pass; the Dhaka agency on tGal says the result comes within 7 working days, Tareq usually 7 to 10 days [HW0001, HW0002, HW0004, HW0003, HW0006]. A personal visa needs no interview, says Tareq; the Dhaka agency on tGal calls a visa with none a "pushing" visa [HW0005, HW0001]. After the medical, Tareq says, hand your passport and the slip the centre gives you to the agency, which collects the report [HW0010].
+   2. *MOFA (মোফা):* after a fit result the agency files your visa application on Enjaz with your passport and photo; from then a search by your passport number shows the sponsor's name, your job and the application number (see Step 7, item 2) [RB0023, SI0006, SV0091]. Check the sponsor and agency on it before paying the next part. Drop out after MOFA and the agency charges a "MOFA fine", usually Tk 3,000 [RB0023]. Tareq, passing on what agency people told him, says the MOFA costs the agency Tk 2,500 to 3,000, that many ask Tk 4,000 to 5,000 when you cancel, and to pay no more than Tk 5,000 [HW0012, HW0013, HW0014]. Some agencies won't file until you bring police clearance, so apply early (see Step 6) [RB0025]; the Dhaka agency on tGal says police clearance is never actually needed for the MOFA [HW0024].
    3. *Skill test,* if the occupation is a listed trade (see Step 3) [A0058]. It can also come before the medical, since the certificate lasts five years [A0104].
-   4. *Tasheer fingerprints:* the agency books the slip (what it costs and what the agency may charge: see Step 5). Once all papers reach the Saudi mission the e-visa comes within 3-4 days at most, says Tareq, a worker who makes how-to videos; the Dhaka agency on tGal quotes a week to two months (both May 2025) [RB0046, RB0029]. Check the e-visa yourself (see Step 7) [B0075, B0077].
-   5. *Orientation and BMET's own fingerprint:* the 3-day orientation (see Step 8), then a second fingerprint, BMET's bio-enrolment ("bio finger"), for the clearance card [RB0028].
+   4. *Tasheer fingerprints:* the agency books the slip (what it costs and what the agency may charge: see Step 5). Once all papers reach the Saudi mission the e-visa comes within 3-4 days at most, says Tareq, a worker who makes how-to videos; the Dhaka agency on tGal quotes a week to two months (both May 2025) [RB0046, RB0029]. Check the e-visa yourself (see Step 7) [B0075, B0077]. After the fingerprints, Tareq says, the passport goes back to the agency with the fingerprint slip [HW0017].
+   5. *Orientation and BMET's own fingerprint:* the 3-day orientation (see Step 8), then a second fingerprint, BMET's bio-enrolment ("bio finger"), for the clearance card [RB0028]. The agency on tGal gives it at a TTC with the visa copy [HW0018]. Tareq says the orientation can be done early, once the police clearance is in [HW0019].
    6. *BMET clearance (ম্যানপাওয়ার):* the agency applies, in 3 working days (see Step 8) [B0095]. BMET's charter lets a worker who got a visa on his own apply alone [A0057, B0098], but after the okala the visa sits in the approved agency's name, so the agency handles the okala, MOFA and Tasheer and in practice the clearance too [SI0007, SI0004].
-   7. *Payment and ticket:* you settle the agency's bill before it takes the clearance and buys the ticket [RB0030].
+   7. *Payment and ticket:* you settle the agency's bill before it takes the clearance and buys the ticket [RB0030]. A direct company tells the agency the day to send its workers, sometimes issues the ticket itself, and must receive you on arrival; with a supply company the agency sends you when it likes and you are kept in the company's camp, says the Dhaka agency on tGal [HW0020, HW0022, HW0021].
 
    > **Need to know**
    > - Since September 2025, has BMET's emigration branch cleared a Saudi single visa for a worker who applied without an agency?
+   > - Can the three-day orientation be booked before the visa is issued, as Tareq says [HW0019]?
 
-   *The risk of delay:* a visa that sits too long during attestation, the medical or Tasheer can lapse, and the seller then asks for money for a new one.
+   *The risk of delay:* a visa that sits too long during attestation, the medical or Tasheer can lapse, and the seller then asks for money for a new one. If the visa runs out because the agency couldn't fly you, you can take legal action against it, says the Dhaka agency on tGal [HW0023].
 
    > **Need to know**
    > - How long does a Saudi work visa stay usable after issue on Qiwa?
@@ -920,7 +929,7 @@ You'll need [A0062, A0063, A0007]:
 
    - *Check result:* passport number, occupation key (the code on the booking) and nationality code BGD, then Verify [SV0065];
    - *Check certificate:* passport number and the serial number printed on the certificate [SV0066]. Do this with a certificate an agency hands you: a PDF alone proves nothing;
-   - *Your own copy:* sign in and press Download certificate [SV0068]. If an agency made the account, press Forgot password with the email used for the booking [SV0069].
+   - *Your own copy:* sign in and press Download certificate [SV0068]. If an agency made the account, press Forgot password with the email used for the booking [SV0069]; a reset link comes to that email, where you set a new password [HW0053]. Download it after signing in: the presenter of Saudi Tech says the download in the three-dot menu didn't work for him (September 2025) [HW0054].
 
    A score of at least 50% passes, and the certificate is valid for five years [A0104]. Pakistan's SVP partner says a pass is uploaded within 24 hours; after a fail you book a new test [A0119]. The man who runs Pordeshe Ami (May 2026) said the account stays blocked for some days after a fail, and that the test can be taken three times in six months [SV0073, SV0072]. To correct the certificate, press Support at the bottom right and raise a ticket with your name, email, a subject and description, Request Type "Suggestion", Client "Test Taker", your country and passport number, attaching your passport, ticket and certificate [A0068].
 
@@ -931,7 +940,7 @@ You'll need [A0062, A0063, A0007]:
 
 ### Step 4: Pass the Wafid medical check
 
-Wafid is the Gulf Health Council's online booking for the health check everyone going to work in a Gulf country must pass; a medical centre in your city does the tests [B0001]. Agencies and brokers still call the check "GAMCA", after the system Wafid replaced [SG0041, SG0042]. A result is valid for visa issuing for only 2 months, so take it when the agency is ready to file your visa application (the MOFA); agencies file only after a fit result, and one agency's order puts the medical first (see If a relative or friend offers you a visa, item 5) [B0017, RB0023]. What it costs: see Who pays what, and Step 4, items 1 and 2.
+Wafid is the Gulf Health Council's online booking for the health check everyone going to work in a Gulf country must pass; a medical centre in your city does the tests [B0001]. Agencies and brokers still call the check "GAMCA", after the system Wafid replaced [SG0041, SG0042]. A result is valid for visa issuing for only 2 months, so take it when the agency is ready to file your visa application (the MOFA); the Dhaka agency on tGal says filing the MOFA extends it by some days [HW0011]; agencies file only after a fit result, and one agency's order puts the medical first (see If a relative or friend offers you a visa, item 5) [B0017, RB0023]. What it costs: see Who pays what, and Step 4, items 1 and 2.
 
 **You'll need** [B0005, B0006, B0004]:
 
@@ -942,7 +951,7 @@ Wafid is the Gulf Health Council's online booking for the health check everyone 
 - a card that pays online for USD 10 or USD 25.
 
 1. **Book the slip yourself** at [wafid.com](https://wafid.com/en/book-appointment/): press Book an Appointment, choose Bangladesh, your city and Saudi Arabia [B0001]; Standard (USD 10, centre assigned) or Premium (USD 25, you choose centre and date) [B0004]; enter your details exactly as in your passport, typing the passport number twice, choose Work Visa, enter the code sent to you and tick the box confirming the details are correct [B0005, B0006]. Pay by card (expiry as year then month) [B0002] and print the slip; to reprint it, open Print GCC slip and enter your passport number and nationality [B0007].
-2. **Go to the centre straight away** with the slip [B0003]. It takes your photo and fingerprints at reception and again during the tests [B0037]. You pay for the tests at the centre; the Council doesn't set that fee [B0038]. Pay no more than about Tk 8,500-9,000 there [B0030, RB0021]; most workers pay at least Tk 17,000-20,000, as centres find "problems" to extract money [B0034].
+2. **Go to the centre straight away** with the slip [B0003], the original passport, a copy of the passport and of your NID, and a photo, says the Dhaka agency on tGal; Tareq, a worker who makes how-to videos, adds a copy of the visa and three or four passport-size photos [HW0007, HW0008, HW0009]. It takes your photo and fingerprints at reception and again during the tests [B0037]. You pay for the tests at the centre; the Council doesn't set that fee [B0038]. Pay no more than about Tk 8,500-9,000 there [B0030, RB0021]; most workers pay at least Tk 17,000-20,000, as centres find "problems" to extract money [B0034].
 3. **Check the result** on [Wafid status search](https://wafid.com/en/medical-status-search/) with your passport number and nationality, or the slip number; it can take up to 26 days [B0008, B0009].
 4. **If a detail is wrong,** ask the centre for a free change request and note its number and date [B0010, B0011]. If the report runs out before the visa is issued, you can book a new appointment 2 months after the report's date [B0015].
 5. **If you paid but got no slip,** email support@wafid.com with [B0012, B0013]:
@@ -996,7 +1005,8 @@ A Dhaka agency says the agency books the appointment slip and charges nothing fo
 
 - your passport (valid 6+ months, 2 blank pages) and a copy;
 - the Wafid report;
-- the printed appointment letter.
+- the printed appointment letter;
+- a copy of the MOFA, which the Dhaka agency on tGal also lists [HW0015, HW0016].
 
 1. **Book free** at [vc.tasheer.com/appointment](https://vc.tasheer.com/appointment): Bangladesh, Appointment, Schedule, then visa type, centre, date and time [B0040, B0044, B0043]. One slot per person [B0070]. Pay no website or broker to book [B0048].
 2. **Change or cancel** in the Appointment menu up to the day before; a change within 3 days, or a no-show, blocks booking for 7 days [B0045, B0046].
@@ -1232,7 +1242,7 @@ It is free and takes minutes, so pay no shop or helper to do it, and give no one
 
 Support: 920020405 [B0175].
 
-**Open Tawakkalna,** the Saudi government app that shows your iqama card and its expiry date on your phone [SV0010]. Install it, press "Sign in using Nafath", type your iqama number, and accept the same number in Nafath [SV0009].
+**Open Tawakkalna,** the Saudi government app that shows your iqama card and its expiry date on your phone [SV0010]. Install it, press "Sign in using Nafath", type your iqama number, and accept the same number in Nafath [SV0009]. Without Nafath, the iqama number and date of birth also work, says MHD Rabbi Official (January 2026) [HW0047].
 
 **Check your contract on Qiwa,** the labour ministry's platform, where every contract must be recorded [B0117].
 
@@ -1243,8 +1253,8 @@ Support: 920020405 [B0175].
 - Nafath, or Absher;
 - your mobile number and an email address.
 
-1. **Register** at [sso.qiwa.sa](https://sso.qiwa.sa/en/registration): press Register now, type your iqama number and your date of birth as in the passport, and approve the request in Nafath or Absher [B0142, SV0011, SV0012]. Add your mobile number, email and a password of at least 10 characters, type the codes, and choose "Individual account" [SV0013, SV0014].
-2. **Open the contract.** The employer sends it to your account [B0129]. The home page shows "Decide on your contract" with the days left; press "Go to Employment Contracts" [SV0016]. You have 10 days to answer, then it lapses [SV0015].
+1. **Register** at [sso.qiwa.sa](https://sso.qiwa.sa/en/registration): press Register now, type your iqama number and your date of birth as in the passport, and approve the request in Nafath or Absher [B0142, SV0011, SV0012]. Add your mobile number, email and a password of at least 10 characters, type the codes, and choose "Individual account" [SV0013, SV0014]. Use the Saudi number you opened Absher with; one code comes by SMS and another to the email [HW0048, HW0049]. Then choose security questions and answers, such as your mother's first name or your passport number, and note them [HW0050].
+2. **Open the contract.** The employer sends it to your account [B0129]. If the page is in Arabic, open the three icons in the corner and press "AR" at the bottom to change the language [HW0051, HW0052]. The home page shows "Decide on your contract" with the days left; press "Go to Employment Contracts" [SV0016]. You have 10 days to answer, then it lapses [SV0015].
 3. **Read it before you press anything.** What you approve there is the record of your pay and terms [B0129, C0173]. Check the job title, basic salary, length, notice period and probation against your attested contract (Step 2) and what you were promised; understand every term [B0123, B0118, SV0016, SV0017]. A contract shown by the channel Zakir School in August 2026 said: labour, 24 months, basic salary SR 900, notice 60 days, probation 180 days [SV0016, SV0017].
 4. **Answer with one of three buttons** [SV0017]:
    - *Accept:* tick the terms box, press "Accept and continue" and type the 4-digit code [SV0018]. Never give that code to anyone [C0087];
@@ -1494,7 +1504,7 @@ If you cause a crash that kills someone, the family can claim blood money (diya)
 
 #### If you or a relative is arrested
 
-**If you are arrested.** The court provides an interpreter, but you can't choose your own [G0004]. Saudi Arabia's Law of Criminal Procedure, which Prothom Alo dates to 2013, gives a defendant the right to legal assistance during investigation and trial and prohibits torture [SP0573]. Bangladesh and Saudi Arabia are both parties to the Vienna Convention on Consular Relations, under whose Article 36 the detaining country must, at the prisoner's request, inform the prisoner's consulate without delay and allow consular assistance; it was not clear whether the two Bangladeshis executed in 2026 had asked [SP0470, SP0471]. Don't count on the embassy knowing about your case: Saudi authorities may not tell it, even about a death sentence, even one carried out [G0006], and no lawyer was arranged for the two Bangladeshis executed in 2026 [G0009]. The embassy's labour wing line is 8001000125 [E0024].
+**If you are arrested.** The court provides an interpreter, but you can't choose your own [G0004]. Saudi Arabia's Law of Criminal Procedure, which Prothom Alo dates to 2013, gives a defendant the right to legal assistance during investigation and trial and prohibits torture [SP0573]. Bangladesh and Saudi Arabia are both parties to the Vienna Convention on Consular Relations, under whose Article 36 the detaining country must, at the prisoner's request, inform the prisoner's consulate without delay and allow consular assistance; it was not clear whether the two Bangladeshis executed in 2026 had asked [SP0470, SP0471]. Don't count on the embassy knowing about your case: Saudi authorities may not tell it, even about a death sentence, even one carried out [G0006], and no lawyer was arranged for the two Bangladeshis executed in 2026 [G0009]. The embassy's labour wing line is 8001000125 [E0024]. Ujjal, held by the police about twice, could tell people at once because his phone had internet: he sent a voice message (Real Life Ujjal, September 2025) [HW0033, HW0034]. He says to keep mobile data on, however hard it is [HW0036].
 
 **What happens in practice.** In cases of foreigners facing death sentences, ESOHR documented no professional interpreters, no legal aid, defendants not understanding the proceedings and no effective chance to defend themselves; prisoners said death-row inmates were briefly isolated and cut off before being taken suddenly for execution [SP0518, SP0519]. ESOHR also found that death-row prisoners in Khamis Mushait, Najran and Tabuk prisons often did not know when their sentence was upheld or their pardon plea rejected [SP0574]. Amnesty International found (July 2025) that many of 25 foreigners convicted of drug offences went through the system alone, did not understand or did not receive the court papers and charges, got no consular help, and gave confessions without adequate interpreters or lawyers [SP0575, SP0576].
 

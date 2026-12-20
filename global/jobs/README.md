@@ -140,9 +140,9 @@ The job name on the visa doesn't tell you <sup>[N3](#n3), [4:07](https://www.you
 
 Ask the person selling it, and ask for the answer in writing or a voice message:
 
-1. Who is the sponsor, and will I work for them? If not, for whom, doing what, where? Read the sponsor's name on the visa: if you were promised a hospital or a hotel and the name is a contracting firm, stop and ask.
+1. Who is the sponsor, and will I work for them? If not, for whom, doing what, where? Read the sponsor's name on the visa: if you were promised a hospital or a hotel and the name is a contracting firm, stop and ask. Before you hand over your passport, say that you won't go if the visa names another occupation, RAKIBUL KSA, a Bangladeshi in Saudi Arabia, advises (July 2024) <sup>[N12 (2024)](#n12), [4:00](https://www.youtube.com/watch?v=6UcLZDn5hH4&t=240s)</sup>.
 2. Can I speak to someone who works there now?
-3. How many months of iqama do you pay for, and who pays after that?
+3. How many months of iqama do you pay for, and who pays after that? Will I get the iqama, or only a border number on arrival? Will you make the iqama, or must I make it myself after I arrive? Sajib, who films there and has got visas for men close to him, names these two kinds of deal and says to settle it before you go (his channel Sajib, December 2024) <sup>[N2 (2024)](#n2), [4:27](https://www.youtube.com/watch?v=CnrFla2wuNA&t=267s), [5:42](https://www.youtube.com/watch?v=CnrFla2wuNA&t=342s), [4:40](https://www.youtube.com/watch?v=CnrFla2wuNA&t=280s)</sup>.
 4. Who pays the Saudi levy after 21 January 2027?
 5. Who gives my money back if there is no work, and where do they live?
 

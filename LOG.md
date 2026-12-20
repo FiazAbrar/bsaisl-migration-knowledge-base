@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · Video how-tos: portal and process steps from 84 little-used videos · agent for Abrar
+
+- **Done:** 11 extractors read all 84 transcripts in `passes/2026-12-20-video-howto/videos.txt` in full; about 71 held something usable, but most was already in the guides. 32 videos gave new or more exact steps, applied with facts HW* (one official: Oman MD 602/2025 art. 8; one news: Gulf News on Kuwait's licence stop) in 12 guides: Saudi Arabia (interview, medical and Tasheer papers, agency handovers, MOFA cancel price, BMET finger, ticket duties, demand-letter questions, a free-visa man's living costs, Tawakkalna/Qiwa/Takamol), FAQ (PDO booking and payment, enrolment card, password login), Departure (police clearance challan check), Dalal scams (cheque-case stages, legal aid in jail), Jobs, Other destinations (Mauritius steps, Malta), Oman, Qatar (Public Prosecution case check), Kuwait (licence stop), Germany, Italy, UAE.
+- **Where:** those guides' doc.md, README.md, .docx, facts.csv, sources; `passes/2026-12-20-video-howto/` (extract.md with what was applied and left out, briefs, batches, helper scripts).
+- **Checked by:** builds, `facts.py cited` shows no MISSING, `video_counts.py` passes (no counts changed). Not read by a second reader.
+- **Tried and dropped:** ALTE's member page (list loads by script, so PTE stays on the seller's word).
+- **Open:** given as what the video says, not confirmed: MOFA cancel price (Tk 2,500 to 5,000), police clearance not needed for MOFA, PDO before the visa, PDO photo within 3 months, fingerprints cancelled if given outside a DEMO/TTC, no dollars for a cleared worker, PTE, Malta police clearance and medical, demand letter when the company holds other visas.
+
 ## 2026-12-20 · Germany and Dalal scams: 35 sentence fixes from a strict check · agent for Abrar
 
 - **Done:** helpers of the stopped third pass read 145 changed sentences in Germany and Dalal scams under the strictest rule and wrote 34 corrections (plus the same Rokon fix in a second place): dropped hedges restored ("about", "many", "some", "probably"), citations corrected or added (GW0001, GC0003, GC0045, GF0107, GC0171, S0043, SC0033-34, SC0082, VM0006), "paid" corrected to "spent", a seller tie added, an upload date no longer called a filming date. Platinum Overseas' licence number dropped (no saved source). Applied as written, at Abrar's request.

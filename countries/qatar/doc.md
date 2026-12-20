@@ -944,7 +944,7 @@ Qatari government websites end in gov.qa; look-alikes such as gov-qa.com are use
    > - What is Ooredoo's document list for a new Hala line [X0044, X0042]?
 
 6. **Register on Metrash,** MOI's free app with more than 400 services (residence, visas, traffic) and an e-wallet of your official documents, in Arabic, English, French, Spanish, Hindi and Urdu (no Bangla) [L0147, L0148]. You log in with your QID number and password, which needs a registered account [M0045, M0046]; the new Metrash replaced Metrash2 on 1 March 2025 [M0049]. To register you need a valid QID, an active mobile number and a smartphone [M0050, M0051, M0052]:
-   1. Install it from Google Play or the App Store, and check the publisher is Qatar's Ministry of Interior [M0050, M0051, M0052].
+   1. Install it from Google Play or the App Store (search "metrash") [HW0007], and check the publisher is Qatar's Ministry of Interior [M0050, M0051, M0052].
    2. Choose registration or activation and enter your QID [M0050, M0051, M0052].
    3. Complete the mobile verification and set security options [M0050, M0051, M0052].
    4. If activation fails, check your QID details and registered mobile number, then contact MOI [M0054, X0040].
@@ -1422,7 +1422,10 @@ When the contract ends, the employer must pay everything you are owed and send y
    - *On MOI's site:* portal.moi.gov.qa > "E-Services" > "Inquiries" > the travel ban inquiry, then log in with Tawtheeq (NAS) or Qatar Digital Identity (filmed by MEXCREATIONTV in July 2026 on a page translated from Arabic, so the words can differ) [GV0012, GV0013]. It lists each ban on your ID number and the authority that ordered it [GV0015].
    - *By phone:* the Supreme Judiciary Council, 55788372, 44597769 or 44597777 (numbers given in March 2022) [H0011].
 
-   Write down the authority and the case number. To find the case behind it, use the Public Prosecution's report inquiry or the Council's case search [GV0018]. The channel Tech Solution By TYEUB filmed the Public Prosecution's site in January 2026: after a NAS login it lists the person's reports [GV0020].
+   Write down the authority and the case number. To find the case behind it, use the Public Prosecution's report inquiry or the Council's case search [GV0018]. The channel Tech Solution By TYEUB filmed the Public Prosecution's site in January 2026: after a NAS login it lists the person's reports [GV0020]. The steps, as filmed:
+   1. Open qpp.gov.qa, choose English, then Digital Services [HW0001].
+   2. Log in through NAS (Tawtheeq): type your QID or email and your phone number, tick "I'm not a robot", Continue, then the code sent to you, and set a password the first time [HW0002, HW0003].
+   3. The dashboard lists your cases. "Export All" gives a PDF of all of them; "Show Details" opens one, and "Export to PDF" gives that case's details as a PDF [HW0004, HW0005, HW0006]. Keep the PDFs to show the authority or a lawyer.
 
    **How it is lifted.** Only the authority that ordered it, or a court, can lift it, writes the Qatari lawyer Faysel Al-Mohannadi (Qatar Tribune, November 2026) [GV0016]:
    - *Debt:* the judge cancels it when you pay, pay the money into court or give enough security; his decision can be appealed within ten working days [GV0017, GV0054].

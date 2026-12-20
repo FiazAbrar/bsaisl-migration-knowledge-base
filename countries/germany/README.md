@@ -577,7 +577,7 @@ Read the university's own fee page for the semester you start. If your course ha
 
 1. <a id="step-3-take-the-language-test-item-1"></a>**Course in English:** take IELTS or TOEFL. You are excused only if your bachelor's is from Australia, the UK or the US <sup>[4](#o4)</sup>. A letter saying you studied in English may win you admission, but it is not on the embassy's list. MK Haque, who prepares students for applications, says the same (his own channel, November 2026) <sup>[N28](#n28), [31:16](https://www.youtube.com/watch?v=76cyfZy11OE&t=1876s)</sup>.
 2. <a id="step-3-take-the-language-test-item-2"></a>**Course in German:** the embassy recommends at least a B1 certificate with a good result <sup>[4](#o4)</sup>. B1 is the level where you manage everyday talk. Your course may ask for more, so read its page.
-3. <a id="step-3-take-the-language-test-item-3"></a>**Which tests count:** TELC, TOEFL, IELTS and other tests certified by ALTE, a European group of testing bodies. You must sit them in person. Tests taken online at home are normally refused <sup>[13](#o13)</sup>.
+3. <a id="step-3-take-the-language-test-item-3"></a>**Which tests count:** TELC, TOEFL, IELTS and other tests certified by ALTE, a European group of testing bodies. You must sit them in person. Tests taken online at home are normally refused <sup>[13](#o13)</sup>. PTE is not named; Rakibul on Point, a Bangladeshi in Germany who sells services, says he found it is not ALTE-certified (November 2026) <sup>[N29](#n29)</sup>. Ask the embassy before you book PTE.
 4. <a id="step-3-take-the-language-test-item-4"></a>**How old:** as a rule, no more than one year <sup>[13](#o13)</sup>. If you retook one part, the date of the oldest part counts <sup>[13](#o13)</sup>. The queue in the portal can be longer than that, so ask the embassy before you pay for a second test. If you already used a certificate to enrol at the university, bring that one, even if it has run out since <sup>[13](#o13)</sup>. The embassy can ask for a new one if it doubts your level <sup>[13](#o13)</sup>.
 
 <a id="step-4-apply-to-universities"></a>
@@ -603,8 +603,8 @@ The admission letter is called "Zulassungsbescheid". Without it you can't enter 
 
 - IELTS, one try: about Tk 25,000, for a bachelor's student who had to sit it twice (Bindu Cristiano, August 2026) <sup>[N4](#n4), [2:31](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=151s)</sup>.
 - uni-assist, three courses: €135, about Tk 19,000 <sup>[70](#o70)</sup>
-- Student file at the bank: Tk 8,625 at Eastern Bank <sup>[N29](#n29)</sup>
-- Blocked account fees for 12 months: about €209 to €327, or Tk 30,000 to 46,000 <sup>[N30](#n30)</sup>
+- Student file at the bank: Tk 8,625 at Eastern Bank <sup>[N30](#n30)</sup>
+- Blocked account fees for 12 months: about €209 to €327, or Tk 30,000 to 46,000 <sup>[N31](#n31)</sup>
 - Visa fee: Tk 10,600 (€75) <sup>[72](#o72)</sup>
 - VFS service fee: Tk 1,422 <sup>[72](#o72)</sup>
 - Flight: about Tk 62,000 to 65,000 <sup>[N3](#n3), [12:53](https://www.youtube.com/watch?v=rbwbkaECjH8&t=773s), [N4](#n4), [9:07](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=547s)</sup>
@@ -622,9 +622,9 @@ That adds up to about Tk 1.8 to 2.3 lakh. Travel insurance, translations, a room
 
 You prove your living costs in one of three ways <sup>[4](#o4)</sup>. Fees for the course are separate.
 
-**How much.** For 2026 it is €992 a month, or €11,904 for a year. The interior ministry sets it <sup>[73](#o73)</sup>. The embassy asks for the same sum <sup>[4](#o4)</sup>. A bachelor's student who came in 2026 blocked €12,160 (Bindu Cristiano) <sup>[N4](#n4), [5:45](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=345s)</sup>. The embassy doesn't ask for that. Some account providers add a small buffer and fees on top <sup>[N30](#n30)</sup>.
+**How much.** For 2026 it is €992 a month, or €11,904 for a year. The interior ministry sets it <sup>[73](#o73)</sup>. The embassy asks for the same sum <sup>[4](#o4)</sup>. A bachelor's student who came in 2026 blocked €12,160 (Bindu Cristiano) <sup>[N4](#n4), [5:45](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=345s)</sup>. The embassy doesn't ask for that. Some account providers add a small buffer and fees on top <sup>[N31](#n31)</sup>.
 
-**In 2027.** The sum follows the rates of the German student grant (BAföG) <sup>[74](#o74)</sup>. One student guide says it stays at €992 in 2027 <sup>[N30](#n30)</sup>. But a bill would raise the housing part of that grant by €60 a month from the summer semester of 2027, and parliament was still discussing it in November 2026 <sup>[75](#o75)</sup>. Check the embassy's checklist again before you send the money. The ministry had to publish the 2027 amount by 31 August 2026 <sup>[74](#o74)</sup>, but we could not find the notice.
+**In 2027.** The sum follows the rates of the German student grant (BAföG) <sup>[74](#o74)</sup>. One student guide says it stays at €992 in 2027 <sup>[N31](#n31)</sup>. But a bill would raise the housing part of that grant by €60 a month from the summer semester of 2027, and parliament was still discussing it in November 2026 <sup>[75](#o75)</sup>. Check the embassy's checklist again before you send the money. The ministry had to publish the 2027 amount by 31 August 2026 <sup>[74](#o74)</sup>, but we could not find the notice.
 
 > **Need to know**
 > - What amount did the German interior ministry publish for 2027, and will it change in the middle of the year if the student grant goes up?
@@ -632,19 +632,19 @@ You prove your living costs in one of three ways <sup>[4](#o4)</sup>. Fees for t
 **Way 1: a blocked account (Sperrkonto).** This is an account in your name that lets you take out only €992 a month.
 
 1. <a id="step-6-put-the-money-in-place-item-1"></a>**Choose a provider.** You are free to choose, and you open it online <sup>[76](#o76)</sup>. The same bachelor's student compared three: Fintiba, Expatrio and Coracle <sup>[N4](#n4), [5:07](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=307s)</sup>. The German foreign ministry recommends none of them and takes no responsibility if one fails <sup>[76](#o76)</sup>.
-2. <a id="step-6-put-the-money-in-place-item-2"></a>**Register with your passport** on the provider's own website <sup>[N31](#n31)</sup>.
-3. <a id="step-6-put-the-money-in-place-item-3"></a>**Open a "student file" at your bank in Bangladesh.** This is the legal way to send study money abroad. Bangladesh Bank lets banks send money to a blocked account abroad for a visa <sup>[77](#o77)</sup>. You do not need the visa first, though some reports say so <sup>[N32](#n32)</sup>. Standard Chartered tells you to start when you have the offer letter <sup>[N33](#n33)</sup>. Eastern Bank asks for a visa copy only "if available" <sup>[N29](#n29)</sup>. If a branch refuses, name the rule: FEPD-1 Circular No. 40 of 30 September 2026, Part C, paragraph 10(2).
+2. <a id="step-6-put-the-money-in-place-item-2"></a>**Register with your passport** on the provider's own website <sup>[N32](#n32)</sup>.
+3. <a id="step-6-put-the-money-in-place-item-3"></a>**Open a "student file" at your bank in Bangladesh.** This is the legal way to send study money abroad. Bangladesh Bank lets banks send money to a blocked account abroad for a visa <sup>[77](#o77)</sup>. You do not need the visa first, though some reports say so <sup>[N33](#n33)</sup>. Standard Chartered tells you to start when you have the offer letter <sup>[N34](#n34)</sup>. Eastern Bank asks for a visa copy only "if available" <sup>[N30](#n30)</sup>. If a branch refuses, name the rule: FEPD-1 Circular No. 40 of 30 September 2026, Part C, paragraph 10(2).
    - **Bring:** your admission letter <sup>[77](#o77)</sup> and the university's estimate of yearly costs <sup>[77](#o77)</sup>, each as original and photocopy. Also attested copies of your certificates <sup>[77](#o77)</sup>, and your passport.
    - **Bring too:** a paper from the provider that says the money is refunded if there is no visa. The bank must see this <sup>[77](#o77)</sup>.
    - **Sign:** a promise to bring the money back if the visa is refused <sup>[77](#o77)</sup>.
-   - **Go together:** at Eastern Bank the student and the person who pays must both come, and one of you needs a savings account there <sup>[N29](#n29)</sup>.
+   - **Go together:** at Eastern Bank the student and the person who pays must both come, and one of you needs a savings account there <sup>[N30](#n30)</sup>.
    - **Stay with one branch** for the whole course <sup>[77](#o77)</sup>.
    - **Go within a year:** the bank checks that you left within one year of sending the money <sup>[77](#o77)</sup>.
-4. <a id="step-6-put-the-money-in-place-item-4"></a>**Send the money. When it has arrived, download the blocking confirmation** (Sperrbestätigung) <sup>[N31](#n31)</sup>. This is the paper for the visa.
+4. <a id="step-6-put-the-money-in-place-item-4"></a>**Send the money. When it has arrived, download the blocking confirmation** (Sperrbestätigung) <sup>[N32](#n32)</sup>. This is the paper for the visa.
 
-**When to pay it in.** Have the blocking confirmation before you send your application. The portal wants every paper uploaded first <sup>[4](#o4)</sup>, and the embassy's list asks for an account that shows the full sum <sup>[4](#o4)</sup>. The transfer can take up to two weeks <sup>[N31](#n31)</sup>, so start in good time.
+**When to pay it in.** Have the blocking confirmation before you send your application. The portal wants every paper uploaded first <sup>[4](#o4)</sup>, and the embassy's list asks for an account that shows the full sum <sup>[4](#o4)</sup>. The transfer can take up to two weeks <sup>[N32](#n32)</sup>, so start in good time.
 
-Two stories you may hear are about another visa, the Opportunity Card. A Bangladeshi electrical engineer who came on it in October 2025 (interviewed by Life360 Germany, December 2025) paid in only when the portal showed one to one and a half months left <sup>[N34](#n34), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. Others uploaded only the paper that the account was open, and paid later. The man in Germany who tells this (Rakibul on Point, November 2026) can't promise it works for students <sup>[N35](#n35), [10:00](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=600s)</sup>.
+Two stories you may hear are about another visa, the Opportunity Card. A Bangladeshi electrical engineer who came on it in October 2025 (interviewed by Life360 Germany, December 2025) paid in only when the portal showed one to one and a half months left <sup>[N35](#n35), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. Others uploaded only the paper that the account was open, and paid later. The man in Germany who tells this (Rakibul on Point, November 2026) can't promise it works for students <sup>[N29](#n29), [10:00](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=600s)</sup>.
 
 **A trap.** You pay the money in before you apply, nobody knows how long the queue is <sup>[13](#o13)</sup>, and your bank checks that you left within one year <sup>[77](#o77)</sup>. If the queue passes a year, ask your bank in writing what happens to the money.
 
@@ -733,7 +733,7 @@ Don't buy a ticket you can't change before you have the visa. For what to do bef
 3. <a id="if-your-visa-is-refused-item-3"></a>**Choose between two roads:**
    - **Apply again,** at any time, with the fault fixed and the full fee <sup>[82](#o82)</sup>. This is the normal road if a paper was missing or weak.
    - **Go to court in Berlin** (Verwaltungsgericht Berlin). You have one month from the day you get the refusal <sup>[82](#o82)</sup>. It costs about €480 (about Tk 68,000), paid first <sup>[82](#o82)</sup>, and takes several months <sup>[82](#o82)</sup>. The claim must be in German, with your address, your reasons and a copy of the refusal <sup>[84](#o84)</sup>. You send it by post or fax. Name someone in Germany who can receive the court's letters for you <sup>[84](#o84)</sup>. You don't need a lawyer <sup>[84](#o84)</sup>.
-4. <a id="if-your-visa-is-refused-item-4"></a>**Get your blocked money back.** Send the refusal letter to your provider. The letter alone is enough to free the money <sup>[76](#o76)</sup>. The man in Germany who runs Rakibul on Point says it goes back to the bank account it came from (November 2026) <sup>[N35](#n35), [13:05](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=785s)</sup>. MK Haque, who prepares students, said on his channel in October 2022 that this took about a week, less a first fee of about €89 <sup>[N37 (2022)](#n37), [3:10](https://www.youtube.com/watch?v=dEjbt1bJBHw&t=190s)</sup>. Your bank in Bangladesh expects it, because you signed for that <sup>[77](#o77)</sup>.
+4. <a id="if-your-visa-is-refused-item-4"></a>**Get your blocked money back.** Send the refusal letter to your provider. The letter alone is enough to free the money <sup>[76](#o76)</sup>. The man in Germany who runs Rakibul on Point says it goes back to the bank account it came from (November 2026) <sup>[N29](#n29), [13:05](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=785s)</sup>. MK Haque, who prepares students, said on his channel in October 2022 that this took about a week, less a first fee of about €89 <sup>[N37 (2022)](#n37), [3:10](https://www.youtube.com/watch?v=dEjbt1bJBHw&t=190s)</sup>. Your bank in Bangladesh expects it, because you signed for that <sup>[77](#o77)</sup>.
 5. <a id="if-your-visa-is-refused-item-5"></a>**If you give up before a decision,** or get the visa and don't go, you need a paper from the embassy to free the money <sup>[76](#o76)</sup>. Fill in the embassy's form for lifting the block, and book an appointment in its system <sup>[13](#o13)</sup>. It costs €36 (about Tk 5,100) in cash taka <sup>[13](#o13)</sup>. If you are already in Germany, your immigration office does it <sup>[13](#o13)</sup>.
 
 <a id="step-9-arrive-and-get-your-residence-permit"></a>
@@ -743,7 +743,7 @@ Don't buy a ticket you can't change before you have the visa. For what to do bef
 1. <a id="step-9-arrive-and-get-your-residence-permit-item-1"></a>**Take health insurance first.** You must prove it to the university before you can enrol <sup>[85](#o85)</sup>. Choose a public insurer (gesetzliche Krankenkasse) and ask it to send your proof to the university, which it does electronically <sup>[N38](#n38)</sup>. Students up to 30 are in the public system by law <sup>[86](#o86)</sup>. At one big insurer, TK, it costs €141.16 a month until you are 23 and €146.29 after that (2026, no children) <sup>[N38](#n38)</sup>. The student price ends with the semester in which you turn 30 <sup>[N38](#n38)</sup>. Asif Rahaman, a graduate in Stuttgart, then counts €260 to €270 (October 2026) <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup>.
 2. <a id="step-9-arrive-and-get-your-residence-permit-item-2"></a>**Enrol** at the university. Rokon, the master's student (Rokon on the Road, October 2026), was asked by email for his ticket, visa, passport and offer letter, and was enrolled when he paid the semester fee <sup>[N3](#n3), [13:20](https://www.youtube.com/watch?v=rbwbkaECjH8&t=800s)</sup>.
 3. <a id="step-9-arrive-and-get-your-residence-permit-item-3"></a>**Register your address** within two weeks of moving in (Anmeldung) <sup>[87](#o87)</sup>. See "Life and work in Germany: your rights" for how.
-4. <a id="step-9-arrive-and-get-your-residence-permit-item-4"></a>**Open a normal bank account** and connect it to the blocked one. Then €992 comes each month <sup>[N31](#n31)</sup>.
+4. <a id="step-9-arrive-and-get-your-residence-permit-item-4"></a>**Open a normal bank account** and connect it to the blocked one. Then €992 comes each month <sup>[N32](#n32)</sup>.
 5. <a id="step-9-arrive-and-get-your-residence-permit-item-5"></a>**Apply for the residence permit** (Aufenthaltserlaubnis) at the immigration office of your town before the visa ends. Study visas are now given for one year, says HTW Berlin <sup>[88](#o88)</sup>. In Berlin you apply only online, and not earlier than 8 weeks before the visa ends <sup>[88](#o88)</sup>.
 6. <a id="step-9-arrive-and-get-your-residence-permit-item-6"></a>**Know how long it lasts.** The permit is normally for two years and is renewed while you can still finish in a reasonable time <sup>[65](#o65)</sup>. It can be taken away if you make too little progress <sup>[89](#o89)</sup>. For renewal you show money again. Munich also accepts a parents' promise made before a notary, with proof of their income <sup>[90](#o90)</sup>.
 
@@ -1010,6 +1010,8 @@ In a hotel or restaurant you may have to serve alcohol and meat that isn't halal
 So a nurse trainee on public-hospital pay with a cheap room pays it back in about a year. A cook or an electrician in a small firm hardly saves at first. The small-firm electrician is also below the visa line. He must show about EUR 54 a month more, about Tk 92,000 for a year.
 
 **The room decides.** Both living costs suppose a room for EUR 400 or less. In student cities a room in a shared flat costs about EUR 510 on average <sup>[N39](#n39)</sup>, and EUR 850 in Munich <sup>[N39](#n39)</sup>. At Munich rent even a nurse trainee saves almost nothing.
+
+**Travel to work.** Sajjadur's company pays his Deutschlandticket, the monthly pass for local trains and buses across Germany, but he says most companies don't, and then the trainee pays it himself <sup>[N48](#n48)</sup>. Ask the company in writing before you sign.
 
 These sums are ours. They leave out loan interest, trips home, and the year or more in Bangladesh with lessons, exams and little or no pay.
 
@@ -1654,7 +1656,7 @@ The ZAB (Central Office for Foreign Education) compares one degree with the Germ
 
 It can be refused if your university or programme was not approved when you graduated <sup>[172](#o172)</sup>. It is not enough for a regulated job <sup>[172](#o172)</sup>.
 
-A Bangladeshi electrical engineer who came in October 2025 says his took 88 days and about EUR 208 (interviewed by Life360 Germany, December 2025) <sup>[N34](#n34), [5:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=313s)</sup>.
+A Bangladeshi electrical engineer who came in October 2025 says his took 88 days and about EUR 208 (interviewed by Life360 Germany, December 2025) <sup>[N35](#n35), [5:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=313s)</sup>.
 
 <a id="a-diploma-or-trade-training"></a>
 
@@ -1780,7 +1782,7 @@ Translate Bangla papers into German or English, and use one language for all of 
 1. Go to digital.diplo.de/chancenkarte. The embassy takes this application nowhere else <sup>[194](#o194)</sup>. Make the account yourself, with your own email.
 2. Fill in the form and upload your papers.
 3. If your money is not ready, upload a page that says the blocked account and insurance will follow <sup>[194](#o194)</sup>.
-4. Wait. The embassy says there is a waiting time but gives no figure <sup>[194](#o194)</sup>. In October 2026 the man in Germany who runs Life360 Germany and sells German courses said it had grown from 12 months to 15 <sup>[N59](#n59), [3:22](https://www.youtube.com/watch?v=s3tlPCFS1nw&t=202s)</sup>. A Bangladeshi electrical engineer who came in October 2025 waited nine months in all (interviewed in December 2025 by Life360 Germany, whose German course he bought) <sup>[N34](#n34), [8:28](https://www.youtube.com/watch?v=5CWpMNaOqek&t=508s)</sup>, though the title of that video says 45 days <sup>[N34](#n34)</sup>.
+4. Wait. The embassy says there is a waiting time but gives no figure <sup>[194](#o194)</sup>. In October 2026 the man in Germany who runs Life360 Germany and sells German courses said it had grown from 12 months to 15 <sup>[N59](#n59), [3:22](https://www.youtube.com/watch?v=s3tlPCFS1nw&t=202s)</sup>. A Bangladeshi electrical engineer who came in October 2025 waited nine months in all (interviewed in December 2025 by Life360 Germany, whose German course he bought) <sup>[N35](#n35), [8:28](https://www.youtube.com/watch?v=5CWpMNaOqek&t=508s)</sup>, though the title of that video says 45 days <sup>[N35](#n35)</sup>.
 5. The portal tells you if something is wrong or missing <sup>[3](#o3)</sup>. After that you book the embassy appointment in the portal <sup>[3](#o3)</sup>.
 
 <a id="step-3-put-the-money-in-place"></a>
@@ -1799,7 +1801,7 @@ Two other ways:
 - **A person in Germany signs for you.** The paper is called Verpflichtungserklärung. He or she must then pay all your costs <sup>[193](#o193)</sup>.
 - **A signed part-time job** of up to 20 hours a week can count towards the money <sup>[7](#o7)</sup>. Offices don't all accept it <sup>[N60](#n60)</sup>.
 
-Don't lock the money in too early. The Bangladeshi engineer who came in October 2025 (interviewed by Life360 Germany) paid only when the portal showed one to one and a half months to go <sup>[N34](#n34), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. How to open a blocked account is in "[Step 6: Put the money in place](#step-6-put-the-money-in-place)" under the student visa.
+Don't lock the money in too early. The Bangladeshi engineer who came in October 2025 (interviewed by Life360 Germany) paid only when the portal showed one to one and a half months to go <sup>[N35](#n35), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. How to open a blocked account is in "[Step 6: Put the money in place](#step-6-put-the-money-in-place)" under the student visa.
 
 <a id="step-4-go-to-the-embassy"></a>
 
@@ -1836,7 +1838,7 @@ If the answer is no, read "If the visa is refused" under the skilled worker visa
 
 Nobody knows how many. The German government said in June 2025 that it has no count <sup>[30](#o30)</sup>. It can see 767 people who moved from the card to a work permit by October 2025, and says the true number is much higher <sup>[180](#o180)</sup>. By November 2025 about 17,500 card visas had been given <sup>[180](#o180)</sup>.
 
-We found one person on video who came on this card and told his own story: an electrical engineer who came in October 2025, interviewed by Life360 Germany, a channel that sells German courses, in December 2025 <sup>[N34](#n34), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. He got the card nine months after applying <sup>[N34](#n34), [8:28](https://www.youtube.com/watch?v=5CWpMNaOqek&t=508s)</sup>, and says he started a job three days after landing, but not what job or pay <sup>[N34](#n34), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. In his view nobody gets work with no German at all <sup>[N34](#n34), [17:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=1033s)</sup>. That is one success, filmed by the seller of the course he took <sup>[N34](#n34), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. We found no video by anyone who came on this card, found no work and went home, and the only official figure is the 767 the government could see moving to a work permit by October 2025, which it says is probably far below the true number <sup>[180](#o180)</sup>.
+We found one person on video who came on this card and told his own story: an electrical engineer who came in October 2025, interviewed by Life360 Germany, a channel that sells German courses, in December 2025 <sup>[N35](#n35), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. He got the card nine months after applying <sup>[N35](#n35), [8:28](https://www.youtube.com/watch?v=5CWpMNaOqek&t=508s)</sup>, and says he started a job three days after landing, but not what job or pay <sup>[N35](#n35), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. In his view nobody gets work with no German at all <sup>[N35](#n35), [17:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=1033s)</sup>. That is one success, filmed by the seller of the course he took <sup>[N35](#n35), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. We found no video by anyone who came on this card, found no work and went home, and the only official figure is the 767 the government could see moving to a work permit by October 2025, which it says is probably far below the true number <sup>[180](#o180)</sup>.
 
 > **Need to know**
 > - How many months does an Opportunity Card applicant wait in Dhaka now, from registering to the appointment?
@@ -2177,7 +2179,7 @@ So a single worker on EUR 2,500 loses about 29%, and on EUR 4,000 about 35%. A s
 - **Renting from another tenant.** The landlord must agree <sup>[N77](#n77)</sup>. Ask to see that in writing, or you may not get the paper for registration.
 - **Help.** A tenants' association (Mieterverein) advises members for about EUR 50 a year. Find one at mieterbund.de <sup>[N77](#n77)</sup>.
 
-**The fake flat.** The "owner" says he is abroad and will post the key once you pay the deposit <sup>[N78](#n78)</sup>. Or he asks for a fee to view or reserve <sup>[N78](#n78)</sup>. The electrical engineer who came from Bangladesh in October 2025 (interviewed by Life360 Germany) was asked for money before a viewing too <sup>[N34](#n34), [15:52](https://www.youtube.com/watch?v=5CWpMNaOqek&t=952s)</sup>.
+**The fake flat.** The "owner" says he is abroad and will post the key once you pay the deposit <sup>[N78](#n78)</sup>. Or he asks for a fee to view or reserve <sup>[N78](#n78)</sup>. The electrical engineer who came from Bangladesh in October 2025 (interviewed by Life360 Germany) was asked for money before a viewing too <sup>[N35](#n35), [15:52](https://www.youtube.com/watch?v=5CWpMNaOqek&t=952s)</sup>.
 1. Never pay for a flat you have not seen <sup>[N78](#n78)</sup>. If you are still in Bangladesh, ask someone in that city to view it, or take a dormitory or hostel first.
 2. Don't email your passport copy to an unknown advertiser <sup>[N78](#n78)</sup>.
 3. If you have paid, ask your bank at once to stop the transfer. Then report the advert to the website and go to the police <sup>[251 (2024)](#o251)</sup>.
@@ -3389,13 +3391,13 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n26"></a>N26. Forschung & Lehre, 16 Dec 2026. [Saxony-Anhalt: new plans for tuition fees](https://www.forschung-und-lehre.de/politik/neue-plaene-fuer-studiengebuehren-8074). Accessed 17 Dec 2026.
 - <a id="n27"></a>N27. MyGermanUniversity. [Student visa for Germany from Bangladesh](https://www.mygermanuniversity.com/articles/Student-Visa-Germany-From-Bangladesh). Accessed 17 Dec 2026. Undated: possibly outdated.
 - <a id="n28"></a>N28. Mk Haque (YouTube), 17 Nov 2026. [🇩🇪 জার্মান Student visa applications , CSP Portal-এ ভুল করলে বিপদ! A to Z](https://www.youtube.com/watch?v=76cyfZy11OE). Accessed 17 Dec 2026.
-- <a id="n29"></a>N29. Eastern Bank (EBL). [EBL Student File services](https://ebl.com.bd/student-banking/EBL-Student-File-Services). Accessed 17 Dec 2026. Undated: possibly outdated.
-- <a id="n30"></a>N30. MyGermanUniversity. [Blocked account for Bangladeshi students](https://www.mygermanuniversity.com/blocked-account-germany/Bangladesh). Accessed 17 Dec 2026. Undated: possibly outdated.
-- <a id="n31"></a>N31. Fintiba, 2026. [Blocked account for Germany](https://fintiba.com/moving-to-germany/studying/blocked-account-germany/). Accessed 17 Dec 2026.
-- <a id="n32"></a>N32. Prothom Alo, 19 Jul 2026. [Tk 110b spent on overseas education](https://en.prothomalo.com/youth/education/yjd8x5vr1c). Accessed 17 Dec 2026.
-- <a id="n33"></a>N33. Standard Chartered Bangladesh. [Student File](https://sc.com/bd/student-file). Accessed 17 Dec 2026. Undated: possibly outdated.
-- <a id="n34"></a>N34. Life360 Germany (YouTube), 26 Dec 2025. [বাংলাদেশ থেকে ৪৫ দিনে Opportunity Card Visa পেলেন তুহিন – বাংলাদেশের সফল অভিজ্ঞতা!](https://www.youtube.com/watch?v=5CWpMNaOqek). Accessed 17 Dec 2026.
-- <a id="n35"></a>N35. Rakibul on Point (YouTube), 17 Nov 2026. [এখন কি করব? || Study in Germany || Germany student visa from Bangladesh](https://www.youtube.com/watch?v=BjHhk8BoMQc). Accessed 17 Dec 2026.
+- <a id="n29"></a>N29. Rakibul on Point (YouTube), 17 Nov 2026. [এখন কি করব? || Study in Germany || Germany student visa from Bangladesh](https://www.youtube.com/watch?v=BjHhk8BoMQc). Accessed 17 Dec 2026.
+- <a id="n30"></a>N30. Eastern Bank (EBL). [EBL Student File services](https://ebl.com.bd/student-banking/EBL-Student-File-Services). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n31"></a>N31. MyGermanUniversity. [Blocked account for Bangladeshi students](https://www.mygermanuniversity.com/blocked-account-germany/Bangladesh). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n32"></a>N32. Fintiba, 2026. [Blocked account for Germany](https://fintiba.com/moving-to-germany/studying/blocked-account-germany/). Accessed 17 Dec 2026.
+- <a id="n33"></a>N33. Prothom Alo, 19 Jul 2026. [Tk 110b spent on overseas education](https://en.prothomalo.com/youth/education/yjd8x5vr1c). Accessed 17 Dec 2026.
+- <a id="n34"></a>N34. Standard Chartered Bangladesh. [Student File](https://sc.com/bd/student-file). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n35"></a>N35. Life360 Germany (YouTube), 26 Dec 2025. [বাংলাদেশ থেকে ৪৫ দিনে Opportunity Card Visa পেলেন তুহিন – বাংলাদেশের সফল অভিজ্ঞতা!](https://www.youtube.com/watch?v=5CWpMNaOqek). Accessed 17 Dec 2026.
 - <a id="n36"></a>N36. Opportunities for Africans, 1 Jul 2026. [DAAD/EPOS scholarships 2027/2028](https://www.opportunitiesforafricans.com/daad-epos-scholarships-2027-2028-for-young-professionals-from-developing-countries/). Accessed 17 Dec 2026.
 - <a id="n37"></a>N37. Mk Haque (YouTube), 30 Oct 2022. [জার্মানী Visa Rejected ? কিভাবে ব্লকের টাকা পাবেন ? | MK Haque | Studing germany from Bangladesh](https://www.youtube.com/watch?v=dEjbt1bJBHw). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n38"></a>N38. Techniker Krankenkasse (TK), 22 Dec 2025. [Health insurance contribution for students](https://www.tk.de/techniker/leistungen-und-mitgliedschaft/informationen-nicht-tk-versicherte/wie-hoch-sind-die-beitraege/studierende/beitragshoehe-beitrag-student-kvds-2007468). Accessed 17 Dec 2026.
