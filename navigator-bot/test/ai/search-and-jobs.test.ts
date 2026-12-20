@@ -104,7 +104,11 @@ describe("who_hires", () => {
     const session: ToolSession = { seen: [], sections: [], ids: [] };
     expect(Object.keys(guideTools(kb, session))).toContain("who_hires");
     const bare = await makeKb();
-    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual(["read_sections"]);
+    expect(Object.keys(guideTools(await KnowledgeBase.build(bare.dir), session))).toEqual([
+      "open_source",
+      "guide_contents",
+      "read_sections",
+    ]);
     await bare.cleanup();
     const broken = await makeKb({ "global/clearances.csv": "country,job\nChad,Packer\n" });
     expect((await headCounts(broken.dir)).problems.join()).toContain("global/clearances.csv: can't be read");

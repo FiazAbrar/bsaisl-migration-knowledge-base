@@ -12,7 +12,7 @@ import { CLEARANCES_FILE, type Clearances, loadClearances, NO_CLEARANCES } from 
 import { countryButtons } from "./countries.ts";
 import { readRows } from "./csv.ts";
 import { discover, type GuideKind } from "./discover.ts";
-import { type FactKinds, parseDoc } from "./parse.ts";
+import { countedText, type FactKinds, parseDoc } from "./parse.ts";
 import { loadPeople, PEOPLE_FILE, type PersonNote } from "./people.ts";
 import { loadVideos, VIDEOS_FILE, videoId } from "./videos.ts";
 
@@ -50,6 +50,12 @@ export interface Fact {
   pageDate: string;
   /** What the fact says, from facts.csv: named in a sentence's marker when only this fact of several is news. */
   claim: string;
+  /** The source's own words the fact rests on. */
+  quote: string;
+  /** The saved copies of the source, in the guide's sources/ folder ("page.md;page.txt" in facts.csv). */
+  savedFiles: string[];
+  /** The source's title, from sources.csv. */
+  title: string;
 }
 
 export interface KbMeta {
@@ -159,7 +165,7 @@ export class KnowledgeBase {
           id: sections.length + 1,
           slug: file.slug,
           ...s,
-          words: s.text.split(/\s+/).filter(Boolean).length,
+          words: countedText(s.text).split(/\s+/).filter(Boolean).length,
         });
       }
       facts.push(...factRows);
@@ -208,6 +214,16 @@ export class KnowledgeBase {
     return { ...s, guide: this.guide(s.slug)?.title ?? s.slug };
   }
 
+  /** One fact of one guide. Fact ids repeat across guides, so the guide is needed. */
+  fact(slug: string, id: string): Fact | undefined {
+    return this.facts.get(`${slug}\u0000${id}`);
+  }
+
+  /** The guides that have a fact with this id. */
+  guidesWithFact(id: string): string[] {
+    return this.guides.map((g) => g.slug).filter((slug) => this.facts.has(`${slug}\u0000${id}`));
+  }
+
   sourcesFor(slug: string, factIds: readonly string[]): Fact[] {
     return factIds.map((id) => this.facts.get(`${slug}\u0000${id}`)).filter((f) => f !== undefined);
   }
@@ -225,12 +241,16 @@ export async function loadFacts(folder: string, slug: string): Promise<Fact[]> {
     return [];
   }
   const publishers = new Map<string, string>();
+  const titles = new Map<string, string>();
   try {
     const sources = readRows(await readFile(path.join(folder, "sources.csv"), "utf-8")) as Record<
       string,
       string
     >[];
-    for (const r of sources) publishers.set(r.url ?? "", r.publisher ?? "");
+    for (const r of sources) {
+      publishers.set(r.url ?? "", r.publisher ?? "");
+      titles.set(r.url ?? "", r.title ?? "");
+    }
   } catch {
     // No sources.csv: facts keep an empty publisher.
   }
@@ -246,6 +266,12 @@ export async function loadFacts(folder: string, slug: string): Promise<Fact[]> {
       status: r.status ?? "",
       pageDate: r.page_date ?? "",
       claim: r.claim ?? "",
+      quote: r.quote ?? "",
+      savedFiles: (r.saved_file ?? "")
+        .split(";")
+        .map((f) => f.trim())
+        .filter(Boolean),
+      title: titles.get(r.url ?? "") ?? "",
     };
   });
 }

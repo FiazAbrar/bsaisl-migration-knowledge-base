@@ -5,6 +5,8 @@
  * year's income, so an answer that fails is regenerated once with the offending numbers named.
  */
 
+import { withoutRefs } from "../kb/parse.ts";
+
 const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
 
 /** Help lines the bot may always give (they are in the shared guides too). */
@@ -130,7 +132,11 @@ function unsupportedSmallMoney(answer: string, sources: readonly string[]): stri
  * ("RO 40") are checked with their currency.
  */
 export function unsupportedNumbers(answer: string, sources: readonly string[]): string[] {
-  return [...unsupportedLargeNumbers(answer, sources), ...unsupportedSmallMoney(answer, sources)];
+  // A reference to a source (" ⟨src oman/A0123⟩") is no figure: "0123" in one must neither vouch for a made-up 123
+  // nor, copied into a reply, count as one.
+  const said = withoutRefs(answer);
+  const read = sources.map(withoutRefs);
+  return [...unsupportedLargeNumbers(said, read), ...unsupportedSmallMoney(said, read)];
 }
 
 function unsupportedLargeNumbers(answer: string, sources: readonly string[]): string[] {
