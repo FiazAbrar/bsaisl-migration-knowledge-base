@@ -24,6 +24,7 @@ const SHARED_BN: Record<string, string> = {
   skills: "কাজ শেখা ও প্রশিক্ষণ",
   women: "বিদেশগামী নারী",
   "coming-home": "দেশে ফেরা",
+  "how-it-works": "বিদেশে কাজের পুরো প্রক্রিয়া",
 };
 const COUNTRY_BN = new Map(DISPLAY.map(([slug, , bn]) => [slug, bn]));
 
@@ -65,6 +66,26 @@ function namedSections(line: string, kb: KnowledgeBase, opened: readonly number[
     seen.add(`${s.slug} ${s.path}`);
     return true;
   });
+}
+
+/** The finished source line, "সূত্র: …" or "Source: …", bold or not. */
+const SHOWN_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)\**[ \t]*:.*$/gmu;
+
+/** The answer has a source line, so it is a factual answer from the guides. */
+export function hasSourceLine(text: string): boolean {
+  return new RegExp(SHOWN_LINE.source, "mu").test(text);
+}
+
+/**
+ * The answer as people see it: without its source line. The line names guide headings, which mean nothing to
+ * someone asking, so it stays only in the saved conversation, where the bot reads which sections it used
+ * (prompt.ts) and a reviewer can find the text.
+ */
+export function withoutSourceLine(text: string): string {
+  return text
+    .replace(SHOWN_LINE, "")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
 }
 
 /**

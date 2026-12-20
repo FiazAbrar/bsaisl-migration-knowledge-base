@@ -7,6 +7,7 @@ export interface StreamChunk {
   type: string;
   delta?: string;
   errorText?: string;
+  data?: { title?: string };
 }
 
 /** Parse one SSE `data:` payload; undefined for comments, keep-alives and the final [DONE]. */
@@ -24,10 +25,15 @@ export function parseLine(line: string): StreamChunk | undefined {
   }
 }
 
-/** Calls onText with the whole reply so far each time more text arrives; returns the full reply. */
+/**
+ * Calls onText with the whole reply so far each time more text arrives; returns the full reply. A "replace" flag
+ * means the finished reply differs from what was shown while it was written: the text after it is the whole reply
+ * (channels/handler.ts, LiveReply).
+ */
 export async function readReply(
   body: ReadableStream<Uint8Array>,
   onText: (text: string) => void,
+  onData: (chunk: StreamChunk) => void = () => undefined,
 ): Promise<string> {
   const reader = body.getReader();
   const decoder = new TextDecoder();
@@ -44,6 +50,9 @@ export async function readReply(
       if (chunk?.type === "text-delta" && typeof chunk.delta === "string") {
         text += chunk.delta;
         onText(text);
+      } else if (chunk?.type.startsWith("data-")) {
+        if (chunk.type === "data-plan" && chunk.data?.title === "replace") text = "";
+        onData(chunk);
       } else if (chunk?.type === "error") {
         throw new Error(chunk.errorText || "stream error");
       }

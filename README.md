@@ -18,7 +18,7 @@ Those figures are in [our part on Fiji](global/other-destinations/README.md#fiji
 
 ## The guides
 
-**By subject:** [which job and which country](global/jobs/), [brokers' tricks and getting money back](global/dalal-scams/), [recruiting agencies](agencies/), [skills and training](global/skills/), [passport, medical, clearance and airport](global/departure/), [women going abroad](global/women/), [money](global/money/), [loans, the Welfare Board and emergencies](global/services/), [coming home](global/coming-home/), [illegal routes and how they end](global/illegal-routes/), [common questions](global/faq/)
+**By subject:** [how going abroad really works: every party, step and cut](global/how-it-works/), [which job and which country](global/jobs/), [brokers' tricks and getting money back](global/dalal-scams/), [recruiting agencies](agencies/), [skills and training](global/skills/), [passport, medical, clearance and airport](global/departure/), [women going abroad](global/women/), [money](global/money/), [loans, the Welfare Board and emergencies](global/services/), [coming home](global/coming-home/), [illegal routes and how they end](global/illegal-routes/), [common questions](global/faq/)
 
 **Gulf and Middle East:** [Saudi Arabia](countries/saudi-arabia/), [United Arab Emirates](countries/united-arab-emirates/), [Qatar](countries/qatar/), [Kuwait](countries/kuwait/), [Oman](countries/oman/), [Jordan](countries/jordan/), [Lebanon](countries/lebanon/)
 

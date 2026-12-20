@@ -13,6 +13,7 @@
  * typed, with a "🎤 I heard: …" echo on top so the person can correct a misheard number or name.
  */
 
+import { hasSourceLine, withoutSourceLine } from "../ai/source-line.ts";
 import { evidenceState, openEvidence } from "../docs/evidence.ts";
 import type { DocFlow, IncomingFile } from "../docs/flow.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
@@ -21,7 +22,7 @@ import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import type { Answerer } from "./answerer.ts";
+import type { Answerer, LiveView } from "./answerer.ts";
 import { type Buttons, followUpChoices, type MenuItem, type RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
@@ -53,6 +54,8 @@ export interface Reply {
   lang: Lang;
   /** Buttons to show under the reply, where the channel has them (conversation/buttons.ts). */
   buttons?: Buttons;
+  /** The web page may ask 👍/👎 under it: a factual answer from the guides. */
+  rate?: boolean;
 }
 
 export interface ConversationDeps {
@@ -82,6 +85,8 @@ export interface ConversationDeps {
 export interface HandleOptions {
   /** Posts a message before the reply (the employer check's "checking…"). */
   progress?: (text: string) => Promise<void>;
+  /** The web page's live view of an AI answer: what the bot is doing, then the reply as it is written. */
+  live?: LiveView;
 }
 
 export class Conversation {
@@ -298,6 +303,15 @@ export class Conversation {
         lang,
         kb,
         context,
+        ...(opts.live
+          ? {
+              live: {
+                step: opts.live.step,
+                // A reply that starts with what was heard or "personal numbers removed" isn't shown live.
+                ...(opts.live.text && !voice && !masked ? { text: opts.live.text } : {}),
+              },
+            }
+          : {}),
       });
       answerText = answer.text;
       if (answer.costUsd) await guard.addCost(msg.channel, answer.costUsd);
@@ -306,10 +320,12 @@ export class Conversation {
       return out({ text: m.error, lang }, safeText);
     }
 
-    const parts = [masked ? m.personalRemoved : "", answerText];
+    // Saved with its source line (the bot reads it next time); sent without it.
+    const parts = [masked ? m.personalRemoved : "", withoutSourceLine(answerText)];
     const reply = parts.filter(Boolean).join("\n\n");
     const turnId = await store.addTurn(msg.userKey, "bot", answerText);
     const buttons = this.buttonsFor(msg, answerText, turnId);
+    const rate = msg.channel === "web" && hasSourceLine(answerText);
     if (this.deps.afterAnswer) {
       const task = this.deps
         .afterAnswer({ userKey: msg.userKey, lang, channel: msg.channel })
@@ -317,7 +333,7 @@ export class Conversation {
         .catch((err) => logger.error({ err: describeError(err) }, "Updating the profile or summary failed"));
       if (this.deps.defer) this.deps.defer(task);
     }
-    return out({ text: reply, lang, ...(buttons ? { buttons } : {}) }, safeText);
+    return out({ text: reply, lang, ...(buttons ? { buttons } : {}), ...(rate ? { rate } : {}) }, safeText);
   }
 
   /**
@@ -328,8 +344,8 @@ export class Conversation {
     if (msg.channel === "web") return undefined;
     const choices = followUpChoices(answer);
     if (choices.length > 0) return { kind: "choices", choices };
-    const factual = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:/u.test(answer);
-    if (factual && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey)) return { kind: "rate", turnId };
+    if (hasSourceLine(answer) && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey))
+      return { kind: "rate", turnId };
     return undefined;
   }
 

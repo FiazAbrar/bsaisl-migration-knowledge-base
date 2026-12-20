@@ -10,8 +10,9 @@ import {
   type ModelMessage,
   type SystemModelMessage,
   stepCountIs,
+  streamText,
 } from "ai";
-import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
+import type { Answer, Answerer, AnswerInput, LiveStep } from "../conversation/answerer.ts";
 import { withoutNamedParts } from "../kb/parse.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import {
@@ -33,6 +34,7 @@ import {
   wantsToGo,
   womenTold,
 } from "./leading.ts";
+import { LiveGate } from "./live-gate.ts";
 import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
 import { countrySummaries, promptTemplate, questionsAsked, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
@@ -246,7 +248,26 @@ type GenerateArgs = [
   session: ToolSession,
   /** The first step must open guide sections. */
   mustRead?: boolean,
+  /** The web page's live view: what the bot is doing, and the reply as it is written (live-gate.ts). */
+  live?: Live,
 ];
+
+interface Live {
+  step: (step: LiveStep) => void;
+  gate?: LiveGate;
+}
+
+/** What each tool call is doing, as the web page says it. */
+const TOOL_STEP: Record<string, LiveStep> = {
+  read_sections: "reading",
+  open_page: "reading",
+  who_hires: "employers",
+  web_search: "searching",
+  people_like_you: "people",
+};
+
+type Tools = ReturnType<typeof guideTools>;
+type CallOptions = Parameters<typeof generateText<Tools>>[0];
 
 interface Generated {
   text: string;
@@ -311,18 +332,32 @@ export class AiAnswerer implements Answerer {
       { role: "user", content: input.text },
     ];
 
+    // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
+    // conversation so far.
+    const checkedAgainst = () => [
+      ...session.seen,
+      countrySummaries(input.kb),
+      input.text,
+      ...input.context.turns.map((t) => t.text),
+    ];
+    const live: Live | undefined = input.live && {
+      step: input.live.step,
+      ...(input.live.text ? { gate: this.liveGate(input, session, checkedAgainst, input.live.text) } : {}),
+    };
     // Now and then the model ends without writing a reply (seen once in 41 eval answers): try once more
     // before the person gets an error message.
-    const first = await this.generate(system, messages, input, session).catch((err: Error) => {
+    const first = await this.generate(system, messages, input, session, false, live).catch((err: Error) => {
       if (err.message !== NO_TEXT) throw err;
       logger.warn("The model returned no text; asking again");
-      return this.generate(system, messages, input, session);
+      return this.generate(system, messages, input, session, false, live);
     });
+    live?.gate?.stop();
     let { text, cost } = first;
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
     /** Asks for the reply once more, with a note on what was wrong; if that fails, the draft stands. */
     let read = first.read;
     const again = async (note: string, mustRead = false) => {
+      input.live?.step("checking");
       // What it looked up stays in front of it, so the second try is one step, not the whole search once more.
       const next = await this.generate(
         askAgain(system, note),
@@ -355,14 +390,6 @@ export class AiAnswerer implements Answerer {
       logger.info("A first reply left out the way; asking again");
       await again(NO_ROAD);
     }
-    // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
-    // conversation so far.
-    const checkedAgainst = () => [
-      ...session.seen,
-      countrySummaries(input.kb),
-      input.text,
-      ...input.context.turns.map((t) => t.text),
-    ];
     // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
     // didn't open was taken for an invented figure, which cost a whole second try.
     const badNumbers = () =>
@@ -428,6 +455,7 @@ export class AiAnswerer implements Answerer {
       if (how) changes.push(how);
       if (changes.length > 0) {
         logger.info({ changes: changes.length }, "Editing a reply to someone finding their way");
+        input.live?.step("checking");
         const edited = await this.edit(editRequest(text, input.text, changes)).catch(() => undefined);
         // An edit that brings in a number the guides don't have, or loses a paper from the list, is not used.
         if (
@@ -459,6 +487,36 @@ export class AiAnswerer implements Answerer {
         ...usage,
       },
     };
+  }
+
+  /**
+   * The web page's live view: a sentence is shown once its numbers, links and ratios are found in what was read, and
+   * tidied as the finished reply is. A reply that will be asked for again (figures without opening a guide, the
+   * wrong language) isn't shown at all, nor one to someone starting out or asking what they need: those are usually
+   * asked for again or edited, and text that changes while someone reads it is worse than a wait (1 of 3 replaced in
+   * the local test, 20 Dec 2026). They see what the bot is doing instead.
+   */
+  private liveGate(
+    input: AnswerInput,
+    session: ToolSession,
+    checkedAgainst: () => string[],
+    emit: (text: string) => void,
+  ): LiveGate {
+    return new LiveGate({
+      emit,
+      passes: (raw) => {
+        if (session.theyAre === "asking" || session.theyAre === "starting") return false;
+        if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(raw))) return false;
+        if (input.lang === "bn" && notInBangla(raw)) return false;
+        const against = checkedAgainst();
+        return (
+          unsupportedNumbers(raw.replace(/\[[^\]\n]*\]/g, " "), against).length === 0 &&
+          unsupportedLinks(raw, [...against, promptTemplate()]).length === 0 &&
+          turnedRatios(raw, against).length === 0
+        );
+      },
+      tidy: (raw) => withoutGarbledSympathy(tidyAnswer(withVideo(raw, [], input.lang), input.lang)),
+    });
   }
 
   /** One short call with none of the guides: it rewords the reply it is given. */
@@ -503,8 +561,9 @@ export class AiAnswerer implements Answerer {
     input: AnswerInput,
     session: ToolSession,
     mustRead = false,
+    live?: Live,
   ): Promise<Generated> {
-    const result = await generateText({
+    const options: CallOptions = {
       model,
       instructions: system,
       messages,
@@ -524,7 +583,8 @@ export class AiAnswerer implements Answerer {
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
       maxRetries: 1,
       ...(this.opts.providerOptions ? { providerOptions: this.opts.providerOptions as never } : {}),
-    });
+    };
+    const result = live ? await streamed(options, live) : await generateText(options);
     const cost = result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0);
     const u = result.totalUsage;
     logger.info(
@@ -552,4 +612,36 @@ export class AiAnswerer implements Answerer {
       ),
     };
   }
+}
+
+/**
+ * The same call as generateText, streamed: each tool call is told to the page as a step, and the reply's text goes
+ * through the gate as it is written. An error from the model is thrown, as generateText would, so the second model
+ * still takes over.
+ */
+async function streamed(options: CallOptions, { step, gate }: Live) {
+  const result = streamText({
+    ...(options as Parameters<typeof streamText<Tools>>[0]),
+    onError: () => undefined,
+  });
+  for await (const part of result.fullStream) {
+    if (part.type === "start-step") gate?.newStep();
+    // Some providers send the call whole, without "tool-input-start" first; the page shows a step once.
+    else if (part.type === "tool-input-start" || part.type === "tool-call")
+      step(TOOL_STEP[part.toolName] ?? "reading");
+    else if (part.type === "text-delta") {
+      step("writing");
+      gate?.write(part.text);
+    } else if (part.type === "error")
+      throw part.error instanceof Error ? part.error : new Error(String(part.error));
+    else if (part.type === "abort") throw new Error("The answer was stopped");
+  }
+  const [steps, totalUsage, text, finishReason, responseMessages] = await Promise.all([
+    result.steps,
+    result.totalUsage,
+    result.text,
+    result.finishReason,
+    result.responseMessages,
+  ]);
+  return { steps, totalUsage, text, finishReason, responseMessages };
 }
