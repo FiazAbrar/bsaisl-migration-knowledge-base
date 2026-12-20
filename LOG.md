@@ -18,6 +18,11 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-20 · README: a plain description and the list of guides · agent for Abrar
+
+- **Done:** the front page now only says what this is, names Probash and BSAISL, and lists every guide as nested bullets. The trust, feedback and contributing sections are removed (Abrar).
+- **Checked by:** every link points to an existing folder.
+
 ## 2026-12-20 · README: Probash, the wider scope, how videos are used · agent for Abrar
 
 - **Done:** the front page names the bot Probash, says the guides cover life abroad, money home and coming back as well as going, gives about 1,100 videos (was "more than 800"), explains how a video sentence says who speaks, counts and names sellers (link to METHOD-videos.md), and gives the measured error of the video sentences (about 3 in 100, 20 Dec 2026).
