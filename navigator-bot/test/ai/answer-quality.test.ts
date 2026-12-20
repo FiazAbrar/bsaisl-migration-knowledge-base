@@ -8,6 +8,7 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { AiAnswerer, banglaTaka, numberedBullets, tidyAnswer } from "../../src/ai/answerer.ts";
 import { unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { questionsAsked, systemPrompt, whereWeAre } from "../../src/ai/prompt.ts";
+import { hasSourceLine, withoutSourceLine } from "../../src/ai/source-line.ts";
 import { alreadyAsked, guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import type { ConversationContext } from "../../src/conversation/context.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
@@ -249,5 +250,19 @@ describe("leftovers from the replay of 19 Dec 2026", () => {
       ]),
     });
     expect(sent.at(-1)).toContain("Already asked in earlier replies: «What job did the agent offer?»");
+  });
+});
+
+describe("the source line people don't see", () => {
+  it("is taken off English and Bangla replies, bold or not, and nothing else is", () => {
+    const en =
+      "Oman is closed.\n\n🎥 A worker explains: https://youtu.be/x\n\n**Source:** BRAC Oman guide › Start here › What it costs";
+    expect(hasSourceLine(en)).toBe(true);
+    expect(withoutSourceLine(en)).toBe("Oman is closed.\n\n🎥 A worker explains: https://youtu.be/x");
+    expect(withoutSourceLine("ওমান বন্ধ।\n\n**সূত্র:** BRAC ওমান গাইড › Status")).toBe("ওমান বন্ধ।");
+    expect(withoutSourceLine("ওমান বন্ধ।\n\n*সূত্র:* BRAC ওমান গাইড › Status")).toBe("ওমান বন্ধ।");
+    const plain = "The source of the money is your employer: say so if asked.";
+    expect(hasSourceLine(plain)).toBe(false);
+    expect(withoutSourceLine(plain)).toBe(plain);
   });
 });

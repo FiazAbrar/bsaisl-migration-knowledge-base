@@ -9,8 +9,10 @@
  */
 import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
+import { LINK_SOURCE, linkFor } from "./links.ts";
 import { readReply } from "./stream.ts";
 import { CHECKS, type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
+import { type TypedView, typewriter } from "./typewriter.ts";
 
 const MIN_GAP_MS = 1500; // shortest time between two sends from this page
 const REQUEST_TIMEOUT_MS = 90_000;
@@ -90,7 +92,6 @@ let pendingFile: PendingFile | null = null;
 
 const PHOTO_MAX_SIDE = 1600; // pixels: enough to read a visa or contract, far less data than a phone photo
 const READABLE_PHOTOS = ["image/jpeg", "image/png", "image/webp", "image/gif"];
-const SOURCE_LINE = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:/u;
 
 function newId(): string {
   return crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -194,6 +195,7 @@ themeBtn.addEventListener("click", () => {
 // ---------- menu (phones): the sidebar slides in ----------
 
 const narrow = window.matchMedia("(max-width: 1023px)");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 function openMenu(): void {
   sidebar.classList.add("open");
@@ -341,7 +343,11 @@ function renderWelcome(): void {
   else feed.prepend(node);
 }
 
-const TOKEN_RE = /(\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'`]+)/g;
+// Bold, https links, and what a phone should open with a tap (links.ts).
+const TOKEN_RE = new RegExp(
+  String.raw`(\*\*[^*\n]+?\*\*|\*[^*\n]+?\*|https?:\/\/[^\s<>"'\u0060]+|${LINK_SOURCE})`,
+  "gu",
+);
 
 function formatTime(d: Date): string {
   try {
@@ -381,10 +387,23 @@ function appendInline(parent: HTMLElement, line: string): void {
       const trimmed = tok.replace(/[.,;:!?)\]]+$/, "");
       parent.appendChild(safeLink(trimmed) ?? document.createTextNode(trimmed));
       if (trimmed.length < tok.length) parent.appendChild(document.createTextNode(tok.slice(trimmed.length)));
-    } else {
+    } else if (tok.startsWith("*")) {
       const strong = document.createElement("strong");
       strong.textContent = tok.replace(/^\*{1,2}|\*{1,2}$/g, "");
       parent.appendChild(strong);
+    } else {
+      const link = linkFor(tok);
+      if (link) {
+        const a = document.createElement("a");
+        a.href = link.href;
+        a.textContent = link.text;
+        if (link.href.startsWith("https:")) {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer nofollow";
+        }
+        parent.appendChild(a);
+        if (link.rest) parent.appendChild(document.createTextNode(link.rest));
+      } else parent.appendChild(document.createTextNode(tok));
     }
     last = at + tok.length;
   }
@@ -403,6 +422,96 @@ function renderRich(target: HTMLElement, text: string): void {
 
 function scrollToEnd(): void {
   chatEl.scrollTop = chatEl.scrollHeight;
+}
+
+/**
+ * Down toward the end of a reply, but never past its start: on a phone most replies are longer than the screen,
+ * and following them to the end left people at the bottom of a reply they had to scroll back up to read. The page
+ * stops once the question (or the reply, after a long question) reaches the top. Never scrolls up, and at once:
+ * a smooth scroll started on every typed word restarts itself and stutters.
+ */
+function scrollToward(bubble: HTMLElement): void {
+  const row = bubble.closest(".msg") as HTMLElement | null;
+  const question = row?.previousElementSibling as HTMLElement | null;
+  const anchor =
+    question?.classList.contains("msg-user") && question.offsetHeight < chatEl.clientHeight * 0.4
+      ? question
+      : row;
+  const chatTop = chatEl.getBoundingClientRect().top;
+  const limit = anchor ? anchor.getBoundingClientRect().top - chatTop + chatEl.scrollTop - 12 : Infinity;
+  const to = Math.min(chatEl.scrollHeight - chatEl.clientHeight, limit);
+  if (to > chatEl.scrollTop + 1) chatEl.scrollTo({ top: to, behavior: "instant" });
+}
+
+/**
+ * A reply laid out whole, then shown word by word (typewriter.ts). Each word, with the space after it, is a unit
+ * hidden until its turn, and a paragraph stays hidden until its first word, so the bubble grows line by line and
+ * nothing already shown moves, re-wraps or turns from "**" into bold.
+ */
+function typedView(target: () => HTMLElement | null): TypedView {
+  let units: HTMLElement[] = [];
+  let shown = 0;
+  // Follow the typing down unless the person scrolls up themselves; back at the bottom, follow again.
+  let follow = true;
+  let touchY = 0;
+  const wheel = (e: WheelEvent) => {
+    if (e.deltaY < 0) follow = false;
+  };
+  const touchStart = (e: TouchEvent) => {
+    touchY = e.touches[0]?.clientY ?? 0;
+  };
+  const touchMove = (e: TouchEvent) => {
+    if ((e.touches[0]?.clientY ?? 0) > touchY + 4) follow = false; // finger moving down: reading back up
+  };
+  chatEl.addEventListener("wheel", wheel, { passive: true });
+  chatEl.addEventListener("touchstart", touchStart, { passive: true });
+  chatEl.addEventListener("touchmove", touchMove, { passive: true });
+  return {
+    render(text) {
+      const bubble = target();
+      if (!bubble) return 0;
+      renderRich(bubble, text);
+      units = [];
+      shown = 0;
+      for (const p of Array.from(bubble.children) as HTMLElement[]) {
+        p.dataset.tw = "0";
+        if (p.classList.contains("gap")) {
+          units.push(p);
+          continue;
+        }
+        const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+        const texts: Text[] = [];
+        for (let n = walker.nextNode(); n; n = walker.nextNode()) texts.push(n as Text);
+        for (const node of texts) {
+          const words = (node.data.match(/\S+\s*|\s+/gu) ?? []).map((w) => {
+            const span = document.createElement("span");
+            span.dataset.tw = "0";
+            span.textContent = w;
+            return span;
+          });
+          node.replaceWith(...words);
+          units.push(...words);
+        }
+      }
+      return units.length;
+    },
+    reveal(count, fade) {
+      if (!follow && chatEl.scrollHeight - chatEl.scrollTop - chatEl.clientHeight < 4) follow = true;
+      for (; shown < count && shown < units.length; shown++) {
+        const unit = units[shown] as HTMLElement;
+        unit.dataset.tw = fade && unit.tagName === "SPAN" ? "1" : "";
+        const p = unit.closest("p");
+        if (p && p.dataset.tw === "0") p.dataset.tw = "";
+      }
+      const bubble = target();
+      if (follow && bubble) scrollToward(bubble);
+      if (shown >= units.length) {
+        chatEl.removeEventListener("wheel", wheel);
+        chatEl.removeEventListener("touchstart", touchStart);
+        chatEl.removeEventListener("touchmove", touchMove);
+      }
+    },
+  };
 }
 
 function addMessage(
@@ -489,7 +598,7 @@ function addChoices(bubble: HTMLElement, reply: string): void {
     box.appendChild(b);
   }
   bubble.after(box);
-  scrollToEnd();
+  scrollToward(bubble);
 }
 
 /** 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). */
@@ -1145,21 +1254,43 @@ async function send(
     if (!res.ok || !res.body) throw new HttpError(res.status, await readJson(res));
     let bubble: HTMLElement | null = null;
     let meta: HTMLElement | null = null;
-    const reply = await readReply(res.body, (soFar) => {
-      if (silent) return;
-      if (!bubble) {
-        typing?.remove();
-        typing = null;
-        ({ bubble, meta } = addMessage("bot", soFar));
-      } else {
-        renderRich(bubble, soFar);
-        scrollToEnd();
-      }
-    });
+    // The reply is typed out word by word (typewriter.ts); a hidden tab or reduced motion shows it at once.
+    const typer = typewriter(
+      typedView(() => bubble),
+      { instant: () => document.hidden || reducedMotion.matches },
+    );
+    let rate = false; // a factual answer: the server flags it, so we may ask 👍/👎 (channels/handler.ts)
+    const reply = await readReply(
+      res.body,
+      (soFar) => {
+        if (silent) return;
+        if (!bubble) {
+          typing?.remove();
+          typing = null;
+          ({ bubble, meta } = addMessage("bot", ""));
+          // Screen readers hear the reply once, whole, when it is typed (below), not word by word.
+          bubble.setAttribute("aria-hidden", "true");
+          bubble.addEventListener("click", () => typer.flush(), { once: true });
+        }
+        typer.update(soFar);
+      },
+      (chunk) => {
+        if (chunk.type === "data-plan" && chunk.data?.title === "rate") rate = true;
+      },
+    );
     restore = false;
+    if (bubble) {
+      await typer.finish();
+      const spoken = document.createElement("span");
+      spoken.className = "sr-only";
+      // innerText, not textContent: the reply as shown, with its paragraph breaks, no "**", links as their text.
+      // biome-ignore lint/performance/useDomNodeTextContent: the line breaks between paragraphs are wanted
+      spoken.textContent = (bubble as HTMLElement).innerText;
+      (bubble as HTMLElement).before(spoken);
+    }
     if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back
     if (bubble) addChoices(bubble, reply);
-    if (meta && SOURCE_LINE.test(reply)) addRating(meta);
+    if (meta && rate) addRating(meta);
   } catch (e) {
     if (!silent) {
       const msg =
