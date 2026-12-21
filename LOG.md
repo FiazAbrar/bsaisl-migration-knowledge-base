@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Bot: employer check takes "bad" as skip, and uses a number already given · agent for Angkon-Dutta-Joy
+
+- **Why:** two gaps seen in the user's own Singapore test on 21 Dec. (1) At "send the company's name, or **বাদ** to check the number only", typing "bad" in English letters was taken as the company's name, compared with DBS BANK LTD. and gave the "a different company" warning. (2) The first message, "letter er upore likha ache 196800306E. eta ki correct?", already had the number, but after the AI handed over the check it still asked "do you have the company's registration number?".
+- **Done:** (1) the skip words now include bad, baad, bad din, baad din, bad den and bad dao (`SKIP` in `navigator-bot/src/checks/chat/company-flow.ts`). (2) When the AI starts a company check for a country with an automatic register, the check looks for a valid company number in the person's message: with a name too, it searches at once; with a number only, it asks just for the name, as when the person types the number themselves.
+- **Where:** `navigator-bot/src/checks/chat/company-flow.ts`, `test/checks/chat/company-flow.test.ts` (1 new test for both).
+- **Checked by:** typecheck, Biome, all 820 tests. No model called.
+- **Open:** only countries with an automatic register use the number; for countries where the person searches the official page themselves (Saudi Arabia, Kuwait and others) the AI hand-over still doesn't carry a number from the first message.
+
 ## 2026-12-21 · Bot: saved check replies keep the overseas help line · agent for Angkon-Dutta-Joy
 
 - **Why:** found in the 21 Dec live test. A check reply's copy in the chat history went through the filter that hides people's numbers, and the help line +880 9610102030 has 10 digits, like an NID, so after a reload the web chat showed "+[number removed]" and the AI no longer saw the number later in the conversation. The same filter cut links that carry a long number (Korea's Hometax link) and sample numbers ("যেমন 0100002344"). It affected the visa check (since 6 Dec), the company and document checks, and the check hand-over.
