@@ -17,6 +17,7 @@
 
 import { hasSourceLine, withoutSourceLine } from "../ai/source-line.ts";
 import type { CheckFlow } from "../checks/chat/company-flow.ts";
+import { coverageNote } from "../checks/chat/coverage.ts";
 import type { VisaFlow } from "../checks/chat/visa-flow.ts";
 import { evidenceState, openEvidence } from "../checks/documents/evidence.ts";
 import type { DocFlow, IncomingFile } from "../checks/documents/flow.ts";
@@ -27,7 +28,6 @@ import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
 import { removeMemoryItem, renderMemory } from "../memory/view.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import { coverageNote } from "../checks/chat/coverage.ts";
 import type { Answerer, AttachedFile, CheckStart, EnabledChecks, LiveView } from "./answerer.ts";
 import type { Buttons, MenuItem, RatingSampler } from "./buttons.ts";
 import { isGreeting, parseCommand, parseRemove } from "./commands.ts";
@@ -358,7 +358,7 @@ export class Conversation {
     msg: IncomingMessage;
     user: UserRecord;
     text: string;
-    /** The message before personal numbers were removed: only a check the AI starts gets it (official site only). */
+    /** The message before personal numbers were removed: only a check the AI starts reads it, masked again except for what that check needs. */
     raw?: string;
     saved: string;
     masked: boolean;
@@ -374,6 +374,7 @@ export class Conversation {
     // it the wrong one: "I live in Dubai, I want to go to Germany" became the UAE.
     const kb = this.deps.kb();
     const context = await buildContext(store, user, this.deps.contextTokenBudget);
+    // Kept before the answer, so a page reloaded mid-answer shows the question as pending (GET /api/history).
     await store.addTurn(msg.userKey, "user", a.saved);
     let answerText: string;
     let check: CheckStart | undefined;
@@ -407,29 +408,40 @@ export class Conversation {
     }
 
     // The AI understood they want a visa or employer check: the check answers, in its own fixed words. It reads the
-    // message as sent (a visa or company number may look like a passport number and be removed for the AI) with the
-    // numbers the AI read from it or from the photo; they go only to the official site and are never stored.
+    // message as sent with the numbers the AI read from it or from a photo, masked again except for what that
+    // country's check needs (a visa or company number may look like a passport number and be removed for the AI).
+    // Those go only to the official site and are never stored.
     if (check) {
+      const sent = [a.raw ?? text, check.numbers].filter(Boolean).join("\n");
+      const keep =
+        (check.kind === "visa"
+          ? this.deps.visaFlow?.startSpans(sent, check.country)
+          : this.deps.checkFlow?.startSpans(sent, check.country)) ?? [];
+      const { text: checkText, masked: checkMasked } = maskPersonal(sent, keep);
       const turn = {
         channel: msg.channel,
         userKey: msg.userKey,
-        text: [a.raw ?? text, check.numbers].filter(Boolean).join("\n"),
+        text: checkText,
         lang,
         user,
         ...(opts.progress ? { progress: opts.progress } : {}),
       };
-      let started: string | undefined;
+      let started: { text: string } | undefined;
       try {
-        started =
-          check.kind === "visa"
-            ? (await this.deps.visaFlow?.start(turn, check.country))?.text
-            : await this.deps.checkFlow?.start(turn, check.country, check.company);
+        if (check.kind === "visa") started = await this.deps.visaFlow?.start(turn, check.country);
+        else {
+          const reply = await this.deps.checkFlow?.start(turn, check.country, check.company);
+          started = reply === undefined ? undefined : { text: reply };
+        }
       } catch (err) {
         logger.error({ err: describeError(err), kind: check.kind }, "Starting a check failed");
       }
       if (!started) return { text: m.error, lang };
-      await store.addTurn(msg.userKey, "bot", maskBotReply(started));
-      return { text: started, lang };
+      await store.addTurn(msg.userKey, "bot", maskBotReply(started.text));
+      return {
+        text: [checkMasked ? m.personalRemoved : "", started.text].filter(Boolean).join("\n\n"),
+        lang,
+      };
     }
 
     // Saved with its source line (the bot reads it next time); sent without it.
@@ -592,6 +604,7 @@ export class Conversation {
       msg,
       user,
       text: safeCaption,
+      raw: caption,
       saved: [note, safeCaption].filter(Boolean).join(" "),
       masked,
       lang,

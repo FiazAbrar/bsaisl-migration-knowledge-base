@@ -272,6 +272,15 @@ export class VisaFlow {
     return fieldSpans(this.deps.service.fieldsFor(state.country), text);
   }
 
+  /**
+   * For a check the AI starts (start): the fields of the country it understood, kept out of personal-number masking as
+   * keepSpans keeps them mid-check. Everything else in the message is still masked.
+   */
+  startSpans(text: string, country?: string): [number, number][] {
+    const entry = country ? findVisaCountry(country, this.deps.catalog) : undefined;
+    return entry ? fieldSpans(this.deps.service.fieldsFor(entry.id), text) : [];
+  }
+
   /** The reply, or null when the message isn't an answer (a new question): the check is dropped. */
   async handle(input: VisaTurn): Promise<VisaAnswer | null> {
     const said = normalise(input.text);
@@ -329,8 +338,8 @@ export class VisaFlow {
 
   /**
    * A check the AI started, from what the person said ("is this Malaysia visa real?"): the country it understood,
-   * if any. `turn.text` is their message, masked as usual, so details already in it are used; they go only to
-   * the official site. A country no check covers is told so at once.
+   * if any. `turn.text` is their message, masked except for this country's fields (startSpans), with any numbers the
+   * AI read from a photo, so details already given are used; they go only to the official site. A country no check covers is told so at once.
    */
   async start(turn: VisaTurn, country?: string): Promise<VisaAnswer> {
     const entry = country ? findVisaCountry(country, this.deps.catalog) : undefined;

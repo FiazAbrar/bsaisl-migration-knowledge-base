@@ -549,30 +549,40 @@ function sourcesEnoughTool(session: ToolSession) {
  * Calling it ends the AI's turn. The description says where each check works (src/checks/chat/coverage.ts).
  */
 function startCheckTool(session: ToolSession) {
+  const visa = Boolean(session.checks?.visa);
+  const company = Boolean(session.checks?.company);
   const kinds = (["visa", "company"] as const).filter((k) => session.checks?.[k]);
   const what = [
-    session.checks?.visa ? "a visa or work permit is real or valid" : "",
-    session.checks?.company ? "an employer, company or agency abroad is real or registered" : "",
+    visa ? "a visa or work permit is real and valid" : "",
+    company ? "an employer, company or agency abroad is real and registered" : "",
   ]
     .filter(Boolean)
     .join(", or whether ");
+  const when = [
+    visa ? "they give a visa, work permit or application number" : "",
+    company ? "they name an employer, company or agency abroad they were offered or are dealing with" : "",
+    `they send a photo or PDF of a ${[visa ? "visa or permit" : "", company ? "job offer" : ""].filter(Boolean).join(" or ")}`,
+    `they ask, in any words or language, whether ${visa && company ? "a visa, a job or a company" : visa ? "a visa or permit" : "a job or a company"} is real`,
+  ].filter(Boolean);
   return tool({
     description:
-      `The bot's official check, which looks the person's own case up on the destination's official site: whether ${what}. ` +
-      "Call it whenever checking their case is what they need now, in any words or language: they ask whether a visa, " +
-      "permit, job offer, employer or company they were given is real ('ei company ta ki asol?', 'amar visa check kore " +
-      "den', 'is this permit valid?'); they name a company or employer they were offered and want to know if it is safe " +
-      "to go or pay; they send a visa, permit or company number; or they send a photo or PDF of a visa, permit or " +
-      "offer and ask about it. Call it for any country, even one it can't check: the check itself then says so " +
-      "plainly and what to do instead. Call it as your first and only step, before opening any guide, and write no " +
-      "reply: the check takes over, asks for anything missing, and gives a fixed result. Don't call it for general " +
-      "questions (how visas work, costs, how to check in general, finding a job), when a visa or company is only " +
-      "mentioned in passing, or for a recruiting agency in Bangladesh (that is the guides' OEP agency list)." +
+      `The bot's official check, which looks this person's own case up on the destination's official site: whether ${what}. ` +
+      `Call it, instead of answering yourself, whenever checking their own case is what helps them now: ${when.join("; ")}. ` +
+      "Call it for any destination, even one the check doesn't cover: the check then says so plainly and what to do " +
+      "instead. Call it as your first and only step, before opening any guide, and write no reply: the check takes " +
+      "over, asks for anything missing and gives a fixed result; afterwards you answer their next questions as usual. " +
+      "Don't call it for general questions (how visas work, what a visa costs, how checking works in general), when a " +
+      "visa or company is only mentioned in passing, or for a recruiting agency in Bangladesh (the guides cover " +
+      "checking those on OEP's agency list)." +
       (session.checks?.coverage ? `\n${session.checks.coverage}` : ""),
     inputSchema: z.object({
       kind: z
         .enum(kinds as unknown as [CheckStart["kind"], ...CheckStart["kind"][]])
-        .describe("visa: a visa or work permit. company: an employer or company abroad."),
+        .describe(
+          [visa ? "visa: a visa or work permit" : "", company ? "company: an employer or company abroad" : ""]
+            .filter(Boolean)
+            .join(". "),
+        ),
       country: z
         .string()
         .max(60)
@@ -585,7 +595,7 @@ function startCheckTool(session: ToolSession) {
         .max(120)
         .optional()
         .describe(
-          "The company's name in Latin letters, if they gave it or the paper shows it (company checks only). Never a person's name.",
+          "The company's name as they gave it or as the paper shows it (company checks only). Never a person's name.",
         ),
       numbers: z
         .string()

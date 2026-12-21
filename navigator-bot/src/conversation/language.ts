@@ -8,8 +8,8 @@
  */
 import type { Lang } from "./i18n.ts";
 
-const ENGLISH = String.raw`(?:english|engl[ie]sh|inglish|ingli[sh]h?|ingre[jz]i|ইংরেজি|ইংরেজী|ইংলিশ|ইংলিশ)`;
-const BANGLA = String.raw`(?:bangla|bengali|bangali|বাংলা)`;
+const ENGLISH = "(?:english|engl[ie]sh|inglish|ingli[sh]h?|ingre[jz]i|ইংরেজি|ইংরেজী|ইংলিশ|ইংলিশ)";
+const BANGLA = "(?:bangla|bengali|bangali|বাংলা)";
 
 /** The request forms, for one language's word. */
 function requests(word: string): RegExp[] {

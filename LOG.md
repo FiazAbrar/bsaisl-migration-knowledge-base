@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Visa and company checks start from the chat; home shortcuts removed · agent for Abrar
+
+- **Done:** reviewed and finished the unchecked WIP on `checks-from-chat`. Web home is now logo, message box, date line and footer links: the ভিসা যাচাই and কোম্পানি যাচাই buttons, their strings, icons, example-question code and dead CSS are gone. Checks start from the answering model's `start_check` call: the tool description says, as principles, when to call it (an employer, company or agency abroad they were offered; a visa or permit number; a photo of a visa, permit or offer; asking whether a visa, job or company is real), and lists where each check works (`checks/chat/coverage.ts`, same modes as `/api/v1/coverage`); `prompts/system.md` no longer tells people to type the set words and adds this as a message kind before the offer check. Fixed in the WIP: the check now gets the message masked again except for the numbers that country's check needs (the WIP passed it unmasked); the "personal numbers removed" note is kept; an AI-started company check searches a company number already in the message at once; the tool's wording follows which checks are on. Fixed three lint errors already on main.
+- **Where:** `navigator-bot/src/ai/tools.ts`, `src/conversation/pipeline.ts`, `src/checks/chat/`, `prompts/system.md`, `web/`; new `test/conversation/checks-from-chat.test.ts` (mock model calling start_check on web, WhatsApp and Telegram: covered country with its verdict, uncovered country word for word, a normal question afterwards, a company number, a photo, a phone number kept from the model and the register).
+- **Checked by:** `npm run check` (840 tests), `npm run kb:check`. No live test with the real model (Sonnet 5.5): not done, still to do by hand.
+- **Open:** live tests with the real model, to see whether Sonnet calls start_check reliably (it can't be forced). A check the AI starts with visa numbers in the message keeps them in the history (the message is saved before the answer, so a reloaded page shows it pending); the set-words path saves a note instead. Fixing it needs a change in `src/memory/`. A Bangladeshi recruiting agency is left to the guides (OEP list), not the check.
+
 ## 2026-12-21 · Admin dashboard shows the Bangla logo · agent for Abrar
 
 - **Done:** the admin dashboard's logo is the Bangla প্রবাস (Abrar: Bangla everywhere); DESIGN.md's overrides note says so.

@@ -542,7 +542,11 @@ describe("employer check started by the AI, from what the person said", () => {
     const answerer = new StandInAnswerer("", { check: { kind: "company", country: "France" } });
     const c = conversation({ catalog: true, answerer });
     const r = await c.handle(msg("amar company ta ki asol? France e"));
-    expect(answerer.inputs[0]?.checks).toEqual({ company: true, visa: false });
+    expect(answerer.inputs[0]?.checks).toMatchObject({ company: true });
+    expect(answerer.inputs[0]?.checks?.visa).toBeUndefined();
+    expect(answerer.inputs[0]?.checks?.coverage).toMatch(
+      /Employer or company, checked on the official site by the bot: .*France/,
+    );
     expect(r?.text).toContain("France: do you have the company's registration number");
     // The next message is the answer to the check's question, not a new question for the AI.
     const r2 = await c.handle(msg("no"));

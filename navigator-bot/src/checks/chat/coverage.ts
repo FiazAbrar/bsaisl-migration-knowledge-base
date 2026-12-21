@@ -21,7 +21,9 @@ const list = (names: string[]) => [...new Set(names)].sort((a, b) => a.localeCom
 
 function lines(what: string, modes: CheckModes): string[] {
   return [
-    modes.automatic.length ? `- ${what}, checked on the official site by the bot: ${list(modes.automatic)}.` : "",
+    modes.automatic.length
+      ? `- ${what}, checked on the official site by the bot: ${list(modes.automatic)}.`
+      : "",
     modes.guided.length
       ? `- ${what}, the check gives the official page and steps for the person to search themselves${modes.screenshots ? ", then checks their screenshot" : ""}: ${list(modes.guided)}.`
       : "",

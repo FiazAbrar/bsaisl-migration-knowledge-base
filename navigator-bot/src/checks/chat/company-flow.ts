@@ -306,6 +306,18 @@ export class CheckFlow {
     return country ? numberSpans(text, this.formats(country)) : [];
   }
 
+  /**
+   * For a check the AI starts (start): a company number for the country it understood, kept out of personal-number
+   * masking as keepSpans keeps one mid-check. Everything else in the message is still masked.
+   */
+  startSpans(text: string, country?: string): [number, number][] {
+    if (!country) return [];
+    const auto = this.deps.verifier.detectCountry(country);
+    if (auto) return numberSpans(text, this.formats(auto.id));
+    const guided = this.guidedCountry(country);
+    return guided?.companyNumbers ? numberSpans(text, guided.companyNumbers) : [];
+  }
+
   /** A short message that starts a check and names a country it can check. */
   private startsWithCountry(text: string): boolean {
     return startsCheck(text) && this.deps.verifier.detectCountry(text) !== undefined;
@@ -714,6 +726,9 @@ export class CheckFlow {
     const auto = this.deps.verifier.detectCountry(country);
     const company = name?.trim().slice(0, 120);
     if (auto) {
+      // A company number already in the message, or read from their photo, is searched at once.
+      const number = findNumber(turn.text, this.formats(auto.id));
+      if (number) return this.run(turn, auto.id, number);
       const script = company && /[ঀ-৿]/.test(company) && !this.acceptsLocalScript(auto.id);
       if (company && !script && isSearchableName(company) && this.byName(auto.id))
         return this.run(turn, auto.id, undefined, company);
