@@ -89,7 +89,7 @@ export class MemoryStore {
   }
 
   /** "en" for answers in English; null for Bangla (the default). */
-  async setReplyLang(key: string, lang: "en" | null): Promise<void> {
+  async setReplyLang(key: string, lang: "en" | "bn" | null): Promise<void> {
     await this.db.update(users).set({ replyLang: lang }).where(eq(users.userKey, key));
   }
 

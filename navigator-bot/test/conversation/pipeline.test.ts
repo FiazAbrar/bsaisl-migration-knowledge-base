@@ -217,7 +217,7 @@ describe("Conversation", () => {
 
     const back = await c.handle(msg("বাংলায় বলুন"));
     expect(back?.text).toBe(MESSAGES.bn.langSet);
-    expect((await store.get(user))?.replyLang).toBeNull();
+    expect((await store.get(user))?.replyLang).toBe("bn");
     await c.handle(msg("Malaysia visa"));
     expect(langs).toEqual(["en", "en", "bn", "bn"]);
   });
@@ -234,12 +234,12 @@ describe("Conversation", () => {
     expect(reply?.text).toContain("answer");
     expect(langs).toEqual(["en"]);
     expect((await store.get(user))?.replyLang).toBe("en");
-    // A question about English is not a request: it is answered in English because it is written in English,
-    // and the choice stays unset.
+    // Asked for Bangla, they get Bangla even for a line written in English; a question about English is not a request
+    // for English.
     await conversation(ai).handle(msg("বাংলায় বলুন"));
     await conversation(ai).handle(msg("Do I need an English test for Korea?"));
-    expect(langs).toEqual(["en", "en"]);
-    expect((await store.get(user))?.replyLang).toBeNull();
+    expect(langs).toEqual(["en", "bn"]);
+    expect((await store.get(user))?.replyLang).toBe("bn");
   });
 });
 

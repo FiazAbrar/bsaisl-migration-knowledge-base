@@ -344,7 +344,8 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         const decision = await guard.command("web", key);
         if (!decision.ok) return c.json({ error: "busy" }, 429);
         await store.touch(key);
-        await store.setReplyLang(key, lang === "en" ? "en" : null);
+        // Either choice is kept: a person who picked বাংলা gets Bangla even when they then write a line in English.
+        await store.setReplyLang(key, lang);
         return c.json({ ok: true });
       },
     );

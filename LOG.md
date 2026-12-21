@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Bangla choice kept; admin dashboard reviewed · agent for Abrar
+
+- **Done:** reviewed Hasin's #88 (memory people can see and fix, admin dashboard at /admin): every database value is escaped, the dashboard is off without ADMIN_TOKEN and behind basic auth, pages are no-store and noindex, and "আমার তথ্য" (my info) and "আমার তথ্য মুছে দিন" (delete my data) are told apart. Added: a Bangla choice (the page's বাংলা button, or "বাংলায় বলুন") is now kept in users.reply_lang like an English one, and a chosen language wins over one line written in the other (Bangla script is still answered in Bangla).
+- **Checked by:** npm run check (829).
+- **Open:** set ADMIN_TOKEN on the server to turn /admin on.
+
 ## 2026-12-21 · Bot: saved check replies keep the overseas help line · agent for Angkon-Dutta-Joy
 
 - **Why:** found in the 21 Dec live test. A check reply's copy in the chat history went through the filter that hides people's numbers, and the help line +880 9610102030 has 10 digits, like an NID, so after a reload the web chat showed "+[number removed]" and the AI no longer saw the number later in the conversation. The same filter cut links that carry a long number (Korea's Hometax link) and sample numbers ("যেমন 0100002344"). It affected the visa check (since 6 Dec), the company and document checks, and the check hand-over.

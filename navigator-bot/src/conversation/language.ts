@@ -128,8 +128,11 @@ export function replyLanguage(
   earlier: readonly string[] = [],
 ): Lang {
   const own = writtenIn(text);
-  if (own === "bn" || own === "en") return own;
-  if (chosen === "en") return "en";
+  // Bangla script is always answered in Bangla; otherwise a language they chose (the page's button, or "English" /
+  // "Bangla" in a message) wins over how one message happens to be written.
+  if (own === "bn") return "bn";
+  if (chosen === "bn" || chosen === "en") return chosen;
+  if (own === "en") return "en";
   if (own === "banglish") return "bn";
   for (const before of earlier) {
     const was = writtenIn(before);

@@ -120,7 +120,8 @@ export class Conversation {
    */
   private async languageFor(userKey: string, text: string): Promise<Lang> {
     const chosen = await this.chosenLang(userKey);
-    if (writtenIn(text) !== undefined || chosen === "en") return replyLanguage(text, chosen);
+    if (writtenIn(text) !== undefined || chosen === "en" || chosen === "bn")
+      return replyLanguage(text, chosen);
     // "ok" or a place name: their earlier messages decide, newest first.
     const earlier = (await this.deps.store.recentTurns(userKey, 8))
       .filter((t) => t.role === "user")
@@ -258,7 +259,7 @@ export class Conversation {
           text,
         );
       await store.touch(msg.userKey);
-      await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
+      await store.setReplyLang(msg.userKey, asked);
       await store.addTurn(msg.userKey, "user", text);
       await store.addTurn(msg.userKey, "bot", m.langSet);
       const reply = m.langSet;
@@ -276,8 +277,7 @@ export class Conversation {
     }
 
     const { user } = await store.touch(msg.userKey);
-    if (asked && (asked === "en") !== (user.replyLang === "en"))
-      await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
+    if (asked && asked !== user.replyLang) await store.setReplyLang(msg.userKey, asked);
     const visa = this.deps.visaFlow;
     if (visa?.wants(text, user)) {
       const { text: visaText, masked: visaMasked } = maskPersonal(text, visa.keepSpans(text, user));
