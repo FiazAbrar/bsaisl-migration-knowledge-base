@@ -40,19 +40,34 @@ describe("the admin dashboard", () => {
     expect((await app.request("/admin/users", { headers: wrong })).status).toBe(401);
     expect((await app.request("/admin/users/0123456789abcdef")).status).toBe(401);
     expect((await app.request("/admin/kit/tokens.css")).status).toBe(401);
+    for (const route of [
+      "/admin/memory",
+      "/admin/rated",
+      "/admin/spend",
+      "/admin/countries",
+      "/admin/checks",
+    ])
+      expect((await app.request(route)).status, route).toBe(401);
     expect((await app.request("/admin")).headers.get("www-authenticate")).toContain('realm="Probash admin"');
   });
 
-  it("shows the numbers, memory fields, countries, spend and answers rated not useful", async () => {
+  it("shows the overview with the side menu, breadcrumb and when and where it was read", async () => {
     const res = await app.request("/admin", { headers: auth });
     expect(res.status).toBe(200);
     expect(res.headers.get("cache-control")).toBe("no-store");
+    expect(res.headers.get("x-robots-tag")).toBe("noindex, nofollow");
     const html = await res.text();
     expect(html).toContain("With a memory card");
-    expect(html).toContain("Qatar");
-    expect(html).toContain("web: $0.05");
-    expect(html).toContain("Here is how the Qatar driver visa works.");
     expect(html).toContain("Latest questions");
+    expect(html).toContain('<img src="/admin/kit/logo/probash-bn-flat.svg" alt="প্রবাস"');
+    expect(html).not.toContain("probash-en-flat");
+    expect(html).toContain('<a href="/admin" aria-current="page">Overview</a>');
+    expect(html).toContain('<a href="/admin/users">People</a>');
+    expect(html).toContain('<details class="pb-side-menu">');
+    expect(html).toContain(
+      '<a href="/admin">Probash admin</a><span aria-hidden="true">/</span><span aria-current="page">Overview</span>',
+    );
+    expect(html).toMatch(/Read \d+ \w{3}, \d\d:\d\d \(Dhaka time\) from pglite/);
     expect(html).toContain("I want to go to Qatar as a driver &lt;script&gt;");
     expect(html).not.toContain("<script>alert(1)</script>");
     expect(html).toContain("<title>Overview · Probash · admin</title>");
@@ -60,11 +75,35 @@ describe("the admin dashboard", () => {
     expect(html).not.toMatch(/<script|style="/);
   });
 
+  it("splits the rest into its own pages, each highlighted in the menu", async () => {
+    const pages: [string, string, string][] = [
+      ["/admin/memory", "Memory cards", "destination"],
+      ["/admin/rated", "Rated not useful", "Here is how the Qatar driver visa works."],
+      ["/admin/spend", "AI spend", "web: $0.05"],
+      ["/admin/countries", "Countries asked", "Qatar"],
+      ["/admin/checks", "Company checks", "Verdicts, last 30 days"],
+    ];
+    for (const [route, title, shows] of pages) {
+      const res = await app.request(route, { headers: auth });
+      expect(res.status, route).toBe(200);
+      expect(res.headers.get("cache-control")).toBe("no-store");
+      const html = await res.text();
+      expect(html).toContain(`<title>${title} · Probash · admin</title>`);
+      expect(html).toContain(`<a href="${route}" aria-current="page">${title}</a>`);
+      expect(html).toContain(`<span aria-current="page">${title}</span>`);
+      expect(html).toContain(shows);
+      expect(html).not.toMatch(/<script|style="/);
+    }
+    const rated = await (await app.request("/admin/rated", { headers: auth })).text();
+    expect(rated).toContain("I want to go to Qatar as a driver &lt;script&gt;");
+    expect(rated).not.toContain("<script>alert(1)</script>");
+  });
+
   it("serves the design kit's files behind the same password", async () => {
     for (const file of [
       "tokens.css",
       "components.css",
-      "logo/probash-en-flat.svg",
+      "logo/probash-bn-flat.svg",
       "fonts/hind-siliguri-latin-400-normal.woff2",
     ]) {
       const res = await app.request(`/admin/kit/${file}`, { headers: auth });
@@ -84,6 +123,10 @@ describe("the admin dashboard", () => {
     expect(one).toContain("&lt;script&gt;alert(1)&lt;/script&gt;");
     expect(one).not.toContain("<script>");
     expect(one).toContain("rated not useful");
+    expect(one).toContain('<a href="/admin/users" aria-current="page">People</a>');
+    expect(one).toContain(
+      '<a href="/admin/users">People</a><span aria-hidden="true">/</span><span aria-current="page">Person 01234567</span>',
+    );
     expect((await app.request("/admin/users/not-a-key", { headers: auth })).status).toBe(404);
   });
 });
