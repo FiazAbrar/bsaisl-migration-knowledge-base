@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · The Business Standard, Oct to Dec 2026 · agent for Abrar
+
+- **Done:** read 95 TBS migration stories from 1 Oct to 21 Dec 2026 not yet cited anywhere (migration section plus other sections with migration words), and the July 2025 Japan SSW story from the sample check. About 235 new facts cited, replacing older figures where newer ones exist: Malaysia 30 (status line: medical tests resumed 16 Nov at 51 centres, Record of Discussion signed 11 Dec, 2021 MoU extended a year, Malaysia's 2 Dec denial of 10,000 zero-cost places, agency choice still disputed); Saudi Arabia 13 (status line to 18 Dec: departures down 47.9% to 17 Dec, the 10 Dec Jizan missile deaths, what airlines must do when a flight is cancelled); Singapore, Jordan, Qatar, Kuwait, Japan, UAE 1–2 each (Singapore status line to 18 Dec); illegal routes 43, Greece 11, India 9, Italy 8, Cambodia 3; dalal-scams 33 and how-it-works 13 (49 cancelled licences upheld, sub-agent registration not started, local mediation); money 19, services 10, faq 4 (deaths abroad Jan–Nov 2026), coming-home 3, skills 2, other-destinations 7 (Laos); agencies: United Export (RL0486) court fine, Laos complaint flags for RL1527 and RL2716. 53 stories gave nothing new (already covered, ceremonies, pledges, op-eds).
+- **Where:** branch tbs-oct-dec-2026; trace in `passes/2026-12-21-tbs-oct-dec/`; prefixes TA–TE registered in `passes/README.md`.
+- **Checked by:** two checker subagents that hadn't seen the research, every changed sentence against its saved quote and every number; about 25 fixes (mostly allegations stated as fact, one wrong title, one lost antecedent, one dropped figure restored). Builds and kb:check pass.
+- **Tried and dropped:** a full 2024–2026 harvest (the sample found 10% new, mostly statistics).
+- **Open:** dalal-scams carries three different 2025 BMET complaint figures (2,054 / 500 / 1,301 cases; about Tk 10 crore in all), noted in its notes.md; whether Malaysia's 9 Dec DHL group left is unknown.
+
 ## 2026-12-21 · Web home without the top bar · agent for Abrar
 
 - **Done:** the home screen no longer shows the top bar (it held only a small globe); the bar with the flat logo appears once a chat starts.

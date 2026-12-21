@@ -215,6 +215,7 @@ The certificate doesn't find you a job.
 ## Certificates, and who looks at them
 
 - **NSDA certificate** (levels 1 to 3 in BKTTC's courses): it proves your level in Bangladesh. We found no country that accepts it instead of its own test. In April 2026 the finance minister, Amir Khosru Mahmud Chowdhury, said training centres mostly lack accreditation, so their certificates are of no use [TR0006]. You can download and check one from the link on the NSDA's site, nsda.gov.bd [TR0056].
+- **For skills learned on the job abroad:** a returnee with no school or experience certificate can be certified through RPL (Recognition of Prior Learning) at an institution the NSDA recognises; under RAISE, a government project for returnees, 1,059 had passed the RPL exam by November 2026 [TE0001, TE0002].
 - **A private centre's own certificate,** with a website and a QR code: it proves only that the centre printed it.
 - **The test of the country you are going to:** this is the paper that counts. See the next part.
 - **A bought certificate** is worse than none. You are tested again, and it is fraud.
@@ -342,6 +343,6 @@ For Japan, Korea and Germany the language is the main thing to learn, before any
 > - Does any foreign employer ask for an NSDA certificate, or pay more for it?
 > - Of people sent abroad by private training centres, how many are sent home after the company's own test?
 > - When does the Saudi skill test open again at Khulna TTC, and are its passes still accepted?
-> - How does a working tradesman get an NSDA certificate without taking the whole course, where, and for how much?
+> - Which institutions run the RPL test for a working tradesman, how does he apply, and how much does it cost [TE0001]?
 > - Which TTCs have a hostel for men on trade courses, and what does it cost?
 > - Which five centres did Qatar's minister name?

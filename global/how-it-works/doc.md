@@ -124,7 +124,7 @@ TIB put an agency's net profit in 2017 at Tk 30,000 to 50,000 per visa, after pa
 - **Licences are rented.** A BMET licence-branch officer said owners rent licences by making someone a "partner" on stamp paper [HI0087]; renters used them for visa trading, and some took money and vanished [HI0088].
 - **Some agencies only process.** One owner said of a worker's Saudi visa that the worker bought it from another firm, "we only processed it" [HI0089].
 - **Destination embassies pick agencies.** Only agencies approved by the Saudi embassy may process Saudi visas, and BMET doesn't know which they are [HI0090, HI0091]. Kuwaiti visas must go through an agency authorised by the Kuwait embassy in Dhaka [HI0092].
-- **Syndicates.** For Malaysia, a charge sheet by the ACC (the Anti-Corruption Commission) says agency owners used posts in BAIRA to form a syndicate charging nearly five times the Tk 78,990 cap [HI0093]. Owners of four agencies outside it said they paid a "chokro fee" of Tk 1,52,000 a worker to send under a syndicate licence [HI0094]. For Singapore, a state minister said in 2026 that six companies in Singapore monopolise recruitment [HI0095].
+- **Syndicates.** For Malaysia, a charge sheet by the ACC (the Anti-Corruption Commission) says agency owners used posts in BAIRA to form a syndicate charging nearly five times the Tk 78,990 cap [HI0093]. On 19 July 2026 the government cancelled the licences of 49 agencies over alleged irregularities in sending workers to Malaysia, after courts accepted charge sheets against them [TD0013, TD0014]. High Court orders suspending this were stayed by the Appellate Division on 30 September and 4 October 2026, so the cancellations stand [TD0001, TD0002, TD0012, TD0003]. Owners of four agencies outside the syndicate said they paid a "chokro fee" of Tk 1,52,000 a worker to send under a syndicate licence [HI0094]. For Singapore, a state minister said in 2026 that six companies in Singapore monopolise recruitment [HI0095].
 - **The regulator's own view.** A state minister said in 2026 that most of about 3,000 licence holders are involved in irregularities and 400 to 500 would survive if the rules were applied [HI0096]. The ministry's senior secretary said granting licences is "mainly a political decision" [HI0097].
 
 There is no public rating of agencies; a grading system was still only planned in 2026 [HI0329]. The agencies with the most job orders, and the cited red flags against each, are in the Agencies guide.
@@ -144,10 +144,10 @@ Since the 2023 amendment to the 2013 Act, an agency may collect workers only thr
 - Each sub-agent lodges Tk 3 lakh as security, from which a cheated worker is paid once the case is proved [HI0104].
 - BMET issues the certificate, and BMET or the district office publishes sub-agents' details online [HI0105].
 
-The rules are in force [HL0039], but there has been little progress registering brokers, an Asia Foundation official said in 2026 [HI0106], and an ILO programme manager said enforcement has not begun [HI0107].
+The rules are in force [HL0039]. Under them the agency signs a written agreement with each sub-agent setting out his duties, services and charges, he may not work for another agency while under contract, and BMET must decide on his registration within 22 working days [TD0010, TD0008, TD0011]. But as of late November 2026 BMET had not begun registering anyone: the method is disputed, the software is not fully working, and a ministry committee is reviewing it [TD0004, TD0005, TD0006]. The state minister for expatriates' welfare said agencies will have to submit lists of their representatives, to be published on the ministry's website for people to check [TD0007].
 
 > **Need to know**
-> - Has BMET registered any sub-agent yet, and where is the public list a worker can check a broker's name against?
+> - When will the ministry's committee decide on sub-agent registration, and where on the ministry's website will the agencies' lists of representatives appear?
 
 #### How the broker chain works
 
