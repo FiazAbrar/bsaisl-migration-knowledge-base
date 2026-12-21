@@ -133,7 +133,21 @@ function looksLikeCompanyName(text: string): boolean {
   return LEGAL_FORM.test(text) || words.every((w) => /^[\p{Lu}&(]/u.test(w));
 }
 
-const SKIP = ["skip", "no", "na", "বাদ", "বাদ দিন", "না"];
+/** "Check the number only", in Bangla, English and Banglish ("bad" is বাদ typed in English letters). */
+const SKIP = [
+  "skip",
+  "no",
+  "na",
+  "বাদ",
+  "বাদ দিন",
+  "না",
+  "bad",
+  "baad",
+  "bad din",
+  "baad din",
+  "bad den",
+  "bad dao",
+];
 /** A register number typed on its own: digits, maybe a letter or two and a branch ("11700-3", "C934", "3813-K"). */
 const REGISTER_NUMBER = /^(?=(?:\D*\d){3})[A-Za-z]{0,3}[ -]?\d[\d .\-/]{1,20}[A-Za-z]?$/;
 const BD_PHONE = /^(\+?88)?01\d{9}$/;
@@ -699,8 +713,22 @@ export class CheckFlow {
     const company = name?.trim().slice(0, 120);
     if (auto) {
       const script = company && /[ঀ-৿]/.test(company) && !this.acceptsLocalScript(auto.id);
-      if (company && !script && isSearchableName(company) && this.byName(auto.id))
-        return this.run(turn, auto.id, undefined, company);
+      const okName = company && !script && isSearchableName(company) ? company : undefined;
+      // The number may already be in the message the AI handed over ("the letter says 196800306E"): use it, don't ask again.
+      const number =
+        this.formats(auto.id).length > 0 ? findNumber(turn.text, this.formats(auto.id)) : undefined;
+      if (number && okName) return this.run(turn, auto.id, number, okName);
+      if (number) {
+        await this.save(turn.userKey, {
+          step: "name",
+          country: auto.id,
+          number,
+          lang: turn.lang,
+          at: this.now(),
+        });
+        return `${auto.name[turn.lang]}: ${number}\n${t.askName(true)}`;
+      }
+      if (okName && this.byName(auto.id)) return this.run(turn, auto.id, undefined, okName);
       return this.askNumber(turn, auto);
     }
     const guided = this.guidedCountry(country);

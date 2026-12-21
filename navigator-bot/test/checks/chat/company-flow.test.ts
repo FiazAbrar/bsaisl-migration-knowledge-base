@@ -556,6 +556,19 @@ describe("employer check started by the AI, from what the person said", () => {
     expect(r?.text).toContain("380129866");
   });
 
+  it("uses a number already in the message, and asks only for the name (live test, 21 Dec)", async () => {
+    const c = started({ kind: "company", country: "France" });
+    const r = await c.handle(
+      msg("france er company amake letter pathaise, upore likha 380129866. eta ki correct?"),
+    );
+    expect(r?.text).toContain("380129866");
+    expect(r?.text).toContain("company's name");
+    expect(r?.text).not.toContain("do you have the company's registration number");
+    // "bad" is বাদ typed in English letters: check the number only.
+    const r2 = await c.handle(msg("bad"));
+    expect(r2?.text).toContain("Found in the official register, and active");
+  });
+
   it("gives the official page and steps for a country only a person can search", async () => {
     const c = started({ kind: "company", country: "Saudi Arabia" });
     const r = await c.handle(msg("ei saudi company ta ki thik ache?"));
