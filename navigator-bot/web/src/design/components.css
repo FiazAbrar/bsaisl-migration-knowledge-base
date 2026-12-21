@@ -36,6 +36,35 @@
 .pb-nav a:hover{background:var(--raised)}.pb-nav a[aria-current]{color:var(--pink-text);font-weight:600}
 @media(max-width:700px){.pb-nav{display:none}}
 
+/* ---------- side menu: staff screens with many pages (the admin). Fixed on the left from 800 px; under that the
+   brand sits in a bar and the same menu opens from a details "Menu", no script. Put the nav twice: once in
+   .pb-side for wide screens, once inside .pb-side-menu for phones ---------- */
+.pb-shell{display:grid;min-height:100vh;min-height:100dvh}
+.pb-shell-main{min-width:0;display:flex;flex-direction:column}.pb-shell-main>footer{margin-top:auto}
+.pb-side{position:relative;display:flex;align-items:center;gap:var(--s3);min-height:64px;padding:var(--s2) var(--gutter);background:var(--surface)}
+.pb-side .pb-brand{gap:var(--s3);color:var(--muted);text-decoration:none;font-size:var(--t-small)}
+.pb-side-nav p{margin:var(--s5) var(--s3) var(--s1);color:var(--muted);font-size:var(--t-small)}
+.pb-side-nav p:first-child{margin-top:0}
+.pb-side-nav ul{display:grid;gap:2px;padding:0;list-style:none}
+.pb-side-nav a{display:flex;align-items:center;min-height:var(--tap);padding:0 var(--s3);border-radius:var(--r-control);color:var(--ink);text-decoration:none}
+.pb-side-nav a:hover{background:var(--raised)}
+.pb-side-nav a[aria-current]{background:var(--pink-wash);color:var(--pink-text);font-weight:600}
+.pb-side>.pb-side-nav{display:none}
+.pb-side-menu>summary{display:inline-flex;align-items:center;gap:var(--s2);min-height:var(--tap);padding:0 18px 0 14px;border:1.5px solid var(--line-strong);border-radius:var(--r-pill);cursor:pointer;list-style:none}
+.pb-side-menu>summary::-webkit-details-marker{display:none}
+.pb-side-menu[open]>summary{background:var(--pink-wash);border-color:var(--pink-text)}
+.pb-side-menu>.pb-side-nav{position:absolute;z-index:10;inset-inline:0;top:100%;padding:var(--s4) var(--gutter) var(--s5);background:var(--surface);border-bottom:1px solid var(--line)}
+@media(min-width:800px){
+.pb-shell{grid-template-columns:248px minmax(0,1fr)}
+.pb-side{position:sticky;top:0;flex-direction:column;align-items:stretch;gap:var(--s6);height:100vh;height:100dvh;overflow-y:auto;padding:var(--s5) var(--s4)}
+.pb-side .pb-brand{margin:0;padding-inline:var(--s3)}
+.pb-side>.pb-side-nav{display:block}
+.pb-side-menu{display:none}}
+
+/* breadcrumb: where this page sits, above its title */
+.pb-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);color:var(--muted);font-size:var(--t-small)}
+.pb-crumbs a{color:var(--muted)}.pb-crumbs [aria-current]{color:var(--ink)}
+
 /* helpline: on every screen, always a real tel: link */
 .pb-help{display:inline-flex;align-items:center;gap:var(--s2);min-height:var(--tap);padding:0 18px 0 14px;border-radius:var(--r-pill);background:var(--pink-wash);color:var(--ink);text-decoration:none;white-space:nowrap}
 .pb-help .pb-icon{color:var(--pink-text)}.pb-help b{font-size:1.125rem}

@@ -3,9 +3,10 @@
  * policy holds). Every value from the database is escaped. Charts are inline SVG bars.
  *
  * Look: the Probash design kit (design/DESIGN.md). The page links the kit's tokens.css and components.css, served
- * from the web page's copy (web/src/design) at /admin/kit/, and builds from the pb- classes. ADMIN_CSS below holds
- * only the admin's own layout rules, made from the kit's tokens: no new colours. English, as the kit allows on
- * staff screens, so the English flat logo.
+ * from the web page's copy (web/src/design) at /admin/kit/, and builds from the pb- classes: pb-shell and pb-side
+ * for the fixed side menu (a details menu on phones, no script), pb-crumbs for the breadcrumb. ADMIN_CSS below
+ * holds only the admin's own layout rules, made from the kit's tokens: no new colours. Text in English, as the kit
+ * allows on staff screens; the Bangla flat logo, as everywhere in Probash.
  */
 import { memoryItems } from "../memory/view.ts";
 import type { Overview, UserDetail, UserRow } from "./queries.ts";
@@ -32,11 +33,75 @@ const short = (key: string) => key.slice(0, 8);
 const clip = (text: string, n: number) => (text.length > n ? `${text.slice(0, n)}…` : text);
 const KIT = "/admin/kit";
 
-type Current = "overview" | "people" | "";
+/** Which page is open, for the side menu. */
+export type Current = "overview" | "people" | "memory" | "rated" | "spend" | "countries" | "checks" | "";
 
-function layout(title: string, current: Current, body: string): string {
-  const link = (href: string, label: string, here: boolean) =>
-    `<a href="${href}"${here ? ' aria-current="page"' : ""}>${label}</a>`;
+/** The side menu: groups of pages, each its own route. */
+export const MENU: { label: string; pages: { id: Current; href: string; label: string }[] }[] = [
+  { label: "Usage", pages: [{ id: "overview", href: "/admin", label: "Overview" }] },
+  {
+    label: "People",
+    pages: [
+      { id: "people", href: "/admin/users", label: "People" },
+      { id: "memory", href: "/admin/memory", label: "Memory cards" },
+      { id: "rated", href: "/admin/rated", label: "Rated not useful" },
+    ],
+  },
+  {
+    label: "Bot",
+    pages: [
+      { id: "spend", href: "/admin/spend", label: "AI spend" },
+      { id: "countries", href: "/admin/countries", label: "Countries asked" },
+      { id: "checks", href: "/admin/checks", label: "Company checks" },
+    ],
+  },
+];
+
+/** When the page was read and from which database, shown under every title. */
+export interface Read {
+  database: string;
+  at: Date;
+}
+
+const MENU_ICON =
+  '<svg class="pb-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg>';
+
+function sideNav(current: Current): string {
+  return `<nav class="pb-side-nav" aria-label="Admin">${MENU.map(
+    (g) =>
+      `<p>${esc(g.label)}</p><ul>${g.pages
+        .map(
+          (pg) =>
+            `<li><a href="${pg.href}"${pg.id === current ? ' aria-current="page"' : ""}>${esc(pg.label)}</a></li>`,
+        )
+        .join("")}</ul>`,
+  ).join("")}</nav>`;
+}
+
+interface Frame {
+  /** The page's name: browser tab, breadcrumb and heading. */
+  title: string;
+  /** The heading as HTML, when it needs more than the escaped title. */
+  heading?: string;
+  current: Current;
+  read?: Read;
+  /** Pages between "Probash admin" and this one in the breadcrumb. */
+  trail?: { href: string; label: string }[];
+  /** A second line under the heading (HTML). */
+  sub?: string;
+}
+
+function layout(f: Frame, body: string): string {
+  const crumbs = [{ href: "/admin", label: "Probash admin" }, ...(f.trail ?? [])]
+    .map((c) => `<a href="${c.href}">${esc(c.label)}</a>`)
+    .concat(`<span aria-current="page">${esc(f.title)}</span>`)
+    .join('<span aria-hidden="true">/</span>');
+  const lines = [
+    f.sub ? `<p class="pb-muted pb-small">${f.sub}</p>` : "",
+    f.read
+      ? `<p class="pb-muted pb-small">Read ${esc(fmtTime(f.read.at))} (Dhaka time) from ${esc(f.read.database)}</p>`
+      : "",
+  ].join("");
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,24 +109,29 @@ function layout(title: string, current: Current, body: string): string {
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#211A26">
-<title>${esc(title)} · Probash · admin</title>
+<title>${esc(f.title)} · Probash · admin</title>
 <link rel="icon" href="${KIT}/logo/globe.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${KIT}/tokens.css">
 <link rel="stylesheet" href="${KIT}/components.css">
 <link rel="stylesheet" href="/admin/admin.css">
 </head>
 <body class="pb ad">
-<header class="pb-bar">
-<a href="/admin" class="pb-brand ad-brand"><img src="${KIT}/logo/probash-bn-flat.svg" alt="প্রবাস" width="112" height="38"><span>admin</span></a>
-<nav class="pb-nav" aria-label="Admin">${link("/admin", "Overview", current === "overview")}${link(
-    "/admin/users",
-    "People",
-    current === "people",
-  )}</nav>
-</header>
-<main class="pb-wrap ad-main">${body}</main>
-<footer class="pb-wrap pb-foot pb-small">Read-only. Users appear only as a scrambled code; ID and phone numbers were removed before storing.
+<div class="pb-shell">
+<aside class="pb-side">
+<a href="/admin" class="pb-brand"><img src="${KIT}/logo/probash-bn-flat.svg" alt="প্রবাস" width="112" height="38"><span>admin</span></a>
+${sideNav(f.current)}
+<details class="pb-side-menu"><summary>${MENU_ICON}Menu</summary>${sideNav(f.current)}</details>
+</aside>
+<div class="pb-shell-main">
+<main class="ad-main">
+<div class="ad-head"><nav class="pb-crumbs" aria-label="Breadcrumb">${crumbs}</nav>
+<h1>${f.heading ?? esc(f.title)}</h1>${lines}</div>
+${body}
+</main>
+<footer class="pb-foot pb-small ad-foot">Read-only. Users appear only as a scrambled code; ID and phone numbers were removed before storing.
 Everything is kept until the person sends "delete my data".</footer>
+</div>
+</div>
 </body>
 </html>`;
 }
@@ -69,6 +139,7 @@ Everything is kept until the person sends "delete my data".</footer>
 function stat(label: string, value: string, note = ""): string {
   return `<div><dt>${esc(label)}</dt><dd><b>${esc(value)}</b>${note ? `<span>${esc(note)}</span>` : ""}</dd></div>`;
 }
+const stats = (...tiles: string[]) => `<dl class="ad-stats">${tiles.join("")}</dl>`;
 
 /** A bar chart of one or two series by day (the second drawn thinner, in front). Labels are HTML, not SVG text,
  *  so they keep the kit's type sizes however wide the chart is drawn. */
@@ -121,27 +192,104 @@ function hbars(rows: { label: string; n: number }[], of?: number): string {
 
 const tag = (text: string) => `<span class="pb-chip ad-tag">${esc(text)}</span>`;
 const personLink = (key: string) => `<a href="/admin/users/${esc(key)}"><code>${esc(short(key))}</code></a>`;
+const sec = (title: string, body: string) =>
+  `<section class="ad-sec"><h2>${esc(title)}</h2>${body}</section>`;
+const pct = (n: number, of: number) => (of ? `${Math.round((n / of) * 100)}%` : "–");
 
-export function overviewPage(o: Overview, database: string): string {
+/** Usage: the headline numbers, the daily charts and the newest questions. */
+export function overviewPage(o: Overview, read: Read): string {
   const t = o.totals;
   const rated = t.ratingsUp + t.ratingsDown;
-  const stats = [
+  const tiles = stats(
     stat("People", String(t.users), `${t.active7} active in 7 days · ${t.active30} in 30`),
     stat("Came back", String(t.returning), "seen again a day or more after their first message"),
     stat(
       "With a memory card",
       String(t.withMemory),
-      t.users ? `${Math.round((t.withMemory / t.users) * 100)}% of people` : "",
+      t.users ? `${pct(t.withMemory, t.users)} of people` : "",
     ),
     stat("Questions", String(t.questions), "messages from people, all time"),
-    stat(
-      "Rated useful",
-      rated ? `${Math.round((t.ratingsUp / rated) * 100)}%` : "–",
-      `${t.ratingsUp} useful · ${t.ratingsDown} not useful`,
-    ),
+    stat("Rated useful", pct(t.ratingsUp, rated), `${t.ratingsUp} useful · ${t.ratingsDown} not useful`),
     stat("AI spend, 30 days", `$${t.spend30.toFixed(2)}`, `${t.checks30} company checks`),
-  ].join("");
+  );
+  const questions = o.latestQuestions.length
+    ? `<ul class="ad-list">${o.latestQuestions
+        .map(
+          (q) =>
+            `<li><p class="ad-meta pb-small">${personLink(q.userKey)} · ${esc(fmtTime(q.at))}${
+              q.destination ? ` ${tag(q.destination)}` : ""
+            }</p><p>${esc(clip(q.text, 300))}</p></li>`,
+        )
+        .join("")}</ul>`
+    : `<p class="pb-muted">No questions yet.</p>`;
+  return layout(
+    { title: "Overview", current: "overview", read },
+    `${tiles}
+${sec(
+  "People and questions, last 30 days",
+  dayChart(
+    o.days.map((d) => ({ day: d.day, a: d.questions, b: d.activeUsers })),
+    { a: "questions", b: "people who asked" },
+    true,
+  ),
+)}
+${sec(
+  "New people per day",
+  dayChart(
+    o.days.map((d) => ({ day: d.day, a: d.newUsers })),
+    { a: "new people" },
+  ),
+)}
+${sec("Latest questions", questions)}`,
+  );
+}
 
+/** People: what the memory cards hold. */
+export function memoryPage(o: Overview, read: Read): string {
+  const t = o.totals;
+  return layout(
+    { title: "Memory cards", current: "memory", read },
+    `${stats(
+      stat(
+        "With a memory card",
+        String(t.withMemory),
+        t.users ? `${pct(t.withMemory, t.users)} of ${t.users} people` : "",
+      ),
+    )}
+${sec(
+  "What the cards hold",
+  `<p class="pb-muted pb-small ad-note">How many people's cards have each field (of ${t.users}).</p>${hbars(
+    o.memoryFields.map((f) => ({ label: f.field, n: f.n })),
+    t.users,
+  )}`,
+)}`,
+  );
+}
+
+/** People: answers rated not useful, newest first. */
+export function ratedPage(o: Overview, read: Read): string {
+  const t = o.totals;
+  const rated = t.ratingsUp + t.ratingsDown;
+  const down = o.downRated.length
+    ? `<ul class="ad-list">${o.downRated
+        .map(
+          (r) => `<li><p class="ad-meta pb-small">${personLink(r.userKey)} · ${esc(fmtTime(r.at))}</p>
+<p><span class="pb-muted">Asked:</span> ${esc(clip(r.question, 240))}</p><p class="pb-muted"><span>Answer:</span> ${esc(clip(r.answer, 400))}</p></li>`,
+        )
+        .join("")}</ul>`
+    : `<p class="pb-muted">No answer rated not useful yet.</p>`;
+  return layout(
+    { title: "Rated not useful", current: "rated", read },
+    `${stats(
+      stat("Rated useful", pct(t.ratingsUp, rated), `${t.ratingsUp} useful`),
+      stat("Rated not useful", String(t.ratingsDown), rated ? `${pct(t.ratingsDown, rated)} of ratings` : ""),
+    )}
+${sec("Answers rated not useful", down)}`,
+  );
+}
+
+/** Bot: what the AI cost, per day and per channel. */
+export function spendPage(o: Overview, read: Read): string {
   const byChannel = new Map<string, number>();
   for (const s of o.spend) byChannel.set(s.channel, (byChannel.get(s.channel) ?? 0) + s.usd);
   const spendDays = o.days.map((d) => ({
@@ -153,55 +301,40 @@ export function overviewPage(o: Overview, database: string): string {
         .toFixed(3),
     ),
   }));
-
-  const down = o.downRated.length
-    ? `<ul class="ad-list">${o.downRated
-        .map(
-          (r) => `<li><p class="ad-meta pb-small">${personLink(r.userKey)} · ${esc(fmtTime(r.at))}</p>
-<p><span class="pb-muted">Asked:</span> ${esc(clip(r.question, 240))}</p><p class="pb-muted"><span>Answer:</span> ${esc(clip(r.answer, 400))}</p></li>`,
-        )
-        .join("")}</ul>`
-    : `<p class="pb-muted">No answer rated not useful yet.</p>`;
-
-  const questions = o.latestQuestions.length
-    ? `<ul class="ad-list">${o.latestQuestions
-        .map(
-          (q) =>
-            `<li><p class="ad-meta pb-small">${personLink(q.userKey)} · ${esc(fmtTime(q.at))}${
-              q.destination ? ` ${tag(q.destination)}` : ""
-            }</p><p>${esc(clip(q.text, 300))}</p></li>`,
-        )
-        .join("")}</ul>`
-    : `<p class="pb-muted">No questions yet.</p>`;
-
   return layout(
-    "Overview",
-    "overview",
-    `<div class="ad-head"><h1>Overview</h1><p class="pb-muted pb-small">Database: ${esc(database)}</p></div>
-<dl class="ad-stats">${stats}</dl>
-<section class="ad-sec"><h2>Latest questions</h2>${questions}</section>
-<section class="ad-sec"><h2>People and questions, last 30 days</h2>${dayChart(
-      o.days.map((d) => ({ day: d.day, a: d.questions, b: d.activeUsers })),
-      { a: "questions", b: "people who asked" },
-      true,
-    )}</section>
-<section class="ad-sec"><h2>New people per day</h2>${dayChart(
-      o.days.map((d) => ({ day: d.day, a: d.newUsers })),
-      { a: "new people" },
-    )}</section>
-<div class="ad-cols">
-<section class="ad-sec"><h2>What the memory cards hold</h2>
-<p class="pb-muted pb-small">How many people's cards have each field (of ${t.users}).</p>
-${hbars(
-  o.memoryFields.map((f) => ({ label: f.field, n: f.n })),
-  t.users,
-)}</section>
-<section class="ad-sec"><h2>Countries people ask about</h2>${hbars(o.destinations.map((d) => ({ label: d.name, n: d.n })))}
-<h2 class="ad-h2-next">Company checks, 30 days</h2>${hbars(o.checks.map((c) => ({ label: c.verdict, n: c.n })))}</section>
-</div>
-<section class="ad-sec"><h2>AI spend per day (USD)</h2>${dayChart(spendDays, { a: "USD" })}
-<p class="pb-muted pb-small">${[...byChannel].map(([c, usd]) => `${esc(c)}: $${usd.toFixed(2)}`).join(" · ") || "No spend recorded."}</p></section>
-<section class="ad-sec"><h2>Answers rated not useful</h2>${down}</section>`,
+    { title: "AI spend", current: "spend", read },
+    `${stats(
+      stat("Last 30 days", `$${o.totals.spend30.toFixed(2)}`, "all channels, USD"),
+      ...[...byChannel].map(([c, usd]) => stat(c, `$${usd.toFixed(2)}`, "last 30 days")),
+    )}
+${sec(
+  "AI spend per day (USD)",
+  `${dayChart(spendDays, { a: "USD" })}<p class="pb-muted pb-small">${
+    [...byChannel].map(([c, usd]) => `${esc(c)}: $${usd.toFixed(2)}`).join(" · ") || "No spend recorded."
+  }</p>`,
+)}`,
+  );
+}
+
+/** Bot: the countries on people's memory cards. */
+export function countriesPage(o: Overview, read: Read): string {
+  return layout(
+    { title: "Countries asked", current: "countries", read },
+    sec(
+      "Countries people ask about",
+      `<p class="pb-muted pb-small ad-note">The country on each person's memory card.</p>${hbars(
+        o.destinations.map((d) => ({ label: d.name, n: d.n })),
+      )}`,
+    ),
+  );
+}
+
+/** Bot: company checks and their verdicts. */
+export function checksPage(o: Overview, read: Read): string {
+  return layout(
+    { title: "Company checks", current: "checks", read },
+    `${stats(stat("Last 30 days", String(o.totals.checks30), "company checks run"))}
+${sec("Verdicts, last 30 days", hbars(o.checks.map((c) => ({ label: c.verdict, n: c.n }))))}`,
   );
 }
 
@@ -213,7 +346,12 @@ function chips(profile: Record<string, unknown>): string {
     .join("");
 }
 
-export function usersPage(list: { rows: UserRow[]; total: number }, page: number, perPage: number): string {
+export function usersPage(
+  list: { rows: UserRow[]; total: number },
+  page: number,
+  perPage: number,
+  read: Read,
+): string {
   const pages = Math.max(1, Math.ceil(list.total / perPage));
   const rows = list.rows
     .map(
@@ -226,15 +364,13 @@ export function usersPage(list: { rows: UserRow[]; total: number }, page: number
 <span class="pb-muted pb-small">Page ${page} of ${pages} · ${list.total} people</span>
 ${page < pages ? `<a class="pb-btn quiet" href="/admin/users?page=${page + 1}">Older →</a>` : ""}</p>`;
   return layout(
-    "People",
-    "people",
-    `<div class="ad-head"><h1>People</h1><p class="pb-muted pb-small">Most recently seen first.</p></div>
-<div class="pb-scroll"><table class="pb-table ad-table"><thead><tr><th>Code</th><th>Last seen</th><th>First seen</th><th class="num">Messages</th><th>Memory card</th></tr></thead>
+    { title: "People", current: "people", read, sub: "Most recently seen first." },
+    `<div class="pb-scroll"><table class="pb-table ad-table"><thead><tr><th>Code</th><th>Last seen</th><th>First seen</th><th class="num">Messages</th><th>Memory card</th></tr></thead>
 <tbody>${rows || '<tr><td colspan="5" class="pb-muted">Nobody yet.</td></tr>'}</tbody></table></div>${nav}`,
   );
 }
 
-export function userPage(d: UserDetail): string {
+export function userPage(d: UserDetail, read: Read): string {
   const u = d.user;
   const items = memoryItems(u.profile, "en");
   const told = Array.isArray(u.profile.told) ? (u.profile.told as unknown[]).map(String) : [];
@@ -252,21 +388,28 @@ export function userPage(d: UserDetail): string {
     )
     .join("");
   return layout(
-    `Person ${short(u.userKey)}`,
-    "people",
-    `<p><a class="pb-btn quiet ad-back" href="/admin/users">← People</a></p>
-<div class="ad-head"><h1>Person <code>${esc(short(u.userKey))}</code></h1>
-<p class="pb-muted pb-small">First seen ${esc(fmtTime(u.createdAt))} · last seen ${esc(fmtTime(u.lastSeen))} · answers in ${
-      u.replyLang === "en" ? "English" : "Bangla"
-    }${u.checkFlow ? " · in a company check" : ""}</p></div>
-<div class="ad-cols">
-<section class="ad-sec"><h2>Memory card</h2>${card}
-${told.length ? `<h3>Already told them</h3><ul class="ad-told">${told.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</section>
-<section class="ad-sec"><h2>Summary of older messages</h2>${
-      u.summary
-        ? `<p class="ad-text">${esc(u.summary)}</p>`
-        : `<p class="pb-muted">None yet: the whole chat still fits.</p>`
-    }</section>
+    {
+      title: `Person ${short(u.userKey)}`,
+      heading: `Person <code>${esc(short(u.userKey))}</code>`,
+      current: "people",
+      read,
+      trail: [{ href: "/admin/users", label: "People" }],
+      sub: `First seen ${esc(fmtTime(u.createdAt))} · last seen ${esc(fmtTime(u.lastSeen))} · answers in ${
+        u.replyLang === "en" ? "English" : "Bangla"
+      }${u.checkFlow ? " · in a company check" : ""}`,
+    },
+    `<div class="ad-cols">
+${sec(
+  "Memory card",
+  `${card}
+${told.length ? `<h3>Already told them</h3><ul class="ad-told">${told.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}`,
+)}
+${sec(
+  "Summary of older messages",
+  u.summary
+    ? `<p class="ad-text">${esc(u.summary)}</p>`
+    : `<p class="pb-muted">None yet: the whole chat still fits.</p>`,
+)}
 </div>
 <section class="ad-sec"><h2>Messages (${d.turns.length})</h2><div class="ad-log">${
       messages || '<p class="pb-muted">No messages kept.</p>'
@@ -276,34 +419,34 @@ ${told.length ? `<h3>Already told them</h3><ul class="ad-told">${told.map((x) =>
 
 export function notFoundPage(): string {
   return layout(
-    "Not found",
-    "",
-    `<div class="ad-head"><h1>Not found</h1></div><p><a class="pb-btn quiet ad-back" href="/admin/users">← People</a></p>`,
+    { title: "Not found", current: "" },
+    `<p><a class="pb-btn quiet ad-back" href="/admin/users">← People</a></p>`,
   );
 }
 
-/** The admin's own layout, from the kit's tokens only (design/tokens.css): no new colours. */
+/** The admin's own layout, from the kit's tokens only (design/tokens.css): no new colours. The side menu and the
+ *  breadcrumb are kit components (pb-shell, pb-side, pb-crumbs in components.css). */
 export const ADMIN_CSS = `
-.ad-brand{gap:var(--s3);color:var(--muted);text-decoration:none;font-size:var(--t-small)}
-.ad-brand img{height:38px;width:auto}
-@media(max-width:700px){.ad .pb-nav{display:flex}.ad-brand span{display:none}}
-.ad-main{display:grid;gap:var(--s6);padding-block:var(--s6) var(--s7)}
+.ad-main{display:grid;gap:var(--s6);width:min(var(--wide),100%);padding:var(--s6) var(--gutter) var(--s7)}
 .ad-main>*{min-width:0}
+.ad-foot{padding-inline:var(--gutter)}
 .ad-head{display:grid;gap:var(--s1)}
+.ad-head h1{margin-top:var(--s1)}
 .ad-main h2{font-size:var(--t-2);margin-bottom:var(--s4)}
 .ad-main h3{margin:var(--s5) 0 var(--s2)}
-.ad-h2-next{margin-top:var(--s6)}
+.ad-note{margin-bottom:var(--s4)}
 .ad-main code{font:inherit;font-variant-numeric:tabular-nums;letter-spacing:.02em}
 .ad-sec{border-top:1px solid var(--line);padding-top:var(--s5)}
 .ad-stats+.ad-sec{border-top:0;padding-top:0}
-.ad-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin:0}
-.ad-stats>div{padding:var(--s4) var(--s4) var(--s4) 0;border-bottom:1px solid var(--line)}
+.ad-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:var(--s3);margin:0}
+.ad-stats>div{display:grid;align-content:start;gap:var(--s1);padding:var(--s3) var(--s4);border:1px solid var(--line);border-radius:var(--r-control)}
 .ad-stats dt{color:var(--muted);font-size:var(--t-small)}
 .ad-stats dd{margin:0;display:grid}
-.ad-stats b{font:700 var(--t-1)/1.2 var(--display)}
+.ad-stats b{font:700 var(--t-2)/1.25 var(--display)}
 .ad-stats span{color:var(--muted);font-size:var(--t-small);line-height:1.5}
+@media(max-width:560px){.ad-stats{grid-template-columns:1fr 1fr;gap:var(--s2)}.ad-stats>div{padding:var(--s3)}}
 .ad-cols{display:grid;gap:var(--s6)}
-@media(min-width:900px){.ad-cols{grid-template-columns:1fr 1fr;gap:var(--s7)}}
+@media(min-width:1100px){.ad-cols{grid-template-columns:1fr 1fr;gap:var(--s7)}}
 .ad-chart{display:block;width:100%;height:110px}.ad-chart.tall{height:160px}
 .ad-a{fill:var(--pink);background:var(--pink)}.ad-b{fill:var(--pink-text);background:var(--pink-text)}
 .ad-track{fill:var(--raised)}.ad-grid{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
@@ -312,7 +455,7 @@ export const ADMIN_CSS = `
 .ad-sw+.ad-sw,.ad-legend .ad-sw:not(:first-child){margin-inline-start:var(--s3)}
 .ad-max{margin-inline-start:auto}
 .ad-days{display:flex;justify-content:space-between;margin-top:var(--s1)}
-.ad-hbars{display:grid;gap:var(--s2);padding:0;list-style:none}
+.ad-hbars{display:grid;gap:var(--s2);padding:0;list-style:none;max-width:var(--read)}
 .ad-hbars li{display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr) auto;gap:var(--s3);align-items:center}
 .ad-hbars svg{width:100%;height:10px;border-radius:var(--r-pill);overflow:hidden}
 .ad-hbars .num{text-align:end;white-space:nowrap}
