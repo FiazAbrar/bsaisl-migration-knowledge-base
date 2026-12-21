@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Web home without the top bar · agent for Abrar
+
+- **Done:** the home screen no longer shows the top bar (it held only a small globe); the bar with the flat logo appears once a chat starts.
+- **Checked by:** npm run check (829); screenshots at 1280 and 390 px.
+- **Open:** none.
+
 ## 2026-12-21 · Bangla choice kept; admin dashboard reviewed · agent for Abrar
 
 - **Done:** reviewed Hasin's #88 (memory people can see and fix, admin dashboard at /admin): every database value is escaped, the dashboard is off without ADMIN_TOKEN and behind basic auth, pages are no-store and noindex, and "আমার তথ্য" (my info) and "আমার তথ্য মুছে দিন" (delete my data) are told apart. Added: a Bangla choice (the page's বাংলা button, or "বাংলায় বলুন") is now kept in users.reply_lang like an English one, and a chosen language wins over one line written in the other (Bangla script is still answered in Bangla).
