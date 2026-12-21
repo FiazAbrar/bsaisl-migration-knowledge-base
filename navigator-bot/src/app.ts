@@ -199,6 +199,7 @@ export async function buildApp({
       guard,
       store,
       database: database.kind,
+      db: database.db,
       waitUntil,
       ...(fetchFn ? { fetchFn } : {}),
       ...(verifier ? { verifier } : {}),

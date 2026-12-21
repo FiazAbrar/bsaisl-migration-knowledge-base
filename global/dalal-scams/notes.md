@@ -130,3 +130,17 @@ Added GS0110-GS0116: the May 2026 agency grading plan (Action against agencies a
 ## Conflicts resolved, 22 Nov 2026 (from the bot's prompt test, carried over from the cross-country doc)
 
 - SVP fee: the skills-test racket section said USD 50 (BMET leaflets VS0050/VS0051, Oct-Dec 2025); the fee rose to USD 85 in early September 2026 (F0091). Section now says USD 85 since September 2026.
+
+## TBS Oct-Dec 2026 pass (TD facts, 21 Dec 2026)
+
+- BMET complaint results for 2025 come in three versions: 2,054 settled and Tk 9.92 crore (TBS Bangla, Feb 2026, MR0004); 500 settled "manually" and Tk 10 crore (Director General, July 2026, MB0067); Tk 9.84 crore in 1,301 cases (Director (Employment), Nov 2026, TD0028). The money agrees at about Tk 10 crore. 1,301 is probably the cases where money was recovered and 2,054 all settled cases; not confirmed, so the doc keeps the 2,054 figure and adds only 2024 (Tk 6.72 crore in 786 cases).
+- Sub-agent rules: TBS (Nov 2026) dates them July 2025, matching SRO 316 of 8 July 2025; the Asia Foundation speaker's "January 2025" (AA0217) is wrong or refers to a draft. The April-May 2026 status quotes (AA0217, OA0206, OA0207, AA0219, OA0180) were replaced in the doc by the November 2026 status (TD0004-TD0009).
+- Logged but not used in the doc: TD0027 (91% of OKUP's complainants had no contract before leaving), a statistic that changes no step.
+
+## 2025 BMET complaint figures: settled (21 Dec 2026)
+
+Three 2025 figures traced to their saved sources:
+- 2,054 (MR0004, TBS Bangla, 2 Feb 2026, BMET data): complaints settled in 2025, out of 4,900 received; Tk 9.92 crore recovered. Same article: 2024, 1,755 settled of 6,755, Tk 6.32 crore.
+- 1,301 (TD0028, TBS, 25 Nov 2026, BMET's Director (Employment) Md Masud Rana at OKUP's arbitration event): "recovered Tk9.84 crore in 1,301 cases in 2025" and Tk 6.72 crore in 786 cases in 2024. Read as the cases in which money was recovered, a subset of the settled complaints (786 < 1,755; 1,301 < 2,054); the totals are within 1–6% of the February figures.
+- 500 (MB0067, Prothom Alo, 30 Jul 2026): the Director General's welcome remark at the launch of the online complaint module, "settled 500 complaints manually" with "Tk 10 crore". All 2025 complaints were handled manually (the online module started in July 2026), so it can't be a separate category; it is an offhand round number contradicted by BMET's own data. Dropped from the doc.
+Doc now gives complaints received and settled (MR0003, MR0004) and money recovered with its case count (TD0028); the February money totals (Tk 9.92 crore, Tk 6.32 crore) are left out to avoid two totals for one year.

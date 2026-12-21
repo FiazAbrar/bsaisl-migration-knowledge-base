@@ -2,7 +2,7 @@
 
 Probash (প্রবাস) is a free help service from BRAC for Bangladeshis who want to work abroad. People come with one question, often on a cheap Android phone, often worried about being cheated. Every screen has one job: **help them check before they pay.**
 
-> **Two project decisions override this guide (Abrar, 20 Dec 2026):** no phone number on the web page, so no `pb-help` helpline in the top bar (the bot still gives 16135 in a reply when someone is in danger); and English digits everywhere, including amounts and dates (2026, Tk 5,000), not Bangla digits.
+> **Two project decisions override this guide (Abrar, 20 Dec 2026):** no phone number on the web page, so no `pb-help` helpline in the top bar (the bot still gives 16135 in a reply when someone is in danger); and English digits everywhere, including amounts and dates (2026, Tk 5,000), not Bangla digits. Also (21 Dec 2026): the logo is the Bangla প্রবাস everywhere, staff screens included.
 
 **The look in one line:** pink on dark, big rounded Bangla, and one 3D idea taken from the logo: the solid side.
 

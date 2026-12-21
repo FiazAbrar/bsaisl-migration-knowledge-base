@@ -24,11 +24,12 @@ import { openVisaEvidence } from "../checks/visa/screenshot.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
+import { removeMemoryItem, renderMemory } from "../memory/view.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
 import type { Answerer, AttachedFile, CheckStart, LiveView } from "./answerer.ts";
 import type { Buttons, MenuItem, RatingSampler } from "./buttons.ts";
-import { isGreeting, parseCommand } from "./commands.ts";
+import { isGreeting, parseCommand, parseRemove } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { type Abilities, bilingual, detectLang, forChannel, type Lang, MESSAGES } from "./i18n.ts";
 import { languageAsked, onlyAsksLanguage, replyLanguage, writtenIn } from "./language.ts";
@@ -119,7 +120,8 @@ export class Conversation {
    */
   private async languageFor(userKey: string, text: string): Promise<Lang> {
     const chosen = await this.chosenLang(userKey);
-    if (writtenIn(text) !== undefined || chosen === "en") return replyLanguage(text, chosen);
+    if (writtenIn(text) !== undefined || chosen === "en" || chosen === "bn")
+      return replyLanguage(text, chosen);
     // "ok" or a place name: their earlier messages decide, newest first.
     const earlier = (await this.deps.store.recentTurns(userKey, 8))
       .filter((t) => t.role === "user")
@@ -215,8 +217,13 @@ export class Conversation {
         return out({ text: m.deleted, lang }, text);
       }
       if (command === "reset") {
-        await store.forget(msg.userKey);
+        await store.clearConversation(msg.userKey);
         return out({ text: m.reset, lang }, text);
+      }
+      if (command === "memory") {
+        // Not stored as a turn: the list would copy what they told the bot into the messages.
+        const user = await store.get(msg.userKey);
+        return out({ text: renderMemory(user?.profile ?? {}, lang), lang }, text);
       }
       await store.touch(msg.userKey);
       const menu = this.menu(msg);
@@ -231,6 +238,17 @@ export class Conversation {
       return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, text);
     }
 
+    const remove = parseRemove(text);
+    if (remove !== undefined) {
+      const decision = await guard.command(msg.channel, msg.userKey);
+      if (!decision.ok)
+        return out(decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null, text);
+      const user = await store.get(msg.userKey);
+      const result = removeMemoryItem(user?.profile ?? {}, remove, lang);
+      if (user && result.profile) await store.setProfile(msg.userKey, result.profile);
+      return out({ text: result.text, lang }, text);
+    }
+
     if (asked && onlyAsksLanguage(text)) {
       const decision = await guard.command(msg.channel, msg.userKey);
       if (!decision.ok)
@@ -241,7 +259,7 @@ export class Conversation {
           text,
         );
       await store.touch(msg.userKey);
-      await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
+      await store.setReplyLang(msg.userKey, asked);
       await store.addTurn(msg.userKey, "user", text);
       await store.addTurn(msg.userKey, "bot", m.langSet);
       const reply = m.langSet;
@@ -259,8 +277,7 @@ export class Conversation {
     }
 
     const { user } = await store.touch(msg.userKey);
-    if (asked && (asked === "en") !== (user.replyLang === "en"))
-      await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
+    if (asked && asked !== user.replyLang) await store.setReplyLang(msg.userKey, asked);
     const visa = this.deps.visaFlow;
     if (visa?.wants(text, user)) {
       const { text: visaText, masked: visaMasked } = maskPersonal(text, visa.keepSpans(text, user));

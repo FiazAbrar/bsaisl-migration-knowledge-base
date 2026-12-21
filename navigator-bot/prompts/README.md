@@ -12,7 +12,7 @@
    `{{KB_BUILT_AT}}` → today's date.
 3. Attach the guides the bot would read: a country's `countries/<country>/doc.md`, plus
    the shared guides it needs (`global/faq/doc.md`, `global/dalal-scams/doc.md`, ...) and `agencies/doc.md`.
-4. Send: "Act as Migration Navigator from now on. Use the attached guides as the guides." Then ask
+4. Send: "Act as Probash from now on. Use the attached guides as the guides." Then ask
    questions as a migrant would.
 
 Check each answer for:

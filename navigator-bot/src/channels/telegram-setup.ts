@@ -10,14 +10,16 @@ const MENU = {
   en: [
     { command: "start", description: "Welcome and list of countries" },
     { command: "help", description: "Examples of what to ask, company and visa checks" },
-    { command: "reset", description: "Start over" },
-    { command: "delete", description: "Delete my conversation history" },
+    { command: "memory", description: "What the bot remembers about me" },
+    { command: "reset", description: "New chat (keeps what I told about myself)" },
+    { command: "delete", description: "Delete everything the bot keeps about me" },
   ],
   bn: [
     { command: "start", description: "স্বাগতম ও দেশের তালিকা" },
     { command: "help", description: "কী জিজ্ঞেস করবেন, কোম্পানি ও ভিসা যাচাই" },
-    { command: "reset", description: "নতুন করে শুরু" },
-    { command: "delete", description: "আমার কথোপকথন মুছে দিন" },
+    { command: "memory", description: "বট আমার সম্পর্কে কী মনে রেখেছে" },
+    { command: "reset", description: "নতুন চ্যাট (নিজের তথ্য মনে থাকবে)" },
+    { command: "delete", description: "আমার সব তথ্য মুছে দিন" },
   ],
 };
 

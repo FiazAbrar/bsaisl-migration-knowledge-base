@@ -89,7 +89,7 @@ export class MemoryStore {
   }
 
   /** "en" for answers in English; null for Bangla (the default). */
-  async setReplyLang(key: string, lang: "en" | null): Promise<void> {
+  async setReplyLang(key: string, lang: "en" | "bn" | null): Promise<void> {
     await this.db.update(users).set({ replyLang: lang }).where(eq(users.userKey, key));
   }
 
@@ -176,6 +176,22 @@ export class MemoryStore {
   /** Delete everything stored about one person ("delete my data" and "reset"). */
   async forget(key: string): Promise<void> {
     await this.db.delete(users).where(eq(users.userKey, key)); // turns go with it (ON DELETE CASCADE)
+  }
+
+  /**
+   * "reset" and the web page's "New chat": delete the messages, the summary, a check in progress, the reply
+   * language and the bot's notes of what it already told them, but keep what the person told the bot about
+   * themselves (the rest of the profile), so a new chat doesn't start from nothing. "delete my data" is forget().
+   */
+  async clearConversation(key: string): Promise<void> {
+    const user = await this.get(key);
+    if (!user) return;
+    const { told: _told, ...profile } = user.profile;
+    await this.db.delete(turns).where(eq(turns.userKey, key)); // their ratings go with them (ON DELETE CASCADE)
+    await this.db
+      .update(users)
+      .set({ profile, summary: "", summarisedTo: 0, checkFlow: null, replyLang: null })
+      .where(eq(users.userKey, key));
   }
 
   /** Apply the retention rules. Returns how many rows were deleted. */

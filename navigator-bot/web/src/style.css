@@ -5,10 +5,9 @@
 @import "./design/tokens.css";
 @import "./design/components.css";
 
-/* ---------- top bar: the globe on home (the 3D logo is in the hero), the flat logo in a chat ---------- */
-.pb-brand .brand-flat { display: none; }
-body:not(.is-home) .pb-brand .brand-globe { display: none; }
-body:not(.is-home) .pb-brand .brand-flat { display: block; }
+/* ---------- top bar: only in a chat, with the flat logo; home has the big logo and no bar (Abrar, 21 Dec 2026) ---------- */
+body.is-home .pb-bar { display: none; }
+.pb-brand .brand-globe { display: none; }
 
 .skip-link {
   position: absolute; left: var(--s3); top: -100px; z-index: 10;

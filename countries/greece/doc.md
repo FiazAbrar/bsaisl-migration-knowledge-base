@@ -26,6 +26,7 @@ The legal work route is open now, but may not stay open. One unnamed official of
 - **3 September 2025:** Greece's parliament passed a law making illegal stay a crime (see Living without papers and deportation) [OG0071].
 - **August 2025:** Greece still had no embassy in Dhaka; its Embassy in New Delhi covers Bangladesh [OG0029].
 - **June 2026:** the new EU migration and asylum pact was due to take effect [XG0029].
+- **11 November and 10 December 2026:** charter flights took 40 Bangladeshis each time from Greece to Dhaka; those on the December flight had stayed on after their asylum claims were finally rejected (see Living without papers and deportation) [TC0001, TC0004, TC0006].
 - **11 December 2026:** one unnamed ministry official said the MoU runs out in February 2027 and that renewal is in doubt [YT0066, YT0067].
 
 > **Need to know**
@@ -47,7 +48,7 @@ The legal work route is open now, but may not stay open. One unnamed official of
 - **Regularised:** 10,337 Bangladeshis applied in 2023; 10,833 had registered with the Bangladesh embassy in Athens in the first phase by January 2024, and Bangladesh's foreign minister said in April 2024 that more than 10,000 had been given legal residence [OG0022, XG0007, XG0015].
 - **Arrivals by sea of all nationalities:** 13,857 in the four months before 1 December 2025, against 27,324 in the same months a year earlier, when they came from Afghanistan, Pakistan, Bangladesh, Sudan, Egypt and Syria, the Greek migration minister said [OG0082].
 - **Asylum claims:** Bangladeshis made 3,132 asylum applications in Greece in 2025 [OG0086].
-- **Bangladeshis on the boats:** of two boats of 56 people each that reached Crete in early August 2026, one carried 25 Bangladeshis and the other 47 [XG0071].
+- **Bangladeshis on the boats:** of two boats of 56 people each that reached Crete in early August 2026, one carried 25 Bangladeshis and the other 47 [XG0071]. In 2026 Bangladeshis were the largest group crossing the Mediterranean from Libya to Greece, BRAC's Migration Programme said [TC0003].
 
 ### How a job reaches you, and who takes a cut
 
@@ -103,7 +104,7 @@ The Bangladeshi diaspora in Greece works mostly in agriculture and hospitality [
 - **"The broker will put you on a proper boat."** Mohibur Rahman's father said the broker promised a wooden boat and put his son on a plastic one [XG0061]. The March 2026 boat was rubber, and the 31 October 2026 one an inflatable rubber boat [XG0032, XG0079].
 - **"There will be food for the trip."** These boats leave with food for 24 hours, and on the March 2026 boat the food and water ran out after one day, Shayek Ahmad's uncle said [XG0055].
 - **"The broker will tell the family the truth."** Broker Nabi Hossain told Mohibur's family he had reached Greece and was in a camp where he could not talk, while his body was already in the sea (see If a relative dies or goes missing on the crossing) [XG0066].
-- **"Once in Greece, you can claim asylum and stay."** From July to October 2025 people arriving by sea from North Africa could not lodge asylum claims, except vulnerable people and, from mid-September, Sudanese and Eritreans; everyone who enters is now told at once that if the claim is not justified, return follows [OG0077, OG0078, OG0083].
+- **"Once in Greece, you can claim asylum and stay."** From July to October 2025 people arriving by sea from North Africa could not lodge asylum claims, except vulnerable people and, from mid-September, Sudanese and Eritreans; everyone who enters is now told at once that if the claim is not justified, return follows [OG0077, OG0078, OG0083]. People whose claims are finally rejected are being flown back to Dhaka (see Living without papers and deportation) [TC0006].
 - **"After seven years in Greece you can get papers."** The September 2025 law abolished that route [OG0072].
 - **"A Greek work permit lets you bring your family."** The MoU permit gives no right to family reunification [OG0013].
 
@@ -379,7 +380,7 @@ Since the law passed on 3 September 2025:
 - **Entry ban:** up to ten years [OG0075].
 - **No papers after seven years:** the route to legal status through seven years of irregular stay was abolished [OG0072].
 
-Before the regularisation, Bangladeshis without papers lived in inhuman conditions and could not get treatment when sick [XG0003]. In 2022 Greek police were rounding up irregular migrants in Athens every day, and more than fifty Bangladeshis were sent home in several rounds [XG0001]. Under the MoU, Greece and Bangladesh cooperate on returning Bangladeshis who have no right to stay, under the EU-Bangladesh return procedures signed on 20 September 2017 [OG0016]. A Bangladeshi without a valid passport goes home on a Travel Permit from the Bangladesh Embassy in Athens, which costs EUR 11, or EUR 25 urgent [OG0089]. What happens on landing in Dhaka is under "Deportees and outpass holders" in the Departure bottlenecks doc.
+Before the regularisation, Bangladeshis without papers lived in inhuman conditions and could not get treatment when sick [XG0003]. In 2022 Greek police were rounding up irregular migrants in Athens every day, and more than fifty Bangladeshis were sent home in several rounds [XG0001]. Under the MoU, Greece and Bangladesh cooperate on returning Bangladeshis who have no right to stay, under the EU-Bangladesh return procedures signed on 20 September 2017 [OG0016]. In 2026 Greece is sending home Bangladeshis who stayed on after their asylum claims were finally rejected and who have no valid residence papers, on special charter flights to Dhaka, under what Greek media call a zero-tolerance policy on irregular migration [TC0006, TC0005]. One flight on 11 November 2026 carried 40 people from Greece and 4 from Cyprus, and another on 10 December 2026 carried 40 more [TC0002, TC0001, TC0004]. A BRAC Migration Programme team meets these flights at Hazrat Shahjalal airport with airport security and immigration police, while the police CID (Criminal Investigation Department) and the Expatriates' Welfare Desk are present [TC0009, TC0010]. On 10 December each returnee got Tk 28,885 from BRAC, with food and initial counselling, and all had left the airport by about 10:30 am, two and a half hours after landing; BRAC also offers counselling and training afterwards [TC0007, TC0011, TC0004, TC0008]. A Bangladeshi without a valid passport goes home on a Travel Permit from the Bangladesh Embassy in Athens, which costs EUR 11, or EUR 25 urgent [OG0089]. What happens on landing in Dhaka is under "Deportees and outpass holders" in the Departure bottlenecks doc.
 
 > **Need to know**
 > - Does IOM (the International Organization for Migration) in Greece run a voluntary return programme with a ticket and reintegration grant for Bangladeshis in 2026?

@@ -25,6 +25,46 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `navigator-bot/src/checks/chat/company-flow.ts`, `test/checks/chat/company-flow.test.ts` (1 new test for both).
 - **Checked by:** typecheck, Biome, all 820 tests. No model called.
 - **Open:** only countries with an automatic register use the number; for countries where the person searches the official page themselves (Saudi Arabia, Kuwait and others) the AI hand-over still doesn't carry a number from the first message.
+## 2026-12-21 · Admin dashboard: side menu and one page per topic · agent for Abrar
+
+- **Done:** `/admin` now has the layout of a private dashboard: a fixed left side menu (the Bangla flat logo `probash-bn-flat.svg` with a small "admin" label, then groups Usage: Overview; People: People, Memory cards, Rated not useful; Bot: AI spend, Countries asked, Company checks; the open page highlighted) and the content on the right, under a breadcrumb ("Probash admin / Overview"), the title, and a line saying when it was read (Dhaka time) and from which database. The old single overview is split into six routes (`/admin`, `/admin/memory`, `/admin/rated`, `/admin/spend`, `/admin/countries`, `/admin/checks`), all reading the existing overview query; no new data. Tiles are compact outlined tiles. Under 800 px the side menu becomes a bar with the logo and a "Menu" that opens from a `<details>`, no script. New kit components `pb-shell`, `pb-side`, `pb-side-nav`, `pb-side-menu` and `pb-crumbs`, added to `design/components.css` and `components.html` (and copied to the web page's kit copy, which `/admin/kit/` serves). Still escaped, read-only, script-free, no-store, noindex, behind the password. The English logo is gone from the admin.
+- **Where:** branch admin-sidebar; `navigator-bot/src/admin/page.ts`, `routes.ts`, `test/admin/admin.test.ts`, `design/components.css`, `design/components.html`, `navigator-bot/web/src/design/components.css`.
+- **Checked by:** `npm run check` (lint, types, 831 tests: new routes behind the password, menu highlight, breadcrumb, read line, escaping on the split pages, Bangla logo served), `kb:check`; Playwright screenshots of all eight pages at 1280 and 390 px plus the open phone menu and a scrolled desktop page, on a local server with sample data (no AI key, no model call); no sideways scroll on any page.
+- **Open:** nothing.
+
+## 2026-12-21 · Admin dashboard shows the Bangla logo · agent for Abrar
+
+- **Done:** the admin dashboard's logo is the Bangla প্রবাস (Abrar: Bangla everywhere); DESIGN.md's overrides note says so.
+- **Checked by:** npm run check.
+- **Open:** none.
+
+## 2026-12-21 · Admin dashboard on the Probash design kit; Navigator renamed Probash where people read it · agent for Abrar
+
+- **Done:** rebuilt the look of `/admin` (overview, people, one person) on the design kit: links the kit's `tokens.css` and `components.css` and fonts, served from the web page's copy (`navigator-bot/web/src/design`) at `/admin/kit/` behind the same password; body `pb`; the kit's English flat logo (English page, as DESIGN.md says for staff screens; copied unchanged into `web/src/design/logo`); `pb-bar`, `pb-nav`, `pb-table`, `pb-chip`, `pb-facts`, `pb-you`/`pb-reply`, `pb-foot`; charts and bars in kit pink; chart labels in HTML so nothing is under 15 px; emoji ratings now "useful"/"not useful". People table turns into stacked rows under 700 px. Still server-rendered, script-free, read-only, no-store and noindex; every database value escaped. Title "Probash · admin", realm "Probash admin". Renamed user-visible "Navigator" to Probash: startup log line, OpenRouter app name ("BSAISL Probash"), check user agents ("BSAISL-Probash/1.0 (BRAC IT; ...)"), web page comment header, bot README title, privacy doc, prompts README, KB-STRUCTURE.md and CLAUDE.md's bot mention; fixed "The Probash answers" on the privacy page. Code identifiers, package and folder names, Render service and URLs unchanged. Dockerfile copies `web/src/design` into the image for the admin.
+- **Where:** branch admin-design-kit; `navigator-bot/src/admin/`, `navigator-bot/test/admin/admin.test.ts`.
+- **Checked by:** `npm run check` (lint, types, 830 tests, incl. escaping and the kit files behind the password), `kb:check`; screenshots of `/admin`, `/admin/users` and one person at 1280 and 390 px on a local bot (in `bot-sessions/admin-shots/`), no sideways scroll; DESIGN.md checklist (no new hex codes, nothing under 15 px, no main button so no solid side, no helpline by project decision, English digits).
+- **Open:** nothing.
+
+## 2026-12-21 · The Business Standard, Oct to Dec 2026 · agent for Abrar
+
+- **Done:** read 95 TBS migration stories from 1 Oct to 21 Dec 2026 not yet cited anywhere (migration section plus other sections with migration words), and the July 2025 Japan SSW story from the sample check. About 235 new facts cited, replacing older figures where newer ones exist: Malaysia 30 (status line: medical tests resumed 16 Nov at 51 centres, Record of Discussion signed 11 Dec, 2021 MoU extended a year, Malaysia's 2 Dec denial of 10,000 zero-cost places, agency choice still disputed); Saudi Arabia 13 (status line to 18 Dec: departures down 47.9% to 17 Dec, the 10 Dec Jizan missile deaths, what airlines must do when a flight is cancelled); Singapore, Jordan, Qatar, Kuwait, Japan, UAE 1–2 each (Singapore status line to 18 Dec); illegal routes 43, Greece 11, India 9, Italy 8, Cambodia 3; dalal-scams 33 and how-it-works 13 (49 cancelled licences upheld, sub-agent registration not started, local mediation); money 19, services 10, faq 4 (deaths abroad Jan–Nov 2026), coming-home 3, skills 2, other-destinations 7 (Laos); agencies: United Export (RL0486) court fine, Laos complaint flags for RL1527 and RL2716. 53 stories gave nothing new (already covered, ceremonies, pledges, op-eds).
+- **Where:** branch tbs-oct-dec-2026; trace in `passes/2026-12-21-tbs-oct-dec/`; prefixes TA–TE registered in `passes/README.md`.
+- **Checked by:** two checker subagents that hadn't seen the research, every changed sentence against its saved quote and every number; about 25 fixes (mostly allegations stated as fact, one wrong title, one lost antecedent, one dropped figure restored). Builds and kb:check pass.
+- **Tried and dropped:** a full 2024–2026 harvest (the sample found 10% new, mostly statistics).
+- **Conflict settled:** dalal-scams' three 2025 BMET complaint figures traced: 2,054 = complaints settled (of 4,900), 1,301 = cases with money recovered (Tk 9.84 crore), 500 = the Director General's offhand remark at the online module's launch, contradicted by BMET's data and dropped; reasoning in its notes.md.
+- **Open:** whether Malaysia's 9 Dec DHL group left is unknown.
+
+## 2026-12-21 · Web home without the top bar · agent for Abrar
+
+- **Done:** the home screen no longer shows the top bar (it held only a small globe); the bar with the flat logo appears once a chat starts.
+- **Checked by:** npm run check (829); screenshots at 1280 and 390 px.
+- **Open:** none.
+
+## 2026-12-21 · Bangla choice kept; admin dashboard reviewed · agent for Abrar
+
+- **Done:** reviewed Hasin's #88 (memory people can see and fix, admin dashboard at /admin): every database value is escaped, the dashboard is off without ADMIN_TOKEN and behind basic auth, pages are no-store and noindex, and "আমার তথ্য" (my info) and "আমার তথ্য মুছে দিন" (delete my data) are told apart. Added: a Bangla choice (the page's বাংলা button, or "বাংলায় বলুন") is now kept in users.reply_lang like an English one, and a chosen language wins over one line written in the other (Bangla script is still answered in Bangla).
+- **Checked by:** npm run check (829).
+- **Open:** set ADMIN_TOKEN on the server to turn /admin on.
 
 ## 2026-12-21 · Bot: saved check replies keep the overseas help line · agent for Angkon-Dutta-Joy
 

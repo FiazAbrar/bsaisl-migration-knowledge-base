@@ -1,8 +1,8 @@
-# Privacy Policy – Migration Navigator (test version)
+# Privacy Policy – Probash (test version)
 
 Last updated: 18 December 2026
 
-The Migration Navigator answers questions about working abroad from Bangladesh, using guides researched by the BSAISL team. You can use it on WhatsApp, on Telegram and on its web page. It is a prototype under development. The same text is published on the bot's web page at `/privacy` (`web/privacy.html`); keep the two the same.
+Probash answers questions about working abroad from Bangladesh, using guides researched by the BSAISL team. You can use it on WhatsApp, on Telegram and on its web page. It is a prototype under development. The same text is published on the bot's web page at `/privacy` (`web/privacy.html`); keep the two the same.
 
 ## What we keep
 - **Your messages and the bot's replies**, so the bot can follow the conversation.
@@ -20,13 +20,14 @@ Numbers that look like a phone, national ID (NID), passport or bank card number 
 ## How long we keep it
 - Messages: kept so your conversation is there when you come back, until you delete them with **delete my data**.
 - The note about your situation: kept with your messages, until you delete your data.
-- Send **delete my data** (or **আমার তথ্য মুছে দিন**, or /delete on Telegram, or the button on the web page) at any time to delete everything at once. **reset** also deletes everything and starts a new conversation.
+- Send **my info** (or **আমার তথ্য**, or /memory on Telegram) to see the note about your situation, and **remove** with a number (for example **remove 2**) to delete one wrong part of it.
+- Send **delete my data** (or **আমার তথ্য মুছে দিন**, or /delete on Telegram, or the button on the web page) at any time to delete everything at once. **reset** deletes your messages and starts a new conversation, but keeps the note about your situation.
 
 Using the bot means you agree to this. The bot's "help" message and the web page link to this policy.
 
 ## How we use it
 - To answer your questions and keep the context of your conversation.
-- To test and improve the accuracy of the answers.
+- To test and improve the accuracy of the answers. Members of the BSAISL team can read the stored messages, the note about your situation and the ratings on a password-protected page, to check the answers and how the bot works. They see only the scrambled code, never your number.
 
 ## Who it is shared with
 - **Meta (WhatsApp)** and **Telegram**, which carry the messages on those apps.

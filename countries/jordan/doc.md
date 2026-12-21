@@ -106,7 +106,7 @@ From 2004 to May 2025, 235,292 workers went to Jordan, 1.69% of all Bangladeshi 
 - 2023: 8,626 (7,838) [A0014, A0015]
 - 2024: 15,413 (13,772) [A0014, A0015]
 - 2025: 13,375 (11,913) [A0005, A0006]
-- 2026, to 8 November: 13,829 (12,784) [A0001, A0003]
+- 2026, to 8 November: 13,829 (12,784) [A0001, A0003]; to 17 December, 15,402 workers, 22% more than the 12,629 of the same period of 2025 [TB0001]
 
 #### Other origin countries
 

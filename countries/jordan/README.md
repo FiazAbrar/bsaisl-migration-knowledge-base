@@ -2,7 +2,7 @@
 
 # Jordan: migration guide
 
-Sources checked up to 17 Dec 2026.
+Sources checked up to 21 Dec 2026.
 
 How to go to Jordan from Bangladesh, visa by visa, step by step, for Bangladesh passport holders, as of November 2026. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
@@ -375,19 +375,19 @@ From 2004 to May 2025, 235,292 workers went to Jordan, 1.69% of all Bangladeshi 
 - 2023: 8,626 (7,838) <sup>[23](#o23), [24](#o24)</sup>
 - 2024: 15,413 (13,772) <sup>[23](#o23), [24](#o24)</sup>
 - 2025: 13,375 (11,913) <sup>[18](#o18), [28](#o28)</sup>
-- 2026, to 8 November: 13,829 (12,784) <sup>[6](#o6), [7](#o7)</sup>
+- 2026, to 8 November: 13,829 (12,784) <sup>[6](#o6), [7](#o7)</sup>; to 17 December, 15,402 workers, 22% more than the 12,629 of the same period of 2025 <sup>[N22](#n22)</sup>
 
 <a id="other-origin-countries"></a>
 
 #### 2.2.7 Other origin countries
 
-In the export garment industry, Bangladeshis are over half of the migrants, followed by Indians, Sri Lankans, Nepalis and workers from Myanmar, with about 450 Syrians <sup>[N9](#n9)</sup>. India and Sri Lanka send fewer workers than Bangladesh but more skilled staff and professionals <sup>[N12 (2023)](#n12)</sup>. Indian workers were the most likely to have paid recruitment fees in 2024 <sup>[N9](#n9)</sup>. When Indian, Nepali and Sri Lankan workers could not fly during COVID-19, factories leaned heavily on Bangladeshis <sup>[N15 (2021)](#n15)</sup>. Egyptians held 133,650 valid work permits in August 2023, mostly in farming and then construction <sup>[N22 (2023)](#n22)</sup>. MOL counted about 327,000 valid permits for non-Jordanians in June 2026 <sup>[N23](#n23)</sup>.
+In the export garment industry, Bangladeshis are over half of the migrants, followed by Indians, Sri Lankans, Nepalis and workers from Myanmar, with about 450 Syrians <sup>[N9](#n9)</sup>. India and Sri Lanka send fewer workers than Bangladesh but more skilled staff and professionals <sup>[N12 (2023)](#n12)</sup>. Indian workers were the most likely to have paid recruitment fees in 2024 <sup>[N9](#n9)</sup>. When Indian, Nepali and Sri Lankan workers could not fly during COVID-19, factories leaned heavily on Bangladeshis <sup>[N15 (2021)](#n15)</sup>. Egyptians held 133,650 valid work permits in August 2023, mostly in farming and then construction <sup>[N23 (2023)](#n23)</sup>. MOL counted about 327,000 valid permits for non-Jordanians in June 2026 <sup>[N24](#n24)</sup>.
 
 <a id="what-has-closed-it-before"></a>
 
 #### 2.2.8 What has closed it before
-- **2006 to 2010.** Jordan banned recruiting Bangladeshi workers in 2006 and reopened in 2010 for women garment workers only <sup>[N24 (2011)](#n24)</sup>.
-- **Late 2011.** After reports of sexual abuse of women workers and strikes, which Jordan saw as a threat to its US trade agreement, it tightened again and departures fell from 700-800 a month to under 100 <sup>[N24 (2011)](#n24)</sup>.
+- **2006 to 2010.** Jordan banned recruiting Bangladeshi workers in 2006 and reopened in 2010 for women garment workers only <sup>[N25 (2011)](#n25)</sup>.
+- **Late 2011.** After reports of sexual abuse of women workers and strikes, which Jordan saw as a threat to its US trade agreement, it tightened again and departures fell from 700-800 a month to under 100 <sup>[N25 (2011)](#n25)</sup>.
 - **November 2014.** Bangladesh's embassy in Amman suspended sending domestic workers in protest at a Jordanian insurance decision <sup>[N18 (2014)](#n18)</sup>.
 - **2020.** Clearances fell to 3,769 <sup>[23](#o23)</sup>.
 - **July 2022 to June 2023.** Garment orders fell after the Russia-Ukraine war and BOESL's garment departures more than halved, to 7,014 <sup>[N12 (2023)](#n12)</sup>.
@@ -397,7 +397,7 @@ In the export garment industry, Bangladeshis are over half of the migrants, foll
 
 #### 2.2.9 Where it may grow
 
-In May 2025 Bangladesh's Expatriates' Welfare Adviser asked Jordan's Labour Minister to take more Bangladeshi men in agriculture, tourism and construction <sup>[N25](#n25)</sup>. In March 2026 BOESL called for 5,000 women garment workers for Jordan at no cost <sup>[4](#o4)</sup>. Bangladesh and Jordan signed a memorandum of understanding (MoU) on manpower in 2012, under which recruitment follows the legal procedures of both countries <sup>[N26](#n26)</sup>.
+In May 2025 Bangladesh's Expatriates' Welfare Adviser asked Jordan's Labour Minister to take more Bangladeshi men in agriculture, tourism and construction <sup>[N26](#n26)</sup>. In March 2026 BOESL called for 5,000 women garment workers for Jordan at no cost <sup>[4](#o4)</sup>. Bangladesh and Jordan signed a memorandum of understanding (MoU) on manpower in 2012, under which recruitment follows the legal procedures of both countries <sup>[N27](#n27)</sup>.
 
 > **Need to know**
 > - Is the 2012 Bangladesh-Jordan MoU still in force, and does it set wages, costs or a separate deal for domestic workers?
@@ -418,9 +418,9 @@ MOL lets each sector recruit within quotas for Jordanian and foreign workers, an
 
 #### 2.3.2 Who sells, and how
 - **Brokers selling a place in BOESL's test.** In 2018 a broker asked one woman Tk 1.3 lakh for a Jordan garment job through BOESL, then lowered it to Tk 65,000; a worker alleged that some brokers bribe BOESL interviewers and tell their candidates to wear a set nail-polish colour <sup>[14 (2018)](#o14)</sup>. BOESL says it has no agents or sub-agents, chooses workers itself and takes no cash <sup>[10](#o10)</sup>.
-- **Fake garment visas.** In June 2026 the police CID (Criminal Investigation Department) arrested three at Surah Travels and Traders in Uttar Badda, Dhaka, which had no recruiting licence, used the name and seal of Jerash Garments of Amman and took Tk 2 to 2.5 lakh a person <sup>[N6](#n6), [N27](#n27)</sup>. It came to light when the factory complained through the Bangladesh Embassy in Jordan <sup>[N27](#n27)</sup>.
+- **Fake garment visas.** In June 2026 the police CID (Criminal Investigation Department) arrested three at Surah Travels and Traders in Uttar Badda, Dhaka, which had no recruiting licence, used the name and seal of Jerash Garments of Amman and took Tk 2 to 2.5 lakh a person <sup>[N6](#n6), [N28](#n28)</sup>. It came to light when the factory complained through the Bangladesh Embassy in Jordan <sup>[N28](#n28)</sup>.
 - **Private agencies with a real permission.** Al-Sourav Overseas' 2023 permission let it charge each man Tk 1,74,300, by cheque, bank draft or pay order, for a JD 125-a-month machine-operator job in Aqaba <sup>[19 (2023)](#o19)</sup>.
-- **Domestic work.** A Jordanian household recruits through an MOL-licensed office, whose guarantee for the worker lasts 90 days from her arrival <sup>[N13](#n13), [N28](#n28)</sup>. Women report paying Dhaka agencies Tk 20,000 to Tk 1,20,000 for Jordan housemaid jobs <sup>[N29](#n29), [N30](#n30)</sup>. A woman recruited by a fellow villager, who never knew which agency sent her, was taken from Amman airport and sold on a two-year "contract" to a man who sent women to hotels and houses (2020) <sup>[N7 (2020)](#n7)</sup>.
+- **Domestic work.** A Jordanian household recruits through an MOL-licensed office, whose guarantee for the worker lasts 90 days from her arrival <sup>[N13](#n13), [N29](#n29)</sup>. Women report paying Dhaka agencies Tk 20,000 to Tk 1,20,000 for Jordan housemaid jobs <sup>[N30](#n30), [N31](#n31)</sup>. A woman recruited by a fellow villager, who never knew which agency sent her, was taken from Amman airport and sold on a two-year "contract" to a man who sent women to hotels and houses (2020) <sup>[N7 (2020)](#n7)</sup>.
 
 > **Need to know**
 > - What do brokers charge in 2026 for a place in a BOESL Jordan test, and do they still claim to fix the result?
@@ -439,12 +439,12 @@ MOL's free work permit for day labourers in farming, construction, loading and h
 
 ### 2.4 What you pay, and what you earn and keep
 
-Through BOESL a garment worker should pay almost nothing, but most workers have reported paying Tk 40,000 to 60,000 in all, some about Tk 80,000, and one broker asked Tk 65,000 for himself; she then earns at least JD 130 a month in cash plus food and a dormitory bed, more with overtime <sup>[10](#o10), [N31 (2023)](#n31), [14 (2018)](#o14), [N9](#n9), [N12 (2023)](#n12)</sup>.
+Through BOESL a garment worker should pay almost nothing, but most workers have reported paying Tk 40,000 to 60,000 in all, some about Tk 80,000, and one broker asked Tk 65,000 for himself; she then earns at least JD 130 a month in cash plus food and a dormitory bed, more with overtime <sup>[10](#o10), [N32 (2023)](#n32), [14 (2018)](#o14), [N9](#n9), [N12 (2023)](#n12)</sup>.
 
 <a id="the-cap"></a>
 
 #### 2.4.1 The cap
-- **BOESL garment jobs.** In BOESL's November 2026 notice the company bears all costs; the worker pays Tk 200 for fingerprints and Tk 200 for PDO (pre-departure orientation), repaid by the company before departure <sup>[10](#o10)</sup>. For some highly skilled posts the worker bears extra cost <sup>[N14 (2022)](#n14)</sup>. A July 2026 notice also charged Tk 100 to apply online and Tk 1,000 for the medical <sup>[N32](#n32)</sup>.
+- **BOESL garment jobs.** In BOESL's November 2026 notice the company bears all costs; the worker pays Tk 200 for fingerprints and Tk 200 for PDO (pre-departure orientation), repaid by the company before departure <sup>[10](#o10)</sup>. For some highly skilled posts the worker bears extra cost <sup>[N14 (2022)](#n14)</sup>. A July 2026 notice also charged Tk 100 to apply online and Tk 1,000 for the medical <sup>[N33](#n33)</sup>.
 - **Private agency, men.** Tk 1,74,300 in Al-Sourav's 2023 permission <sup>[19 (2023)](#o19)</sup>.
 - **Women domestic workers.** The agencies the Ministry approved in September 2025 to send women domestic workers may take no migration cost from them <sup>[29](#o29)</sup>.
 
@@ -452,16 +452,16 @@ Through BOESL a garment worker should pay almost nothing, but most workers have 
 
 #### 2.4.2 What people really pay
 - Through BOESL, Tk 14,000 to 25,000 in 2018, part of it refunded after arrival <sup>[14 (2018)](#o14)</sup>.
-- Women in Jordan's garment factories, through BOESL or a broker, Tk 40,000 to 60,000 and sometimes Tk 80,000 (2023), for passport, medical and urine tests, fingerprints and personal shopping <sup>[N31 (2023)](#n31)</sup>.
+- Women in Jordan's garment factories, through BOESL or a broker, Tk 40,000 to 60,000 and sometimes Tk 80,000 (2023), for passport, medical and urine tests, fingerprints and personal shopping <sup>[N32 (2023)](#n32)</sup>.
 - Through a broker, Tk 65,000 (2018) <sup>[14 (2018)](#o14)</sup>.
 - For a fake garment visa, Tk 2 to 2.5 lakh (2026) <sup>[N6](#n6)</sup>.
-- For a housemaid job, Tk 20,000 to Tk 1,20,000 <sup>[N29](#n29)</sup>.
+- For a housemaid job, Tk 20,000 to Tk 1,20,000 <sup>[N30](#n30)</sup>.
 
 <a id="how-they-pay"></a>
 
 #### 2.4.3 How they pay
 
-BOESL takes no fee before final selection and all fees go through a bank <sup>[10](#o10)</sup>. Private agencies must take the permitted amount by cheque, bank draft or pay order <sup>[19 (2023)](#o19)</sup>. Women in Jordan's garment factories who borrowed reported interest as high as Tk 100 a day, and loans from the broker himself were the hardest to repay <sup>[N31 (2023)](#n31)</sup>.
+BOESL takes no fee before final selection and all fees go through a bank <sup>[10](#o10)</sup>. Private agencies must take the permitted amount by cheque, bank draft or pay order <sup>[19 (2023)](#o19)</sup>. Women in Jordan's garment factories who borrowed reported interest as high as Tk 100 a day, and loans from the broker himself were the hardest to repay <sup>[N32 (2023)](#n32)</sup>.
 
 <a id="what-the-job-pays"></a>
 
@@ -471,15 +471,15 @@ What workers say is left at month end, and how long the money takes to come back
 
 - **The floor.** The garment collective agreement sets JD 230 a month: at least JD 130 cash and JD 100 in kind for housing and food <sup>[N9](#n9)</sup>. The national minimum of JD 290 from January 2025 does not apply to garment workers or foreign domestic workers <sup>[N9](#n9)</sup>. Under the 2025 agreement migrants earning JD 230 or more got no rise, and the union signed it without consulting its members <sup>[N9](#n9)</sup>.
 - **BOESL's notices.** JD 130 basic in March 2026; USD 183.35 basic in November 2026 <sup>[4](#o4), [10](#o10)</sup>. The basic for a woman machine operator on other notices, as reported:
-  - March 2024, Sidney Apparels (150 posts): Tk 19,184 <sup>[N33 (2024)](#n33)</sup>;
-  - September 2024, Classic Fashion: Tk 21,125; Tusker Apparel: "125 Jordan dollars" <sup>[N34 (2024)](#n34), [N35 (2024)](#n35)</sup>;
+  - March 2024, Sidney Apparels (150 posts): Tk 19,184 <sup>[N34 (2024)](#n34)</sup>;
+  - September 2024, Classic Fashion: Tk 21,125; Tusker Apparel: "125 Jordan dollars" <sup>[N35 (2024)](#n35), [N36 (2024)](#n36)</sup>;
   - October 2024, Tusker and Jia Apparel, in a call for 738 women and men: Tk 21,118 <sup>[N16 (2024)](#n16)</sup>;
-  - March 2025, Tusker: Tk 21,311 <sup>[N36](#n36)</sup>;
-  - July 2026, Tusker: Tk 22,500 <sup>[N32](#n32)</sup>;
-  - September 2026: USD 183.61, about Tk 22,587 <sup>[N37](#n37)</sup>.
-- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) <sup>[N31 (2023)](#n31)</sup>. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) <sup>[N12 (2023)](#n12)</sup>. A garment worker from Narail, a year in Jordan in a Somota Global Vlogs video of May 2024, said she gets about Tk 26,000, and Tk 28,000 to 30,000 when there is more overtime <sup>[N38 (2024)](#n38), [1:09](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=69s)</sup>.
+  - March 2025, Tusker: Tk 21,311 <sup>[N37](#n37)</sup>;
+  - July 2026, Tusker: Tk 22,500 <sup>[N33](#n33)</sup>;
+  - September 2026: USD 183.61, about Tk 22,587 <sup>[N38](#n38)</sup>.
+- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) <sup>[N32 (2023)](#n32)</sup>. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) <sup>[N12 (2023)](#n12)</sup>. A garment worker from Narail, a year in Jordan in a Somota Global Vlogs video of May 2024, said she gets about Tk 26,000, and Tk 28,000 to 30,000 when there is more overtime <sup>[N39 (2024)](#n39), [1:09](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=69s)</sup>.
 
-At JD 130, about Tk 22,000, a Tk 40,000 to 60,000 recruitment cost equals two to three months' cash pay <sup>[N9](#n9), [4](#o4), [N31 (2023)](#n31)</sup>.
+At JD 130, about Tk 22,000, a Tk 40,000 to 60,000 recruitment cost equals two to three months' cash pay <sup>[N9](#n9), [4](#o4), [N32 (2023)](#n32)</sup>.
 
 <a id="overtime-and-hours"></a>
 
@@ -491,7 +491,7 @@ Jordan's labour law sets no daily or weekly limit on overtime; the sector agreem
 
 #### 2.4.6 Deductions
 
-Wage information, use and deductions was the most common pay violation in 2024, found in 29% of factories <sup>[N9](#n9)</sup>. Because social security is counted on a lower base wage, a migrant garment worker on a three-year contract effectively forgoes 11.75% (JD 25.85) of each month's earned wage <sup>[N31 (2023)](#n31)</sup>. When she leaves Jordan for good the SSC (Social Security Corporation) pays her a lump sum (see [Leaving at the end of the job, item 5: Social security lump sum](#leaving-at-the-end-of-the-job-item-5)) <sup>[30](#o30), [N39](#n39)</sup>.
+Wage information, use and deductions was the most common pay violation in 2024, found in 29% of factories <sup>[N9](#n9)</sup>. Because social security is counted on a lower base wage, a migrant garment worker on a three-year contract effectively forgoes 11.75% (JD 25.85) of each month's earned wage <sup>[N32 (2023)](#n32)</sup>. When she leaves Jordan for good the SSC (Social Security Corporation) pays her a lump sum (see [Leaving at the end of the job, item 5: Social security lump sum](#leaving-at-the-end-of-the-job-item-5)) <sup>[30](#o30), [N40](#n40)</sup>.
 
 <a id="food-and-the-dormitory"></a>
 
@@ -500,7 +500,7 @@ Wage information, use and deductions was the most common pay violation in 2024, 
 Factories must house all migrant workers, mostly in dormitories <sup>[N9](#n9)</sup>. In 2024, 66% of factories were cited on dormitory safety and health, and 36% for lacking cooking space, so workers cook in their rooms, a practice linked to dissatisfaction with factory food <sup>[N9](#n9)</sup>.
 
 > **Need to know**
-> - How many women share a dormitory room in 2026? A garment worker from Narail said ten shared her room (Somota Global Vlogs, May 2024) <sup>[N38 (2024)](#n38), [2:56](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=176s)</sup>.
+> - How many women share a dormitory room in 2026? A garment worker from Narail said ten shared her room (Somota Global Vlogs, May 2024) <sup>[N39 (2024)](#n39), [2:56](https://www.youtube.com/watch?v=cXQNzoh0Eo4&t=176s)</sup>.
 > - Is the food given in kind or as an allowance?
 
 <a id="money-sent-home"></a>
@@ -539,32 +539,32 @@ MOL calls leaving work without notice "desertion"; in Jordan such workers are ca
 
 #### 2.5.3 Working without a valid permit
 
-Any worker caught without a valid permit, or working for a different employer or in a different job, is deported, and MOL deported 7,000 such workers from 2025 to March 2026 <sup>[N4](#n4), [N10](#n10)</sup>. A worker under a deportation decision cannot be recruited to Jordan again unless the status is corrected <sup>[2](#o2)</sup>. Until 1 December 2026 a Cabinet regularisation lets workers in breach in most sectors, domestic workers included, put their papers right at half the past permit fees or leave Jordan for good with past fees and fines waived, but it leaves out garment workers in development zones, QIZs and free zones, and holders of specialised-skills permits; the terms are under Going home without valid papers, The 2026 regularisation <sup>[32](#o32), [N40](#n40), [N41](#n41)</sup>. MOL estimates up to 500,000 undocumented foreign workers in Jordan <sup>[N42](#n42)</sup>.
+Any worker caught without a valid permit, or working for a different employer or in a different job, is deported, and MOL deported 7,000 such workers from 2025 to March 2026 <sup>[N4](#n4), [N10](#n10)</sup>. A worker under a deportation decision cannot be recruited to Jordan again unless the status is corrected <sup>[2](#o2)</sup>. Until 1 December 2026 a Cabinet regularisation lets workers in breach in most sectors, domestic workers included, put their papers right at half the past permit fees or leave Jordan for good with past fees and fines waived, but it leaves out garment workers in development zones, QIZs and free zones, and holders of specialised-skills permits; the terms are under Going home without valid papers, The 2026 regularisation <sup>[32](#o32), [N41](#n41), [N42](#n42)</sup>. MOL estimates up to 500,000 undocumented foreign workers in Jordan <sup>[N43](#n43)</sup>.
 
 <a id="passports-kept-by-employers"></a>
 
 #### 2.5.4 Passports kept by employers
 
-In 2024 Better Work Jordan found passport confiscation in three factories, and passport confiscation was the second most common complaint from women workers in 2022 to Tamkeen Fields for Aid (Tamkeen), a Jordanian legal-aid group for migrant workers <sup>[N9](#n9), [N43 (2023)](#n43)</sup>.
+In 2024 Better Work Jordan found passport confiscation in three factories, and passport confiscation was the second most common complaint from women workers in 2022 to Tamkeen Fields for Aid (Tamkeen), a Jordanian legal-aid group for migrant workers <sup>[N9](#n9), [N44 (2023)](#n44)</sup>.
 
 <a id="what-goes-wrong-most-and-what-people-wrongly-believe"></a>
 
 ### 2.6 What goes wrong most, and what people wrongly believe
 
-Withheld wages and confiscated passports are the most common complaints; inside the factories the problems are long overtime, verbal abuse, poor dormitories and sexual harassment that workers fear reporting <sup>[N43 (2023)](#n43), [N9](#n9)</sup>.
+Withheld wages and confiscated passports are the most common complaints; inside the factories the problems are long overtime, verbal abuse, poor dormitories and sexual harassment that workers fear reporting <sup>[N44 (2023)](#n44), [N9](#n9)</sup>.
 
 <a id="what-workers-complain-about"></a>
 
 #### 2.6.1 What workers complain about
-- Tamkeen received 291 complaints from women workers in 2022: 139 about withheld wages, 114 passport confiscation, 76 each about lost days off and long hours, 75 no social security and 69 unpaid overtime; Bangladeshis filed 23 <sup>[N43 (2023)](#n43)</sup>.
+- Tamkeen received 291 complaints from women workers in 2022: 139 about withheld wages, 114 passport confiscation, 76 each about lost days off and long hours, 75 no social security and 69 unpaid overtime; Bangladeshis filed 23 <sup>[N44 (2023)](#n44)</sup>.
 - In 2024 Better Work Jordan found forced labour in five factories, including passport confiscation, bonded labour and refusal to let a worker end her contract; half the cases were in Aqaba's smaller factories, where some workers left for informal work <sup>[N9](#n9)</sup>.
 - Cases of withheld documents and suicides among migrant garment workers drew public concern in 2024 <sup>[N9](#n9)</sup>.
 - 47% of factories were cited for verbal abuse, and over 20% of workers felt it extremely risky to report quid-pro-quo sexual harassment <sup>[N9](#n9)</sup>.
 - Termination violations rose to 20% of factories in 2024, and once a worker has left Jordan nobody can check whether she was really paid her final dues <sup>[N9](#n9)</sup>.
-- During COVID-19 lockdowns some workers got half pay or none <sup>[N31 (2023)](#n31)</sup>.
-- MOL's online complaint platform received 6,938 labour complaints in 2024, 3,171 of them about unpaid wages, 216 overtime, 47 forced labour and 11 kept documents <sup>[N42](#n42)</sup>.
+- During COVID-19 lockdowns some workers got half pay or none <sup>[N32 (2023)](#n32)</sup>.
+- MOL's online complaint platform received 6,938 labour complaints in 2024, 3,171 of them about unpaid wages, 216 overtime, 47 forced labour and 11 kept documents <sup>[N43](#n43)</sup>.
 
-Better Work Jordan, which inspected the garment exporters, paused its operations on 22 June 2025 for lack of funding and was still paused in November 2026; in July 2026 MOL and the ILO agreed new ILO support for the garment sector (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), [Step 6, item 8: Orientation and help](#step-6-the-first-weeks-in-jordan-item-8)) <sup>[N9](#n9), [N44](#n44), [N45](#n45)</sup>.
+Better Work Jordan, which inspected the garment exporters, paused its operations on 22 June 2025 for lack of funding and was still paused in November 2026; in July 2026 MOL and the ILO agreed new ILO support for the garment sector (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), [Step 6, item 8: Orientation and help](#step-6-the-first-weeks-in-jordan-item-8)) <sup>[N9](#n9), [N45](#n45), [N46](#n46)</sup>.
 
 > **Need to know**
 > - How many complaints did the Bangladesh Embassy's labour wing in Amman receive in 2025 and 2026, and of what types?
@@ -576,7 +576,7 @@ Better Work Jordan, which inspected the garment exporters, paused its operations
 
 *"BOESL jobs are free, so the broker must be the one who gets you through."* BOESL says it has no agents or sub-agents, selects workers itself and takes no cash <sup>[10](#o10)</sup>. Brokers still sell places, claiming they can pay off interviewers (2018) <sup>[14 (2018)](#o14)</sup>.
 
-*"A visa in a real factory's name is a real job."* Surah Travels sold Jordan jobs in Jerash Garments' name with no licence and no link to the factory <sup>[N6](#n6), [N27](#n27)</sup>. A real Jordan garment job comes with a BMET permission letter naming the agency, employer, number of posts and wage (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker)) <sup>[20](#o20)</sup>.
+*"A visa in a real factory's name is a real job."* Surah Travels sold Jordan jobs in Jerash Garments' name with no licence and no link to the factory <sup>[N6](#n6), [N28](#n28)</sup>. A real Jordan garment job comes with a BMET permission letter naming the agency, employer, number of posts and wage (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker)) <sup>[20](#o20)</sup>.
 
 *"Jordan's minimum wage is JD 290."* Not for garment workers or foreign domestic workers <sup>[N9](#n9)</sup>. A garment worker's JD 230 includes JD 100 in kind for food and housing, so the cash floor is JD 130 <sup>[N9](#n9)</sup>.
 
@@ -602,8 +602,8 @@ Jordan's Ministry of Interior (MOI, which issues visas and residence permits) so
 
 - **Visa on arrival and MOI's instant e-visa** (bought online and printed before travel; JD 40 for a three-month single-entry visa): only for foreigners who do not need prior approval <sup>[34 (2024)](#o34)</sup>.
 - **Jordan Pass** (the Ministry of Tourism's prepaid ticket to over 40 tourist sites, which also waives the visa fee for a stay of at least three nights): not sold to Bangladeshi nationals <sup>[35 (2022)](#o35), [36](#o36)</sup>.
-- **Tourist groups without prior approval:** since October 2021 only groups of at least five from Nigeria, Libya, the Philippines, Colombia and Pakistan, on an approved programme <sup>[N46 (2021)](#n46)</sup>.
-- **Visa at a Jordanian embassy or on arrival for nationalities taken off the list** (Albania and Moldova in 2021): Bangladesh was not taken off <sup>[N46 (2021)](#n46), [33](#o33)</sup>.
+- **Tourist groups without prior approval:** since October 2021 only groups of at least five from Nigeria, Libya, the Philippines, Colombia and Pakistan, on an approved programme <sup>[N47 (2021)](#n47)</sup>.
+- **Visa at a Jordanian embassy or on arrival for nationalities taken off the list** (Albania and Moldova in 2021): Bangladesh was not taken off <sup>[N47 (2021)](#n47), [33](#o33)</sup>.
 
 Since January 2025 foreign nationals living in a Gulf country, the US, Canada, Australia, Japan, South Korea or Europe with a residence there valid at least four months may enter without prior approval, but in 2022 Jordan's embassy in Japan excluded Bangladeshi passport holders from the then version of this exception for residents of Japan (see [Entry without prior approval: Gulf residents and Schengen or US visa holders](#entry-without-prior-approval-gulf-residents-and-schengen-or-us-visa-holders)) <sup>[37](#o37), [38 (2022)](#o38)</sup>.
 
@@ -625,7 +625,7 @@ This is the main route to Jordan (see [The size of the flow](#the-size-of-the-fl
 - **The work permit fee** is JD 225 a year for a worker of a garment company registered in a development zone (JD 350 in other sectors), plus a JD 50 surcharge collected "from the employer or the worker, as applicable" <sup>[39](#o39)</sup>.
 - **The factory sector's own rule:** Better Work Jordan's zero-recruitment-fee policy, endorsed by Jordan's national stakeholders, took effect on 1 January 2019 <sup>[N9](#n9)</sup>.
 - **Getting home:** the employer must return the worker to Bangladesh when the contract ends, and backs this with a bank guarantee that also covers unpaid rights and fines for a residence permit it failed to renew <sup>[39](#o39)</sup>.
-- **Who pays the permit:** under the sector's unified contract the employer gets the work and residence permits for the whole contract without any cost to the worker <sup>[N47 (2023)](#n47)</sup>.
+- **Who pays the permit:** under the sector's unified contract the employer gets the work and residence permits for the whole contract without any cost to the worker <sup>[N48 (2023)](#n48)</sup>.
 
 <a id="the-bangladesh-maximum"></a>
 
@@ -633,7 +633,7 @@ This is the main route to Jordan (see [The size of the flow](#the-size-of-the-fl
 
 The government may fix by order the most a worker pays to go abroad <sup>[41](#o41)</sup>. What it set for Jordan depends on the channel:
 
-- **Through BOESL:** the Jordanian employer pays BOESL's service charge, the emigration tax, 15% VAT, BOESL's registration fee, life insurance and the welfare fee; the worker pays at most the medical (Tk 1,000), the PDO (Tk 305, Tk 200 on one), fingerprints (Tk 200 or 220) and, on some notices, Tk 500 for the undertaking stamp <sup>[11](#o11), [42](#o42), [43](#o43), [10](#o10), [44](#o44)</sup>. On some notices the factory repays even these, before departure or in Jordan <sup>[10](#o10), [42](#o42)</sup>. BOESL's March 2025 Tusker notice also had the selected worker pay BOESL's Tk 23,500 service charge herself, by pay order from Sonali Bank's Moghbazar branch made out to "BOESL, Dhaka" and handed in at BOESL's office, with the medical (Tk 1,000) and fingerprints (Tk 220); Tusker was to repay the Tk 23,500 to her three months after she reached Jordan <sup>[N36](#n36)</sup>.
+- **Through BOESL:** the Jordanian employer pays BOESL's service charge, the emigration tax, 15% VAT, BOESL's registration fee, life insurance and the welfare fee; the worker pays at most the medical (Tk 1,000), the PDO (Tk 305, Tk 200 on one), fingerprints (Tk 200 or 220) and, on some notices, Tk 500 for the undertaking stamp <sup>[11](#o11), [42](#o42), [43](#o43), [10](#o10), [44](#o44)</sup>. On some notices the factory repays even these, before departure or in Jordan <sup>[10](#o10), [42](#o42)</sup>. BOESL's March 2025 Tusker notice also had the selected worker pay BOESL's Tk 23,500 service charge herself, by pay order from Sonali Bank's Moghbazar branch made out to "BOESL, Dhaka" and handed in at BOESL's office, with the medical (Tk 1,000) and fingerprints (Tk 220); Tusker was to repay the Tk 23,500 to her three months after she reached Jordan <sup>[N37](#n37)</sup>.
 - **Through a private agency:** in the Ministry's 2023 permission for Al-Sourav Overseas, the agency could take Tk 1,74,300 from each male machine operator, only after the visa and flight were confirmed <sup>[19 (2023)](#o19)</sup>.
 
 > **Need to know**
@@ -646,7 +646,7 @@ The government may fix by order the most a worker pays to go abroad <sup>[41](#o
 - **BOESL:** nothing is paid to BOESL until you are finally selected, every fee goes through a bank, and BOESL takes no cash from anyone <sup>[11](#o11), [43](#o43)</sup>.
 - **A private agency:** by cheque, bank draft or pay order, which the agency must show BMET <sup>[19 (2023)](#o19)</sup>; keep every receipt and don't pay middlemen <sup>[45](#o45), [12](#o12)</sup>.
 
-**What happens in practice:** in 2022-23 BOESL recruits said they spent Tk 40,000 to 60,000 in all, some about Tk 80,000, mostly on passports, the medical and urine test, fingerprints at BOESL and shopping <sup>[N31 (2023)](#n31)</sup>. Some borrowed at up to Tk 100 a day in interest <sup>[N31 (2023)](#n31)</sup>.
+**What happens in practice:** in 2022-23 BOESL recruits said they spent Tk 40,000 to 60,000 in all, some about Tk 80,000, mostly on passports, the medical and urine test, fingerprints at BOESL and shopping <sup>[N32 (2023)](#n32)</sup>. Some borrowed at up to Tk 100 a day in interest <sup>[N32 (2023)](#n32)</sup>.
 
 <a id="step-1-find-a-real-job"></a>
 
@@ -687,29 +687,29 @@ The government may fix by order the most a worker pays to go abroad <sup>[41](#o
    - the terms: 8 hours a day, 6 days a week, voluntary overtime, a 3-year renewable contract, free housing, food, first aid and transport, and the factory pays the flight out and the flight home after three years <sup>[11](#o11)</sup>;
    - what you pay, where and when the test is, and what to bring ([Step 1, item 5: Go to the test](#step-1-find-a-real-job-item-5)) <sup>[11](#o11)</sup>.
 
-   Notices differ on returnees: Prestige's and Tusker's November 2026 notices take no one who has worked abroad before, yet both give priority to workers back from war-torn countries, and Tusker's July 2026 notice was only for women who had worked at Tusker in Jordan <sup>[43](#o43), [10](#o10), [N32](#n32)</sup>. Tusker's March 2025 notice likewise turned away returnees from Jordan except its own former workers, and a March 2024 notice for Sidney Apparels gave priority to workers back from Sudan <sup>[N36](#n36), [N33 (2024)](#n33)</sup>.
+   Notices differ on returnees: Prestige's and Tusker's November 2026 notices take no one who has worked abroad before, yet both give priority to workers back from war-torn countries, and Tusker's July 2026 notice was only for women who had worked at Tusker in Jordan <sup>[43](#o43), [10](#o10), [N33](#n33)</sup>. Tusker's March 2025 notice likewise turned away returnees from Jordan except its own former workers, and a March 2024 notice for Sidney Apparels gave priority to workers back from Sudan <sup>[N37](#n37), [N34 (2024)](#n34)</sup>.
 
 4. <a id="step-1-find-a-real-job-item-4"></a>**Apply online, if the portal is open.** BOESL's portal, brms.boesl.gov.bd, has been closed for all job applications since 11 October 2026 because of a technical fault; BOESL says to follow its notice board and Facebook page <sup>[49](#o49)</sup>. Its 9 November 2026 Mas Al Safi notice still says an online application gets you a chance at the interview, not a job <sup>[44](#o44)</sup>. When it works:
    1. Open brms.boesl.gov.bd and click Register; enter your name, mobile number and a password, and confirm with the OTP sent to your mobile <sup>[50 (2024)](#o50)</sup>.
    2. Click "Go to Account" and log in with the same number and password <sup>[50 (2024)](#o50)</sup>.
    3. Complete your profile: name, parents' names, date of birth, passport details, marital status, address, CV, education, work experience and photo <sup>[50 (2024)](#o50)</sup>.
    4. Click "Start Applying" and apply for a job you qualify for <sup>[50 (2024)](#o50)</sup>.
-   5. Pay the fee by Nagad, bKash or card, then print the CV and invoice the system gives you and take them to BOESL's interview <sup>[50 (2024)](#o50)</sup>. The fee for the Tusker job in July 2026 was Tk 100, and applying does not guarantee an interview <sup>[N32](#n32)</sup>.
+   5. Pay the fee by Nagad, bKash or card, then print the CV and invoice the system gives you and take them to BOESL's interview <sup>[50 (2024)](#o50)</sup>. The fee for the Tusker job in July 2026 was Tk 100, and applying does not guarantee an interview <sup>[N33](#n33)</sup>.
 
    > **Need to know**
    > - While the portal is closed, do walk-in candidates at the Friday tests need any application or receipt?
 
-5. <a id="step-1-find-a-real-job-item-5"></a>**Go to the test.** Each notice sets the test date, time and place; the five November 2026 notices set it for Friday 13 November 2026, by 8 am, at the Mohila (women's) TTC, Darus-Salam Road, Mirpur, Dhaka-1216 <sup>[11](#o11), [42](#o42), [43](#o43), [10](#o10), [44](#o44)</sup>; the March 2026 call ran tests every Friday at 7 am from 3 April at the Bangladesh-Korea TTC and the Mohila TTC, Mirpur <sup>[4](#o4)</sup>. A September 2026 call for 300 operators set its walk-in for 25 September 2026, 8 am, at the Bangladesh-Korea TTC, Darus-Salam Road, Mirpur, Dhaka-1216, and a March 2024 notice called the women's centre the Sheikh Fazilatunnesa Mujib Mohila TTC <sup>[N37](#n37), [N33 (2024)](#n33)</sup>. Representatives of the Jordanian factories take the interviews <sup>[N14 (2022)](#n14)</sup>.
+5. <a id="step-1-find-a-real-job-item-5"></a>**Go to the test.** Each notice sets the test date, time and place; the five November 2026 notices set it for Friday 13 November 2026, by 8 am, at the Mohila (women's) TTC, Darus-Salam Road, Mirpur, Dhaka-1216 <sup>[11](#o11), [42](#o42), [43](#o43), [10](#o10), [44](#o44)</sup>; the March 2026 call ran tests every Friday at 7 am from 3 April at the Bangladesh-Korea TTC and the Mohila TTC, Mirpur <sup>[4](#o4)</sup>. A September 2026 call for 300 operators set its walk-in for 25 September 2026, 8 am, at the Bangladesh-Korea TTC, Darus-Salam Road, Mirpur, Dhaka-1216, and a March 2024 notice called the women's centre the Sheikh Fazilatunnesa Mujib Mohila TTC <sup>[N38](#n38), [N34 (2024)](#n34)</sup>. Representatives of the Jordanian factories take the interviews <sup>[N14 (2022)](#n14)</sup>.
 
    Bring <sup>[11](#o11), [42](#o42), [43](#o43), [10](#o10), [44](#o44)</sup>:
    - 4 colour passport-size photos, with a white background on most notices;
    - your original passport, valid at least 1 year, and all your passports if you have more than one;
    - copies of the passport photo page: 5 colour sets (Sana, United Creation) or 1 colour and 4 black-and-white sets (Prestige, Tusker, Mas Al Safi);
    - your education or experience certificates, if any;
-   - a copy of your NID (voter ID), or your birth registration on a September 2024 notice <sup>[N34 (2024)](#n34)</sup>;
+   - a copy of your NID (voter ID), or your birth registration on a September 2024 notice <sup>[N35 (2024)](#n35)</sup>;
    - the original ID card (or attendance card) of the factory where you work now.
 
-   Prestige's November 2026 notice asks for no CV <sup>[43](#o43)</sup>. You must pass the trade test <sup>[11](#o11)</sup>. Recruits describe the BOESL interview, then several days at "the technical" (a sewing test and briefing, six days for one woman) <sup>[N31 (2023)](#n31)</sup>; some are thrown by how fast the test centre's machines run <sup>[14 (2018)](#o14)</sup>. From test to visa most waited about three months, some nearly six <sup>[N31 (2023)](#n31)</sup>.
+   Prestige's November 2026 notice asks for no CV <sup>[43](#o43)</sup>. You must pass the trade test <sup>[11](#o11)</sup>. Recruits describe the BOESL interview, then several days at "the technical" (a sewing test and briefing, six days for one woman) <sup>[N32 (2023)](#n32)</sup>; some are thrown by how fast the test centre's machines run <sup>[14 (2018)](#o14)</sup>. From test to visa most waited about three months, some nearly six <sup>[N32 (2023)](#n32)</sup>.
 
    **For questions:** BOESL, 02-48319125, 02-48317515, 02-58311838, or Probash Bondhu, 16135 <sup>[11](#o11)</sup>; BOESL's office is on the 5th floor of Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka-1000, info@boesl.gov.bd, Sunday to Thursday 9 am to 4 pm <sup>[11](#o11)</sup>.
 
@@ -776,16 +776,16 @@ This happens in Jordan, between the factory, MOL and MOI <sup>[39](#o39)</sup>.
 
 1. <a id="step-3-the-factory-gets-the-approval-pays-the-permit-fee-and-gets-the-visa-item-1"></a>**The factory applies to MOL.** Its representative files a written request with MOL's commissioner at the Investment Window, giving each worker's name as in the passport, date of birth, nationality and job, with the home-country certificate and newspaper advert ([Who pays what](#who-pays-what)) <sup>[39](#o39)</sup>. Garment factories are one of the few sectors allowed to recruit from abroad, and only into listed jobs such as machine operator, sewing, cutting, finishing, ironing, packing and quality inspection <sup>[39](#o39)</sup>. The commissioner decides within a week <sup>[39](#o39)</sup>.
 2. <a id="step-3-the-factory-gets-the-approval-pays-the-permit-fee-and-gets-the-visa-item-2"></a>**It pays the work permit fee in advance.** After approval it pays the fee (JD 225 plus JD 50, Who pays what); the approval lasts four months, and the permit's year starts from your entry into Jordan <sup>[39](#o39)</sup>.
-3. <a id="step-3-the-factory-gets-the-approval-pays-the-permit-fee-and-gets-the-visa-item-3"></a>**It gets your entry visa from MOI.** Jordan's visas are issued only through MOI's e-services, eservices.moi.gov.jo, and since July 2023 work visas and work residence are applied for online there <sup>[40 (2023)](#o40), [N48 (2023)](#n48)</sup>. BMET's letter records the factory's block visa number, the number of visas and their issue date <sup>[20](#o20)</sup>.
+3. <a id="step-3-the-factory-gets-the-approval-pays-the-permit-fee-and-gets-the-visa-item-3"></a>**It gets your entry visa from MOI.** Jordan's visas are issued only through MOI's e-services, eservices.moi.gov.jo, and since July 2023 work visas and work residence are applied for online there <sup>[40 (2023)](#o40), [N49 (2023)](#n49)</sup>. BMET's letter records the factory's block visa number, the number of visas and their issue date <sup>[20](#o20)</sup>.
 
-   **Check your visa yourself, free.** The YouTube channel ITBD.Canada showed how, with a Jordan group visa, in October 2025 <sup>[N49](#n49), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s)</sup>:
+   **Check your visa yourself, free.** The YouTube channel ITBD.Canada showed how, with a Jordan group visa, in October 2025 <sup>[N50](#n50), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s)</sup>:
 
-   1. Open the Ministry of Interior's e-services site, [eservices.moi.gov.jo](https://eservices.moi.gov.jo/MOI_EVISA/), and press "Visa Search" <sup>[N49](#n49), [0:17](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=17s)</sup>. On 17 December 2026 it didn't open for us from outside Jordan; if that happens, try again later.
-   2. Search in one of two ways: by the visa or application number on your visa copy <sup>[N49](#n49), [0:33](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=33s)</sup>, or by your passport number and date of birth <sup>[N49](#n49), [1:27](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=87s), [N50](#n50)</sup>.
-   3. Answer the small question on the page (a sum, or which number is lowest) and press "Search" <sup>[N49](#n49), [1:27](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=87s), [1:01](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=61s)</sup>.
-   4. A real visa shows its number, your name, your nationality and how long it is valid <sup>[N49](#n49), [1:13](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=73s)</sup>.
+   1. Open the Ministry of Interior's e-services site, [eservices.moi.gov.jo](https://eservices.moi.gov.jo/MOI_EVISA/), and press "Visa Search" <sup>[N50](#n50), [0:17](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=17s)</sup>. On 17 December 2026 it didn't open for us from outside Jordan; if that happens, try again later.
+   2. Search in one of two ways: by the visa or application number on your visa copy <sup>[N50](#n50), [0:33](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=33s)</sup>, or by your passport number and date of birth <sup>[N50](#n50), [1:27](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=87s), [N51](#n51)</sup>.
+   3. Answer the small question on the page (a sum, or which number is lowest) and press "Search" <sup>[N50](#n50), [1:27](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=87s), [1:01](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=61s)</sup>.
+   4. A real visa shows its number, your name, your nationality and how long it is valid <sup>[N50](#n50), [1:13](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=73s)</sup>.
 
-   If the site won't open or nothing comes up: the presenter of the YouTube channel Ctq360 said in January 2025 that many people tell him they look for a way to check their Jordan visa online and can't find one <sup>[N51](#n51), [0:05](https://www.youtube.com/watch?v=gswytV5oIhA&t=5s)</sup>, and that only BOESL can check the visa of anyone coming to Jordan, so ask BOESL rather than search online <sup>[N51](#n51), [0:31](https://www.youtube.com/watch?v=gswytV5oIhA&t=31s)</sup>. He gave no source, and a private agency, Al-Sourav Overseas, held a 2023 Ministry permission and a BMET letter for 100 Jordan factory visas <sup>[19 (2023)](#o19)</sup>. ITBD.Canada's video of October 2025 shows the search returning a visa record (number, name, nationality, how long it is valid) <sup>[N49](#n49), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s), [1:13](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=73s)</sup>.
+   If the site won't open or nothing comes up: the presenter of the YouTube channel Ctq360 said in January 2025 that many people tell him they look for a way to check their Jordan visa online and can't find one <sup>[N52](#n52), [0:05](https://www.youtube.com/watch?v=gswytV5oIhA&t=5s)</sup>, and that only BOESL can check the visa of anyone coming to Jordan, so ask BOESL rather than search online <sup>[N52](#n52), [0:31](https://www.youtube.com/watch?v=gswytV5oIhA&t=31s)</sup>. He gave no source, and a private agency, Al-Sourav Overseas, held a 2023 Ministry permission and a BMET letter for 100 Jordan factory visas <sup>[19 (2023)](#o19)</sup>. ITBD.Canada's video of October 2025 shows the search returning a visa record (number, name, nationality, how long it is valid) <sup>[N50](#n50), [0:21](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=21s), [1:13](https://www.youtube.com/watch?v=OHtz1oYp3MY&t=73s)</sup>.
 
    > **Need to know**
    > - If MOL refuses the factory's recruitment approval or MOI the visa, is there an appeal, and is the worker told?
@@ -810,12 +810,12 @@ This happens in Jordan, between the factory, MOL and MOI <sup>[39](#o39)</sup>.
 
 Once selected you pay, through the bank, only the items on your notice ([Who pays what](#who-pays-what)) <sup>[11](#o11)</sup>.
 
-1. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-1"></a>**The medical in Bangladesh** costs Tk 1,000 <sup>[11](#o11), [43](#o43)</sup>. Recruits report a urine test as part of it <sup>[N31 (2023)](#n31)</sup>. Factories were cited for pregnancy-testing new recruits, and Jordan's garment exporters asked the Bangladesh Embassy and BOESL to end the practice; in 2024, 18% of factories were still cited for it <sup>[N9](#n9)</sup>.
+1. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-1"></a>**The medical in Bangladesh** costs Tk 1,000 <sup>[11](#o11), [43](#o43)</sup>. Recruits report a urine test as part of it <sup>[N32 (2023)](#n32)</sup>. Factories were cited for pregnancy-testing new recruits, and Jordan's garment exporters asked the Bangladesh Embassy and BOESL to end the practice; in 2024, 18% of factories were still cited for it <sup>[N9](#n9)</sup>.
 
    > **Need to know**
    > - At which centres is the Bangladesh medical for Jordan done, and what does it test?
 
-2. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-2"></a>**Fingerprints** cost Tk 200 or 220 and are taken at BOESL <sup>[10](#o10), [11](#o11), [N31 (2023)](#n31)</sup>.
+2. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-2"></a>**Fingerprints** cost Tk 200 or 220 and are taken at BOESL <sup>[10](#o10), [11](#o11), [N32 (2023)](#n32)</sup>.
 
    > **Need to know**
    > - What are the fingerprints for: BMET's smart card, Jordan's visa, or both?
@@ -824,7 +824,7 @@ Once selected you pay, through the bank, only the items on your notice ([Who pay
 
 4. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-4"></a>**Read the contract before you sign.** Jordan's garment factories use one unified contract for migrants <sup>[N9](#n9)</sup>. Under the sector's 2025 agreement the minimum pay is JD 230 a month, of which a migrant gets at least JD 130 in cash and JD 100 as housing and food <sup>[N9](#n9)</sup>. With a private agency, the contract must be signed before clearance and you must be given a Bangla translation attested by BMET; check the pay, hours and leave against Your rights at work <sup>[19 (2023)](#o19)</sup>.
 
-   **What happens in practice:** recruits say the contract was in English and not read to them, or only explained aloud at BOESL <sup>[N31 (2023)](#n31), [14 (2018)](#o14)</sup>; women told at BOESL they would get JD 125 to 150 were paid JD 99 to 130 <sup>[N31 (2023)](#n31)</sup>.
+   **What happens in practice:** recruits say the contract was in English and not read to them, or only explained aloud at BOESL <sup>[N32 (2023)](#n32), [14 (2018)](#o14)</sup>; women told at BOESL they would get JD 125 to 150 were paid JD 99 to 130 <sup>[N32 (2023)](#n32)</sup>.
 
 5. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-5"></a>**The undertaking.** Some notices charge Tk 500 for the undertaking stamp <sup>[11](#o11)</sup>.
 
@@ -895,14 +895,14 @@ Once selected you pay, through the bank, only the items on your notice ([Who pay
 
 5. <a id="step-6-the-first-weeks-in-jordan-item-5"></a>**The dormitory.** Factories must house all migrant workers, mostly in dormitories <sup>[N9](#n9)</sup>. In 2024 two in three factories failed the accommodation standards, mostly on cleanliness and cooking space, so many workers cook in their rooms <sup>[N9](#n9)</sup>. One group of new arrivals slept on the stairs for three days <sup>[14 (2018)](#o14)</sup>.
 
-6. <a id="step-6-the-first-weeks-in-jordan-item-6"></a>**Pay and deductions.** Your cash pay is at least JD 130 <sup>[N9](#n9)</sup>; your social security share, 7.5% of the wage, is deducted each month, which workers call "social money" <sup>[65](#o65), [N31 (2023)](#n31)</sup>. Recruits report 11 to 12-hour days, often more than 14 with overtime <sup>[N31 (2023)](#n31)</sup>.
-7. <a id="step-6-the-first-weeks-in-jordan-item-7"></a>**Bank account, e-wallet and SIM.** About two-thirds of garment workers are paid in cash; the others are paid into a bank account or an e-wallet (a mobile money account), and one worker was given the choice <sup>[N52 (2021)](#n52)</sup>. Some BOESL recruits paid a "bank draft" fee in Bangladesh into a new account into which their wages were later paid <sup>[N31 (2023)](#n31)</sup>. An e-wallet needs a smartphone and a local SIM card; since 2020 e-wallets can be opened online with an electronic identity check <sup>[N52 (2021)](#n52)</sup>. A foreigner may register at most 3 mobile lines in his own name with each phone company <sup>[N53 (2019)](#n53)</sup>. Sending money home is under Sending money home <sup>[N52 (2021)](#n52)</sup>.
+6. <a id="step-6-the-first-weeks-in-jordan-item-6"></a>**Pay and deductions.** Your cash pay is at least JD 130 <sup>[N9](#n9)</sup>; your social security share, 7.5% of the wage, is deducted each month, which workers call "social money" <sup>[65](#o65), [N32 (2023)](#n32)</sup>. Recruits report 11 to 12-hour days, often more than 14 with overtime <sup>[N32 (2023)](#n32)</sup>.
+7. <a id="step-6-the-first-weeks-in-jordan-item-7"></a>**Bank account, e-wallet and SIM.** About two-thirds of garment workers are paid in cash; the others are paid into a bank account or an e-wallet (a mobile money account), and one worker was given the choice <sup>[N53 (2021)](#n53)</sup>. Some BOESL recruits paid a "bank draft" fee in Bangladesh into a new account into which their wages were later paid <sup>[N32 (2023)](#n32)</sup>. An e-wallet needs a smartphone and a local SIM card; since 2020 e-wallets can be opened online with an electronic identity check <sup>[N53 (2021)](#n53)</sup>. A foreigner may register at most 3 mobile lines in his own name with each phone company <sup>[N54 (2019)](#n54)</sup>. Sending money home is under Sending money home <sup>[N53 (2021)](#n53)</sup>.
 
    > **Need to know**
    > - Which papers (passport, residence card, work permit) does a phone company in Jordan ask a new worker for to register a SIM, and does the factory arrange it?
    > - Which banks or e-wallets do garment factories use for Bangladeshi workers, and who opens the account?
 
-8. <a id="step-6-the-first-weeks-in-jordan-item-8"></a>**Orientation and help.** Better Work Jordan has been paused since 22 June 2025 for lack of funds <sup>[N9](#n9), [N44](#n44)</sup>. In July 2026 MOL and the ILO agreed a stop-gap programme from July 2026 and a longer one to January 2028 on fair recruitment, migrant-worker protection and complaints, including a worker welfare and support centre <sup>[N45](#n45)</sup>. The ILO-supported Al-Hassan Workers' Center, a charitable membership organisation, has served garment workers <sup>[14 (2018)](#o14)</sup>. The Bangladesh Embassy in Amman is mission.amman@mofa.gov.bd; its full details are under Contacts <sup>[16](#o16)</sup>.
+8. <a id="step-6-the-first-weeks-in-jordan-item-8"></a>**Orientation and help.** Better Work Jordan has been paused since 22 June 2025 for lack of funds <sup>[N9](#n9), [N45](#n45)</sup>. In July 2026 MOL and the ILO agreed a stop-gap programme from July 2026 and a longer one to January 2028 on fair recruitment, migrant-worker protection and complaints, including a worker welfare and support centre <sup>[N46](#n46)</sup>. The ILO-supported Al-Hassan Workers' Center, a charitable membership organisation, has served garment workers <sup>[14 (2018)](#o14)</sup>. The Bangladesh Embassy in Amman is mission.amman@mofa.gov.bd; its full details are under Contacts <sup>[16](#o16)</sup>.
 
    > **Need to know**
    > - Is there any arrival orientation for new garment workers in 2026, and who runs it?
@@ -932,19 +932,19 @@ Complain about an agency or a broker to BMET or the Ministry (below), and about 
 
 ##### Paying a broker to "get you into BOESL"
 
-BOESL's Jordan route costs a worker a few thousand taka <sup>[11](#o11), [43](#o43)</sup>, yet brokers charge for it: in one case Tk 130,000, lowered to Tk 65,000 and borrowed from three people, for a woman who believed she could not pass BOESL's test without him <sup>[14 (2018)](#o14)</sup>. A worker claimed some brokers bribe BOESL's interviewers and tell candidates to wear a certain nail-polish colour on a certain finger to be recognised <sup>[14 (2018)](#o14)</sup>. One broker told his client to hide the deal from the factory <sup>[14 (2018)](#o14)</sup>. Recruits say brokers run off with money and passports <sup>[N31 (2023)](#n31)</sup>. **Protection:** BOESL has no agents or sub-agents, takes no cash and charges nothing before final selection <sup>[43](#o43), [11](#o11)</sup>; apply as in [Step 1: Find a real job](#step-1-find-a-real-job).
+BOESL's Jordan route costs a worker a few thousand taka <sup>[11](#o11), [43](#o43)</sup>, yet brokers charge for it: in one case Tk 130,000, lowered to Tk 65,000 and borrowed from three people, for a woman who believed she could not pass BOESL's test without him <sup>[14 (2018)](#o14)</sup>. A worker claimed some brokers bribe BOESL's interviewers and tell candidates to wear a certain nail-polish colour on a certain finger to be recognised <sup>[14 (2018)](#o14)</sup>. One broker told his client to hide the deal from the factory <sup>[14 (2018)](#o14)</sup>. Recruits say brokers run off with money and passports <sup>[N32 (2023)](#n32)</sup>. **Protection:** BOESL has no agents or sub-agents, takes no cash and charges nothing before final selection <sup>[43](#o43), [11](#o11)</sup>; apply as in [Step 1: Find a real job](#step-1-find-a-real-job).
 
 <a id="touts-at-the-test-centres"></a>
 
 ##### Touts at the test centres
 
-Women gather in Dhaka's Technical area for BOESL's free Jordan service, and cheats there took as much as Tk 5 to 10 lakh from many of them; in October 2026, 20 were arrested in Shyamoli and sentenced by a mobile court <sup>[N54](#n54)</sup>. **Protection:** pay no one at the centre; BOESL says to avoid any transaction <sup>[4](#o4)</sup>.
+Women gather in Dhaka's Technical area for BOESL's free Jordan service, and cheats there took as much as Tk 5 to 10 lakh from many of them; in October 2026, 20 were arrested in Shyamoli and sentenced by a mobile court <sup>[N55](#n55)</sup>. **Protection:** pay no one at the centre; BOESL says to avoid any transaction <sup>[4](#o4)</sup>.
 
 <a id="fake-jordan-factory-jobs"></a>
 
 ##### Fake Jordan factory jobs
 
-In June 2026 the CID arrested three people of Surah Travels and Traders, Uttar Badda, Dhaka, an unlicensed travel agency that advertised on Facebook, forged the name, logo and seal of Jerash Garments of Amman, and took Tk 2 to 2.5 lakh per person; 55 passports and contracts on stamp paper were seized <sup>[N55](#n55), [N56](#n56), [N57](#n57)</sup>. The factory itself complained through the Embassy <sup>[N56](#n56)</sup>. **Protection:** check the agency on OEP and the permission letter ([Step 1, item 6: If a private agency offers the job, check the agency and the job order](#step-1-find-a-real-job-item-6)); a real BOESL job is on boesl.gov.bd <sup>[51](#o51), [N5](#n5)</sup>.
+In June 2026 the CID arrested three people of Surah Travels and Traders, Uttar Badda, Dhaka, an unlicensed travel agency that advertised on Facebook, forged the name, logo and seal of Jerash Garments of Amman, and took Tk 2 to 2.5 lakh per person; 55 passports and contracts on stamp paper were seized <sup>[N56](#n56), [N57](#n57), [N58](#n58)</sup>. The factory itself complained through the Embassy <sup>[N57](#n57)</sup>. **Protection:** check the agency on OEP and the permission letter ([Step 1, item 6: If a private agency offers the job, check the agency and the job order](#step-1-find-a-real-job-item-6)); a real BOESL job is on boesl.gov.bd <sup>[51](#o51), [N5](#n5)</sup>.
 
 <a id="unlicensed-agency-cancelled-licence-or-unregistered-broker"></a>
 
@@ -956,7 +956,7 @@ Advertising overseas jobs without government or BMET approval is an offence <sup
 
 ##### Wage lower than promised
 
-Women told at BOESL they would get JD 125 to 150 were paid JD 99 to 130; others were told about Tk 20,000 and got about Tk 15,000 <sup>[N31 (2023)](#n31), [14 (2018)](#o14)</sup>. **Protection:** read the contract and the BMET letter ([Step 1, item 6: If a private agency offers the job, check the agency and the job order](#step-1-find-a-real-job-item-6); [Step 4, item 4: Read the contract before you sign](#step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-4)); complaints in Jordan are under If something goes wrong.
+Women told at BOESL they would get JD 125 to 150 were paid JD 99 to 130; others were told about Tk 20,000 and got about Tk 15,000 <sup>[N32 (2023)](#n32), [14 (2018)](#o14)</sup>. **Protection:** read the contract and the BMET letter ([Step 1, item 6: If a private agency offers the job, check the agency and the job order](#step-1-find-a-real-job-item-6); [Step 4, item 4: Read the contract before you sign](#step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-4)); complaints in Jordan are under If something goes wrong.
 
 <a id="pregnancy-tests"></a>
 
@@ -971,7 +971,7 @@ New recruits have been pregnancy-tested, which Jordan's garment exporters asked 
 
 ##### Loans at crushing interest
 
-Recruits borrowed at up to Tk 100 a day, or Tk 200 per thousand <sup>[N31 (2023)](#n31)</sup>. **Protection:** PKB's loan at 9% a year ([Step 5: Loan and the flight](#step-5-loan-and-the-flight)) <sup>[61](#o61)</sup>.
+Recruits borrowed at up to Tk 100 a day, or Tk 200 per thousand <sup>[N32 (2023)](#n32)</sup>. **Protection:** PKB's loan at 9% a year ([Step 5: Loan and the flight](#step-5-loan-and-the-flight)) <sup>[61](#o61)</sup>.
 
 <a id="tried-by-workers"></a>
 
@@ -1007,7 +1007,7 @@ Jordan's Labour Law (Law No. 8 of 1996, as amended) applies to all workers and e
 
 ##### Your contract
 
-The law requires a further copy of the contract in a foreign language for a worker who is not of an Arab nationality <sup>[31](#o31)</sup>. Garment factories use the Unified Work Contract for Migrant Workers, issued by the Jordan Garments, Accessories & Textiles Exporters Association, the Association of Owners of Factories, Workshops and Garments and the garment workers' union <sup>[N47 (2023)](#n47)</sup>. It is made in Arabic and a language you choose, in three copies: one for you, one for the employer and one kept by MOL for your work permit <sup>[N47 (2023)](#n47)</sup>. It runs 3 years from the day you arrive, and the employer pays for your residence and work permits <sup>[N47 (2023)](#n47)</sup>. You pay no fee to anyone for the job or travel except the official costs in Bangladesh (see [Who pays what](#who-pays-what)) <sup>[N47 (2023)](#n47)</sup>. The employer may move you to another of its branches in Jordan with one week's written notice, without cutting your pay <sup>[N47 (2023)](#n47)</sup>. Probation lasts at most 3 months at no less than the minimum wage, and during it the employer may end your job without notice or end-of-service pay <sup>[31](#o31)</sup>.
+The law requires a further copy of the contract in a foreign language for a worker who is not of an Arab nationality <sup>[31](#o31)</sup>. Garment factories use the Unified Work Contract for Migrant Workers, issued by the Jordan Garments, Accessories & Textiles Exporters Association, the Association of Owners of Factories, Workshops and Garments and the garment workers' union <sup>[N48 (2023)](#n48)</sup>. It is made in Arabic and a language you choose, in three copies: one for you, one for the employer and one kept by MOL for your work permit <sup>[N48 (2023)](#n48)</sup>. It runs 3 years from the day you arrive, and the employer pays for your residence and work permits <sup>[N48 (2023)](#n48)</sup>. You pay no fee to anyone for the job or travel except the official costs in Bangladesh (see [Who pays what](#who-pays-what)) <sup>[N48 (2023)](#n48)</sup>. The employer may move you to another of its branches in Jordan with one week's written notice, without cutting your pay <sup>[N48 (2023)](#n48)</sup>. Probation lasts at most 3 months at no less than the minimum wage, and during it the employer may end your job without notice or end-of-service pay <sup>[31](#o31)</sup>.
 
 <a id="pay-and-deductions"></a>
 
@@ -1017,7 +1017,7 @@ The law requires a further copy of the contract in a foreign language for a work
 
 ##### Minimum wage
 
-The national minimum wage of JD 290 a month, in force from 1 January 2025 to 31 December 2027, does not apply to garment workers, whose minimum is set by the sector CBA <sup>[71](#o71), [N58 (2024)](#n58), [N59 (2024)](#n59)</sup>. The 2025 CBA set it at JD 230 from 1 January 2025 <sup>[70](#o70)</sup>. For migrant workers this is split into at least JD 130 cash and JD 100 "in kind" for accommodation and food <sup>[N9](#n9)</sup>. Migrant workers already on JD 230 or more were excluded from the 2025 rise, while Jordanian workers on JD 230-400 got a one-off JD 10 seniority bonus in 2025 and, from 1 January 2026, JD 5 more after one year's service <sup>[N9](#n9)</sup>. The union signed the 2025 CBA without consulting its members <sup>[N9](#n9)</sup>. In practice JD 100 is taken from the JD 230 automatically, and of the January 2025 rise of JD 10 only JD 5 reached workers' cash pay <sup>[N60](#n60)</sup>. An employer paying below the minimum is fined JD 500-1,000 per case and must pay the difference; the fine doubles on each repeat <sup>[71](#o71), [31](#o31)</sup>.
+The national minimum wage of JD 290 a month, in force from 1 January 2025 to 31 December 2027, does not apply to garment workers, whose minimum is set by the sector CBA <sup>[71](#o71), [N59 (2024)](#n59), [N60 (2024)](#n60)</sup>. The 2025 CBA set it at JD 230 from 1 January 2025 <sup>[70](#o70)</sup>. For migrant workers this is split into at least JD 130 cash and JD 100 "in kind" for accommodation and food <sup>[N9](#n9)</sup>. Migrant workers already on JD 230 or more were excluded from the 2025 rise, while Jordanian workers on JD 230-400 got a one-off JD 10 seniority bonus in 2025 and, from 1 January 2026, JD 5 more after one year's service <sup>[N9](#n9)</sup>. The union signed the 2025 CBA without consulting its members <sup>[N9](#n9)</sup>. In practice JD 100 is taken from the JD 230 automatically, and of the January 2025 rise of JD 10 only JD 5 reached workers' cash pay <sup>[N61](#n61)</sup>. An employer paying below the minimum is fined JD 500-1,000 per case and must pay the difference; the fine doubles on each repeat <sup>[71](#o71), [31](#o31)</sup>.
 
 > **Need to know**
 > - What do Bangladeshi garment workers actually take home a month in 2026, with overtime, after the JD 100 food-and-housing deduction?
@@ -1027,7 +1027,7 @@ The national minimum wage of JD 290 a month, in force from 1 January 2025 to 31 
 
 ##### When and how you are paid
 
-Wages and overtime must be paid within 7 days of falling due <sup>[31](#o31)</sup>. Under the unified contract the employer pays in cash or by bank or electronic transfer, as agreed with you <sup>[N47 (2023)](#n47)</sup>. With each payment you get a payslip showing wage, allowances, deductions and overtime hours and pay, in a language you understand <sup>[N47 (2023)](#n47), [N9](#n9)</sup>. Signing a wage sheet or receipt does not waive your right to any higher amount owed <sup>[31](#o31)</sup>. If the factory has to stop work for a while for a reason beyond its control, you get full pay for the first 10 days in a year and half pay after that, up to 60 paid days a year <sup>[31](#o31)</sup>.
+Wages and overtime must be paid within 7 days of falling due <sup>[31](#o31)</sup>. Under the unified contract the employer pays in cash or by bank or electronic transfer, as agreed with you <sup>[N48 (2023)](#n48)</sup>. With each payment you get a payslip showing wage, allowances, deductions and overtime hours and pay, in a language you understand <sup>[N48 (2023)](#n48), [N9](#n9)</sup>. Signing a wage sheet or receipt does not waive your right to any higher amount owed <sup>[31](#o31)</sup>. If the factory has to stop work for a while for a reason beyond its control, you get full pay for the first 10 days in a year and half pay after that, up to 60 paid days a year <sup>[31](#o31)</sup>.
 
 > **Need to know**
 > - Does any MOL decision require garment wages to be paid electronically (bank account or e-wallet)?
@@ -1045,7 +1045,7 @@ The employer may deduct only <sup>[31](#o31), [65](#o65)</sup>:
 - debts ordered by a court;
 - fines and damages within the limits below.
 
-A fine is allowed only for an offence on the penalty list the Minister of Labour has approved, may not exceed 3 days' wage a month, and you must be heard first <sup>[31](#o31)</sup>. You can object to the labour inspector within one week of being told of a fine <sup>[31](#o31)</sup>. Deductions for tools or products you lost or damaged by your fault may not exceed 5 days' wage a month <sup>[31](#o31)</sup>. In 2024, 29% of assessed garment factories broke the wage-information and deduction rules, mostly by deducting the daycare allowance from working mothers who were absent <sup>[N9](#n9)</sup>. At Fine Apparel, a factory run by the Needle Craft group, a 21-year-old Bangladeshi worker was reportedly fined many times for missing excessive targets before she died by suicide; the factory's buyers include Under Armour, Columbia Sportswear and American Eagle Outfitters <sup>[N61 (2024)](#n61)</sup>.
+A fine is allowed only for an offence on the penalty list the Minister of Labour has approved, may not exceed 3 days' wage a month, and you must be heard first <sup>[31](#o31)</sup>. You can object to the labour inspector within one week of being told of a fine <sup>[31](#o31)</sup>. Deductions for tools or products you lost or damaged by your fault may not exceed 5 days' wage a month <sup>[31](#o31)</sup>. In 2024, 29% of assessed garment factories broke the wage-information and deduction rules, mostly by deducting the daycare allowance from working mothers who were absent <sup>[N9](#n9)</sup>. At Fine Apparel, a factory run by the Needle Craft group, a 21-year-old Bangladeshi worker was reportedly fined many times for missing excessive targets before she died by suicide; the factory's buyers include Under Armour, Columbia Sportswear and American Eagle Outfitters <sup>[N62 (2024)](#n62)</sup>.
 
 <a id="hours-rest-and-leave"></a>
 
@@ -1055,13 +1055,13 @@ A fine is allowed only for an offence on the penalty list the Minister of Labour
 
 ##### Hours and overtime
 
-At most 8 hours a day and 48 a week, not counting meal and rest breaks <sup>[31](#o31)</sup>. Overtime needs your consent and is paid at least 125% of your normal hourly wage; the unified contract says it is optional <sup>[31](#o31), [N47 (2023)](#n47)</sup>. The Labour Law sets no daily or weekly overtime limit, but the CBA caps overtime at 4 hours a day, which means at most 12 hours a day and 72 a week over six days <sup>[N9](#n9)</sup>. In 2024, 54% of assessed factories broke that cap, and migrant workers averaged 59 hours a week against 41 for Jordanians <sup>[N9](#n9)</sup>. At Fine Apparel, workers reported staying until 10pm or midnight but being paid for at most three hours' overtime <sup>[N61 (2024)](#n61)</sup>.
+At most 8 hours a day and 48 a week, not counting meal and rest breaks <sup>[31](#o31)</sup>. Overtime needs your consent and is paid at least 125% of your normal hourly wage; the unified contract says it is optional <sup>[31](#o31), [N48 (2023)](#n48)</sup>. The Labour Law sets no daily or weekly overtime limit, but the CBA caps overtime at 4 hours a day, which means at most 12 hours a day and 72 a week over six days <sup>[N9](#n9)</sup>. In 2024, 54% of assessed factories broke that cap, and migrant workers averaged 59 hours a week against 41 for Jordanians <sup>[N9](#n9)</sup>. At Fine Apparel, workers reported staying until 10pm or midnight but being paid for at most three hours' overtime <sup>[N62 (2024)](#n62)</sup>.
 
 <a id="rest-day-and-public-holidays"></a>
 
 ##### Rest day and public holidays
 
-Friday is the weekly rest day, on full pay, unless the work needs another fixed day <sup>[31](#o31), [N47 (2023)](#n47)</sup>. Work on your rest day, a religious feast or an official holiday is paid at least 150% of your normal wage <sup>[31](#o31)</sup>.
+Friday is the weekly rest day, on full pay, unless the work needs another fixed day <sup>[31](#o31), [N48 (2023)](#n48)</sup>. Work on your rest day, a religious feast or an official holiday is paid at least 150% of your normal wage <sup>[31](#o31)</sup>.
 
 > **Need to know**
 > - Which official and religious holidays must garment factories give with pay, and does the factory or MOL announce them each year?
@@ -1093,7 +1093,7 @@ MOL's heat-wave guidance covers open-air sites in direct sun at peak hours, wher
 
 ##### Housing and food
 
-Garment factories must house all their migrant workers, mostly in dormitories <sup>[N9](#n9)</sup>. The unified contract gives you three adequate meals a day, shared housing that meets Jordan's standards, and free transport if the dorm is 1 km or more from the factory <sup>[N47 (2023)](#n47)</sup>. In 2024, 66% of assessed factories broke the accommodation rules; the main failures were cleanliness and cooking space, which forces workers to cook in their rooms <sup>[N9](#n9)</sup>. Researchers describe rooms of 8 to 10 workers, a gate shut by a security guard at the 10pm curfew, and employer-appointed dorm leaders who report on workers <sup>[N60](#n60)</sup>. Women have been sent home for breaking curfew, for a relationship with a man or after being accused of theft <sup>[N60](#n60)</sup>. One Bangladeshi worker who had JD 95 a month taken for board and lodging cooked her own food because she found the canteen food poor <sup>[N60](#n60)</sup>.
+Garment factories must house all their migrant workers, mostly in dormitories <sup>[N9](#n9)</sup>. The unified contract gives you three adequate meals a day, shared housing that meets Jordan's standards, and free transport if the dorm is 1 km or more from the factory <sup>[N48 (2023)](#n48)</sup>. In 2024, 66% of assessed factories broke the accommodation rules; the main failures were cleanliness and cooking space, which forces workers to cook in their rooms <sup>[N9](#n9)</sup>. Researchers describe rooms of 8 to 10 workers, a gate shut by a security guard at the 10pm curfew, and employer-appointed dorm leaders who report on workers <sup>[N61](#n61)</sup>. Women have been sent home for breaking curfew, for a relationship with a man or after being accused of theft <sup>[N61](#n61)</sup>. One Bangladeshi worker who had JD 95 a month taken for board and lodging cooked her own food because she found the canteen food poor <sup>[N61](#n61)</sup>.
 
 > **Need to know**
 > - What are MOL's binding dormitory standards (space per worker, beds, toilets, kitchens), and where does a worker report a bad dorm?
@@ -1102,7 +1102,7 @@ Garment factories must house all their migrant workers, mostly in dormitories <s
 
 ##### Health care
 
-The employer arranges your medical checks, and in an emergency the factory's medical staff must send you to a specialist or hospital at the employer's expense <sup>[N47 (2023)](#n47)</sup>. The 2025 CBA requires a medical unit at the factory as the Labour Law sets out, and MOL says this care covers migrant workers <sup>[N9](#n9), [70](#o70)</sup>. The CBA also obliges the employer to refer you to a psychological care centre if you ask <sup>[N9](#n9)</sup>.
+The employer arranges your medical checks, and in an emergency the factory's medical staff must send you to a specialist or hospital at the employer's expense <sup>[N48 (2023)](#n48)</sup>. The 2025 CBA requires a medical unit at the factory as the Labour Law sets out, and MOL says this care covers migrant workers <sup>[N9](#n9), [70](#o70)</sup>. The CBA also obliges the employer to refer you to a psychological care centre if you ask <sup>[N9](#n9)</sup>.
 
 > **Need to know**
 > - Must garment employers give migrant workers health insurance, and which hospital treats them for illness that is not a work injury?
@@ -1111,21 +1111,21 @@ The employer arranges your medical checks, and in an emergency the factory's med
 
 #### 4.9.5 Your passport
 
-The employer may not keep your passport, residence permit or work permit <sup>[N47 (2023)](#n47)</sup>. An employer that forces anyone to work, including by keeping their travel document, is fined JD 500-1,000 <sup>[31](#o31)</sup>. Under the Passports Law anyone found holding a passport unlawfully faces 6 months to 3 years in prison and/or JD 500-1,000 <sup>[73](#o73)</sup>. Handing your own passport to someone for unlawful use carries the same penalty <sup>[73](#o73)</sup>. In practice passports are still kept: in 2024 Better Work Jordan found passport confiscation in three factories, half of all its forced-labour cases were in Aqaba, and Fine Apparel workers reported passports withheld <sup>[N9](#n9), [N61 (2024)](#n61)</sup>. Workers interviewed by Tamkeen in 2024 reported having to pay to get their passports back <sup>[N62 (2024)](#n62)</sup>. To report a kept passport, use MOL's complaint channels under If something goes wrong <sup>[17](#o17)</sup>.
+The employer may not keep your passport, residence permit or work permit <sup>[N48 (2023)](#n48)</sup>. An employer that forces anyone to work, including by keeping their travel document, is fined JD 500-1,000 <sup>[31](#o31)</sup>. Under the Passports Law anyone found holding a passport unlawfully faces 6 months to 3 years in prison and/or JD 500-1,000 <sup>[73](#o73)</sup>. Handing your own passport to someone for unlawful use carries the same penalty <sup>[73](#o73)</sup>. In practice passports are still kept: in 2024 Better Work Jordan found passport confiscation in three factories, half of all its forced-labour cases were in Aqaba, and Fine Apparel workers reported passports withheld <sup>[N9](#n9), [N62 (2024)](#n62)</sup>. Workers interviewed by Tamkeen in 2024 reported having to pay to get their passports back <sup>[N63 (2024)](#n63)</sup>. To report a kept passport, use MOL's complaint channels under If something goes wrong <sup>[17](#o17)</sup>.
 
 <a id="end-of-service-pay-and-social-security"></a>
 
 #### 4.9.6 End-of-service pay and social security
 
-The Labour Law's end-of-service pay (a month's wage per year) is only for workers outside social security <sup>[31](#o31)</sup>. The SSC covers every worker aged 16 or over regardless of nationality, so as a garment worker you are in social security instead <sup>[30](#o30)</sup>. It insures you for work injury, old age, disability, death, maternity and unemployment; your share is 7.5% of your wage and the employer's 14.25% <sup>[65](#o65)</sup>. When you leave Jordan for good, SSC pays you a lump sum: with 120 monthly contributions or fewer (10 years), it is 10% of your insured wages for each year you contributed <sup>[30](#o30), [N39](#n39)</sup>. How to claim it is under Leaving at the end of the job, item 5, and how to check your employer is paying in is under If a worker dies, is injured or loses the job, Check you are covered <sup>[1](#o1), [N63 (2021)](#n63)</sup>.
+The Labour Law's end-of-service pay (a month's wage per year) is only for workers outside social security <sup>[31](#o31)</sup>. The SSC covers every worker aged 16 or over regardless of nationality, so as a garment worker you are in social security instead <sup>[30](#o30)</sup>. It insures you for work injury, old age, disability, death, maternity and unemployment; your share is 7.5% of your wage and the employer's 14.25% <sup>[65](#o65)</sup>. When you leave Jordan for good, SSC pays you a lump sum: with 120 monthly contributions or fewer (10 years), it is 10% of your insured wages for each year you contributed <sup>[30](#o30), [N40](#n40)</sup>. How to claim it is under Leaving at the end of the job, item 5, and how to check your employer is paying in is under If a worker dies, is injured or loses the job, Check you are covered <sup>[1](#o1), [N64 (2021)](#n64)</sup>.
 
 <a id="trade-union-and-better-work-jordan"></a>
 
 #### 4.9.7 Trade union and Better Work Jordan
 
-Jordan's law allows only a single union structure and Jordan has not ratified the ILO's convention on freedom of association <sup>[N9](#n9)</sup>. For garment workers it is the General Trade Union of Workers in Textile, Garment and Clothing Industries (JTGCU) <sup>[N9](#n9)</sup>. You have the right to join it without harassment or loss of rights, and an employer may not make your job depend on not joining <sup>[N47 (2023)](#n47), [31](#o31)</sup>. Joining is optional: in 2024, 74% of factories were cited because workers signed a union form with their contract without understanding that <sup>[N9](#n9)</sup>. Each factory has a Union-Labour Committee (worker representatives who meet management), but the union does not fully represent migrant workers and struggles to communicate with them in their languages <sup>[N9](#n9)</sup>. In 2018 the union said it had four field offices taking workers' complaints <sup>[N64 (2018)](#n64)</sup>.
+Jordan's law allows only a single union structure and Jordan has not ratified the ILO's convention on freedom of association <sup>[N9](#n9)</sup>. For garment workers it is the General Trade Union of Workers in Textile, Garment and Clothing Industries (JTGCU) <sup>[N9](#n9)</sup>. You have the right to join it without harassment or loss of rights, and an employer may not make your job depend on not joining <sup>[N48 (2023)](#n48), [31](#o31)</sup>. Joining is optional: in 2024, 74% of factories were cited because workers signed a union form with their contract without understanding that <sup>[N9](#n9)</sup>. Each factory has a Union-Labour Committee (worker representatives who meet management), but the union does not fully represent migrant workers and struggles to communicate with them in their languages <sup>[N9](#n9)</sup>. In 2018 the union said it had four field offices taking workers' complaints <sup>[N65 (2018)](#n65)</sup>.
 
-Better Work Jordan has been compulsory for exporting garment factories since 2010 <sup>[N9](#n9)</sup>. It paused operations on 22 June 2025 after a funding cut, with no staff left in Jordan, and was still paused in November 2026; queries go to betterwork@ilo.org <sup>[N65](#n65), [N44](#n44)</sup>. On 9 July 2026 MOL and the ILO agreed new ILO support for the garment sector (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), [Step 6, item 8: Orientation and help](#step-6-the-first-weeks-in-jordan-item-8)) <sup>[N45](#n45)</sup>.
+Better Work Jordan has been compulsory for exporting garment factories since 2010 <sup>[N9](#n9)</sup>. It paused operations on 22 June 2025 after a funding cut, with no staff left in Jordan, and was still paused in November 2026; queries go to betterwork@ilo.org <sup>[N66](#n66), [N45](#n45)</sup>. On 9 July 2026 MOL and the ILO agreed new ILO support for the garment sector (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), [Step 6, item 8: Orientation and help](#step-6-the-first-weeks-in-jordan-item-8)) <sup>[N46](#n46)</sup>.
 
 > **Need to know**
 > - Where are the union's field offices now (Irbid, Sahab, Dulayl, Aqaba), and what are their phone or WhatsApp numbers and language support?
@@ -1139,7 +1139,7 @@ Better Work Jordan has been compulsory for exporting garment factories since 201
 
 #### 4.10.1 How long you can stay
 
-Your contract is for 3 years, but your work permit lasts one year at a time and must be renewed; each renewal runs from the date the last permit expired <sup>[N47 (2023)](#n47), [31](#o31)</sup>. The employer applies to renew at least one month before expiry <sup>[1](#o1)</sup>. The permit fee for a garment worker is JD 225 a year plus JD 50 for the Vocational and Technical Skills Development Commission <sup>[1](#o1)</sup>. The fees are paid in advance, and under the unified contract the employer pays for your work and residence permits for the whole contract, even if it ends early <sup>[1](#o1), [N47 (2023)](#n47)</sup>. If a permit is not renewed within 90 days of expiry, a late fine of 50% of the fee is added <sup>[1](#o1)</sup>. You also need an annual residence permit; not applying to renew it within a month of expiry costs JD 90 a month (JD 3 a day) <sup>[N66](#n66)</sup>. QIZ employers lodge an annual bank guarantee with MOL, JD 30,000 to 150,000 depending on their workforce, that covers workers' unpaid rights, return tickets and overstay fines caused by the employer not renewing permits <sup>[1](#o1)</sup>. In practice some factories have let permits lapse for months or years, leaving workers unable to go home without paying overstay fines <sup>[N64 (2018)](#n64)</sup>.
+Your contract is for 3 years, but your work permit lasts one year at a time and must be renewed; each renewal runs from the date the last permit expired <sup>[N48 (2023)](#n48), [31](#o31)</sup>. The employer applies to renew at least one month before expiry <sup>[1](#o1)</sup>. The permit fee for a garment worker is JD 225 a year plus JD 50 for the Vocational and Technical Skills Development Commission <sup>[1](#o1)</sup>. The fees are paid in advance, and under the unified contract the employer pays for your work and residence permits for the whole contract, even if it ends early <sup>[1](#o1), [N48 (2023)](#n48)</sup>. If a permit is not renewed within 90 days of expiry, a late fine of 50% of the fee is added <sup>[1](#o1)</sup>. You also need an annual residence permit; not applying to renew it within a month of expiry costs JD 90 a month (JD 3 a day) <sup>[N67](#n67)</sup>. QIZ employers lodge an annual bank guarantee with MOL, JD 30,000 to 150,000 depending on their workforce, that covers workers' unpaid rights, return tickets and overstay fines caused by the employer not renewing permits <sup>[1](#o1)</sup>. In practice some factories have let permits lapse for months or years, leaving workers unable to go home without paying overstay fines <sup>[N65 (2018)](#n65)</sup>.
 
 > **Need to know**
 > - How does a worker check their own work permit and residence permit expiry online, and on which MOL or MOI service?
@@ -1149,7 +1149,7 @@ Your contract is for 3 years, but your work permit lasts one year at a time and 
 
 #### 4.10.2 Leaving Jordan during the contract and going home on leave
 
-Your annual leave is under Your rights at work <sup>[31](#o31)</sup>. To leave Jordan and come back you need an exit and return visa; the procedure is under Exit and return visa <sup>[74](#o74)</sup>. The unified contract gives a ticket to Jordan and a ticket home at the end of the job, and says nothing about a ticket for leave <sup>[N47 (2023)](#n47)</sup>.
+Your annual leave is under Your rights at work <sup>[31](#o31)</sup>. To leave Jordan and come back you need an exit and return visa; the procedure is under Exit and return visa <sup>[74](#o74)</sup>. The unified contract gives a ticket to Jordan and a ticket home at the end of the job, and says nothing about a ticket for leave <sup>[N48 (2023)](#n48)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi garment worker go home on leave mid-contract, and does the factory have to agree?
@@ -1159,13 +1159,13 @@ Your annual leave is under Your rights at work <sup>[31](#o31)</sup>. To leave J
 
 #### 4.10.3 Lost passport or work permit
 
-A replacement work permit card costs JD 10 <sup>[1](#o1)</sup>. Falsely reporting your passport lost, or destroying it on purpose, is a crime with 6 months to 3 years in prison and/or JD 500-1,000 <sup>[73](#o73)</sup>. The Embassy's labour wing has handled passport renewals for garment workers; its contacts are under If something goes wrong, and a new passport or travel permit is under Going home without valid papers, [Step 1: Get a passport or travel permit](#step-1-get-a-passport-or-travel-permit) <sup>[N67 (2024)](#n67), [9](#o9)</sup>.
+A replacement work permit card costs JD 10 <sup>[1](#o1)</sup>. Falsely reporting your passport lost, or destroying it on purpose, is a crime with 6 months to 3 years in prison and/or JD 500-1,000 <sup>[73](#o73)</sup>. The Embassy's labour wing has handled passport renewals for garment workers; its contacts are under If something goes wrong, and a new passport or travel permit is under Going home without valid papers, [Step 1: Get a passport or travel permit](#step-1-get-a-passport-or-travel-permit) <sup>[N68 (2024)](#n68), [9](#o9)</sup>.
 
 <a id="bringing-your-family"></a>
 
 #### 4.10.4 Bringing your family
 
-Migrant garment workers are not allowed to bring their families or children to Jordan; for the general rules see Family residence <sup>[N60](#n60)</sup>. Having a baby in Jordan is under Having a child in Jordan, and why an asylum claim does not work is under Asylum <sup>[N68 (2019)](#n68), [N69 (2022)](#n69)</sup>.
+Migrant garment workers are not allowed to bring their families or children to Jordan; for the general rules see Family residence <sup>[N61](#n61)</sup>. Having a baby in Jordan is under Having a child in Jordan, and why an asylum claim does not work is under Asylum <sup>[N69 (2019)](#n69), [N70 (2022)](#n70)</sup>.
 
 <a id="what-can-get-you-jailed-or-deported"></a>
 
@@ -1175,13 +1175,13 @@ Migrant garment workers are not allowed to bring their families or children to J
 
 #### 4.11.1 Working without a permit or for another employer
 
-It is illegal to work without a permit, on a permit expired up to 90 days, for an employer other than the one on your permit without MOL permission, or in another job <sup>[31](#o31)</sup>. MOL orders deportation of a worker who breaks these rules, including one it finds has left their employer, and the deported worker can't be hired in Jordan again for at least 5 years <sup>[31](#o31)</sup>. The deportation is paid by the employer the worker was caught with, and anyone who employs a worker unlawfully is fined at least twice the permit fees <sup>[31](#o31)</sup>. The ministries of interior and labour and the Public Security Directorate (PSD, the national police) said in November 2025 that any worker found without a work permit or in another job is deported immediately <sup>[75](#o75)</sup>. Until 1 December 2026 a government decision (the 2026 regularisation) waives half of past permit fees and all late and overstay fines for workers in breach who put their papers right, and all past fees and fines for those who leave for good, but it excludes workers in garment and textile factories in the QIZs, development zones and free zones and holders of specialised-skills permits (see [The 2026 regularisation](#the-2026-regularisation)) <sup>[N40](#n40), [N70](#n70)</sup>. From 1 January 2027 MOL puts an electronic deportation flag on every worker who has not regularised <sup>[N70](#n70)</sup>. Any foreigner staying more than two weeks must register with the PSD, and breaking this costs JD 200 <sup>[75](#o75)</sup>. Anyone who shelters or employs a runaway domestic worker can be prosecuted, including for human trafficking <sup>[75](#o75)</sup>.
+It is illegal to work without a permit, on a permit expired up to 90 days, for an employer other than the one on your permit without MOL permission, or in another job <sup>[31](#o31)</sup>. MOL orders deportation of a worker who breaks these rules, including one it finds has left their employer, and the deported worker can't be hired in Jordan again for at least 5 years <sup>[31](#o31)</sup>. The deportation is paid by the employer the worker was caught with, and anyone who employs a worker unlawfully is fined at least twice the permit fees <sup>[31](#o31)</sup>. The ministries of interior and labour and the Public Security Directorate (PSD, the national police) said in November 2025 that any worker found without a work permit or in another job is deported immediately <sup>[75](#o75)</sup>. Until 1 December 2026 a government decision (the 2026 regularisation) waives half of past permit fees and all late and overstay fines for workers in breach who put their papers right, and all past fees and fines for those who leave for good, but it excludes workers in garment and textile factories in the QIZs, development zones and free zones and holders of specialised-skills permits (see [The 2026 regularisation](#the-2026-regularisation)) <sup>[N41](#n41), [N71](#n71)</sup>. From 1 January 2027 MOL puts an electronic deportation flag on every worker who has not regularised <sup>[N71](#n71)</sup>. Any foreigner staying more than two weeks must register with the PSD, and breaking this costs JD 200 <sup>[75](#o75)</sup>. Anyone who shelters or employs a runaway domestic worker can be prosecuted, including for human trafficking <sup>[75](#o75)</sup>.
 
 <a id="overstaying"></a>
 
 #### 4.11.2 Overstaying
 
-Not renewing your residence permit within a month of expiry costs JD 3 a day, raised from JD 1.5 in 2025; for leaving with overstay fines see Going home without valid papers <sup>[N66](#n66), [N71](#n71)</sup>.
+Not renewing your residence permit within a month of expiry costs JD 3 a day, raised from JD 1.5 in 2025; for leaving with overstay fines see Going home without valid papers <sup>[N67](#n67), [N72](#n72)</sup>.
 
 <a id="absent-from-work"></a>
 
@@ -1193,21 +1193,21 @@ Being absent without good reason for more than 10 days in a row, or more than 20
 
 #### 4.11.4 Strikes and protests
 
-A strike needs at least 14 days' notice to the employer, and is banned while the dispute is before MOL's conciliation or the labour court <sup>[31](#o31)</sup>. A worker in a banned strike is fined at least JD 50 for the first day and JD 5 a day after, and loses pay for those days <sup>[31](#o31)</sup>. After a 21-year-old Bangladeshi worker who had reportedly been fined many times at Fine Apparel took her own life, its workers struck despite the law <sup>[N61 (2024)](#n61)</sup>, and the company agreed to sack the supervisor and two male managers <sup>[N61 (2024)](#n61)</sup>. After stoppages or strikes, managements have kept paperwork showing that workers "resigned" <sup>[N9](#n9)</sup>.
+A strike needs at least 14 days' notice to the employer, and is banned while the dispute is before MOL's conciliation or the labour court <sup>[31](#o31)</sup>. A worker in a banned strike is fined at least JD 50 for the first day and JD 5 a day after, and loses pay for those days <sup>[31](#o31)</sup>. After a 21-year-old Bangladeshi worker who had reportedly been fined many times at Fine Apparel took her own life, its workers struck despite the law <sup>[N62 (2024)](#n62)</sup>, and the company agreed to sack the supervisor and two male managers <sup>[N62 (2024)](#n62)</sup>. After stoppages or strikes, managements have kept paperwork showing that workers "resigned" <sup>[N9](#n9)</sup>.
 
 <a id="drugs-and-alcohol"></a>
 
 #### 4.11.5 Drugs and alcohol
 
 - Using or holding the main drugs for your own use: 1 to 3 years in prison and JD 1,000-3,000; a first offence is not recorded as a criminal record <sup>[76](#o76)</sup>.
-- Being drunk in a public place and causing trouble: up to 3 months and/or JD 100-200 <sup>[N72](#n72)</sup>.
+- Being drunk in a public place and causing trouble: up to 3 months and/or JD 100-200 <sup>[N73](#n73)</sup>.
 - Bringing alcohol or drugs into the workplace is banned, and being found clearly drunk or drugged at work lets the employer dismiss you without notice <sup>[69](#o69), [31](#o31)</sup>.
 
 <a id="cheques-and-debts"></a>
 
 #### 4.11.6 Cheques and debts
 
-Writing a cheque in bad faith without enough money in the account: one year in prison and JD 100-200; if the cheque is later paid, a fine of 5% of its value (JD 100-5,000) <sup>[N72](#n72)</sup>.
+Writing a cheque in bad faith without enough money in the account: one year in prison and JD 100-200; if the cheque is later paid, a fine of 5% of its value (JD 100-5,000) <sup>[N73](#n73)</sup>.
 
 > **Need to know**
 > - Can an ordinary unpaid debt (for example to a shop or a co-worker) lead to a travel ban for a migrant worker?
@@ -1216,18 +1216,18 @@ Writing a cheque in bad faith without enough money in the account: one year in p
 
 #### 4.11.7 Public behaviour and relationships
 
-- An indecent act or gesture in public: up to 1 year and JD 200 <sup>[N72](#n72)</sup>.
-- Sex outside marriage (zina): 1 to 3 years, prosecuted only if a spouse or the woman's guardian complains <sup>[N72](#n72)</sup>.
-- In the dorms, a relationship with a man has got women sent home (see [Your rights at work](#your-rights-at-work)) <sup>[N60](#n60)</sup>.
+- An indecent act or gesture in public: up to 1 year and JD 200 <sup>[N73](#n73)</sup>.
+- Sex outside marriage (zina): 1 to 3 years, prosecuted only if a spouse or the woman's guardian complains <sup>[N73](#n73)</sup>.
+- In the dorms, a relationship with a man has got women sent home (see [Your rights at work](#your-rights-at-work)) <sup>[N61](#n61)</sup>.
 
 <a id="online-posts"></a>
 
 #### 4.11.8 Online posts
 
 Under the Cybercrime Law (Law 17 of 2023):
-- false news targeting national security or social peace, or insulting or defaming anyone online: at least 3 months in prison and/or JD 5,000-20,000 <sup>[N73](#n73)</sup>;
-- posts stirring strife or hatred, or showing contempt for religion: 1 to 3 years and/or JD 5,000-20,000 <sup>[N73](#n73)</sup>;
-- posting someone's private photo, recording or video to shame them: at least 3 months and JD 20,000-40,000 <sup>[N73](#n73)</sup>.
+- false news targeting national security or social peace, or insulting or defaming anyone online: at least 3 months in prison and/or JD 5,000-20,000 <sup>[N74](#n74)</sup>;
+- posts stirring strife or hatred, or showing contempt for religion: 1 to 3 years and/or JD 5,000-20,000 <sup>[N74](#n74)</sup>;
+- posting someone's private photo, recording or video to shame them: at least 3 months and JD 20,000-40,000 <sup>[N74](#n74)</sup>.
 
 <a id="false-documents"></a>
 
@@ -1251,11 +1251,11 @@ A worker deported under the Labour Law can't be recruited or employed in Jordan 
 
 You can't be dismissed or punished for complaining to the authorities <sup>[31](#o31)</sup>. Workers still fear retaliation and distrust the complaint channels inside factories <sup>[N9](#n9)</sup>. You may also leave without notice and keep your rights if the employer cuts your pay, beats, humiliates or sexually harasses you, or ignores an MOL notice to obey the law, but you must tell MOL within two weeks of leaving <sup>[31](#o31)</sup>. An employer who beats or sexually harasses workers is fined JD 2,000-5,000 <sup>[31](#o31)</sup>. Labour Law claims expire two years after they arise <sup>[31](#o31)</sup>.
 
-1. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-1"></a>**Keep proof:** you get your own copy of the contract and a payslip with every wage payment; these show what you were promised and paid <sup>[N47 (2023)](#n47)</sup>.
-2. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-2"></a>**Inside the factory:** the unified contract sends a complaint first to the factory's union labour committee, then to the union if not settled in five days; you can skip both and go straight to MOL <sup>[N47 (2023)](#n47)</sup>.
+1. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-1"></a>**Keep proof:** you get your own copy of the contract and a payslip with every wage payment; these show what you were promised and paid <sup>[N48 (2023)](#n48)</sup>.
+2. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-2"></a>**Inside the factory:** the unified contract sends a complaint first to the factory's union labour committee, then to the union if not settled in five days; you can skip both and go straight to MOL <sup>[N48 (2023)](#n48)</sup>.
 3. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-3"></a>**MOL's Hemayah ("protection") complaint platform:** file at complaint.hemayeh.jo and keep the complaint number to follow it up <sup>[17](#o17)</sup>. You can mark the complaint confidential; if you are paid below the minimum, choose "minimum wage" rather than "unpaid wages" <sup>[71](#o71)</sup>.
 
-   Hemayah was built to work in 10 languages including Bengali, and embassies, unions and NGOs can file a complaint for a worker (2022) <sup>[N74 (2022)](#n74)</sup>.
+   Hemayah was built to work in 10 languages including Bengali, and embassies, unions and NGOs can file a complaint for a worker (2022) <sup>[N75 (2022)](#n75)</sup>.
 
 4. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-4"></a>**Or call or message MOL** <sup>[17](#o17), [65](#o65)</sup>:
    - national call centre 06-5008080, 24 hours;
@@ -1265,14 +1265,14 @@ You can't be dismissed or punished for complaining to the authorities <sup>[31](
    - in person: MOL, 11 Issa Al-Naouri Street, Amman, Sunday to Thursday 8:30am-3:30pm, phone +962 6 2221020.
 5. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-5"></a>**The labour inspector** can order the employer to fix a violation within 7 days, after which the Minister can close the factory <sup>[31](#o31)</sup>.
 6. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-6"></a>**Unpaid or cut wages: the Wage Authority (in Amman) or the magistrates' court (elsewhere).** MOL's Wage Authority hears wage claims in Amman governorate: short pay, illegal deductions, late pay, unpaid overtime <sup>[77](#o77)</sup>. File while still employed, or within six months of leaving if you ended the contract; it also mediates if asked within six months <sup>[77](#o77)</sup>. You, or the union for you, file in writing, and several workers of one factory can file one claim <sup>[31](#o31)</sup>. It can add compensation up to the amount withheld <sup>[31](#o31)</sup>. If you don't attend, the case is dropped <sup>[77](#o77)</sup>. It is free, and the award is enforced like a court judgment, without instalments <sup>[77](#o77)</sup>. In 2024 it decided 354 of 368 cases <sup>[77](#o77)</sup>. Outside Amman, wage and other individual claims go to the magistrates' court (mahkamat al-sulh, the lowest court), which must decide within three months and charges no fees <sup>[31](#o31)</sup>.
-7. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-7"></a>**Dismissed unfairly:** sue within 60 days of dismissal; the court can order your job back or compensation of half a month's wage per year, at least two months' wage <sup>[31](#o31)</sup>. If a fixed-term contract is ended early by the employer, you are owed the wages for the rest of the term <sup>[31](#o31), [N47 (2023)](#n47)</sup>.
-8. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-8"></a>**Tamkeen** gives migrant workers legal advice, mediates with employers and refers cases to the Anti-Trafficking Unit; from January to November 2024 it received 153 complaints from migrant workers <sup>[N62 (2024)](#n62)</sup>. It is at Madinah Street, Building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501; info@tamkeen-jo.org <sup>[N75](#n75)</sup>.
+7. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-7"></a>**Dismissed unfairly:** sue within 60 days of dismissal; the court can order your job back or compensation of half a month's wage per year, at least two months' wage <sup>[31](#o31)</sup>. If a fixed-term contract is ended early by the employer, you are owed the wages for the rest of the term <sup>[31](#o31), [N48 (2023)](#n48)</sup>.
+8. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-8"></a>**Tamkeen** gives migrant workers legal advice, mediates with employers and refers cases to the Anti-Trafficking Unit; from January to November 2024 it received 153 complaints from migrant workers <sup>[N63 (2024)](#n63)</sup>. It is at Madinah Street, Building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501; info@tamkeen-jo.org <sup>[N76](#n76)</sup>.
 
    > **Need to know**
    > - What are Tamkeen's office hours, and does it have a Bengali interpreter?
    > - What is the Anti-Trafficking Unit's hotline?
 
-9. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-9"></a>**The Bangladesh Embassy's labour wing:** First Secretary (Labour), office +962 6 552 9192, mobile +962 7896 06415, fsamman@probashi.gov.bd <sup>[78](#o78)</sup>. In the case of Achilles Apparel, a garment company that laid off its workers in December 2023, it took up workers' complaints from November 2022 with MOL, the garment industry bodies and the union, and after about 18 months, in February 2024, handed 454 Bangladeshi workers their overdue wages and social security pay at MOL <sup>[N67 (2024)](#n67)</sup>. It also handled their work permits, passport renewals and return home; complaints to the Ministry in Dhaka are under Contacts <sup>[N67 (2024)](#n67)</sup>. Prothom Alo reported the same 454 workers as laid off in December 2023 by the factory, which it placed in Al Tajamouat near Amman and said cited business losses <sup>[N76 (2024)](#n76)</sup>. One worker said they got six months' unpaid wages, five years' earned leave and their social security money; another said many had expired or lost passports and the Embassy sorted them all out <sup>[N76 (2024)](#n76)</sup>. The labour wing said MOL, the ILO and trade unions helped, and that MOL would start sending the workers home from 4 February 2024 <sup>[N76 (2024)](#n76)</sup>.
+9. <a id="if-you-arent-paid-are-abused-or-your-passport-is-taken-item-9"></a>**The Bangladesh Embassy's labour wing:** First Secretary (Labour), office +962 6 552 9192, mobile +962 7896 06415, fsamman@probashi.gov.bd <sup>[78](#o78)</sup>. In the case of Achilles Apparel, a garment company that laid off its workers in December 2023, it took up workers' complaints from November 2022 with MOL, the garment industry bodies and the union, and after about 18 months, in February 2024, handed 454 Bangladeshi workers their overdue wages and social security pay at MOL <sup>[N68 (2024)](#n68)</sup>. It also handled their work permits, passport renewals and return home; complaints to the Ministry in Dhaka are under Contacts <sup>[N68 (2024)](#n68)</sup>. Prothom Alo reported the same 454 workers as laid off in December 2023 by the factory, which it placed in Al Tajamouat near Amman and said cited business losses <sup>[N77 (2024)](#n77)</sup>. One worker said they got six months' unpaid wages, five years' earned leave and their social security money; another said many had expired or lost passports and the Embassy sorted them all out <sup>[N77 (2024)](#n77)</sup>. The labour wing said MOL, the ILO and trade unions helped, and that MOL would start sending the workers home from 4 February 2024 <sup>[N77 (2024)](#n77)</sup>.
 
 After several factory closures, including the Aseel factory, MOL, employers and the union set up a committee in March 2024, and a legal study it commissioned recommended an early warning system so workers are paid when a factory closes <sup>[N9](#n9)</sup>.
 
@@ -1283,7 +1283,7 @@ After several factory closures, including the Aseel factory, MOL, employers and 
 
 #### 4.12.2 If you are injured or fall ill
 
-In an emergency the factory must send you to a doctor or hospital at its expense <sup>[N47 (2023)](#n47)</sup>. Work-injury treatment and pay are covered by SSC; see [If a worker dies](#if-a-worker-dies), is injured or loses the job <sup>[65](#o65)</sup>. Sick leave is under Your rights at work <sup>[31](#o31)</sup>.
+In an emergency the factory must send you to a doctor or hospital at its expense <sup>[N48 (2023)](#n48)</sup>. Work-injury treatment and pay are covered by SSC; see [If a worker dies](#if-a-worker-dies), is injured or loses the job <sup>[65](#o65)</sup>. Sick leave is under Your rights at work <sup>[31](#o31)</sup>.
 
 <a id="if-your-employer-reports-you-absent-absconding"></a>
 
@@ -1313,7 +1313,7 @@ MOL deports a worker it finds has left their employer, with a ban of at least 5 
 
 #### 4.12.4 Legal help
 
-Tamkeen gives legal advice to migrant workers (see [If you aren't paid](#if-you-arent-paid-are-abused-or-your-passport-is-taken), are abused or your passport is taken, item 8); the Welfare Board's legal help is under Contacts <sup>[N62 (2024)](#n62)</sup>.
+Tamkeen gives legal advice to migrant workers (see [If you aren't paid](#if-you-arent-paid-are-abused-or-your-passport-is-taken), are abused or your passport is taken, item 8); the Welfare Board's legal help is under Contacts <sup>[N63 (2024)](#n63)</sup>.
 
 <a id="changing-employer-or-leaving"></a>
 
@@ -1337,24 +1337,24 @@ The old permit is cancelled at the labour office with both you and the employer 
 
 ##### Notice
 
-On an open-ended contract either side gives at least one month's written notice <sup>[31](#o31)</sup>. The unified contract is fixed-term (3 years): if you leave early without one of the legal reasons under If something goes wrong, the employer can claim up to half a month's wage for each month left, and pays only part of your ticket home in proportion to the time you worked <sup>[N47 (2023)](#n47), [31](#o31)</sup>.
+On an open-ended contract either side gives at least one month's written notice <sup>[31](#o31)</sup>. The unified contract is fixed-term (3 years): if you leave early without one of the legal reasons under If something goes wrong, the employer can claim up to half a month's wage for each month left, and pays only part of your ticket home in proportion to the time you worked <sup>[N48 (2023)](#n48), [31](#o31)</sup>.
 
 <a id="if-it-is-blocked"></a>
 
 ##### If it is blocked
 
-Researchers say the system in practice makes it impossible for garment workers to change employer during their 3 years, and the ILO has urged changing the CBA so they can <sup>[N60](#n60), [N9](#n9)</sup>. If you are owed pay or are abused, use the steps under If something goes wrong; the legal reasons let you leave without notice and keep your rights <sup>[31](#o31)</sup>.
+Researchers say the system in practice makes it impossible for garment workers to change employer during their 3 years, and the ILO has urged changing the CBA so they can <sup>[N61](#n61), [N9](#n9)</sup>. If you are owed pay or are abused, use the steps under If something goes wrong; the legal reasons let you leave without notice and keep your rights <sup>[31](#o31)</sup>.
 
 <a id="leaving-at-the-end-of-the-job"></a>
 
 #### 4.13.2 Leaving at the end of the job
 
-1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Final pay:** all wages and overtime within 7 days of your last day, with housing and meals until you travel <sup>[N47 (2023)](#n47)</sup>. Unused annual leave is paid in cash <sup>[31](#o31)</sup>.
+1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Final pay:** all wages and overtime within 7 days of your last day, with housing and meals until you travel <sup>[N48 (2023)](#n48)</sup>. Unused annual leave is paid in cash <sup>[31](#o31)</sup>.
 2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**Papers:** on request the employer gives you a service certificate, certified by MOL, and returns any papers you deposited <sup>[31](#o31)</sup>.
-3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Ticket:** the employer pays your ticket home and must send you back and prove you left <sup>[N47 (2023)](#n47), [1](#o1)</sup>.
+3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Ticket:** the employer pays your ticket home and must send you back and prove you left <sup>[N48 (2023)](#n48), [1](#o1)</sup>.
 4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Cancel the permit:** the permit is cancelled at the labour office with you and the employer present; the final departure (exit without return) document costs JD 10 <sup>[1](#o1)</sup>.
-5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**Social security lump sum:** under MOL's rules SSC pays only after MOL stamps a no-objection, which costs JD 10; apply for it within 3 months of your permit expiring, or the full permit fee is charged first <sup>[1](#o1)</sup>. Holding the no-objection no longer stops you being issued a work permit in Jordan later <sup>[1](#o1)</sup>. Migrant workers have been unable to withdraw their contributions without the employer's written consent <sup>[N42](#n42)</sup>. During the 2026 regularisation period SSC also takes the claim online under "Permanent Departure from the Country with No Return", while you are still in Jordan, without a visit to MOL or prior approvals, with a form for having the money sent abroad <sup>[N77](#n77)</sup>.
-6. <a id="leaving-at-the-end-of-the-job-item-6"></a>**Fines:** late-permit and overstay fines (see [How long you can stay](#how-long-you-can-stay)) are dealt with under Going home without valid papers; what you can bring home is under Coming home <sup>[1](#o1), [N66](#n66)</sup>.
+5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**Social security lump sum:** under MOL's rules SSC pays only after MOL stamps a no-objection, which costs JD 10; apply for it within 3 months of your permit expiring, or the full permit fee is charged first <sup>[1](#o1)</sup>. Holding the no-objection no longer stops you being issued a work permit in Jordan later <sup>[1](#o1)</sup>. Migrant workers have been unable to withdraw their contributions without the employer's written consent <sup>[N43](#n43)</sup>. During the 2026 regularisation period SSC also takes the claim online under "Permanent Departure from the Country with No Return", while you are still in Jordan, without a visit to MOL or prior approvals, with a form for having the money sent abroad <sup>[N78](#n78)</sup>.
+6. <a id="leaving-at-the-end-of-the-job-item-6"></a>**Fines:** late-permit and overstay fines (see [How long you can stay](#how-long-you-can-stay)) are dealt with under Going home without valid papers; what you can bring home is under Coming home <sup>[1](#o1), [N67](#n67)</sup>.
 
 > **Need to know**
 > - Is the SSC online "permanent departure" claim still open after the 2026 regularisation period, and does it still skip MOL's no-objection?
@@ -1368,7 +1368,7 @@ Researchers say the system in practice makes it impossible for garment workers t
 - Being made to "resign" and sent home before a valid 3-year contract ends <sup>[N9](#n9)</sup>.
 - Termination papers not in your language, and final settlements wrong or missing <sup>[N9](#n9)</sup>.
 - Papers saying you were paid in full that can't be checked once you have left <sup>[N9](#n9)</sup>.
-- Being "sent home" over dorm rules, a relationship or illness <sup>[N60](#n60)</sup>.
+- Being "sent home" over dorm rules, a relationship or illness <sup>[N61](#n61)</sup>.
 
 Signing a receipt or wage sheet does not waive any higher amount owed under the law or contract, and if you ended the contract yourself, a wage claim can still be filed within six months of leaving (see [If something goes wrong](#if-something-goes-wrong)) <sup>[31](#o31), [77](#o77)</sup>.
 
@@ -1378,7 +1378,7 @@ Signing a receipt or wage sheet does not waive any higher amount owed under the 
 
 Domestic workers are housemaids, cooks, gardeners, patient companions and the like, doing household tasks such as cleaning, cooking, ironing, caring for family members, shopping for the home and gardening <sup>[3](#o3)</sup>. They are outside Jordan's Labour Law and come under Regulation No. 90 of 2009 on domestic workers, cooks, gardeners and the like, and its amendments <sup>[69](#o69), [3](#o3)</sup>. Their recruitment is run by private offices licensed under Regulation No. 63 of 2020 <sup>[79 (2020)](#o79)</sup>. MOL allows domestic workers to be recruited from six countries: Ethiopia, Ghana, Bangladesh, the Philippines, Nepal and Sri Lanka <sup>[80](#o80)</sup>.
 
-**Is the route open?** Yes on the Jordanian side: when MOL suspended the recruitment of foreign workers in almost every sector from 1 June 2026, it exempted domestic workers <sup>[N78](#n78)</sup>. Recruiting from abroad for the domestic sector is allowed for women; for men MOL applies its own conditions <sup>[1](#o1), [2](#o2)</sup>. In 2021 about 7,009 of Jordan's 52,221 documented women domestic workers were Bangladeshi, and Bangladeshis were growing in number because they cost less to recruit <sup>[N79 (2022)](#n79)</sup>. Bangladesh lets only approved agencies send women domestic workers and sets stricter age and training rules (Steps 1 to 3) <sup>[29](#o29), [81](#o81)</sup>.
+**Is the route open?** Yes on the Jordanian side: when MOL suspended the recruitment of foreign workers in almost every sector from 1 June 2026, it exempted domestic workers <sup>[N79](#n79)</sup>. Recruiting from abroad for the domestic sector is allowed for women; for men MOL applies its own conditions <sup>[1](#o1), [2](#o2)</sup>. In 2021 about 7,009 of Jordan's 52,221 documented women domestic workers were Bangladeshi, and Bangladeshis were growing in number because they cost less to recruit <sup>[N80 (2022)](#n80)</sup>. Bangladesh lets only approved agencies send women domestic workers and sets stricter age and training rules (Steps 1 to 3) <sup>[29](#o29), [81](#o81)</sup>.
 
 > **Need to know**
 > - Has BMET approved any Jordan housemaid job orders since 2025, and through which agencies?
@@ -1388,9 +1388,9 @@ Domestic workers are housemaids, cooks, gardeners, patient companions and the li
 
 ### 5.1 Who pays what
 
-The worker pays nothing in Jordan: the recruitment office and the household may not take any money from the worker or deduct recruitment costs from her wage, and the office may not work with any party that charges workers for jobs in Jordan <sup>[79 (2020)](#o79)</sup>. MOL sets the total recruitment cost for each nationality, covering the work-permit fee, tickets, the office's fee and the medical tests in both countries, and an office may not charge the household more <sup>[79 (2020)](#o79)</sup>. For a Bangladeshi worker MOL's figure is JD 2,200, or JD 1,700 when the household is exempt from the work-permit fee <sup>[80](#o80)</sup>. A household charged more can report the office to MOL's Domestic Workers Directorate, in Ministry building no. 3, Abdali, Amman <sup>[N80 (2018)](#n80), [N81 (2024)](#n81)</sup>. The household also pays the residence and work permits every year, the ticket to Jordan, and a ticket home once the worker has served at least two years <sup>[3](#o3)</sup>.
+The worker pays nothing in Jordan: the recruitment office and the household may not take any money from the worker or deduct recruitment costs from her wage, and the office may not work with any party that charges workers for jobs in Jordan <sup>[79 (2020)](#o79)</sup>. MOL sets the total recruitment cost for each nationality, covering the work-permit fee, tickets, the office's fee and the medical tests in both countries, and an office may not charge the household more <sup>[79 (2020)](#o79)</sup>. For a Bangladeshi worker MOL's figure is JD 2,200, or JD 1,700 when the household is exempt from the work-permit fee <sup>[80](#o80)</sup>. A household charged more can report the office to MOL's Domestic Workers Directorate, in Ministry building no. 3, Abdali, Amman <sup>[N81 (2018)](#n81), [N82 (2024)](#n82)</sup>. The household also pays the residence and work permits every year, the ticket to Jordan, and a ticket home once the worker has served at least two years <sup>[3](#o3)</sup>.
 
-In Bangladesh an agency approved to send women domestic workers may take no migration cost from them, and signs a pledge saying so <sup>[29](#o29), [67](#o67)</sup>. In practice women have paid village brokers: a woman from Jhenaidah paid brokers Tk 50,000, borrowed from relatives and neighbours, for a Jordan housekeeping job <sup>[N82 (2020)](#n82)</sup>.
+In Bangladesh an agency approved to send women domestic workers may take no migration cost from them, and signs a pledge saying so <sup>[29](#o29), [67](#o67)</sup>. In practice women have paid village brokers: a woman from Jhenaidah paid brokers Tk 50,000, borrowed from relatives and neighbours, for a Jordan housekeeping job <sup>[N83 (2020)](#n83)</sup>.
 
 > **Need to know**
 > - What does a Bangladeshi woman actually pay a broker for a Jordan housemaid job in 2026?
@@ -1401,7 +1401,7 @@ In Bangladesh an agency approved to send women domestic workers may take no migr
 
 ### 5.2 How a Jordanian household recruits
 
-Only through an office licensed by MOL <sup>[79 (2020)](#o79)</sup>. Licensing of new offices, frozen since 2012, reopened in May 2024 <sup>[N81 (2024)](#n81)</sup>. Each office lodges a JD 60,000 bank guarantee with MOL, which MOL can seize if the office breaks its obligations <sup>[79 (2020)](#o79)</sup>. MOL publishes each office's name, address, phone number and status (active, suspended or closed) on www.mol.gov.jo, under the expatriate labour portal <sup>[80](#o80)</sup>.
+Only through an office licensed by MOL <sup>[79 (2020)](#o79)</sup>. Licensing of new offices, frozen since 2012, reopened in May 2024 <sup>[N82 (2024)](#n82)</sup>. Each office lodges a JD 60,000 bank guarantee with MOL, which MOL can seize if the office breaks its obligations <sup>[79 (2020)](#o79)</sup>. MOL publishes each office's name, address, phone number and status (active, suspended or closed) on www.mol.gov.jo, under the expatriate labour portal <sup>[80](#o80)</sup>.
 
 1. <a id="how-a-jordanian-household-recruits-item-1"></a>**The household goes to an office** with a copy of its family book (pages 1 to 7) and a bank authorisation for the office <sup>[80](#o80)</sup>. A foreign resident must also lodge a JD 2,000 bank guarantee and give a marriage contract and residence permit copy <sup>[80](#o80)</sup>. Anyone convicted of, or sent to court for, assaulting a worker, and anyone who cannot afford to pay one, may not recruit <sup>[80](#o80)</sup>.
 2. <a id="how-a-jordanian-household-recruits-item-2"></a>**The office signs a contract with the household** on MOL's form, and must display its recruitment costs by nationality at its premises and on its website <sup>[79 (2020)](#o79)</sup>. It may recruit only through a licensed agency in a country that has an agreement or MoU with Jordan <sup>[79 (2020)](#o79)</sup>.
@@ -1488,7 +1488,7 @@ For the first 90 days after the worker enters Jordan (or 30 days after she moves
 1. <a id="step-4-check-the-job-the-employer-and-the-contract-item-1"></a>**The contract.** It must be on MOL's approved form, in Arabic and a language you understand, in four copies: one each for you, the household, MOL and the office <sup>[3](#o3)</sup>.
 2. <a id="step-4-check-the-job-the-employer-and-the-contract-item-2"></a>**The workplace.** You work only in the household's own home, and only the household head and immediate family may give you orders <sup>[3](#o3)</sup>. The office may not use you for daily labour or send you to work for anyone else <sup>[79 (2020)](#o79)</sup>.
 3. <a id="step-4-check-the-job-the-employer-and-the-contract-item-3"></a>**How long.** The recruitment contract runs two years, and the household renews your work and residence permits every year <sup>[80](#o80), [3](#o3)</sup>.
-4. <a id="step-4-check-the-job-the-employer-and-the-contract-item-4"></a>**The pay.** Your monthly wage must be paid within seven days of falling due, and you and the household each keep proof of payment <sup>[3](#o3)</sup>. Housemaids' pay is reported at USD 200 to 500 a month, and one woman was promised JD 250 <sup>[N80 (2018)](#n80), [N82 (2020)](#n82)</sup>.
+4. <a id="step-4-check-the-job-the-employer-and-the-contract-item-4"></a>**The pay.** Your monthly wage must be paid within seven days of falling due, and you and the household each keep proof of payment <sup>[3](#o3)</sup>. Housemaids' pay is reported at USD 200 to 500 a month, and one woman was promised JD 250 <sup>[N81 (2018)](#n81), [N83 (2020)](#n83)</sup>.
 5. <a id="step-4-check-the-job-the-employer-and-the-contract-item-5"></a>**The office.** Ask the agency for the Jordanian office's name and check it is "active" on MOL's list at www.mol.gov.jo (expatriate labour portal) <sup>[80](#o80)</sup>.
 
    > **Need to know**
@@ -1539,31 +1539,31 @@ For the first 90 days after the worker enters Jordan (or 30 days after she moves
 
 ##### The "housekeeping job" that is trafficking
 
-A village broker promised a woman a JD 250 housekeeping job in Jordan; in Amman she was taken from the airport, held captive and "sold" on a two-year contract to a man who sent the women in his house to hotels for sex work <sup>[N82 (2020)](#n82)</sup>. Her family went to Ain o Salish Kendra, which wrote to the foreign ministry and the ambassador, and the Embassy rescued her <sup>[N82 (2020)](#n82)</sup>. Recruitment to Jordan runs largely through unlicensed rural brokers <sup>[N82 (2020)](#n82), [N83 (2020)](#n83)</sup>.
+A village broker promised a woman a JD 250 housekeeping job in Jordan; in Amman she was taken from the airport, held captive and "sold" on a two-year contract to a man who sent the women in his house to hotels for sex work <sup>[N83 (2020)](#n83)</sup>. Her family went to Ain o Salish Kendra, which wrote to the foreign ministry and the ambassador, and the Embassy rescued her <sup>[N83 (2020)](#n83)</sup>. Recruitment to Jordan runs largely through unlicensed rural brokers <sup>[N83 (2020)](#n83), [N84 (2020)](#n84)</sup>.
 
 <a id="the-false-passport-age"></a>
 
 ##### The false passport age
 
-A 15-year-old girl whose passport said she was 27 was sent to Jordan as a housemaid through a registered agency, MH International, in 2017, and was repeatedly raped there <sup>[N84 (2018)](#n84)</sup>. Recruiting a worker under the agreed age, or with forged papers, can cost a Jordanian office its licence for good <sup>[79 (2020)](#o79)</sup>.
+A 15-year-old girl whose passport said she was 27 was sent to Jordan as a housemaid through a registered agency, MH International, in 2017, and was repeatedly raped there <sup>[N85 (2018)](#n85)</sup>. Recruiting a worker under the agreed age, or with forged papers, can cost a Jordanian office its licence for good <sup>[79 (2020)](#o79)</sup>.
 
 <a id="being-hired-out-to-other-houses"></a>
 
 ##### Being hired out to other houses
 
-Domestic workers complain of being made to work in other homes without pay <sup>[N85 (2023)](#n85)</sup>. An office may not send a worker to do daily work or to work for anyone but the household, and making her work by the day or seizing her wages can cost it its licence for good <sup>[79 (2020)](#o79)</sup>.
+Domestic workers complain of being made to work in other homes without pay <sup>[N86 (2023)](#n86)</sup>. An office may not send a worker to do daily work or to work for anyone but the household, and making her work by the day or seizing her wages can cost it its licence for good <sup>[79 (2020)](#o79)</sup>.
 
 <a id="unlicensed-recruiters-and-fake-job-adverts"></a>
 
 ##### Unlicensed recruiters and fake job adverts
 
-MOL tells households to check its website before using an office, to avoid fake recruiters' adverts <sup>[N80 (2018)](#n80)</sup>. In Bangladesh, the unlicensed Surah Travels and Traders sold Jordan jobs in a Jordanian company's name for Tk 2 to 2.5 lakh a person (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), Scams, Fake Jordan factory jobs) <sup>[N86](#n86)</sup>. Some agencies take money for residence and work permits without processing them, leaving workers undocumented and liable for overstay fines <sup>[N87](#n87)</sup>.
+MOL tells households to check its website before using an office, to avoid fake recruiters' adverts <sup>[N81 (2018)](#n81)</sup>. In Bangladesh, the unlicensed Surah Travels and Traders sold Jordan jobs in a Jordanian company's name for Tk 2 to 2.5 lakh a person (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), Scams, Fake Jordan factory jobs) <sup>[N87](#n87)</sup>. Some agencies take money for residence and work permits without processing them, leaving workers undocumented and liable for overstay fines <sup>[N88](#n88)</sup>.
 
 <a id="tried-by-workers-1"></a>
 
 #### 5.10.2 Tried by workers
 
-A passport with a false age is how the 15-year-old under Done to workers was sent, and BMET clearance needs proof that a woman domestic worker is 25 to 45 <sup>[N84 (2018)](#n84), [12](#o12)</sup>. A worker who leaves the house without the household's consent or good cause becomes liable for the contract's costs and her own ticket home <sup>[3](#o3)</sup>.
+A passport with a false age is how the 15-year-old under Done to workers was sent, and BMET clearance needs proof that a woman domestic worker is 25 to 45 <sup>[N85 (2018)](#n85), [12](#o12)</sup>. A worker who leaves the house without the household's consent or good cause becomes liable for the contract's costs and her own ticket home <sup>[3](#o3)</sup>.
 
 <a id="your-rights-at-work-1"></a>
 
@@ -1597,19 +1597,19 @@ The household must treat you with respect and give you clothing, food, drink, a 
 
 #### 5.11.4 Passport
 
-Holding someone else's passport is a crime under Jordan's Passport Law, punished with six months to three years in prison and a fine <sup>[N42](#n42), [N88 (2023)](#n88)</sup>. Passport confiscation is among the commonest complaints: 114 of the 291 complaints from women workers to the legal-aid NGO Tamkeen in 2022 <sup>[N89 (2023)](#n89)</sup>.
+Holding someone else's passport is a crime under Jordan's Passport Law, punished with six months to three years in prison and a fine <sup>[N43](#n43), [N89 (2023)](#n89)</sup>. Passport confiscation is among the commonest complaints: 114 of the 291 complaints from women workers to the legal-aid NGO Tamkeen in 2022 <sup>[N90 (2023)](#n90)</sup>.
 
 <a id="in-practice"></a>
 
 #### 5.11.5 In practice
 
-Tamkeen received over 730 complaints from domestic workers in 2020-2022, including being stopped from travelling, unpaid wages, no health care, holidays or food, being cut off from family, violence and long hours <sup>[N85 (2023)](#n85)</sup>.
+Tamkeen received over 730 complaints from domestic workers in 2020-2022, including being stopped from travelling, unpaid wages, no health care, holidays or food, being cut off from family, violence and long hours <sup>[N86 (2023)](#n86)</sup>.
 
 <a id="bringing-your-family-1"></a>
 
 ### 5.12 Bringing your family
 
-Under the 2026 regularisation (until 1 December 2026), a domestic worker who married a Jordanian and switched to a housewife's residence may get a domestic work permit again after divorce, her husband's death, or if she wants to work <sup>[N90](#n90), [N70](#n70)</sup>. Having a baby in Jordan, including the risks for an unmarried worker, is under Having a child in Jordan; the overstay, drug, cheque and online-post offences under What can get you jailed or deported, in the garment worker section, apply to domestic workers too <sup>[N68 (2019)](#n68), [N66](#n66), [76](#o76)</sup>.
+Under the 2026 regularisation (until 1 December 2026), a domestic worker who married a Jordanian and switched to a housewife's residence may get a domestic work permit again after divorce, her husband's death, or if she wants to work <sup>[N91](#n91), [N71](#n71)</sup>. Having a baby in Jordan, including the risks for an unmarried worker, is under Having a child in Jordan; the overstay, drug, cheque and online-post offences under What can get you jailed or deported, in the garment worker section, apply to domestic workers too <sup>[N69 (2019)](#n69), [N67](#n67), [76](#o76)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi domestic worker in Jordan sponsor a spouse or child, or register a baby born in Jordan?
@@ -1623,14 +1623,14 @@ Under the 2026 regularisation (until 1 December 2026), a domestic worker who mar
 #### 5.13.1 If you aren't paid or are abused
 
 1. <a id="if-you-arent-paid-or-are-abused-item-1"></a>**If you are assaulted, leave.** If the household sexually or physically assaults you or seriously violates your basic rights, you may leave at once and claim your rights <sup>[3](#o3)</sup>. A physical-abuse case is proved with a report from the Ministry of Health's forensic doctor, and on that report, or for unpaid wages, the office may move you to another household <sup>[79 (2020)](#o79)</sup>.
-2. <a id="if-you-arent-paid-or-are-abused-item-2"></a>**Complain to MOL** by phone, WhatsApp or the Hemayah platform (complaint.hemayeh.jo), as in If you aren't paid, are abused or your passport is taken, item 3 and item 4; the Embassy or an NGO can file for you <sup>[17](#o17), [N74 (2022)](#n74)</sup>. In person, MOL's citizen service centre takes domestic-worker requests: phone 06 2221258, info@mol.gov.jo, Sunday to Thursday 8:30 am to 3:30 pm <sup>[82 (2024)](#o82)</sup>.
+2. <a id="if-you-arent-paid-or-are-abused-item-2"></a>**Complain to MOL** by phone, WhatsApp or the Hemayah platform (complaint.hemayeh.jo), as in If you aren't paid, are abused or your passport is taken, item 3 and item 4; the Embassy or an NGO can file for you <sup>[17](#o17), [N75 (2022)](#n75)</sup>. In person, MOL's citizen service centre takes domestic-worker requests: phone 06 2221258, info@mol.gov.jo, Sunday to Thursday 8:30 am to 3:30 pm <sup>[82 (2024)](#o82)</sup>.
 3. <a id="if-you-arent-paid-or-are-abused-item-3"></a>**What MOL does.** It calls you and the household in, hearing you separately and in confidence <sup>[3](#o3)</sup>. A complaint about where you live leads to a visit by a male and a female inspector, with the household's consent <sup>[3](#o3)</sup>. A household found in breach gets a week to fix it, then can be barred from hiring <sup>[3](#o3)</sup>.
-4. <a id="if-you-arent-paid-or-are-abused-item-4"></a>**Trafficking.** The Ministry of Social Development's Dar Karama shelter takes trafficking victims, including people who refer themselves, and gives psychological, medical and legal help; stays are up to two months, can be extended, and do not depend on helping the police <sup>[N42](#n42)</sup>. It has 35 places, 20 of them for women, and served 133 people in 2024 <sup>[N42](#n42)</sup>. MOL and the police anti-trafficking unit run the hotline, but interpreters for Asian languages are not always there <sup>[N42](#n42)</sup>.
-5. <a id="if-you-arent-paid-or-are-abused-item-5"></a>**The Bangladesh Embassy** in Amman: +962 6 5529192/3, mission.amman@mofa.gov.bd <sup>[16](#o16)</sup>. WEWB lists a Bangladesh safe house for women in Jordan <sup>[83](#o83)</sup>, but the state minister named only Riyadh, Jeddah and Muscat in parliament in September 2026, so ask the Embassy before you count on one in Amman <sup>[N91](#n91)</sup>.
+4. <a id="if-you-arent-paid-or-are-abused-item-4"></a>**Trafficking.** The Ministry of Social Development's Dar Karama shelter takes trafficking victims, including people who refer themselves, and gives psychological, medical and legal help; stays are up to two months, can be extended, and do not depend on helping the police <sup>[N43](#n43)</sup>. It has 35 places, 20 of them for women, and served 133 people in 2024 <sup>[N43](#n43)</sup>. MOL and the police anti-trafficking unit run the hotline, but interpreters for Asian languages are not always there <sup>[N43](#n43)</sup>.
+5. <a id="if-you-arent-paid-or-are-abused-item-5"></a>**The Bangladesh Embassy** in Amman: +962 6 5529192/3, mission.amman@mofa.gov.bd <sup>[16](#o16)</sup>. WEWB lists a Bangladesh safe house for women in Jordan <sup>[83](#o83)</sup>, but the state minister named only Riyadh, Jeddah and Muscat in parliament in September 2026, so ask the Embassy before you count on one in Amman <sup>[N92](#n92)</sup>.
 6. <a id="if-you-arent-paid-or-are-abused-item-6"></a>**From Bangladesh.** Your family can ask WEWB for safe-house help, free, directly or through the district commissioner's expatriate welfare section or the District Employment and Manpower Office (DEMO); WEWB writes to the Embassy (call centre 16135; +8809610102030 from abroad) <sup>[83](#o83)</sup>. You or a close relative can report harassment to the Ministry of Expatriates' Welfare at aswelfare@probashi.gov.bd with your passport, smart card and residence permit copies and the agency's details; it is free and dealt with in 7 working days <sup>[67](#o67)</sup>.
-7. <a id="if-you-arent-paid-or-are-abused-item-7"></a>**Legal aid.** Tamkeen, Madinah Munawwarah Street, building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501 <sup>[N92](#n92)</sup>.
+7. <a id="if-you-arent-paid-or-are-abused-item-7"></a>**Legal aid.** Tamkeen, Madinah Munawwarah Street, building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501 <sup>[N93](#n93)</sup>.
 
-**What happens in practice.** Rights groups say domestic servitude victims are pressured to drop complaints against employers <sup>[N42](#n42)</sup>. Migrant victims often prefer their own embassy's shelter because they mistrust the authorities, and Jordan often lacks money for their flights home <sup>[N42](#n42)</sup>. In 2020 the ambassador said she wanted a shelter at the Embassy like those in Saudi Arabia and Oman <sup>[N83 (2020)](#n83)</sup>.
+**What happens in practice.** Rights groups say domestic servitude victims are pressured to drop complaints against employers <sup>[N43](#n43)</sup>. Migrant victims often prefer their own embassy's shelter because they mistrust the authorities, and Jordan often lacks money for their flights home <sup>[N43](#n43)</sup>. In 2020 the ambassador said she wanted a shelter at the Embassy like those in Saudi Arabia and Oman <sup>[N84 (2020)](#n84)</sup>.
 
 > **Need to know**
 > - Is the Bangladesh safe house in Amman open now; where is it, how many women can it take, and how does a worker get in?
@@ -1647,8 +1647,8 @@ The office must provide private housing for domestic workers and shelter them, b
 #### 5.13.3 If your household reports you absent ("runaway")
 
 1. <a id="if-your-household-reports-you-absent-runaway-item-1"></a>**How it works.** A household whose worker leaves gets an "escape circular" (تعميم هروب) from a police security centre, which lets it replace her on its financial receipt <sup>[82 (2024)](#o82), [80](#o80)</sup>. A false report by the household is itself a violation <sup>[3](#o3)</sup>.
-2. <a id="if-your-household-reports-you-absent-runaway-item-2"></a>**What it does to you.** You must tell the household before leaving the house <sup>[3](#o3)</sup>. Workers who leave before the contract ends are treated as illegal residents and fined, detained or deported <sup>[N42](#n42)</sup>. MOL and the police raid for runaway domestic workers and take action against anyone who employs or shelters them <sup>[N90](#n90)</sup>. About 30,000 domestic workers in Jordan are undocumented <sup>[N79 (2022)](#n79)</sup>.
-3. <a id="if-your-household-reports-you-absent-runaway-item-3"></a>**The 2026 regularisation.** Until 1 December 2026, a Cabinet decision lets domestic workers in breach, and their households, settle at half the work-permit fees for all past periods, with late-renewal fines and overstay fines waived <sup>[84](#o84), [N70](#n70)</sup>. Under it, an absent worker who has been replaced can take a permit with a new household without the old one's consent once the absence circular is lifted; one who was not replaced can do so two years after the report <sup>[N90](#n90)</sup>. A worker who wants to go home instead can leave for good with all past permit fees and fines waived (see [Leaving Jordan](#leaving-jordan)) <sup>[84](#o84)</sup>. From 1 January 2027 anyone who has not regularised gets a deportation flag, and MOL and the police deport violators they catch <sup>[N70](#n70), [84](#o84)</sup>.
+2. <a id="if-your-household-reports-you-absent-runaway-item-2"></a>**What it does to you.** You must tell the household before leaving the house <sup>[3](#o3)</sup>. Workers who leave before the contract ends are treated as illegal residents and fined, detained or deported <sup>[N43](#n43)</sup>. MOL and the police raid for runaway domestic workers and take action against anyone who employs or shelters them <sup>[N91](#n91)</sup>. About 30,000 domestic workers in Jordan are undocumented <sup>[N80 (2022)](#n80)</sup>.
+3. <a id="if-your-household-reports-you-absent-runaway-item-3"></a>**The 2026 regularisation.** Until 1 December 2026, a Cabinet decision lets domestic workers in breach, and their households, settle at half the work-permit fees for all past periods, with late-renewal fines and overstay fines waived <sup>[84](#o84), [N71](#n71)</sup>. Under it, an absent worker who has been replaced can take a permit with a new household without the old one's consent once the absence circular is lifted; one who was not replaced can do so two years after the report <sup>[N91](#n91)</sup>. A worker who wants to go home instead can leave for good with all past permit fees and fines waived (see [Leaving Jordan](#leaving-jordan)) <sup>[84](#o84)</sup>. From 1 January 2027 anyone who has not regularised gets a deportation flag, and MOL and the police deport violators they catch <sup>[N71](#n71), [84](#o84)</sup>.
 
 <a id="changing-employer-or-leaving-1"></a>
 
@@ -1658,36 +1658,36 @@ The office must provide private housing for domestic workers and shelter them, b
 
 #### 5.14.1 Changing household
 
-Women domestic workers may not move to another sector; a July 2024 rule lets men move <sup>[80](#o80), [N42](#n42)</sup>. Since June 2026, a domestic worker whose last permit expired or was cancelled more than two years ago may move to another sector without the old household's consent <sup>[N90](#n90), [84](#o84)</sup>. Within the domestic sector you can move to a new household: the new household pays the transfer cost MOL sets (JD 2,200 for a Bangladeshi, or JD 1,700 if the permit is fee-exempt) <sup>[80](#o80)</sup>. If you move in the first year of the recruitment contract with a valid permit, the office pays the old household JD 1,100 once you have been with the new household a month; in the second year it pays JD 700 if your permit is valid and JD 600 if it has expired; once a two-year contract has ended, the office owes the old household nothing <sup>[80](#o80)</sup>. A July 2024 rule created a way to change household without the old one's consent, but only four domestic workers were allowed to use it in 2024-25 <sup>[N42](#n42)</sup>.
+Women domestic workers may not move to another sector; a July 2024 rule lets men move <sup>[80](#o80), [N43](#n43)</sup>. Since June 2026, a domestic worker whose last permit expired or was cancelled more than two years ago may move to another sector without the old household's consent <sup>[N91](#n91), [84](#o84)</sup>. Within the domestic sector you can move to a new household: the new household pays the transfer cost MOL sets (JD 2,200 for a Bangladeshi, or JD 1,700 if the permit is fee-exempt) <sup>[80](#o80)</sup>. If you move in the first year of the recruitment contract with a valid permit, the office pays the old household JD 1,100 once you have been with the new household a month; in the second year it pays JD 700 if your permit is valid and JD 600 if it has expired; once a two-year contract has ended, the office owes the old household nothing <sup>[80](#o80)</sup>. A July 2024 rule created a way to change household without the old one's consent, but only four domestic workers were allowed to use it in 2024-25 <sup>[N43](#n43)</sup>.
 
 <a id="leaving-jordan"></a>
 
 #### 5.14.2 Leaving Jordan
 
 1. <a id="leaving-jordan-item-1"></a>**Settle your rights first.** At the end of the contract you and the household sign a clearance of your rights before MOL, each keeping a copy, before you leave <sup>[3](#o3)</sup>.
-2. <a id="leaving-jordan-item-2"></a>**Get MOL's clearance.** Domestic workers need a clearance certificate from MOL to leave; without permits you pay fines for the time without them <sup>[N93 (2019)](#n93)</sup>.
+2. <a id="leaving-jordan-item-2"></a>**Get MOL's clearance.** Domestic workers need a clearance certificate from MOL to leave; without permits you pay fines for the time without them <sup>[N94 (2019)](#n94)</sup>.
 3. <a id="leaving-jordan-item-3"></a>**Your ticket home** is the household's after two years' work <sup>[3](#o3)</sup>.
-4. <a id="leaving-jordan-item-4"></a>**If you are out of status.** Until 1 December 2026, a domestic worker in breach who leaves Jordan for good (exit without return) pays no past work-permit fees or fines and no overstay fines, once her file is settled <sup>[84](#o84), [N70](#n70)</sup>.
+4. <a id="leaving-jordan-item-4"></a>**If you are out of status.** Until 1 December 2026, a domestic worker in breach who leaves Jordan for good (exit without return) pays no past work-permit fees or fines and no overstay fines, once her file is settled <sup>[84](#o84), [N71](#n71)</sup>.
 
 <a id="bans-and-suspensions"></a>
 
 ### 5.15 Bans and suspensions
 
-Jordan banned recruitment from Bangladesh in 2006, reopened it for women garment workers only in 2010, and halted it again in late 2011 after abuse reports and strikes <sup>[N94 (2011)](#n94)</sup>. The Minister of Labour can open recruitment from any country or close it, giving offices up to three months to finish earlier orders <sup>[79 (2020)](#o79)</sup>. Domestic workers were left out of the June 2026 suspension <sup>[N78](#n78)</sup>.
+Jordan banned recruitment from Bangladesh in 2006, reopened it for women garment workers only in 2010, and halted it again in late 2011 after abuse reports and strikes <sup>[N95 (2011)](#n95)</sup>. The Minister of Labour can open recruitment from any country or close it, giving offices up to three months to finish earlier orders <sup>[79 (2020)](#o79)</sup>. Domestic workers were left out of the June 2026 suspension <sup>[N79](#n79)</sup>.
 
 <a id="other-work-permits"></a>
 
 ## 6 Other work permits
 
-Outside garments and households, a foreigner may work in Jordan only with the Minister of Labour's approval, in work that Jordanians cannot fill, and with a work permit obtained before being recruited or employed, valid one year or part of a year <sup>[69](#o69), [31](#o31)</sup>. Bangladeshis are about 15.9% of Jordan's estimated 1.5 million migrant workers, after Egyptians at 53.3% <sup>[N87](#n87)</sup>. Bangladesh asked Jordan in May 2025 to hire Bangladeshi men in agriculture, tourism and construction <sup>[N95](#n95)</sup>.
+Outside garments and households, a foreigner may work in Jordan only with the Minister of Labour's approval, in work that Jordanians cannot fill, and with a work permit obtained before being recruited or employed, valid one year or part of a year <sup>[69](#o69), [31](#o31)</sup>. Bangladeshis are about 15.9% of Jordan's estimated 1.5 million migrant workers, after Egyptians at 53.3% <sup>[N88](#n88)</sup>. Bangladesh asked Jordan in May 2025 to hire Bangladeshi men in agriculture, tourism and construction <sup>[N96](#n96)</sup>.
 
 <a id="is-it-open-now"></a>
 
 ### 6.1 Is it open now?
 
-**Status (9 November 2026): closed for new recruitment from abroad, except a few routes.** Since 1 June 2026 MOL has suspended recruitment of foreign workers in all sectors, exempting domestic workers, garment and textile factories and makers of their production inputs in the development zones, QIZs and free zones, and specialised-skill professions <sup>[N78](#n78)</sup>. Approvals issued before the suspension are still processed <sup>[N78](#n78)</sup>. MOL reopens a sector only when it sees a clear shortage of workers <sup>[N78](#n78)</sup>. Even before the suspension, recruitment from abroad was allowed only for zone garments, domestic workers, specialised skills, firms contracted to the Jordanian-Palestinian agricultural marketing company, and a replacement for a worker who has left Jordan for good <sup>[1](#o1), [2](#o2)</sup>.
+**Status (9 November 2026): closed for new recruitment from abroad, except a few routes.** Since 1 June 2026 MOL has suspended recruitment of foreign workers in all sectors, exempting domestic workers, garment and textile factories and makers of their production inputs in the development zones, QIZs and free zones, and specialised-skill professions <sup>[N79](#n79)</sup>. Approvals issued before the suspension are still processed <sup>[N79](#n79)</sup>. MOL reopens a sector only when it sees a clear shortage of workers <sup>[N79](#n79)</sup>. Even before the suspension, recruitment from abroad was allowed only for zone garments, domestic workers, specialised skills, firms contracted to the Jordanian-Palestinian agricultural marketing company, and a replacement for a worker who has left Jordan for good <sup>[1](#o1), [2](#o2)</sup>.
 
-So a man in Bangladesh cannot now be recruited for a new construction, farm, cleaning, bakery or petrol-station job in Jordan <sup>[N78](#n78), [1](#o1)</sup>.
+So a man in Bangladesh cannot now be recruited for a new construction, farm, cleaning, bakery or petrol-station job in Jordan <sup>[N79](#n79), [1](#o1)</sup>.
 
 > **Need to know**
 > - Does the June 2026 suspension also stop recruiting a replacement for a worker who has left Jordan?
@@ -1746,13 +1746,13 @@ Some sectors lock you in. Bakeries, domestic gas distribution, mechanical trades
 
 ### 6.5 Egyptian and Syrian competition
 
-Egyptians are the largest group of foreign workers and mostly work on farms <sup>[N87](#n87)</sup>. They can enter Jordan without a visa, and some 100,000 work in construction on farm permits <sup>[N96 (2018)](#n96)</sup>. Day labourers gather at pick-up points such as Sweileh, hoping for JD 20 to 30 a day, sometimes unpaid, and share rooms at JD 20 a month each <sup>[N88 (2023)](#n88)</sup>. Syrians, Iraqis, spouses of Jordanians and Jordanian temporary-passport holders can move between any sectors, which Bangladeshis cannot <sup>[2](#o2)</sup>.
+Egyptians are the largest group of foreign workers and mostly work on farms <sup>[N88](#n88)</sup>. They can enter Jordan without a visa, and some 100,000 work in construction on farm permits <sup>[N97 (2018)](#n97)</sup>. Day labourers gather at pick-up points such as Sweileh, hoping for JD 20 to 30 a day, sometimes unpaid, and share rooms at JD 20 a month each <sup>[N89 (2023)](#n89)</sup>. Syrians, Iraqis, spouses of Jordanians and Jordanian temporary-passport holders can move between any sectors, which Bangladeshis cannot <sup>[2](#o2)</sup>.
 
 <a id="how-men-get-these-jobs-and-what-they-pay"></a>
 
 ### 6.6 How men get these jobs, and what they pay
 
-Recruitment from abroad into these sectors is suspended (see [Is it open now?](#is-it-open-now)) <sup>[N78](#n78), [1](#o1)</sup>. Among Egyptians the trade runs on bought permits: brokers, called "simsar", sell employer-specific permits for up to JD 3,000, and the worker then finds his own work <sup>[N88 (2023)](#n88)</sup>. Farm owners inflate their needs, intermediaries sell the spare agricultural permits to workers for JD 300 to 500, and the workers move on to construction <sup>[N96 (2018)](#n96)</sup>. About 25,000 Bangladeshi men were working in Jordan in 2020 <sup>[N82 (2020)](#n82)</sup>.
+Recruitment from abroad into these sectors is suspended (see [Is it open now?](#is-it-open-now)) <sup>[N79](#n79), [1](#o1)</sup>. Among Egyptians the trade runs on bought permits: brokers, called "simsar", sell employer-specific permits for up to JD 3,000, and the worker then finds his own work <sup>[N89 (2023)](#n89)</sup>. Farm owners inflate their needs, intermediaries sell the spare agricultural permits to workers for JD 300 to 500, and the workers move on to construction <sup>[N97 (2018)](#n97)</sup>. About 25,000 Bangladeshi men were working in Jordan in 2020 <sup>[N83 (2020)](#n83)</sup>.
 
 > **Need to know**
 > - What do Bangladeshi men pay for a Jordan job in 2026, and in which sectors do they actually work?
@@ -1761,7 +1761,7 @@ Recruitment from abroad into these sectors is suspended (see [Is it open now?](#
 
 ### 6.7 Steps for a non-garment job (where one is open)
 
-1. <a id="steps-for-a-non-garment-job-where-one-is-open-item-1"></a>**Check the route is open.** Ask for the Jordanian MOL recruitment approval and check its date: only approvals issued before 1 June 2026, or jobs in the exempt sectors, can go ahead <sup>[N78](#n78)</sup>.
+1. <a id="steps-for-a-non-garment-job-where-one-is-open-item-1"></a>**Check the route is open.** Ask for the Jordanian MOL recruitment approval and check its date: only approvals issued before 1 June 2026, or jobs in the exempt sectors, can go ahead <sup>[N79](#n79)</sup>.
 2. <a id="steps-for-a-non-garment-job-where-one-is-open-item-2"></a>**Check the job is not on the closed list** (see [Professions closed to foreigners](#professions-closed-to-foreigners)) <sup>[1](#o1)</sup>.
 3. <a id="steps-for-a-non-garment-job-where-one-is-open-item-3"></a>**The employer applies to MOL** with the recruitment form, a work contract in two signed copies, a valid professional licence (or an Agriculture Directorate letter for farms), your passport copy and a Social Security statement <sup>[2](#o2)</sup>. The employer pays the permit fee in advance after approval and lodges a guarantee of JD 300 per worker for nationalities restricted by the Residence Law <sup>[2](#o2)</sup>. The approval is valid two months (four for restricted nationalities), and the permit runs from the day you enter <sup>[2](#o2)</sup>.
 4. <a id="steps-for-a-non-garment-job-where-one-is-open-item-4"></a>**Do the Bangladesh-side steps** on OEP (registration, training, the 3-day PDO, emigration clearance) as in Work visa: garment and factory worker, Steps 1 and 4 <sup>[45](#o45)</sup>.
@@ -1783,28 +1783,28 @@ Recruitment from abroad into these sectors is suspended (see [Is it open now?](#
 
 ##### The "free visa" or free permit sold in Bangladesh
 
-A "free visa" is a visa you pay a broker for that is tied to no real job and no legal right to work <sup>[N97](#n97)</sup>. In Jordan the same thing is a bought permit: workers are led to believe it lets them work anywhere, but not working for the sponsor in the permit's sector is grounds for deportation <sup>[N88 (2023)](#n88)</sup>. One Egyptian worker paid JD 2,600 and never met his employer; another paid JD 3,100 and the broker kept his passport until he repaid <sup>[N88 (2023)](#n88)</sup>. MOL has seen workers pay around JD 2,000 to come and be left without a job or permit <sup>[N98 (2017)](#n98)</sup>. The real free permit cannot be bought from Bangladesh at all: it is issued only to workers already in Jordan <sup>[1](#o1)</sup>.
+A "free visa" is a visa you pay a broker for that is tied to no real job and no legal right to work <sup>[N98](#n98)</sup>. In Jordan the same thing is a bought permit: workers are led to believe it lets them work anywhere, but not working for the sponsor in the permit's sector is grounds for deportation <sup>[N89 (2023)](#n89)</sup>. One Egyptian worker paid JD 2,600 and never met his employer; another paid JD 3,100 and the broker kept his passport until he repaid <sup>[N89 (2023)](#n89)</sup>. MOL has seen workers pay around JD 2,000 to come and be left without a job or permit <sup>[N99 (2017)](#n99)</sup>. The real free permit cannot be bought from Bangladesh at all: it is issued only to workers already in Jordan <sup>[1](#o1)</sup>.
 
 <a id="fake-jordan-jobs"></a>
 
 ##### Fake Jordan jobs
 
-Unlicensed outfits sell fake Jordan jobs, as Surah Travels and Traders did for Tk 2 to 2.5 lakh a person (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), Scams, Fake Jordan factory jobs) <sup>[N86](#n86)</sup>. Agencies may also take permit money and not process it <sup>[N87](#n87)</sup>.
+Unlicensed outfits sell fake Jordan jobs, as Surah Travels and Traders did for Tk 2 to 2.5 lakh a person (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), Scams, Fake Jordan factory jobs) <sup>[N87](#n87)</sup>. Agencies may also take permit money and not process it <sup>[N88](#n88)</sup>.
 
 <a id="tried-by-workers-2"></a>
 
 #### 6.8.2 Tried by workers
 
-Buying a farm permit and then working in construction or other jobs is common, and most foreign day labourers work outside their permit's sector or without one <sup>[N96 (2018)](#n96), [N88 (2023)](#n88)</sup>. Paying into social security does not replace a work permit <sup>[N90](#n90)</sup>. Workers caught without a valid permit, or who changed employer or trade, are deported, and from 1 January 2027 those who have not regularised are flagged for deportation <sup>[N4](#n4), [N70](#n70)</sup>.
+Buying a farm permit and then working in construction or other jobs is common, and most foreign day labourers work outside their permit's sector or without one <sup>[N97 (2018)](#n97), [N89 (2023)](#n89)</sup>. Paying into social security does not replace a work permit <sup>[N91](#n91)</sup>. Workers caught without a valid permit, or who changed employer or trade, are deported, and from 1 January 2027 those who have not regularised are flagged for deportation <sup>[N4](#n4), [N71](#n71)</sup>.
 
 <a id="where-to-get-help"></a>
 
 ### 6.9 Where to get help
 
-1. <a id="where-to-get-help-item-1"></a>**MOL:** free line 080022208, WhatsApp 06 2221020 or 06 2221239, or the Hemayah complaints platform at complaint.hemayeh.jo, which works in Bengali <sup>[65](#o65), [17](#o17), [N74 (2022)](#n74)</sup>.
-2. <a id="where-to-get-help-item-2"></a>**The 2026 regularisation** (to 1 December 2026): see [Going home without valid papers](#going-home-without-valid-papers), The 2026 regularisation <sup>[N70](#n70)</sup>.
+1. <a id="where-to-get-help-item-1"></a>**MOL:** free line 080022208, WhatsApp 06 2221020 or 06 2221239, or the Hemayah complaints platform at complaint.hemayeh.jo, which works in Bengali <sup>[65](#o65), [17](#o17), [N75 (2022)](#n75)</sup>.
+2. <a id="where-to-get-help-item-2"></a>**The 2026 regularisation** (to 1 December 2026): see [Going home without valid papers](#going-home-without-valid-papers), The 2026 regularisation <sup>[N71](#n71)</sup>.
 3. <a id="where-to-get-help-item-3"></a>**The Bangladesh Embassy** in Amman: +962 6 5529192/3, mission.amman@mofa.gov.bd <sup>[16](#o16)</sup>.
-4. <a id="where-to-get-help-item-4"></a>**Tamkeen** (legal aid): +962 6 5539501 <sup>[N92](#n92)</sup>.
+4. <a id="where-to-get-help-item-4"></a>**Tamkeen** (legal aid): +962 6 5539501 <sup>[N93](#n93)</sup>.
 5. <a id="where-to-get-help-item-5"></a>**Against the Bangladeshi agency or broker:** BMET's complaint cell, as in Work visa: domestic worker, [Step 3: Choose an approved agency](#step-3-choose-an-approved-agency) <sup>[12](#o12)</sup>.
 
 <a id="visit-visa-through-a-host-in-jordan"></a>
@@ -1865,7 +1865,7 @@ The host uploads copies of <sup>[86](#o86)</sup>:
 
 ### 7.5 Step 4: Check the approval and travel
 
-1. <a id="step-4-check-the-approval-and-travel-item-1"></a>**Print the approval notice** from the account and carry it <sup>[86](#o86), [85](#o85)</sup>. It carries no signature, because the approval is recorded electronically with the PSD, which also runs the borders, and with Jordanian embassies <sup>[88](#o88), [N99](#n99)</sup>. Since 19 March 2023 visas are issued by MOI online, not by embassies <sup>[40 (2023)](#o40)</sup>.
+1. <a id="step-4-check-the-approval-and-travel-item-1"></a>**Print the approval notice** from the account and carry it <sup>[86](#o86), [85](#o85)</sup>. It carries no signature, because the approval is recorded electronically with the PSD, which also runs the borders, and with Jordanian embassies <sup>[88](#o88), [N100](#n100)</sup>. Since 19 March 2023 visas are issued by MOI online, not by embassies <sup>[40 (2023)](#o40)</sup>.
 2. <a id="step-4-check-the-approval-and-travel-item-2"></a>**Travel within two months** of the approval: a visa issued by MOI must be used to enter within two months, one issued by a Jordanian embassy within one month <sup>[87](#o87)</sup>.
 3. <a id="step-4-check-the-approval-and-travel-item-3"></a>**Carry** a passport the Jordanian government recognises, valid at least 6 months <sup>[87](#o87), [86](#o86)</sup>.
 
@@ -1884,13 +1884,13 @@ The host uploads copies of <sup>[86](#o86)</sup>:
 
 ### 7.7 How long you can stay
 
-A visitor can be legally present up to three months after arrival (one month, plus two more if he applies for an extension), and can ask for a further three-month extension <sup>[N100 (2019)](#n100)</sup>.
+A visitor can be legally present up to three months after arrival (one month, plus two more if he applies for an extension), and can ask for a further three-month extension <sup>[N101 (2019)](#n101)</sup>.
 
 > **Need to know**
 > - How many days does a visit visa for a restricted national allow at the border (one month?), and can it be single, double or multiple entry? <sup>[34 (2024)](#o34)</sup>
-> - Where and how is a visit visa extended (police station, PSD Residence and Borders Department), at what cost, and up to how long? <sup>[N100 (2019)](#n100)</sup>
+> - Where and how is a visit visa extended (police station, PSD Residence and Borders Department), at what cost, and up to how long? <sup>[N101 (2019)](#n101)</sup>
 
-Overstaying a visit visa is fined JD 3 a day, and leaving with the fine unpaid can bar you from coming back for five years (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N99](#n99), [N20](#n20), [N100 (2019)](#n100)</sup>.
+Overstaying a visit visa is fined JD 3 a day, and leaving with the fine unpaid can bar you from coming back for five years (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N100](#n100), [N20](#n20), [N101 (2019)](#n101)</sup>.
 
 <a id="can-you-work"></a>
 
@@ -1914,8 +1914,8 @@ The decision comes by account, SMS or email <sup>[86](#o86)</sup>.
 
 **Done to visitors:**
 
-- **A visit or tourist visa sold as a job.** The Interior Minister has said that some tourists come to work and never leave <sup>[N101 (2016)](#n101)</sup>. Working on it gets you deported ([Can you work?](#can-you-work)) <sup>[75](#o75)</sup>. A real job needs a work permit (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker)) <sup>[31](#o31)</sup>.
-- **"Jordan visa" from a travel agency.** In June 2026 police arrested three men at Surah Travels and Traders, Uttar Badda, Dhaka, who took Tk 2 to 2.5 lakh each for promised Jordan jobs, using a Jordanian garment company's name and seal without its consent; it was a travel agency with no recruiting licence <sup>[N102](#n102)</sup>. The fraud came out when the company complained through the Bangladesh Embassy in Amman <sup>[N102](#n102)</sup>.
+- **A visit or tourist visa sold as a job.** The Interior Minister has said that some tourists come to work and never leave <sup>[N102 (2016)](#n102)</sup>. Working on it gets you deported ([Can you work?](#can-you-work)) <sup>[75](#o75)</sup>. A real job needs a work permit (see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker)) <sup>[31](#o31)</sup>.
+- **"Jordan visa" from a travel agency.** In June 2026 police arrested three men at Surah Travels and Traders, Uttar Badda, Dhaka, who took Tk 2 to 2.5 lakh each for promised Jordan jobs, using a Jordanian garment company's name and seal without its consent; it was a travel agency with no recruiting licence <sup>[N103](#n103)</sup>. The fraud came out when the company complained through the Bangladesh Embassy in Amman <sup>[N103](#n103)</sup>.
 
 **Tried by visitors and hosts:**
 
@@ -1946,7 +1946,7 @@ In January 2025 MOI let foreign nationals living in a GCC country (the Gulf Coop
 Three other rules from the same decision:
 
 - **Schengen or US visa holders** may enter whether or not they have used that visa <sup>[37](#o37)</sup>.
-- **Five-year visa:** "eligible travellers" get a five-year multiple-entry visa at the border crossing, up to three months a visit, without prior security clearance <sup>[N103](#n103)</sup>.
+- **Five-year visa:** "eligible travellers" get a five-year multiple-entry visa at the border crossing, up to three months a visit, without prior security clearance <sup>[N104](#n104)</sup>.
 - **Domestic workers** who travel with a Jordanian employer living in the Gulf, or with a GCC-national employer, enter with the employer and get a three-month residence at the border <sup>[37](#o37)</sup>.
 
 > **Need to know**
@@ -1959,7 +1959,7 @@ Until that is confirmed, a Bangladeshi in the Gulf follows the visit visa (or th
 
 ## 9 Tourist visa (through a Jordanian tourism office)
 
-A Bangladeshi tourist can only get a tourist visa through a licensed Jordanian tourism office, which applies to MOI for him; the office must meet the Ministry of Tourism's conditions <sup>[91](#o91)</sup>. MOI made tourism offices responsible for making sure restricted-nationality tourists leave; in 2016 it required each office bringing them to post a JD 50,000 bank guarantee <sup>[N101 (2016)](#n101)</sup>.
+A Bangladeshi tourist can only get a tourist visa through a licensed Jordanian tourism office, which applies to MOI for him; the office must meet the Ministry of Tourism's conditions <sup>[91](#o91)</sup>. MOI made tourism offices responsible for making sure restricted-nationality tourists leave; in 2016 it required each office bringing them to post a JD 50,000 bank guarantee <sup>[N102 (2016)](#n102)</sup>.
 
 <a id="cost-and-time-1"></a>
 
@@ -2003,14 +2003,14 @@ No; see the visit visa <sup>[75](#o75)</sup>.
 
 ### 9.6 Religious visits
 
-Many people from restricted countries who work in the Gulf visit Jordan as pilgrims, including to the Baptism Site on the Jordan River <sup>[N104 (2021)](#n104)</sup>. Jordan's visa types include no pilgrimage visa, so they come on a tourist or visit visa <sup>[87](#o87), [91](#o91), [86](#o86)</sup>.
+Many people from restricted countries who work in the Gulf visit Jordan as pilgrims, including to the Baptism Site on the Jordan River <sup>[N105 (2021)](#n105)</sup>. Jordan's visa types include no pilgrimage visa, so they come on a tourist or visit visa <sup>[87](#o87), [91](#o91), [86](#o86)</sup>.
 
 <a id="scams-and-help"></a>
 
 ### 9.7 Scams and help
 
-- **The tourist visa sold as a job** is the same trap as under the visit visa: working on it gets you deported <sup>[N101 (2016)](#n101), [75](#o75)</sup>.
-- **The tourism office answers for you leaving on time** <sup>[N101 (2016)](#n101)</sup>.
+- **The tourist visa sold as a job** is the same trap as under the visit visa: working on it gets you deported <sup>[N102 (2016)](#n102), [75](#o75)</sup>.
+- **The tourism office answers for you leaving on time** <sup>[N102 (2016)](#n102)</sup>.
 - **Help:** the tourism office, then MOI e-services help (see Visit visa, Where to get help) <sup>[88](#o88)</sup>.
 
 <a id="family-residence-spouse-and-children-of-a-resident"></a>
@@ -2162,34 +2162,34 @@ The charge is JD 2 per person, or JD 100 urgent for up to five (JD 15 each extra
 
 ## 14 Student visa and study residence
 
-Foreign students apply to Jordan's public universities only through the unified portal, studyinjordan.jo <sup>[N105](#n105), [N106 (2024)](#n106)</sup>. The university then applies to MOI for the visa and later the study residence; a student can't apply for the residence himself <sup>[98](#o98), [99](#o99)</sup>.
+Foreign students apply to Jordan's public universities only through the unified portal, studyinjordan.jo <sup>[N106](#n106), [N107 (2024)](#n107)</sup>. The university then applies to MOI for the visa and later the study residence; a student can't apply for the residence himself <sup>[98](#o98), [99](#o99)</sup>.
 
 <a id="who-can-apply-1"></a>
 
 ### 14.1 Who can apply
 
-- A secondary-school certificate with an equivalency from Jordan's Ministry of Education (or a document from the Bangladeshi authority), and an average of at least 50% <sup>[100 (2023)](#o100), [N106 (2024)](#n106)</sup>.
-- An admission (preliminary, conditional or final) from the university <sup>[N106 (2024)](#n106)</sup>.
+- A secondary-school certificate with an equivalency from Jordan's Ministry of Education (or a document from the Bangladeshi authority), and an average of at least 50% <sup>[100 (2023)](#o100), [N107 (2024)](#n107)</sup>.
+- An admission (preliminary, conditional or final) from the university <sup>[N107 (2024)](#n107)</sup>.
 
 <a id="cost-and-time-3"></a>
 
 ### 14.2 Cost and time
 
-- Portal application fee: JD 35, through eFawateercom <sup>[N106 (2024)](#n106)</sup>.
-- The university answers within 3 working days <sup>[N105](#n105)</sup>.
+- Portal application fee: JD 35, through eFawateercom <sup>[N107 (2024)](#n107)</sup>.
+- The university answers within 3 working days <sup>[N106](#n106)</sup>.
 - Study residence: JD 2, 14 working days <sup>[99](#o99)</sup>.
 
 > **Need to know**
-> - What are the tuition fees for international students at Jordanian public universities? (listed on studyinjordan.jo <sup>[N106 (2024)](#n106)</sup>)
+> - What are the tuition fees for international students at Jordanian public universities? (listed on studyinjordan.jo <sup>[N107 (2024)](#n107)</sup>)
 > - Do private universities admit Bangladeshis outside the portal?
 
 <a id="step-1-apply-on-studyinjordanjo"></a>
 
 ### 14.3 Step 1: Apply on studyinjordan.jo
 
-1. <a id="step-1-apply-on-studyinjordanjo-item-1"></a>**Get your HSC (Higher Secondary Certificate) equivalency** from Jordan's Ministry of Education <sup>[N106 (2024)](#n106)</sup>.
-2. <a id="step-1-apply-on-studyinjordanjo-item-2"></a>**Choose up to ten options** (universities and programmes) and upload your papers <sup>[N106 (2024)](#n106)</sup>.
-3. <a id="step-1-apply-on-studyinjordanjo-item-3"></a>**Pay JD 35** <sup>[N106 (2024)](#n106)</sup>.
+1. <a id="step-1-apply-on-studyinjordanjo-item-1"></a>**Get your HSC (Higher Secondary Certificate) equivalency** from Jordan's Ministry of Education <sup>[N107 (2024)](#n107)</sup>.
+2. <a id="step-1-apply-on-studyinjordanjo-item-2"></a>**Choose up to ten options** (universities and programmes) and upload your papers <sup>[N107 (2024)](#n107)</sup>.
+3. <a id="step-1-apply-on-studyinjordanjo-item-3"></a>**Pay JD 35** <sup>[N107 (2024)](#n107)</sup>.
 
 <a id="step-2-the-university-gets-your-visa"></a>
 
@@ -2211,13 +2211,13 @@ At the University of Jordan, for a restricted national, the expatriates office i
 
 ### 14.6 Can you work?
 
-No. Since 1 April 2025 any non-Jordanian student found working is deported, and the employer is fined at least JD 800 per student <sup>[N107](#n107)</sup>.
+No. Since 1 April 2025 any non-Jordanian student found working is deported, and the employer is fined at least JD 800 per student <sup>[N108](#n108)</sup>.
 
 <a id="scams-4"></a>
 
 ### 14.7 Scams
 
-Brokers used to charge international students large sums for admissions that were often fake; the portal requires no intermediary and no extra fee <sup>[N105](#n105), [N106 (2024)](#n106)</sup>.
+Brokers used to charge international students large sums for admissions that were often fake; the portal requires no intermediary and no extra fee <sup>[N106](#n106), [N107 (2024)](#n107)</sup>.
 
 <a id="where-to-get-help-2"></a>
 
@@ -2257,7 +2257,7 @@ Through the hospital or your own e-services account, as in Steps 1 and 3 of the 
 
 ### 15.3 Scams: claiming asylum on a medical visa
 
-Jordan has barred UNHCR (the UN refugee agency) from registering as an asylum seeker anyone who entered for treatment, and in 2015 deported Sudanese who had entered on medical visas (see [Asylum](#asylum)) <sup>[N69 (2022)](#n69), [N108 (2015)](#n108), [N109](#n109)</sup>.
+Jordan has barred UNHCR (the UN refugee agency) from registering as an asylum seeker anyone who entered for treatment, and in 2015 deported Sudanese who had entered on medical visas (see [Asylum](#asylum)) <sup>[N70 (2022)](#n70), [N109 (2015)](#n109), [N110](#n110)</sup>.
 
 <a id="investor-and-residence-by-investment"></a>
 
@@ -2283,13 +2283,13 @@ An annual residence without work needs a bank deposit of JD 20,000, or JD 10,000
 
 ### 16.3 Five-year residence through property
 
-Buying property worth at least JD 200,000, valued by the Department of Lands and Survey, gives a five-year residence; the property must be kept five years without sale or mortgage, cannot be bought from first- or second-degree relatives, and the application is due within 3 months of purchase <sup>[N110 (2024)](#n110)</sup>. The investor can then apply for his family <sup>[N110 (2024)](#n110)</sup>.
+Buying property worth at least JD 200,000, valued by the Department of Lands and Survey, gives a five-year residence; the property must be kept five years without sale or mortgage, cannot be bought from first- or second-degree relatives, and the application is due within 3 months of purchase <sup>[N111 (2024)](#n111)</sup>. The investor can then apply for his family <sup>[N111 (2024)](#n111)</sup>.
 
 <a id="citizenship-by-investment"></a>
 
 ### 16.4 Citizenship by investment
 
-One route is a USD 1,000,000 deposit in favour of the Ministry of Investment at the Central Bank for three years, without interest <sup>[N110 (2024)](#n110)</sup>.
+One route is a USD 1,000,000 deposit in favour of the Ministry of Investment at the Central Bank for three years, without interest <sup>[N111 (2024)](#n111)</sup>.
 
 > **Need to know**
 > - Which office handles the property and citizenship routes (Ministry of Investment, MOI), and what are the fees?
@@ -2321,13 +2321,13 @@ Help: MOI e-services (see Visit visa, Where to get help) <sup>[88](#o88)</sup>.
 
 ## 18 Changing visa type
 
-A one-year residence is generally issued, at MOI's discretion, only for study, work, investment or marriage to a Jordanian <sup>[N100 (2019)](#n100)</sup>. Working without a work permit, or in another job than the permit's, gets a worker deported <sup>[75](#o75)</sup>.
+A one-year residence is generally issued, at MOI's discretion, only for study, work, investment or marriage to a Jordanian <sup>[N101 (2019)](#n101)</sup>. Working without a work permit, or in another job than the permit's, gets a worker deported <sup>[75](#o75)</sup>.
 
 <a id="visit-or-tourist-visa-to-work"></a>
 
 ### 18.1 Visit or tourist visa to work
 
-Until 1 December 2026, someone who came on a tourist, study or treatment visa and never had a work permit can be regularised: the employer or household applies at MOL, and the full permit fee plus a flat JD 500 for all past years is paid (see [Going home without valid papers](#going-home-without-valid-papers), The 2026 regularisation) <sup>[N4](#n4), [N28](#n28), [N70](#n70)</sup>. From 1 January 2027 anyone who has not regularised gets a deportation flag <sup>[N70](#n70)</sup>.
+Until 1 December 2026, someone who came on a tourist, study or treatment visa and never had a work permit can be regularised: the employer or household applies at MOL, and the full permit fee plus a flat JD 500 for all past years is paid (see [Going home without valid papers](#going-home-without-valid-papers), The 2026 regularisation) <sup>[N4](#n4), [N29](#n29), [N71](#n71)</sup>. From 1 January 2027 anyone who has not regularised gets a deportation flag <sup>[N71](#n71)</sup>.
 
 > **Need to know**
 > - After 1 December 2026, can a Bangladeshi on a visit visa get a work permit without leaving Jordan?
@@ -2343,7 +2343,7 @@ Until 1 December 2026, someone who came on a tourist, study or treatment visa an
 
 ### 18.3 Student to work
 
-Students may not work while studying <sup>[N107](#n107)</sup>.
+Students may not work while studying <sup>[N108](#n108)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi graduate of a Jordanian university get a work permit without leaving?
@@ -2352,7 +2352,7 @@ Students may not work while studying <sup>[N107](#n107)</sup>.
 
 ### 18.4 Domestic worker to a company job
 
-A domestic worker may not be moved to another household without prior approval <sup>[75](#o75)</sup>. Domestic workers may not move to another sector, but since June 2026 one whose last permit expired or was cancelled more than two years ago may move to another sector without the old household's consent <sup>[80](#o80), [N90](#n90)</sup>. The domestic worker's own rules are under Work visa: domestic worker, Changing employer or leaving <sup>[80](#o80)</sup>.
+A domestic worker may not be moved to another household without prior approval <sup>[75](#o75)</sup>. Domestic workers may not move to another sector, but since June 2026 one whose last permit expired or was cancelled more than two years ago may move to another sector without the old household's consent <sup>[80](#o80), [N91](#n91)</sup>. The domestic worker's own rules are under Work visa: domestic worker, Changing employer or leaving <sup>[80](#o80)</sup>.
 
 <a id="factory-worker-to-another-employer"></a>
 
@@ -2364,17 +2364,17 @@ See Work visa: garment and factory worker, "Changing employer or leaving" <sup>[
 
 ## 19 Asylum
 
-A Bangladeshi who came to Jordan to work cannot register as an asylum seeker: since 23 January 2019, by a government decision, UNHCR may not register new asylum seekers, and the bar covers anyone who entered for work, tourism, study or medical treatment <sup>[N111](#n111), [N69 (2022)](#n69)</sup>. Jordan is not a party to the 1951 Refugee Convention and has no refugee law <sup>[N100 (2019)](#n100)</sup>.
+A Bangladeshi who came to Jordan to work cannot register as an asylum seeker: since 23 January 2019, by a government decision, UNHCR may not register new asylum seekers, and the bar covers anyone who entered for work, tourism, study or medical treatment <sup>[N112](#n112), [N70 (2022)](#n70)</sup>. Jordan is not a party to the 1951 Refugee Convention and has no refugee law <sup>[N101 (2019)](#n101)</sup>.
 
 <a id="why-it-doesnt-work"></a>
 
 ### 19.1 Why it doesn't work
 
-- **No route to settle:** Jordan's 1998 agreement with UNHCR (amended 2014) only lets an asylum seeker stay while UNHCR decides; a recognised refugee must be resettled to a third country or go home <sup>[N100 (2019)](#n100)</sup>.
-- **Thousands are stuck:** UNHCR knew of 5,500 non-Syrians who wanted to register but could not since 2019; undocumented, many risk deportation <sup>[N69 (2022)](#n69)</sup>.
-- **Deportation:** in December 2015 Jordan detained about 800 Sudanese asylum seekers to deport them, saying asylum did not apply because they had entered for medical treatment; many of those deported held UNHCR papers <sup>[N108 (2015)](#n108), [N109](#n109)</sup>.
-- **Fines and bans continue:** even refugees registered with UNHCR were charged overstay fines, now JD 3 a day, and those who leave without paying can be barred for five years <sup>[N100 (2019)](#n100), [N20](#n20)</sup>.
-- **Arrest:** a foreigner not legally present can be arrested and deported unless registered with UNHCR <sup>[N100 (2019)](#n100)</sup>.
+- **No route to settle:** Jordan's 1998 agreement with UNHCR (amended 2014) only lets an asylum seeker stay while UNHCR decides; a recognised refugee must be resettled to a third country or go home <sup>[N101 (2019)](#n101)</sup>.
+- **Thousands are stuck:** UNHCR knew of 5,500 non-Syrians who wanted to register but could not since 2019; undocumented, many risk deportation <sup>[N70 (2022)](#n70)</sup>.
+- **Deportation:** in December 2015 Jordan detained about 800 Sudanese asylum seekers to deport them, saying asylum did not apply because they had entered for medical treatment; many of those deported held UNHCR papers <sup>[N109 (2015)](#n109), [N110](#n110)</sup>.
+- **Fines and bans continue:** even refugees registered with UNHCR were charged overstay fines, now JD 3 a day, and those who leave without paying can be barred for five years <sup>[N101 (2019)](#n101), [N20](#n20)</sup>.
+- **Arrest:** a foreigner not legally present can be arrested and deported unless registered with UNHCR <sup>[N101 (2019)](#n101)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi registered with UNHCR Jordan, and what happened to them?
@@ -2383,23 +2383,23 @@ A Bangladeshi who came to Jordan to work cannot register as an asylum seeker: si
 
 ### 19.2 If you fear for your life at home
 
-UNHCR's services are free, and every registration service needs an appointment through its helpline, 06 400 8000; urban registration is at its Khalda centre in Amman <sup>[N111](#n111)</sup>. Leaving Jordan, including going home, can close a UNHCR file unless you hold an MOI exit and re-entry permit <sup>[N111](#n111)</sup>.
+UNHCR's services are free, and every registration service needs an appointment through its helpline, 06 400 8000; urban registration is at its Khalda centre in Amman <sup>[N112](#n112)</sup>. Leaving Jordan, including going home, can close a UNHCR file unless you hold an MOI exit and re-entry permit <sup>[N112](#n112)</sup>.
 
 <a id="having-a-child-in-jordan"></a>
 
 ## 20 Having a child in Jordan
 
-Jordanian nationality passes through a Jordanian father, so a baby of Bangladeshi parents born in Jordan needs a Jordanian birth certificate, Bangladeshi birth registration and passport, and a Jordanian residence <sup>[N112 (2016)](#n112), [N113](#n113), [104](#o104), [105](#o105)</sup>.
+Jordanian nationality passes through a Jordanian father, so a baby of Bangladeshi parents born in Jordan needs a Jordanian birth certificate, Bangladeshi birth registration and passport, and a Jordanian residence <sup>[N113 (2016)](#n113), [N114](#n114), [104](#o104), [105](#o105)</sup>.
 
 <a id="step-1-register-the-birth-with-the-civil-status-and-passports-department"></a>
 
 ### 20.1 Step 1: Register the birth with the Civil Status and Passports Department
 
-The Civil Status and Passports Department (CSPD, under MOI) registers every birth in Jordan <sup>[N113](#n113)</sup>.
+The Civil Status and Passports Department (CSPD, under MOI) registers every birth in Jordan <sup>[N114](#n114)</sup>.
 
-1. <a id="step-1-register-the-birth-with-the-civil-status-and-passports-department-item-1"></a>**Register within 30 days** of the birth at a CSPD office, if the parents are married <sup>[N113](#n113), [N112 (2016)](#n112)</sup>.
-2. <a id="step-1-register-the-birth-with-the-civil-status-and-passports-department-item-2"></a>**Bring** your marriage certificate (nikahnama): officials demand a marriage certificate or family book and refuse those who can't give one <sup>[N68 (2019)](#n68)</sup>.
-3. <a id="step-1-register-the-birth-with-the-civil-status-and-passports-department-item-3"></a>**Pay** JD 1 for the certificate; registering late costs JD 10, and after a year needs a court order <sup>[N112 (2016)](#n112), [N113](#n113)</sup>. Certificates are in Arabic or English <sup>[N113](#n113)</sup>.
+1. <a id="step-1-register-the-birth-with-the-civil-status-and-passports-department-item-1"></a>**Register within 30 days** of the birth at a CSPD office, if the parents are married <sup>[N114](#n114), [N113 (2016)](#n113)</sup>.
+2. <a id="step-1-register-the-birth-with-the-civil-status-and-passports-department-item-2"></a>**Bring** your marriage certificate (nikahnama): officials demand a marriage certificate or family book and refuse those who can't give one <sup>[N69 (2019)](#n69)</sup>.
+3. <a id="step-1-register-the-birth-with-the-civil-status-and-passports-department-item-3"></a>**Pay** JD 1 for the certificate; registering late costs JD 10, and after a year needs a court order <sup>[N113 (2016)](#n113), [N114](#n114)</sup>. Certificates are in Arabic or English <sup>[N114](#n114)</sup>.
 
 > **Need to know**
 > - Must a Bangladeshi nikahnama be attested and translated before CSPD accepts it?
@@ -2446,14 +2446,14 @@ The sponsor applies on MOI's e-services to add the child to his annual residence
 
 ### 20.5 If the parents are not married, or the mother is undocumented
 
-Sex outside marriage (zina) is a crime in Jordan, prosecutable when a spouse or male guardian complains to the police <sup>[N68 (2019)](#n68)</sup>. Births to unmarried mothers have no registration deadline, but Jordan treats the child as illegitimate unless the parents marry and a court confirms paternity <sup>[N113](#n113)</sup>.
+Sex outside marriage (zina) is a crime in Jordan, prosecutable when a spouse or male guardian complains to the police <sup>[N69 (2019)](#n69)</sup>. Births to unmarried mothers have no registration deadline, but Jordan treats the child as illegitimate unless the parents marry and a court confirms paternity <sup>[N114](#n114)</sup>.
 
 What happens to migrant domestic workers:
 
-- **Detention after birth:** they are particularly at risk of detention and deportation if they give birth in a Jordanian hospital <sup>[N68 (2019)](#n68)</sup>. In 2019 a hospital director said staff are not obliged to report an unmarried pregnant woman over 18 unless rape is suspected, but in some hospitals a doctor may still tell the police <sup>[N68 (2019)](#n68)</sup>. A Bangladeshi domestic worker was held in Juweideh women's prison for four and a half months for zina and gave birth there; the governor told her she would be released only if the father married her <sup>[N68 (2019)](#n68)</sup>.
-- **Separation:** detained workers risk being deported without their children, who are taken into state care by the PSD's Family Protection Department and the Ministry of Social Development, although no law requires it <sup>[N68 (2019)](#n68)</sup>. Adoption is not allowed in Jordan <sup>[N113](#n113)</sup>.
-- **Home births and no papers:** Tamkeen knew of 20 cases in two years of unmarried domestic workers who gave birth at home and could not register the child without a marriage certificate <sup>[N68 (2019)](#n68)</sup>. An unregistered child cannot get health care or school and is in effect stateless <sup>[N68 (2019)](#n68)</sup>.
-- **After return:** a Bangladeshi woman back from Jordan could not register her daughter's birth in Bangladesh or enrol her in a government primary school <sup>[N114](#n114)</sup>.
+- **Detention after birth:** they are particularly at risk of detention and deportation if they give birth in a Jordanian hospital <sup>[N69 (2019)](#n69)</sup>. In 2019 a hospital director said staff are not obliged to report an unmarried pregnant woman over 18 unless rape is suspected, but in some hospitals a doctor may still tell the police <sup>[N69 (2019)](#n69)</sup>. A Bangladeshi domestic worker was held in Juweideh women's prison for four and a half months for zina and gave birth there; the governor told her she would be released only if the father married her <sup>[N69 (2019)](#n69)</sup>.
+- **Separation:** detained workers risk being deported without their children, who are taken into state care by the PSD's Family Protection Department and the Ministry of Social Development, although no law requires it <sup>[N69 (2019)](#n69)</sup>. Adoption is not allowed in Jordan <sup>[N114](#n114)</sup>.
+- **Home births and no papers:** Tamkeen knew of 20 cases in two years of unmarried domestic workers who gave birth at home and could not register the child without a marriage certificate <sup>[N69 (2019)](#n69)</sup>. An unregistered child cannot get health care or school and is in effect stateless <sup>[N69 (2019)](#n69)</sup>.
+- **After return:** a Bangladeshi woman back from Jordan could not register her daughter's birth in Bangladesh or enrol her in a government primary school <sup>[N115](#n115)</sup>.
 
 A couple who want to marry in Jordan follow Marrying in Jordan (under Family residence) <sup>[95](#o95)</sup>.
 
@@ -2461,7 +2461,7 @@ A couple who want to marry in Jordan follow Marrying in Jordan (under Family res
 > - Does the Bangladesh Embassy register a baby born to an unmarried Bangladeshi mother, and with what papers?
 > - Can the Embassy issue a travel permit so mother and baby go home together?
 
-**Where to get help:** Tamkeen Fields for Aid, Madinah Street, Building 197, 3rd floor, offices 306-307, Amman; +962 6 553 9501; info@tamkeen-jo.org <sup>[N115](#n115)</sup>. The Bangladesh Embassy, as for the visit visa <sup>[90](#o90)</sup>.
+**Where to get help:** Tamkeen Fields for Aid, Madinah Street, Building 197, 3rd floor, offices 306-307, Amman; +962 6 553 9501; info@tamkeen-jo.org <sup>[N116](#n116)</sup>. The Bangladesh Embassy, as for the visit visa <sup>[90](#o90)</sup>.
 
 <a id="sending-money-home"></a>
 
@@ -2471,20 +2471,20 @@ A couple who want to marry in Jordan follow Marrying in Jordan (under Family res
 
 ### 21.1 Use a bank or licensed exchange house, never hundi
 
-In Jordan no one may run a money exchange business (dealing in foreign currency) without a final licence from the Board of the Central Bank of Jordan (CBJ), and a licensed exchange company may send and receive money transfers <sup>[107 (2015)](#o107)</sup>. Hundi (informal money transfer outside banks and licensed exchange houses) runs outside this licence; practising exchange business without a licence is punished with one month to one year in prison and a JD 3,000-20,000 fine, doubled for a repeat <sup>[107 (2015)](#o107)</sup>. Bangladesh Bank says that sending foreign currency outside the banking channel, by hundi or any other illegal route, is a punishable offence <sup>[N116 (2022)](#n116)</sup>. Bangladesh's Money Laundering Prevention Act 2012 counts keeping abroad money that could have been brought into Bangladesh as money smuggling, lists smuggling of local and foreign currency as an offence, and punishes money laundering with 4 to 12 years in prison and a fine of twice the money involved or up to Tk 10 lakh, whichever is more <sup>[108 (2012)](#o108)</sup>. Bangladesh's government asks workers to send money only through legal channels <sup>[45](#o45)</sup>.
+In Jordan no one may run a money exchange business (dealing in foreign currency) without a final licence from the Board of the Central Bank of Jordan (CBJ), and a licensed exchange company may send and receive money transfers <sup>[107 (2015)](#o107)</sup>. Hundi (informal money transfer outside banks and licensed exchange houses) runs outside this licence; practising exchange business without a licence is punished with one month to one year in prison and a JD 3,000-20,000 fine, doubled for a repeat <sup>[107 (2015)](#o107)</sup>. Bangladesh Bank says that sending foreign currency outside the banking channel, by hundi or any other illegal route, is a punishable offence <sup>[N117 (2022)](#n117)</sup>. Bangladesh's Money Laundering Prevention Act 2012 counts keeping abroad money that could have been brought into Bangladesh as money smuggling, lists smuggling of local and foreign currency as an offence, and punishes money laundering with 4 to 12 years in prison and a fine of twice the money involved or up to Tk 10 lakh, whichever is more <sup>[108 (2012)](#o108)</sup>. Bangladesh's government asks workers to send money only through legal channels <sup>[45](#o45)</sup>.
 
-People use hundi because it gives a better exchange rate and the family gets the money almost at once <sup>[N116 (2022)](#n116)</sup>. Money sent through a legal channel earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[109](#o109), [110](#o110)</sup>. Bangladesh Bank also acts at the receiving end: in 2022 it temporarily suspended the accounts of 480 mobile financial service agents over alleged hundi links, many of them bKash and Nagad agents <sup>[N116 (2022)](#n116)</sup>.
+People use hundi because it gives a better exchange rate and the family gets the money almost at once <sup>[N117 (2022)](#n117)</sup>. Money sent through a legal channel earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[109](#o109), [110](#o110)</sup>. Bangladesh Bank also acts at the receiving end: in 2022 it temporarily suspended the accounts of 480 mobile financial service agents over alleged hundi links, many of them bKash and Nagad agents <sup>[N117 (2022)](#n117)</sup>.
 
 You'll need:
 - For a bKash wallet: the receiver's bKash number and full name exactly as registered <sup>[109](#o109)</sup>.
 - For a bank account: your own or a relative's account in Bangladesh <sup>[111](#o111)</sup>.
 
-1. <a id="use-a-bank-or-licensed-exchange-house-never-hundi-item-1"></a>**Get your wage into your hands or your wallet.** About two-thirds of garment workers in Jordan are still paid in cash; the rest are paid into a bank account or an e-wallet (a mobile money account) <sup>[N52 (2021)](#n52)</sup>. Jordan's e-wallets work together through JoMoPay (the Jordan Mobile Payments Switch), and CliQ is Jordan's instant payment system between banks and wallets <sup>[N52 (2021)](#n52)</sup>. All migrant garment workers surveyed sent part of their wages home, 62% at least two-thirds every month, after cashing out their wages <sup>[N52 (2021)](#n52)</sup>.
-2. <a id="use-a-bank-or-licensed-exchange-house-never-hundi-item-2"></a>**Choose the channel.** To send straight into a bank account, use a bank or exchange house that has a "drawing arrangement" (a remittance agreement) with a Bangladeshi bank <sup>[111](#o111)</sup>. Dutch-Bangla Bank lists Al Alami Exchange in Jordan among its drawing-arrangement partners, and money sent by Western Union can be collected at any Dutch-Bangla Bank branch in Bangladesh <sup>[N117](#n117)</sup>. Through eFawateercom, a migrant can open a Western Union account, move money into it and send from it <sup>[N52 (2021)](#n52)</sup>. At one garment company an exchange-house representative comes to the dormitory, so workers can send money without going into town <sup>[N52 (2021)](#n52)</sup>.
+1. <a id="use-a-bank-or-licensed-exchange-house-never-hundi-item-1"></a>**Get your wage into your hands or your wallet.** About two-thirds of garment workers in Jordan are still paid in cash; the rest are paid into a bank account or an e-wallet (a mobile money account) <sup>[N53 (2021)](#n53)</sup>. Jordan's e-wallets work together through JoMoPay (the Jordan Mobile Payments Switch), and CliQ is Jordan's instant payment system between banks and wallets <sup>[N53 (2021)](#n53)</sup>. All migrant garment workers surveyed sent part of their wages home, 62% at least two-thirds every month, after cashing out their wages <sup>[N53 (2021)](#n53)</sup>.
+2. <a id="use-a-bank-or-licensed-exchange-house-never-hundi-item-2"></a>**Choose the channel.** To send straight into a bank account, use a bank or exchange house that has a "drawing arrangement" (a remittance agreement) with a Bangladeshi bank <sup>[111](#o111)</sup>. Dutch-Bangla Bank lists Al Alami Exchange in Jordan among its drawing-arrangement partners, and money sent by Western Union can be collected at any Dutch-Bangla Bank branch in Bangladesh <sup>[N118](#n118)</sup>. Through eFawateercom, a migrant can open a Western Union account, move money into it and send from it <sup>[N53 (2021)](#n53)</sup>. At one garment company an exchange-house representative comes to the dormitory, so workers can send money without going into town <sup>[N53 (2021)](#n53)</sup>.
 
    > **Need to know**
    > - Which other banks and exchange companies in Jordan have drawing arrangements with Bangladeshi banks or are bKash partners, and where does a worker see the CBJ's list of licensed exchange companies <sup>[107 (2015)](#o107)</sup>?
-   > - Can a Jordanian e-wallet (through JoMoPay or CliQ) send money directly to a bKash or Nagad account in Bangladesh <sup>[N52 (2021)](#n52)</sup>?
+   > - Can a Jordanian e-wallet (through JoMoPay or CliQ) send money directly to a bKash or Nagad account in Bangladesh <sup>[N53 (2021)](#n53)</sup>?
 3. <a id="use-a-bank-or-licensed-exchange-house-never-hundi-item-3"></a>**Send larger amounts less often: it costs less.** Across all countries, sending up to USD 200 cost 2.94% on average in April-June 2026, USD 201-500 cost 0.94%, and above USD 500 cost 0.50% <sup>[112](#o112)</sup>.
 
    > **Need to know**
@@ -2492,7 +2492,7 @@ You'll need:
 4. <a id="use-a-bank-or-licensed-exchange-house-never-hundi-item-4"></a>**Send.** If your exchange house is a bKash partner, give the receiver's bKash number and full name as registered, and hand over the cash; up to Tk 2.5 lakh per transfer <sup>[109](#o109)</sup>. Banks in Bangladesh credit remittances within 3 days at most <sup>[111](#o111)</sup>.
 
 > **Need to know**
-> - Does money used to buy Wage Earner Development Bonds (see [Saving and pension in Bangladesh](#saving-and-pension-in-bangladesh)) or US Dollar bonds, freelancing income, gifts, trade payments or donations get the 2.5% incentive, when a bank's 2025 guide says not <sup>[N118](#n118)</sup>?
+> - Does money used to buy Wage Earner Development Bonds (see [Saving and pension in Bangladesh](#saving-and-pension-in-bangladesh)) or US Dollar bonds, freelancing income, gifts, trade payments or donations get the 2.5% incentive, when a bank's 2025 guide says not <sup>[N119](#n119)</sup>?
 
 **If something goes wrong:**
 - bKash helpline: 16247, or +88-02-55663001 from a country not listed <sup>[109](#o109)</sup>.
@@ -2567,7 +2567,7 @@ You'll need <sup>[116 (2024)](#o116)</sup>:
 
 ## 22 Going home without valid papers
 
-In Jordan the fine for staying without a valid residence permit is JD 90 a month, and JD 3 a day for part of a month; it is collected when you leave, and you cannot board until it is paid <sup>[N119](#n119), [N99](#n99), [119](#o119)</sup>. Working without a valid work permit, or for another employer or in another job than the permit names, gets a worker deported <sup>[31](#o31), [75](#o75), [N70](#n70)</sup>. Until 1 December 2026 a Cabinet decision lets workers in breach leave Jordan for good without paying past work-permit fees and fines; garment workers in the QIZs, development zones and free zones are left out (see [Going home without valid papers](#going-home-without-valid-papers), The 2026 regularisation) <sup>[N41](#n41), [32](#o32), [N40](#n40)</sup>.
+In Jordan the fine for staying without a valid residence permit is JD 90 a month, and JD 3 a day for part of a month; it is collected when you leave, and you cannot board until it is paid <sup>[N120](#n120), [N100](#n100), [119](#o119)</sup>. Working without a valid work permit, or for another employer or in another job than the permit names, gets a worker deported <sup>[31](#o31), [75](#o75), [N71](#n71)</sup>. Until 1 December 2026 a Cabinet decision lets workers in breach leave Jordan for good without paying past work-permit fees and fines; garment workers in the QIZs, development zones and free zones are left out (see [Going home without valid papers](#going-home-without-valid-papers), The 2026 regularisation) <sup>[N42](#n42), [32](#o32), [N41](#n41)</sup>.
 
 <a id="help-from-bangladesh"></a>
 
@@ -2585,37 +2585,37 @@ The family can also call WEWB's Probash-Bondhu call centre: 16135 in Bangladesh,
 
 ### 22.2 The 2026 regularisation
 
-Jordan's Cabinet decided on 8 June 2026, and the Labour Minister announced on 14 June, a period for workers of all nationalities in breach of the labour and residence laws to put their status right or leave, running to 30 September 2026 <sup>[N41](#n41), [N40](#n40)</sup>. On 6 October 2026 the Cabinet extended it to 1 December 2026 for workers in all sectors, domestic workers included, who came to Jordan to work and held a work permit before <sup>[N41](#n41)</sup>. The extension also applies in the Aqaba Special Economic Zone <sup>[N41](#n41)</sup>. MOL said about 49,000 workers in breach were registered with it; by 20 August it had issued or renewed about 64,000 work permits, and about 2,400 workers had left Jordan for good <sup>[N120](#n120), [N121](#n121)</sup>.
+Jordan's Cabinet decided on 8 June 2026, and the Labour Minister announced on 14 June, a period for workers of all nationalities in breach of the labour and residence laws to put their status right or leave, running to 30 September 2026 <sup>[N42](#n42), [N41](#n41)</sup>. On 6 October 2026 the Cabinet extended it to 1 December 2026 for workers in all sectors, domestic workers included, who came to Jordan to work and held a work permit before <sup>[N42](#n42)</sup>. The extension also applies in the Aqaba Special Economic Zone <sup>[N42](#n42)</sup>. MOL said about 49,000 workers in breach were registered with it; by 20 August it had issued or renewed about 64,000 work permits, and about 2,400 workers had left Jordan for good <sup>[N121](#n121), [N122](#n122)</sup>.
 
 > **Need to know**
 > - Did the Cabinet extend the regularisation past 1 December 2026, or did the 1 January 2027 deportation flag take effect?
 
 **If you leave for good ("exit without return"):**
-- All work-permit fees and fines for past periods are waived up to the day you leave <sup>[32](#o32), [N40](#n40)</sup>.
+- All work-permit fees and fines for past periods are waived up to the day you leave <sup>[32](#o32), [N41](#n41)</sup>.
 - 100% of residence overstay fines are waived, including for domestic workers, provided your file is settled <sup>[32](#o32)</sup>.
-- You can draw your SSC money directly (see [If you lose the job](#if-you-lose-the-job)) <sup>[N40](#n40)</sup>.
-- MOL said a worker who leaves in the period pays nothing and only has to buy a ticket and leave <sup>[N122](#n122)</sup>.
-- The cost: you cannot come back to Jordan for five years <sup>[N120](#n120)</sup>.
+- You can draw your SSC money directly (see [If you lose the job](#if-you-lose-the-job)) <sup>[N41](#n41)</sup>.
+- MOL said a worker who leaves in the period pays nothing and only has to buy a ticket and leave <sup>[N123](#n123)</sup>.
+- The cost: you cannot come back to Jordan for five years <sup>[N121](#n121)</sup>.
 
 **If you stay and regularise:**
 - 50% off the work-permit fees for all past periods, and 100% of late fines (for renewing an expired permit or moving employer) and residence overstay fines waived <sup>[32](#o32)</sup>.
-- You pay the fee for the current year's permit <sup>[N40](#n40)</sup>.
-- Someone who came on a tourist, study or treatment visa and never had a work permit gets a one-year permit by paying the full permit fee plus JD 500 for all past periods; the employer or household applies at MOL <sup>[N41](#n41), [N28](#n28)</sup>.
-- A worker reported as a runaway (absconding) can use the decision without the old employer's approval if the work permit expired more than a year ago <sup>[N40](#n40)</sup>.
-- No clearance letter from the old employer is needed to move when the permit has expired or been cancelled <sup>[N40](#n40)</sup>.
-- Workers recruited from abroad who entered Jordan after 25 February 2025 may not use it to move to another sector <sup>[N40](#n40)</sup>.
+- You pay the fee for the current year's permit <sup>[N41](#n41)</sup>.
+- Someone who came on a tourist, study or treatment visa and never had a work permit gets a one-year permit by paying the full permit fee plus JD 500 for all past periods; the employer or household applies at MOL <sup>[N42](#n42), [N29](#n29)</sup>.
+- A worker reported as a runaway (absconding) can use the decision without the old employer's approval if the work permit expired more than a year ago <sup>[N41](#n41)</sup>.
+- No clearance letter from the old employer is needed to move when the permit has expired or been cancelled <sup>[N41](#n41)</sup>.
+- Workers recruited from abroad who entered Jordan after 25 February 2025 may not use it to move to another sector <sup>[N41](#n41)</sup>.
 
-**Who is left out:** non-Jordanian workers in garment and textile factories in the QIZs, development zones and free zones, and holders of specialised-skills permits <sup>[N40](#n40)</sup>. Garment workers from those zones whose permit expired or was cancelled two or more years ago may move to any employer without a clearance <sup>[N40](#n40)</sup>.
+**Who is left out:** non-Jordanian workers in garment and textile factories in the QIZs, development zones and free zones, and holders of specialised-skills permits <sup>[N41](#n41)</sup>. Garment workers from those zones whose permit expired or was cancelled two or more years ago may move to any employer without a clearance <sup>[N41](#n41)</sup>.
 
 > **Need to know**
-> - Can a garment worker from a QIZ factory whose permit lapsed less than two years ago use the exit-without-return waiver, given that the decision excludes the QIZ garment sector <sup>[N40](#n40), [32](#o32)</sup>?
-> - Does the October 2026 extension, which names workers "in all sectors", keep the exclusion of QIZ garment workers <sup>[N41](#n41), [N40](#n40)</sup>?
-> - Does the extension's coverage of the Aqaba Special Economic Zone include garment workers in Aqaba's factories <sup>[N41](#n41), [N40](#n40)</sup>?
+> - Can a garment worker from a QIZ factory whose permit lapsed less than two years ago use the exit-without-return waiver, given that the decision excludes the QIZ garment sector <sup>[N41](#n41), [32](#o32)</sup>?
+> - Does the October 2026 extension, which names workers "in all sectors", keep the exclusion of QIZ garment workers <sup>[N42](#n42), [N41](#n41)</sup>?
+> - Does the extension's coverage of the Aqaba Special Economic Zone include garment workers in Aqaba's factories <sup>[N42](#n42), [N41](#n41)</sup>?
 > - Which office does a worker go to, with which papers, to have the file "settled" before flying, and does the Embassy help <sup>[32](#o32)</sup>?
 
-**After the deadline:** the Cabinet decision provides for catching and deporting any worker who has not regularised after 1 January 2027, and from that date MOL puts an electronic deportation flag on every such worker <sup>[N41](#n41), [N70](#n70)</sup>. The flag blocks any renewal until all past fines and fees are paid in full, and an employer who then wants to keep the worker must apply to MOL and pay JD 5,000 to lift it <sup>[N120](#n120), [N123](#n123)</sup>. The flag bars entry to Jordan for 5 years <sup>[N122](#n122)</sup>.
+**After the deadline:** the Cabinet decision provides for catching and deporting any worker who has not regularised after 1 January 2027, and from that date MOL puts an electronic deportation flag on every such worker <sup>[N42](#n42), [N71](#n71)</sup>. The flag blocks any renewal until all past fines and fees are paid in full, and an employer who then wants to keep the worker must apply to MOL and pay JD 5,000 to lift it <sup>[N121](#n121), [N124](#n124)</sup>. The flag bars entry to Jordan for 5 years <sup>[N123](#n123)</sup>.
 
-**Scams:** on 2 June 2026, before the decision, the Embassy said it had no news of any general amnesty, told people not to believe false news or fraudulent campaigns, and told them to follow its website and Facebook page <sup>[N124](#n124)</sup>. When the decision came, the Embassy told workers to be careful of fraud and to come to the mission for help <sup>[N125](#n125)</sup>.
+**Scams:** on 2 June 2026, before the decision, the Embassy said it had no news of any general amnesty, told people not to believe false news or fraudulent campaigns, and told them to follow its website and Facebook page <sup>[N125](#n125)</sup>. When the decision came, the Embassy told workers to be careful of fraud and to come to the mission for help <sup>[N126](#n126)</sup>.
 
 <a id="step-1-get-a-passport-or-travel-permit"></a>
 
@@ -2632,9 +2632,9 @@ With a valid passport, go to [Step 2: Settle residence and work-permit fines](#s
 
 ### 22.4 Step 2: Settle residence and work-permit fines
 
-1. <a id="step-2-settle-residence-and-work-permit-fines-item-1"></a>**Know what you owe in residence fines.** A foreigner who entered legally but has no temporary residence permit, an overstayer, or an annual-permit holder who did not apply to renew within one month of expiry is fined JD 90 for each month, and JD 3 a day for part of a month <sup>[N119](#n119), [N99](#n99)</sup>. Law No. 2 of 2025, published in the Official Gazette on 3 April 2025 and in force 90 days later, doubled these from JD 45 and JD 1.5 <sup>[N119](#n119)</sup>. A foreigner staying more than two weeks must also register his address with the PSD or a police station, or pay a JD 200 fine <sup>[N119](#n119), [75](#o75)</sup>.
-2. <a id="step-2-settle-residence-and-work-permit-fines-item-2"></a>**Know what you owe in work-permit fees.** If a past employer never got you a permit, you cannot draw your social security money on leaving until all past permit dues and the penalty are paid <sup>[N63 (2021)](#n63)</sup>.
-3. <a id="step-2-settle-residence-and-work-permit-fines-item-3"></a>**Use the waiver if it is still open.** Under the 2026 regularisation, open to 1 December 2026, leaving for good wipes these fees and fines (see [The 2026 regularisation](#the-2026-regularisation)) <sup>[32](#o32), [N41](#n41)</sup>.
+1. <a id="step-2-settle-residence-and-work-permit-fines-item-1"></a>**Know what you owe in residence fines.** A foreigner who entered legally but has no temporary residence permit, an overstayer, or an annual-permit holder who did not apply to renew within one month of expiry is fined JD 90 for each month, and JD 3 a day for part of a month <sup>[N120](#n120), [N100](#n100)</sup>. Law No. 2 of 2025, published in the Official Gazette on 3 April 2025 and in force 90 days later, doubled these from JD 45 and JD 1.5 <sup>[N120](#n120)</sup>. A foreigner staying more than two weeks must also register his address with the PSD or a police station, or pay a JD 200 fine <sup>[N120](#n120), [75](#o75)</sup>.
+2. <a id="step-2-settle-residence-and-work-permit-fines-item-2"></a>**Know what you owe in work-permit fees.** If a past employer never got you a permit, you cannot draw your social security money on leaving until all past permit dues and the penalty are paid <sup>[N64 (2021)](#n64)</sup>.
+3. <a id="step-2-settle-residence-and-work-permit-fines-item-3"></a>**Use the waiver if it is still open.** Under the 2026 regularisation, open to 1 December 2026, leaving for good wipes these fees and fines (see [The 2026 regularisation](#the-2026-regularisation)) <sup>[32](#o32), [N42](#n42)</sup>.
 
 <a id="step-3-check-for-fines-and-travel-bans-before-the-airport"></a>
 
@@ -2651,9 +2651,9 @@ With a valid passport, go to [Step 2: Settle residence and work-permit fines](#s
 
 ### 22.6 If you are detained
 
-Jordan's Minister of Interior can, on the PSD Director's recommendation, order any foreigner deported and detained until removal, without a court order <sup>[N20](#n20)</sup>. Jordan has no separate immigration detention centres: people are held in police stations and prisons, called Reform and Rehabilitation Centres <sup>[N20](#n20)</sup>. Bangladeshi women have been held at the Juweideh (Jwaideh) centre in Amman <sup>[N126 (2020)](#n126)</sup>. There is no time limit: the administrative governor decides case by case, and detention can last months or years <sup>[N20](#n20)</sup>. An appeal to the Administrative Court is possible but too costly for most without free legal aid <sup>[N20](#n20)</sup>.
+Jordan's Minister of Interior can, on the PSD Director's recommendation, order any foreigner deported and detained until removal, without a court order <sup>[N20](#n20)</sup>. Jordan has no separate immigration detention centres: people are held in police stations and prisons, called Reform and Rehabilitation Centres <sup>[N20](#n20)</sup>. Bangladeshi women have been held at the Juweideh (Jwaideh) centre in Amman <sup>[N127 (2020)](#n127)</sup>. There is no time limit: the administrative governor decides case by case, and detention can last months or years <sup>[N20](#n20)</sup>. An appeal to the Administrative Court is possible but too costly for most without free legal aid <sup>[N20](#n20)</sup>.
 
-In July 2020, 103 Bangladeshi women were held at Juweideh: 87 for administrative reasons, 2 for judicial reasons and 14 convicted <sup>[N126 (2020)](#n126)</sup>. Those held for administrative reasons were usually held 15-20 days while their papers to go home were completed <sup>[N126 (2020)](#n126)</sup>. The Ambassador has handed winter clothes and other necessities to women held there <sup>[121](#o121)</sup>. When MOL deports a worker caught working in breach of the Labour Law, the deportation is carried out at the expense of the employer he was caught working for <sup>[31](#o31)</sup>.
+In July 2020, 103 Bangladeshi women were held at Juweideh: 87 for administrative reasons, 2 for judicial reasons and 14 convicted <sup>[N127 (2020)](#n127)</sup>. Those held for administrative reasons were usually held 15-20 days while their papers to go home were completed <sup>[N127 (2020)](#n127)</sup>. The Ambassador has handed winter clothes and other necessities to women held there <sup>[121](#o121)</sup>. When MOL deports a worker caught working in breach of the Labour Law, the deportation is carried out at the expense of the employer he was caught working for <sup>[31](#o31)</sup>.
 
 > **Need to know**
 > - Who pays the ticket for a detained Bangladeshi deported under the Residence Law, or when no employer is found: the worker, the Embassy or WEWB?
@@ -2663,21 +2663,21 @@ In July 2020, 103 Bangladeshi women were held at Juweideh: 87 for administrative
 
 ### 22.7 Bans after you leave
 
-- **Leaving under the 2026 decision:** no return for five years <sup>[N120](#n120)</sup>.
-- **Deportation flag:** no entry for five years <sup>[N122](#n122)</sup>.
+- **Leaving under the 2026 decision:** no return for five years <sup>[N121](#n121)</sup>.
+- **Deportation flag:** no entry for five years <sup>[N123](#n123)</sup>.
 - **Deported under the Labour Law:** no one may recruit or employ you again in Jordan for at least five years from the deportation <sup>[31](#o31)</sup>.
 
 <a id="if-a-worker-dies-is-injured-or-loses-the-job"></a>
 
 ## 23 If a worker dies, is injured or loses the job
 
-Everyone aged 16 or over working under Jordan's Labour Law is covered by the SSC whatever their nationality, except workers whose relationship with the employer is irregular (casual) <sup>[30](#o30)</sup>. Work-injury cover includes accidents on the usual way to and from work, and the employer pays for it, at 2% of wages <sup>[30](#o30), [N127 (2023)](#n127)</sup>. WEWB pays grants and helps with the migrant insurance for workers who left with BMET clearance or joined the Board <sup>[122](#o122), [60 (2024)](#o60)</sup>. The Embassy's labour wing pursues compensation; Bangladesh's labour wings recovered Tk 127.6 crore (1 crore is Tk 10 million) in 1,852 cases of death compensation, wages and benefits in 2023-24 <sup>[66 (2024)](#o66)</sup>.
+Everyone aged 16 or over working under Jordan's Labour Law is covered by the SSC whatever their nationality, except workers whose relationship with the employer is irregular (casual) <sup>[30](#o30)</sup>. Work-injury cover includes accidents on the usual way to and from work, and the employer pays for it, at 2% of wages <sup>[30](#o30), [N128 (2023)](#n128)</sup>. WEWB pays grants and helps with the migrant insurance for workers who left with BMET clearance or joined the Board <sup>[122](#o122), [60 (2024)](#o60)</sup>. The Embassy's labour wing pursues compensation; Bangladesh's labour wings recovered Tk 127.6 crore (1 crore is Tk 10 million) in 1,852 cases of death compensation, wages and benefits in 2023-24 <sup>[66 (2024)](#o66)</sup>.
 
 <a id="check-you-are-covered"></a>
 
 ### 23.1 Check you are covered
 
-1. <a id="check-you-are-covered-item-1"></a>**SSC.** Your employer must pay 14.25% of your wage into the SSC and deduct 7.5% from you <sup>[N63 (2021)](#n63)</sup>. Check that it does: register at eservices.ssc.gov.jo/registerIndividual with your personal number, the 10-digit number on a white sticker in your passport and on your residence permit <sup>[N63 (2021)](#n63)</sup>.
+1. <a id="check-you-are-covered-item-1"></a>**SSC.** Your employer must pay 14.25% of your wage into the SSC and deduct 7.5% from you <sup>[N64 (2021)](#n64)</sup>. Check that it does: register at eservices.ssc.gov.jo/registerIndividual with your personal number, the 10-digit number on a white sticker in your passport and on your residence permit <sup>[N64 (2021)](#n64)</sup>.
 2. <a id="check-you-are-covered-item-2"></a>**WEWB.** The death grant needs BMET emigration clearance or Board membership, and death in the country the clearance was for <sup>[122](#o122)</sup>. Workers with a BMET clearance card are members automatically; check at portal.wewb.gov.bd/bmet-wewbm-check, and join online there if you left without clearance <sup>[13](#o13)</sup>.
 3. <a id="check-you-are-covered-item-3"></a>**Migrant insurance.** Workers who left with a BMET smart card from 1 January 2023 have the JBC migrant insurance: Tk 10 lakh on death, for 5 years from the card's date, for a one-time Tk 1,000 premium <sup>[123](#o123), [45](#o45)</sup>. Those who left between 19 December 2019 and 31 December 2022 were insured for 2 years only, for Tk 2 lakh (to 10 December 2020) or Tk 4 lakh <sup>[123](#o123)</sup>.
 
@@ -2688,14 +2688,14 @@ Everyone aged 16 or over working under Jordan's Labour Law is covered by the SSC
 
 ### 23.2 If you are injured or fall ill
 
-1. <a id="if-you-are-injured-or-fall-ill-1-item-1"></a>**Treatment.** After a work accident the employer must take you to a treatment provider the SSC approves, report injuries the SSC lists to the nearest police station within 48 hours, notify the SSC in writing with the first medical report within 14 working days, and inform MOL <sup>[30](#o30), [N127 (2023)](#n127), [N63 (2021)](#n63)</sup>. Most hospitals in Jordan are private and often ask for cash or a deposit first <sup>[119](#o119)</sup>.
-2. <a id="if-you-are-injured-or-fall-ill-1-item-2"></a>**If the employer does not report it,** you or your family can notify the SSC yourselves within four months of the injury; in the garment zones, report to the SSC office in the industrial zone <sup>[30](#o30), [N63 (2021)](#n63)</sup>. Keep every paper: receipts for the doctor, prescriptions, medicines, laboratory tests, hospital admission and transport to hospital <sup>[N63 (2021)](#n63)</sup>.
-3. <a id="if-you-are-injured-or-fall-ill-1-item-3"></a>**What the SSC pays.** The SSC covers treatment, hospital stay, transport to and from treatment and rehabilitation including artificial limbs, and pays a daily allowance of 75% of your insured daily wage while the injury keeps you off work, in hospital or at home on medical decision; the employer pays the first three days <sup>[30](#o30), [N127 (2023)](#n127)</sup>. If the injury happened because the employer broke safety rules, the employer must repay the SSC all the medical costs <sup>[30](#o30)</sup>.
-4. <a id="if-you-are-injured-or-fall-ill-1-item-4"></a>**Permanent injury.** SSC medical committees, a first-level one and an appeal one, assess the disability <sup>[N127 (2023)](#n127)</sup>. Total permanent disability (75% or more) gives a monthly pension of 75% of your insured wage, plus 25% if you need someone's help in daily life <sup>[30](#o30), [N127 (2023)](#n127)</sup>. Partial disability of 30% or more gives that share of the full pension; below 30%, a one-off payment of that share of the full pension times 36 months <sup>[30](#o30), [N127 (2023)](#n127)</sup>. As a non-Jordanian you can ask the SSC to replace the pension with a lump sum: the SSC lump sum or 36 months of the pension, whichever is more <sup>[30](#o30), [N127 (2023)](#n127)</sup>.
+1. <a id="if-you-are-injured-or-fall-ill-1-item-1"></a>**Treatment.** After a work accident the employer must take you to a treatment provider the SSC approves, report injuries the SSC lists to the nearest police station within 48 hours, notify the SSC in writing with the first medical report within 14 working days, and inform MOL <sup>[30](#o30), [N128 (2023)](#n128), [N64 (2021)](#n64)</sup>. Most hospitals in Jordan are private and often ask for cash or a deposit first <sup>[119](#o119)</sup>.
+2. <a id="if-you-are-injured-or-fall-ill-1-item-2"></a>**If the employer does not report it,** you or your family can notify the SSC yourselves within four months of the injury; in the garment zones, report to the SSC office in the industrial zone <sup>[30](#o30), [N64 (2021)](#n64)</sup>. Keep every paper: receipts for the doctor, prescriptions, medicines, laboratory tests, hospital admission and transport to hospital <sup>[N64 (2021)](#n64)</sup>.
+3. <a id="if-you-are-injured-or-fall-ill-1-item-3"></a>**What the SSC pays.** The SSC covers treatment, hospital stay, transport to and from treatment and rehabilitation including artificial limbs, and pays a daily allowance of 75% of your insured daily wage while the injury keeps you off work, in hospital or at home on medical decision; the employer pays the first three days <sup>[30](#o30), [N128 (2023)](#n128)</sup>. If the injury happened because the employer broke safety rules, the employer must repay the SSC all the medical costs <sup>[30](#o30)</sup>.
+4. <a id="if-you-are-injured-or-fall-ill-1-item-4"></a>**Permanent injury.** SSC medical committees, a first-level one and an appeal one, assess the disability <sup>[N128 (2023)](#n128)</sup>. Total permanent disability (75% or more) gives a monthly pension of 75% of your insured wage, plus 25% if you need someone's help in daily life <sup>[30](#o30), [N128 (2023)](#n128)</sup>. Partial disability of 30% or more gives that share of the full pension; below 30%, a one-off payment of that share of the full pension times 36 months <sup>[30](#o30), [N128 (2023)](#n128)</sup>. As a non-Jordanian you can ask the SSC to replace the pension with a lump sum: the SSC lump sum or 36 months of the pension, whichever is more <sup>[30](#o30), [N128 (2023)](#n128)</sup>.
 
    > **Need to know**
    > - How does a worker who has gone home to Bangladesh apply to the SSC to swap a disability pension for the lump sum, and how is it paid <sup>[30](#o30)</sup>?
-5. <a id="if-you-are-injured-or-fall-ill-1-item-5"></a>**Sick leave and medical costs.** You get 14 fully paid sick days a year with a doctor's report, plus 14 more if you are in hospital or a medical committee certifies it <sup>[N63 (2021)](#n63)</sup>. In the garment sector the collective agreement makes the employer pay doctor's fees, tests and medicines, including outside the zone, and forbids deducting them from wages <sup>[N63 (2021)](#n63)</sup>.
+5. <a id="if-you-are-injured-or-fall-ill-1-item-5"></a>**Sick leave and medical costs.** You get 14 fully paid sick days a year with a doctor's report, plus 14 more if you are in hospital or a medical committee certifies it <sup>[N64 (2021)](#n64)</sup>. In the garment sector the collective agreement makes the employer pay doctor's fees, tests and medicines, including outside the zone, and forbids deducting them from wages <sup>[N64 (2021)](#n64)</sup>.
 6. <a id="if-you-are-injured-or-fall-ill-1-item-6"></a>**Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission <sup>[124](#o124)</sup>. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request <sup>[125](#o125)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[126](#o126)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 7. <a id="if-you-are-injured-or-fall-ill-1-item-7"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports and prescriptions, a bank statement, a copy of the arrival stamp and the passport <sup>[127](#o127)</sup>.
 8. <a id="if-you-are-injured-or-fall-ill-1-item-8"></a>**The insurance.** It pays 100% of Tk 10 lakh for total permanent disability, and for partial disability <sup>[60 (2024)](#o60), [45](#o45)</sup>:
@@ -2712,9 +2712,9 @@ Everyone aged 16 or over working under Jordan's Labour Law is covered by the SSC
 
 ### 23.3 If a worker dies
 
-1. <a id="if-a-worker-dies-item-1"></a>**Call 911,** Jordan's emergency number, if the death happens outside hospital or in an accident <sup>[119](#o119)</sup>. After a suspicious death in 2018 Jordan's National Institute of Forensic Medicine did the autopsy, and the Embassy waited for its final report before sending the body home <sup>[N128 (2018)](#n128)</sup>.
-2. <a id="if-a-worker-dies-item-2"></a>**Tell the Embassy and give the family's address.** In a 2016 case the family could not be told until the Embassy found the woman's identity papers and her home address <sup>[N129 (2016)](#n129)</sup>. The Embassy has a lawyer in Jordan who follows such cases <sup>[N128 (2018)](#n128)</sup>. Labour wing: +962-655-29192, mobile +962-7896-06415, fsamman@probashi.gov.bd <sup>[128](#o128)</sup>.
-3. <a id="if-a-worker-dies-item-3"></a>**The employer pays to send the body home.** For a garment worker with a valid contract, the employer must inform the Embassy within 24 hours, pay to transport the body to Bangladesh, pay all the worker's dues to an authorised family member, and tell the family which papers it needs <sup>[N63 (2021)](#n63)</sup>.
+1. <a id="if-a-worker-dies-item-1"></a>**Call 911,** Jordan's emergency number, if the death happens outside hospital or in an accident <sup>[119](#o119)</sup>. After a suspicious death in 2018 Jordan's National Institute of Forensic Medicine did the autopsy, and the Embassy waited for its final report before sending the body home <sup>[N129 (2018)](#n129)</sup>.
+2. <a id="if-a-worker-dies-item-2"></a>**Tell the Embassy and give the family's address.** In a 2016 case the family could not be told until the Embassy found the woman's identity papers and her home address <sup>[N130 (2016)](#n130)</sup>. The Embassy has a lawyer in Jordan who follows such cases <sup>[N129 (2018)](#n129)</sup>. Labour wing: +962-655-29192, mobile +962-7896-06415, fsamman@probashi.gov.bd <sup>[128](#o128)</sup>.
+3. <a id="if-a-worker-dies-item-3"></a>**The employer pays to send the body home.** For a garment worker with a valid contract, the employer must inform the Embassy within 24 hours, pay to transport the body to Bangladesh, pay all the worker's dues to an authorised family member, and tell the family which papers it needs <sup>[N64 (2021)](#n64)</sup>.
 
    > **Need to know**
    > - What papers does the Embassy in Amman need to issue its no-objection certificate (NOC) for sending a body home, and how long does it take?
@@ -2739,24 +2739,24 @@ Everyone aged 16 or over working under Jordan's Labour Law is covered by the SSC
    - The deceased's passport copy.
 7. <a id="if-a-worker-dies-item-7"></a>**Money owed in Jordan.**
    - If the death was caused by work, the SSC pays the survivors a pension of 75% of the worker's insured wage, shared among those entitled (such as the widow, children and dependent parents), plus funeral expenses whose amount the SSC board sets <sup>[30](#o30), [133 (2018)](#o133)</sup>. Survivors of a non-Jordanian can ask instead for a lump sum (the SSC lump sum or 36 months of the pension, whichever is more), shared among the heirs <sup>[30](#o30)</sup>.
-   - The heirs can claim the worker's SSC lump sum within 10 years of the death, with the papers sent through the Embassy <sup>[N63 (2021)](#n63)</sup>. If the death gives no pension, the lump sum is 15% of the average monthly wage of the last 24 contributions for each month contributed <sup>[N127 (2023)](#n127)</sup>.
+   - The heirs can claim the worker's SSC lump sum within 10 years of the death, with the papers sent through the Embassy <sup>[N64 (2021)](#n64)</sup>. If the death gives no pension, the lump sum is 15% of the average monthly wage of the last 24 contributions for each month contributed <sup>[N128 (2023)](#n128)</sup>.
    - WEWB's legal cell helps the family prepare a power of attorney and claim death compensation, service benefits and dues; the family gives a family-members certificate, a Tk 400 non-judicial stamp undertaking, a bank statement with routing number and 2 colour photos of each heir <sup>[134](#o134)</sup>.
    - The next of kin can also apply to the Ministry at aswelfare@probashi.gov.bd with proof of status, the employer's details and the amounts owed; free; the Ministry writes to the Embassy and WEWB within 7 working days <sup>[67](#o67)</sup>.
 
    > **Need to know**
-   > - How does a family in Bangladesh send the SSC claim papers through the Embassy in Amman, and how is the money paid to them <sup>[N63 (2021)](#n63)</sup>?
+   > - How does a family in Bangladesh send the SSC claim papers through the Embassy in Amman, and how is the money paid to them <sup>[N64 (2021)](#n64)</sup>?
    > - Is the SSC's work-injury funeral payment still JD 500, its 2018 amount, and who in the family receives it <sup>[30](#o30), [133 (2018)](#o133)</sup>?
 8. <a id="if-a-worker-dies-item-8"></a>**The insurance: Tk 10 lakh.** It pays 100% for natural death, and for accidental death during the cover or within 90 days after it ends <sup>[60 (2024)](#o60)</sup>. WEWB checks the claim papers and recommends to JBC, which pays WEWB <sup>[60 (2024)](#o60)</sup>; WEWB helps the family claim with proof of clearance or membership and a passport copy, free, on 16135 <sup>[135](#o135)</sup>.
 
    > **Need to know**
-   > - Must the family apply for the death payment, or does it reach the worker's bank account without an application, as a 2024 news report says <sup>[N130 (2024)](#n130)</sup>?
-   > - Does the insurance exclude suicide or self-harm within 6 months of cover, HIV/AIDS, dangerous sports, alcohol or drug addiction, war or riot, criminal attack and court execution, as the same report says <sup>[N130 (2024)](#n130)</sup>?
+   > - Must the family apply for the death payment, or does it reach the worker's bank account without an application, as a 2024 news report says <sup>[N131 (2024)](#n131)</sup>?
+   > - Does the insurance exclude suicide or self-harm within 6 months of cover, HIV/AIDS, dangerous sports, alcohol or drug addiction, war or riot, criminal attack and court execution, as the same report says <sup>[N131 (2024)](#n131)</sup>?
 
 <a id="what-happens-in-practice"></a>
 
 #### 23.3.1 What happens in practice
 
-In March 2016 a 33-year-old Bangladeshi domestic worker was reportedly killed by her employers in Irbid; the Embassy waited for the Jordanian investigation and her identity papers before it could tell her family and send her body home <sup>[N129 (2016)](#n129)</sup>. In February 2018 the Embassy's lawyer said a forensic autopsy found a domestic worker had taken her own life, and the Embassy waited for the final report to send her body home <sup>[N128 (2018)](#n128)</sup>. Sajeda, from Narsingdi, had worked a year in a garment factory when she died in Jordan in 2017; her family was told she suddenly fell from a building, and in May 2025 her brother said they still wanted to know the real cause <sup>[N131](#n131)</sup>.
+In March 2016 a 33-year-old Bangladeshi domestic worker was reportedly killed by her employers in Irbid; the Embassy waited for the Jordanian investigation and her identity papers before it could tell her family and send her body home <sup>[N130 (2016)](#n130)</sup>. In February 2018 the Embassy's lawyer said a forensic autopsy found a domestic worker had taken her own life, and the Embassy waited for the final report to send her body home <sup>[N129 (2018)](#n129)</sup>. Sajeda, from Narsingdi, had worked a year in a garment factory when she died in Jordan in 2017; her family was told she suddenly fell from a building, and in May 2025 her brother said they still wanted to know the real cause <sup>[N132](#n132)</sup>.
 
 > **Need to know**
 > - How many Bangladeshi bodies came home from Jordan in 2025-2026, and how long after the death did they arrive?
@@ -2765,10 +2765,10 @@ In March 2016 a 33-year-old Bangladeshi domestic worker was reportedly killed by
 
 ### 23.4 If you lose the job
 
-1. <a id="if-you-lose-the-job-item-1"></a>**Your social security money.** At the end of a contract, or if either side ends it early, you get a lump sum from the SSC of 10% of your total insured wage for each year (12% after 120 monthly contributions, 15% from 216) <sup>[30](#o30), [N63 (2021)](#n63)</sup>. If you have drawn it once before, you can draw it again only after 24 months under the new contract, and not a third time before pension age <sup>[N63 (2021)](#n63)</sup>. If the employer never enrolled you in the SSC, it must pay you one month's last wage for each year worked <sup>[N63 (2021)](#n63)</sup>.
-2. <a id="if-you-lose-the-job-item-2"></a>**Claim it online before you fly.** During the 2026 regularisation period a worker leaving Jordan for good can apply online, while still in Jordan, under the SSC's "Permanent Departure from the Country with No Return" option, without going to MOL (otherwise MOL's no-objection is needed first, as in Work visa: garment and factory worker, [Leaving at the end of the job, item 5: Social security lump sum](#leaving-at-the-end-of-the-job-item-5)); the form to have the money sent abroad is in the Forms and Applications section of the SSC website's electronic library, and you then follow the SMS instructions <sup>[N39](#n39), [1](#o1)</sup>.
-3. <a id="if-you-lose-the-job-item-3"></a>**If the factory closes or stops paying.** Garment factory owners deposit a bank guarantee with MOL, which MOL can cash to pay wages, dues and tickets home; the Garment Union or the labour office in the zone asks MOL to do it <sup>[N63 (2021)](#n63)</sup>. When Achilles Apparel laid off workers in December 2023, 454 Bangladeshi workers got their overdue wages and social security after the Embassy pressed the case with ministries and international organisations for 18 months <sup>[N132 (2024)](#n132)</sup>.
-4. <a id="if-you-lose-the-job-item-4"></a>**Changing employer instead of going home:** see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), Changing employer or leaving. Under the 2026 decision no clearance from the old employer is needed once the permit has expired <sup>[N40](#n40)</sup>.
+1. <a id="if-you-lose-the-job-item-1"></a>**Your social security money.** At the end of a contract, or if either side ends it early, you get a lump sum from the SSC of 10% of your total insured wage for each year (12% after 120 monthly contributions, 15% from 216) <sup>[30](#o30), [N64 (2021)](#n64)</sup>. If you have drawn it once before, you can draw it again only after 24 months under the new contract, and not a third time before pension age <sup>[N64 (2021)](#n64)</sup>. If the employer never enrolled you in the SSC, it must pay you one month's last wage for each year worked <sup>[N64 (2021)](#n64)</sup>.
+2. <a id="if-you-lose-the-job-item-2"></a>**Claim it online before you fly.** During the 2026 regularisation period a worker leaving Jordan for good can apply online, while still in Jordan, under the SSC's "Permanent Departure from the Country with No Return" option, without going to MOL (otherwise MOL's no-objection is needed first, as in Work visa: garment and factory worker, [Leaving at the end of the job, item 5: Social security lump sum](#leaving-at-the-end-of-the-job-item-5)); the form to have the money sent abroad is in the Forms and Applications section of the SSC website's electronic library, and you then follow the SMS instructions <sup>[N40](#n40), [1](#o1)</sup>.
+3. <a id="if-you-lose-the-job-item-3"></a>**If the factory closes or stops paying.** Garment factory owners deposit a bank guarantee with MOL, which MOL can cash to pay wages, dues and tickets home; the Garment Union or the labour office in the zone asks MOL to do it <sup>[N64 (2021)](#n64)</sup>. When Achilles Apparel laid off workers in December 2023, 454 Bangladeshi workers got their overdue wages and social security after the Embassy pressed the case with ministries and international organisations for 18 months <sup>[N133 (2024)](#n133)</sup>.
+4. <a id="if-you-lose-the-job-item-4"></a>**Changing employer instead of going home:** see [Work visa: garment and factory worker](#work-visa-garment-and-factory-worker), Changing employer or leaving. Under the 2026 decision no clearance from the old employer is needed once the permit has expired <sup>[N41](#n41)</sup>.
 5. <a id="if-you-lose-the-job-item-5"></a>**Job-loss insurance.** Tk 50,000 if you went from 1 January 2023, lose the job and return within 6 months, but not if you went entirely at the employer's cost <sup>[123](#o123), [60 (2024)](#o60), [45](#o45)</sup>. Claim through WEWB with proof of clearance or membership and a passport copy; free <sup>[135](#o135)</sup>.
 6. <a id="if-you-lose-the-job-item-6"></a>**From Bangladesh,** you or your family can apply to the Ministry about unpaid wages, allowances or insurance, with the incident, proof of status and the employer's details <sup>[67](#o67)</sup>.
 
@@ -2783,7 +2783,7 @@ In March 2016 a 33-year-old Bangladeshi domestic worker was reportedly killed by
 
 At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers <sup>[12](#o12)</sup>.
 
-1. <a id="coming-home-item-1"></a>**Leaving Jordan with cash.** Declare cash or cheques worth more than JD 10,000 to Jordan Customs on the declaration form, when arriving or leaving <sup>[N133 (2021)](#n133), [136 (2021)](#o136)</sup>.
+1. <a id="coming-home-item-1"></a>**Leaving Jordan with cash.** Declare cash or cheques worth more than JD 10,000 to Jordan Customs on the declaration form, when arriving or leaving <sup>[N134 (2021)](#n134), [136 (2021)](#o136)</sup>.
 2. <a id="coming-home-item-2"></a>**At the airport in Bangladesh.** The welfare desks help with customs and lost luggage, send sick returnees to hospital by ambulance, arrange a stay at the Wage Earners' Centre, and take complaints from abused or cheated returnees <sup>[131](#o131)</sup>. Women back within 1 year after abuse or fraud get Tk 5,000 in cash <sup>[12](#o12)</sup>, and workers back because of war, disaster or lay-off can get financial help <sup>[131](#o131)</sup>. Desks:
    - Dhaka: +88 02 8901040, mobile +880 1971 430203, welfaredesk@gmail.com <sup>[131](#o131)</sup>.
    - Chattogram: +880 2333300957, mobile +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[131](#o131)</sup>.
@@ -2851,7 +2851,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
 ### 24.2 Support after return
 
-1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** PKB lends returnees starting a project up to Tk 50 lakh: up to Tk 3 lakh without collateral, Tk 3-5 lakh with collateral, above Tk 5 lakh against a registered mortgage; up to 10 years at 9% simple interest; decided within 15 working days <sup>[143](#o143)</sup>. Fees: 0.50% processing and 0.50% documentation, each at most Tk 15,000; no service charge <sup>[143](#o143)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan, which had a short grace period; one returnee was put off by its many conditions <sup>[N134 (2021)](#n134)</sup>.
+1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** PKB lends returnees starting a project up to Tk 50 lakh: up to Tk 3 lakh without collateral, Tk 3-5 lakh with collateral, above Tk 5 lakh against a registered mortgage; up to 10 years at 9% simple interest; decided within 15 working days <sup>[143](#o143)</sup>. Fees: 0.50% processing and 0.50% documentation, each at most Tk 15,000; no service charge <sup>[143](#o143)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan, which had a short grace period; one returnee was put off by its many conditions <sup>[N135 (2021)](#n135)</sup>.
 
    **You'll need** <sup>[143](#o143)</sup>:
    - The bank's free application form, at the branch in the project area.
@@ -2874,7 +2874,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
    > **Need to know**
    > - What phone number or office does a returnee from Jordan use to reach BRAC's Migration Programme <sup>[146](#o146)</sup>?
-4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at Secondary School Certificate level, Tk 34,000 at Higher Secondary Certificate level) and reserves 0.5% of HSC admission seats for them <sup>[66 (2024)](#o66)</sup>. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child <sup>[147](#o147)</sup>; the Welfare Board's notice, as shown in a Neel Official video of March 2026, allows at most 2 children per worker <sup>[N135](#n135), [0:51](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=51s)</sup> (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at Secondary School Certificate level, Tk 34,000 at Higher Secondary Certificate level) and reserves 0.5% of HSC admission seats for them <sup>[66 (2024)](#o66)</sup>. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child <sup>[147](#o147)</sup>; the Welfare Board's notice, as shown in a Neel Official video of March 2026, allows at most 2 children per worker <sup>[N136](#n136), [0:51](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=51s)</sup> (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
 
    > **Need to know**
    > - Where is the Welfare Board's 2026 notice on the disabled-child allowance published, and does it cap the allowance at 2 children per worker?
@@ -2893,22 +2893,22 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 - **Bangladesh Embassy, Amman:** Ibrahim Al-Ghozlani Street, Villa 7, Um Uthaina, Amman; P.O. Box 5685, Amman 11183; +962 6 5529192-93; fax +962 6 5529194; mission.amman@mofa.gov.bd <sup>[120](#o120)</sup>. Consular services Sunday-Thursday 08:00-16:00, with a prayer and lunch break 13:00-14:00; closed Friday and Saturday <sup>[149 (2023)](#o149)</sup>. First Secretary Ummay Salma: +962 6 5529192 <sup>[150](#o150)</sup>. The Embassy holds consular tours to Irbid, Aqaba and Al Dulayl <sup>[106](#o106)</sup>.
 - **Embassy labour wing:** First Secretary (Labour), +962-655-29192, mobile +962-7896-06415, fsamman@probashi.gov.bd <sup>[128](#o128)</sup>.
 - **Emergency:** 911; for domestic violence or sexual assault, ask for the Family Protection Directorate (part of the police) <sup>[119](#o119)</sup>.
-- **MOL:** free line for work-permit and Labour Law questions 080022208; complaints and questions by WhatsApp 06-2221020 or 06-2221239; National Contact Centre 06-5008080, 24 hours; online complaints on the Hemayah platform, complaint.hemayeh.jo (keep the complaint number to follow it up); offices at 11 Issa Al-Naouri Street, Amman, Sunday-Thursday 8:30 am-3:30 pm <sup>[65](#o65), [17](#o17)</sup>. The labour-law line's numbers by mobile network: Zain 0796580666, Orange 0777580666, Umniah 0785602666; after 3:30 pm an answering machine takes complaints <sup>[N136](#n136)</sup>. Interpreters for some Asian languages are not always available <sup>[N42](#n42)</sup>.
-- **SSC:** check contributions and claim online at eservices.ssc.gov.jo <sup>[N63 (2021)](#n63), [N39](#n39)</sup>.
-- **Tamkeen Fields for Aid** (legal aid for migrant workers): Madinah Street, Building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501; info@tamkeen-jo.org <sup>[N75](#n75)</sup>.
-- **ARDD Legal Aid** (legal advice and mediation): 064617477, Sunday-Thursday 9 am-6 pm <sup>[N136](#n136)</sup>.
-- **Dar Karama shelter** (Ministry of Social Development, for trafficking victims): medical, psychological and legal help; it accepts people who come on their own and people not officially recognised as victims <sup>[N42](#n42)</sup>.
+- **MOL:** free line for work-permit and Labour Law questions 080022208; complaints and questions by WhatsApp 06-2221020 or 06-2221239; National Contact Centre 06-5008080, 24 hours; online complaints on the Hemayah platform, complaint.hemayeh.jo (keep the complaint number to follow it up); offices at 11 Issa Al-Naouri Street, Amman, Sunday-Thursday 8:30 am-3:30 pm <sup>[65](#o65), [17](#o17)</sup>. The labour-law line's numbers by mobile network: Zain 0796580666, Orange 0777580666, Umniah 0785602666; after 3:30 pm an answering machine takes complaints <sup>[N137](#n137)</sup>. Interpreters for some Asian languages are not always available <sup>[N43](#n43)</sup>.
+- **SSC:** check contributions and claim online at eservices.ssc.gov.jo <sup>[N64 (2021)](#n64), [N40](#n40)</sup>.
+- **Tamkeen Fields for Aid** (legal aid for migrant workers): Madinah Street, Building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501; info@tamkeen-jo.org <sup>[N76](#n76)</sup>.
+- **ARDD Legal Aid** (legal advice and mediation): 064617477, Sunday-Thursday 9 am-6 pm <sup>[N137](#n137)</sup>.
+- **Dar Karama shelter** (Ministry of Social Development, for trafficking victims): medical, psychological and legal help; it accepts people who come on their own and people not officially recognised as victims <sup>[N43](#n43)</sup>.
 
 > **Need to know**
 > - Does the Embassy in Amman have a WhatsApp or emergency hotline number for workers?
 > - What are the phone numbers of the Workers' Centres in the QIZs (such as the Al-Hassan Workers' Center)?
-> - How does a worker reach Dar Karama directly (phone or referral line) <sup>[N42](#n42)</sup>?
+> - How does a worker reach Dar Karama directly (phone or referral line) <sup>[N43](#n43)</sup>?
 
 <a id="jordans-offices-for-bangladesh"></a>
 
 ### 25.2 Jordan's offices for Bangladesh
 
-Jordan has no embassy in Dhaka; in 2020 Bangladesh asked it to open one <sup>[N137 (2020)](#n137)</sup>. A Bangladeshi does not apply for a Jordan visa at an embassy: Bangladesh is on MOI's "restricted" list, so the employer, host, tourism office or university applies to MOI inside Jordan, and visas are issued through MOI's e-services at eservices.moi.gov.jo <sup>[33](#o33), [40 (2023)](#o40), [91](#o91), [98](#o98)</sup>. Each route is under its own visa heading above.
+Jordan has no embassy in Dhaka; in 2020 Bangladesh asked it to open one <sup>[N138 (2020)](#n138)</sup>. A Bangladeshi does not apply for a Jordan visa at an embassy: Bangladesh is on MOI's "restricted" list, so the employer, host, tourism office or university applies to MOI inside Jordan, and visas are issued through MOI's e-services at eservices.moi.gov.jo <sup>[33](#o33), [40 (2023)](#o40), [91](#o91), [98](#o98)</sup>. Each route is under its own visa heading above.
 
 > **Need to know**
 > - Which Jordanian embassy covers Bangladesh: is it the one in New Delhi (N 14, Panchsheel Park; +91 11 2649 7030) <sup>[151](#o151)</sup>?
@@ -2929,7 +2929,7 @@ Jordan has no embassy in Dhaka; in 2020 Bangladesh asked it to open one <sup>[N1
 - **BOESL** (garment jobs in Jordan): Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000; +88-02-48319125, mobile +88-01765411653; info@boesl.gov.bd; Sunday to Thursday 9 am to 4 pm, except government holidays; Jordan notices at www.boesl.gov.bd <sup>[11](#o11), [152](#o152)</sup>.
 - **PKB:** loans department 01716-175560, migration@pkb.gov.bd <sup>[64](#o64)</sup>.
 - **JBC (migrant insurance):** Group Insurance Division, 24 Motijheel C/A, Dhaka-1000; 02-223381423, 41052772; gid@jbc.gov.bd <sup>[60 (2024)](#o60)</sup>.
-- **OKUP** (Ovibashi Karmi Unnayan Program, a migrant workers' organisation): helpline 01842773300; +88 02 223338137; okup.ent@gmail.com; 4th floor, 466 Sawdagar Garden, Dania Post Office Road, Dhaka-1236 <sup>[N138](#n138), [N139](#n139)</sup>.
+- **OKUP** (Ovibashi Karmi Unnayan Program, a migrant workers' organisation): helpline 01842773300; +88 02 223338137; okup.ent@gmail.com; 4th floor, 466 Sawdagar Garden, Dania Post Office Road, Dhaka-1236 <sup>[N139](#n139), [N140](#n140)</sup>.
 - **Airport welfare desks:**
   - Dhaka: +88 02 8901040, +880 1971 430203, welfaredesk@gmail.com <sup>[131](#o131)</sup>.
   - Chattogram: +880 2333300957, +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[131](#o131)</sup>.
@@ -3133,121 +3133,122 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n19"></a>N19. The Jordan Times, 26 Nov 2017. [Stuck in legal limbo, 'runaway' domestic workers seek a way out](https://jordantimes.com/news/local/stuck-legal-limbo-runaway-domestic-workers-seek-way-out). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 10 Aug 2025: [https://web.archive.org/web/20250810081255/https://jordantimes.com/news/local/stuck-legal-limbo-runaway-domestic-workers-seek-way-out](https://web.archive.org/web/20250810081255/https://jordantimes.com/news/local/stuck-legal-limbo-runaway-domestic-workers-seek-way-out). Possibly outdated.
 - <a id="n20"></a>N20. Global Detention Project and Tamkeen, Sep 2026. [Submission to CEDAW on Jordan (immigration detention), September 2026](https://www.globaldetentionproject.org/wp-content/uploads/2026/09/September-2026-Jordan-CEDAW-GDP-and-Tamkeen.pdf). Accessed 9 Nov 2026.
 - <a id="n21"></a>N21. Prothom Alo, 21 Dec 2024. [আম্মানে জাতীয় প্রবাসী দিবস উদ্‌যাপিত](https://nagorik.prothomalo.com/durporobash/nzhmxdd238). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n22"></a>N22. Al Mamlaka TV, 9 Aug 2023. [More than 133,000 valid work permits for Egyptian workers in Jordan (Arabic)](https://www.almamlakatv.com/news/122671). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n23"></a>N23. Al Jazeera Net, 10 Jun 2026. [Jordan stops recruiting foreign workers: will unemployment fall? (Arabic)](https://www.aljazeera.net/ebusiness/2026/6/10/الأردن-يوقف-استقدام-العمالة-الوافدة-2). Accessed 9 Nov 2026.
-- <a id="n24"></a>N24. The Daily Star, 8 Dec 2011. [Jordan jobs made tough](https://www.thedailystar.net/news-detail-213421). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n25"></a>N25. Bangladesh Sangbad Sangstha (BSS), 5 May 2025. [Asif Nazrul urges Jordan to recruit more manpower from Bangladesh](https://www.bssnews.net/news/269952). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n26"></a>N26. Recruitment Advisor (ITUC). [Bangladesh: existing government-to-government agreements on the protection of migrant workers](https://www.recruitmentadvisor.org/law/bn/existing-government-government-agreement-protection-migrant-workers). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n27"></a>N27. New Age, 16 Jun 2026. [Three arrested over Jordan recruitment scam](https://www.newagebd.net/post/country/302896/three-arrested-over-jordan-recruitment-scam). Accessed 8 Nov 2026.
-- <a id="n28"></a>N28. Al Mamlaka TV, 14 Oct 2026. [Labour: JD 500 to regularise workers without permits for previous years (Arabic)](https://almamlakatv.com/news/212702-%D8%A7%D9%84%D8%B9%D9%85%D9%84-500-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%A8-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D8%A7%D8%B5%D9%84%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%AA%D8%B5%D8%A7%D8%B1%D9%8A%D8%AD-%D8%B9%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9). Accessed 9 Nov 2026.
-- <a id="n29"></a>N29. Recruitment Advisor (ITUC). [Bangladesh Export Corporation: workers' reviews](https://www.recruitmentadvisor.org/agency/bangladesh-export-corporation). Accessed 8 Nov 2026. Undated: possibly outdated.
-- <a id="n30"></a>N30. Recruitment Advisor (ITUC). [Just Way Aviation Ltd: workers' reviews](https://www.recruitmentadvisor.org/agency/just-way-aviation-ltd). Accessed 8 Nov 2026. Undated: possibly outdated.
-- <a id="n31"></a>N31. IFPRI (CGIAR), 1 May 2023. [Bangladeshi Women's Experiences and Vulnerabilities in Jordan's Garment Sector, Discussion Paper 2186](https://cgspace.cgiar.org/server/api/core/bitstreams/6a485ee9-20b9-4d5c-ba0d-b15a12cfda24/content). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n32"></a>N32. Prothom Alo, 2 Jul 2026. [Government notice to recruit 131 women garment workers for Jordan (Bangla)](https://www.prothomalo.com/chakri/employment/j5a9eqekxw). Accessed 9 Nov 2026.
-- <a id="n33"></a>N33. Prothom Alo, 12 Mar 2024. [জর্ডান নেবে নারী কর্মী, মিলবে চিকিৎসা ও বিমানভাড়া](https://www.prothomalo.com/chakri/employment/8duicl4yhf). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n34"></a>N34. Prothom Alo, 3 Sep 2024. [জর্ডান নেবে ৩০০ নারী কর্মী, মিলবে চিকিৎসা ও বিমানভাড়া](https://www.prothomalo.com/chakri/employment/dxbhn47uzq). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n35"></a>N35. Prothom Alo, 16 Sep 2024. [Jordan to take 250 women workers through BOESL (Bangla)](https://www.prothomalo.com/chakri/employment/uqb38jbd90). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n36"></a>N36. Prothom Alo, 4 Mar 2025. [সরকারিভাবে ৩০০ নারী কর্মী নেবে জর্ডান, আসা-যাওয়ার বিমানভাড়াও মিলবে](https://www.prothomalo.com/chakri/employment/frqe1fs380). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n37"></a>N37. Prothom Alo, 23 Sep 2026. [সরকারিভাবে জর্ডান নেবে ৩০০ মেশিন অপারেটর, সরাসরি সাক্ষাৎকারে চাকরি](https://www.prothomalo.com/chakri/employment/ssx1lde4wc). Accessed 23 Nov 2026.
-- <a id="n38"></a>N38. Somota Global Vlogs (YouTube), 20 May 2024. [জর্ডানে ১ বছর কাজ করে কি বলে আপু? শুনুন আপুর কাছে কত বেতন পায় জর্ডানে?](https://www.youtube.com/watch?v=cXQNzoh0Eo4). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n39"></a>N39. Jordan News, 22 Jun 2026. [New mechanism to enable expatriate workers to receive social security benefits upon permanent departure](https://www.jordannews.jo/Section-109/News/New-Mechanism-Introduced-to-Enable-Expatriate-Workers-to-Receive-Social-Security-Benefits-Upon-Permanent-Departure-from-Jordan-52215). Accessed 9 Nov 2026.
-- <a id="n40"></a>N40. Al-Mamlaka TV, 14 Jun 2026. [Government grants exemptions to violating foreign workers; deportation after September (details of the Cabinet decision)](https://www.almamlakatv.com/news/201969-). Accessed 9 Nov 2026.
-- <a id="n41"></a>N41. Jo24, 6 Oct 2026. [مجلس الوزراء يقرر تمديد العمل بقرار قوننة وتوفيق أوضاع العمالة الوافدة (Cabinet extends the regularisation decision to 1 Dec 2026)](https://jo24.net/article/579089). Accessed 9 Nov 2026.
-- <a id="n42"></a>N42. US Department of State (via ecoi.net), 2025. [2025 Trafficking in Persons Report: Jordan](https://www.ecoi.net/de/dokument/2130633.html). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n43"></a>N43. Jordan News, 8 Mar 2023. [291 female workers in Jordan filed complaints in 2022 - Tamkeen](https://jordannews.jo/Section-109/News/291-female-workers-in-Jordan-filed-complaints-in-2022-Tamkeen-27417). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n44"></a>N44. Better Work (ILO and IFC). [Better Work Jordan](https://betterwork.org/jordan/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n45"></a>N45. International Labour Organization, 9 Jul 2026. [Government of Jordan and ILO sign letter of intent for immediate and long-term support to advance decent work in the garment sector](https://www.ilo.org/resource/news/government-jordan-and-ilo-sign-letter-intent-immediate-and-long-term). Accessed 9 Nov 2026.
-- <a id="n46"></a>N46. Jordan News, 31 Oct 2021. [Interior Ministry relaxes visa restrictions for some nationalities](https://www.jordannews.jo/Section-109/News/Interior-Ministry-relaxes-visa-restrictions-for-some-nationalities-9201). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n47"></a>N47. Jerash Holdings, filing to the US SEC (Exhibit 10.1), 1 May 2023. [Unified Work Contract for Migrant Workers (garment sector template, signed 1 May 2023)](https://www.sec.gov/Archives/edgar/data/1696558/000121390023052460/f10k2023ex10-1_jerash.htm). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n48"></a>N48. Deloitte Middle East, 16 Jul 2023. [The Ministry of Interior launches E-Visa Services for Visa and Residence Permits](https://www.deloitte.com/middle-east/en/services/tax/perspectives/ministry-of-Interior-launches-evisa-services-for-visa-and-residence-permits.html). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n49"></a>N49. ITBD.Canada (YouTube), 30 Oct 2025. [How to Check Jordan Visa Online | জর্ডান ভিসা চেক করার নিয়ম](https://www.youtube.com/watch?v=OHtz1oYp3MY). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n50"></a>N50. Atlys (a visa company). [How to Check Jordan Visa Status Online](https://www.atlys.com/tools/jordan-visa-status-checker). Accessed 17 Dec 2026. Undated: possibly outdated.
-- <a id="n51"></a>N51. Ctq360 (YouTube), 25 Jan 2025. [Jordan visa check# জর্দানের  ভিসা চেক#  অনলাইন ভিসা চেক #বোয়েসেল  ভিসা চেক](https://www.youtube.com/watch?v=gswytV5oIhA). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n52"></a>N52. Better Than Cash Alliance, Better Work and GIZ, Oct 2021. [Promoting Decent Work by Digitizing Wages Responsibly in Jordan](https://btca-production-site.s3.amazonaws.com/document_files/561/document_files/Promoting_Decent_Work_by_Digitizing_Wages_Responsibly_in_Jordan.pdf). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n53"></a>N53. Al Mamlaka TV, 3 Aug 2019. [8 million mobile subscribers (TRC data)](https://www.almamlakatv.com/news/23376). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n54"></a>N54. Independent Television, 9 Oct 2026. [Money taken with the lure of jobs in Jordan, 20 detained (Bangla)](https://www.itvbd.com/country/dhaka/276301/%E0%A6%9C%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%8B%E0%A6%AD%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%B9%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%86%E0%A6%9F%E0%A6%95). Accessed 9 Nov 2026.
-- <a id="n55"></a>N55. The Business Standard, 15 Jun 2026. [3 arrested over fraud in sending workers to Jordan](https://www.tbsnews.net/bangladesh/crime/3-arrested-over-fraud-sending-workers-jordan-1464116). Accessed 8 Nov 2026.
-- <a id="n56"></a>N56. BSS (Bangladesh Sangbad Sangstha), 15 Jun 2026. [3 arrested over fraud in sending workers to Jordan (Bangla)](https://www.bssnews.net/bangla/news/315418). Accessed 9 Nov 2026.
-- <a id="n57"></a>N57. The Business Standard (Bangla), 15 Jun 2026. [Fraud in the name of sending workers to Jordan: 3 of a travel agency arrested (Bangla)](https://www.tbsnews.net/bangla/bangladesh/news-details-503241). Accessed 9 Nov 2026.
-- <a id="n58"></a>N58. Jordan Times, 16 Dec 2024. [Jordan to boost private sector minimum wage to JD290 in 2025](https://jordantimes.com/news/local/jordan-boost-private-sector-minimum-wage-jd290-2025). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 2 Jan 2025: [https://web.archive.org/web/20250102144432/https://jordantimes.com/news/local/jordan-boost-private-sector-minimum-wage-jd290-2025](https://web.archive.org/web/20250102144432/https://jordantimes.com/news/local/jordan-boost-private-sector-minimum-wage-jd290-2025). Possibly outdated.
-- <a id="n59"></a>N59. Jordan Times, 22 Dec 2024. [SSC to enforce minimum wage compliance across Kingdom, details exemptions](https://jordantimes.com/news/local/ssc-enforce-minimum-wage-compliance-across-kingdom-details-exemptions). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 2 Jan 2025: [https://web.archive.org/web/20250102142329/https://jordantimes.com/news/local/ssc-enforce-minimum-wage-compliance-across-kingdom-details-exemptions](https://web.archive.org/web/20250102142329/https://jordantimes.com/news/local/ssc-enforce-minimum-wage-compliance-across-kingdom-details-exemptions). Possibly outdated.
-- <a id="n60"></a>N60. Jadaliyya (K. Grüneisl and H. Zakarnah), 15 Mar 2025. [We Escape to the Roof to Breathe: Inhabiting Jordan's Dormitory Migrant Labor Regime](https://www.jadaliyya.com/Details/46539/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n61"></a>N61. Business and Human Rights Centre (citing iNews), Apr 2024. [Jordan: Abuse at Under Armour, Columbia and American Eagle supplier factory allegedly led to suicide of migrant worker](https://www.business-humanrights.org/en/latest-news/jordan-abuse-at-under-armour-columbia-and-american-eagle-supplier-factory-led-to-suicide-of-migrant-worker-incl-co-comments/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 15 Feb 2026: [https://web.archive.org/web/20260215100427/https://www.business-humanrights.org/en/latest-news/jordan-abuse-at-under-armour-columbia-and-american-eagle-supplier-factory-led-to-suicide-of-migrant-worker-incl-co-comments/](https://web.archive.org/web/20260215100427/https://www.business-humanrights.org/en/latest-news/jordan-abuse-at-under-armour-columbia-and-american-eagle-supplier-factory-led-to-suicide-of-migrant-worker-incl-co-comments/). Possibly outdated.
-- <a id="n62"></a>N62. Jordan Times, 17 Dec 2024. [Tamkeen calls for safe complaint mechanisms, expanded protections for migrant workers](https://jordantimes.com/news/local/tamkeen-calls-safe-complaint-mechanisms-expanded-protections-migrant-workers). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 7 Dec 2025: [https://web.archive.org/web/20251207015355/https://jordantimes.com/news/local/tamkeen-calls-safe-complaint-mechanisms-expanded-protections-migrant-workers](https://web.archive.org/web/20251207015355/https://jordantimes.com/news/local/tamkeen-calls-safe-complaint-mechanisms-expanded-protections-migrant-workers). Possibly outdated.
-- <a id="n63"></a>N63. International Labour Organization, 31 Aug 2021. [Frequently asked questions by migrant garment workers in qualified industrial zones](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40sro-new_delhi/documents/publication/wcms_818236.pdf). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n64"></a>N64. Jordan Times, 13 Sep 2018. [Migrant workers at factories file complaint, cite safety, rights violations](https://jordantimes.com/news/local/migrant-workers-factories-file-complaint-cite-safety-rights-violations). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 21 Jun 2025: [https://web.archive.org/web/20250621010844/http://jordantimes.com/news/local/migrant-workers-factories-file-complaint-cite-safety-rights-violations](https://web.archive.org/web/20250621010844/http://jordantimes.com/news/local/migrant-workers-factories-file-complaint-cite-safety-rights-violations). Possibly outdated.
-- <a id="n65"></a>N65. Better Work (ILO and IFC), 4 Jul 2025. [Statement on Better Work Jordan Operations](https://www.betterwork.org/?p=169819). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n66"></a>N66. Jordan News, 8 May 2025. [PSD urges visitors to rectify residency status](https://www.jordannews.jo/Section-109/News/PSD-urges-visitors-to-rectify-residency-status-41711). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n67"></a>N67. Fibre2Fashion, 6 Feb 2024. [Embassy helps 454 Bangladeshi RMG workers in Jordan get their dues](https://fibre2fashion.com/news/apparel-news/embassy-helps-454-bangladeshi-rmg-workers-in-jordan-get-their-dues-292835-newsdetails.htm). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n68"></a>N68. Amnesty International, 1 Oct 2019. [Imprisoned women, stolen children: policing sex, marriage and pregnancy in Jordan](https://www.amnesty.be/IMG/pdf/imprisoned_women_caged_children_jordan_report.pdf). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n69"></a>N69. Middle East Eye, 3 Jul 2022. [Jordan's 'other' refugees stuck in limbo with frozen asylum claims](https://www.middleeasteye.net/news/jordan-other-refugees-limbo-frozen-asylum-claims). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n70"></a>N70. Al Mamlaka TV, 28 Oct 2026. [About a month left in the regularisation period for violating non-Jordanian workers (Arabic)](https://almamlakatv.com/ar/news/قرابة-شهر-على-انتهاء-فترة-تصويب-أوضاع-العمالة-غير-الأردنية-المخالفة). Accessed 9 Nov 2026.
-- <a id="n71"></a>N71. Jordan News, 19 Feb 2025. [Jordan's House of Representatives Approves Amended Residency and Foreigners Law](https://www.jordannews.jo/Section-109/News/Jordan-s-House-of-Representatives-Approves-Amended-Residency-and-Foreigners-Law-39663). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n72"></a>N72. Jordan-Lawyer (legal information website). [قانون العقوبات الأردني مع كامل التعديلات حتى 2026 (Penal Code)](https://jordan-lawyer.com/2017/04/05/jordan-criminal-law/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n73"></a>N73. Jordan-Lawyer (legal information website). [قانون الجرائم الإلكترونية مع التعديلات حتى 2026 (Cybercrime Law No. 17 of 2023)](https://jordan-lawyer.com/2017/03/16/cyber-crime-law-jordan-with-last-amendments/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n74"></a>N74. The Jordan Times, 24 Dec 2022. [E-platform for labour complaints to come in 10 languages next year](https://jordantimes.com/news/local/e-platform-labour-complaints-come-10-languages-next-year). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 24 Jun 2025: [https://web.archive.org/web/20250624224208/https://jordantimes.com/news/local/e-platform-labour-complaints-come-10-languages-next-year](https://web.archive.org/web/20250624224208/https://jordantimes.com/news/local/e-platform-labour-complaints-come-10-languages-next-year). Possibly outdated.
-- <a id="n75"></a>N75. Tamkeen Fields for Aid. [Contact us](https://tamkeen-jo.org/en/contact-us). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n76"></a>N76. Prothom Alo, 4 Feb 2024. [জর্ডানে বকেয়া বেতন-ভাতা পেলেন ৪৫৪ বাংলাদেশি পোশাকশ্রমিক](https://nagorik.prothomalo.com/durporobash/vyp7o3q2b8). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n77"></a>N77. Jordan News, 22 Jun 2026. [New Mechanism Introduced to Enable Expatriate Workers to Receive Social Security Benefits Upon Permanent Departure from Jordan](https://www.jordannews.jo/Section-109/News/New-Mechanism-Introduced-to-Enable-Expatriate-Workers-to-Receive-Social-Security-Benefits-Upon-Permanent-Departure-from-Jordan-52215). Accessed 9 Nov 2026.
-- <a id="n78"></a>N78. The Jordan Times (via Zawya), 5 Jun 2026. [Government suspends recruitment of non-Jordanians across most sectors](https://www.zawya.com/en/economy/levant/government-suspends-recruitment-of-non-jordanians-across-most-sectors-kw9ufwik). Accessed 9 Nov 2026.
-- <a id="n79"></a>N79. The Jordan Times, 14 Jun 2022. [Report highlights struggles of undocumented female domestic workers](https://jordantimes.com/news/local/report-highlights-struggles-undocumented-female-domestic-workers). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 24 May 2025: [https://web.archive.org/web/20250524060946/https://www.jordantimes.com/news/local/report-highlights-struggles-undocumented-female-domestic-workers](https://web.archive.org/web/20250524060946/https://www.jordantimes.com/news/local/report-highlights-struggles-undocumented-female-domestic-workers). Possibly outdated.
-- <a id="n80"></a>N80. Roya News, 29 Nov 2018. [Cost of hiring a migrant domestic worker in Jordan](https://en.royanews.tv/news/16095/Cost-of-hiring-a-migrant-domestic-worker-in-Jordan). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n81"></a>N81. Al Mamlaka TV, 23 May 2024. [Jordan allows licensing of domestic-worker recruitment offices after a 12-year halt (Arabic)](https://www.almamlakatv.com/news/142945). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n82"></a>N82. The Daily Star, Oct 2020. [Nightmare in Jordan](https://www.thedailystar.net/frontpage/news/nightmare-jordan-1976461). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n83"></a>N83. Prothom Alo (Thomson Reuters Foundation), 2020. [Bangladesh's first female Middle East ambassador wants to help abused women workers](https://en.prothomalo.com/bangladesh/bangladesh-in-world-media/Nahida-Bangladesh-s-first-female-Middle-East). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n84"></a>N84. Dhaka Tribune, 27 Oct 2018. [No place to call home](https://www.dhakatribune.com/amp/bangladesh/nation/159360/no-place-to-call-home). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n85"></a>N85. The Jordan Times, 13 Apr 2023. [Tamkeen received 730 complaints from domestic workers between 2020-2022](https://jordantimes.com/news/local/tamkeen-received-730-complaints-domestic-workers-between-2020-2022). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 14 Feb 2025: [https://web.archive.org/web/20250214121940/https://jordantimes.com/news/local/tamkeen-received-730-complaints-domestic-workers-between-2020-2022](https://web.archive.org/web/20250214121940/https://jordantimes.com/news/local/tamkeen-received-730-complaints-domestic-workers-between-2020-2022). Possibly outdated.
-- <a id="n86"></a>N86. The Business Standard, 15 Jun 2026. [3 arrested over fraud in sending workers to Jordan](https://www.tbsnews.net/node/1464116). Accessed 9 Nov 2026.
-- <a id="n87"></a>N87. ILO Recruitment Advisor. [Common problems of migrant workers in Jordan](https://www.recruitmentadvisor.org/law/jo/common-problems-migrant-workers-jordan). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n88"></a>N88. The Jordan Times, 16 Oct 2023. [Egyptian day labourers and the work permit trade (Sponsorship or 'kafala' system...)](https://jordantimes.com/node/370369). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 22 Oct 2023: [https://web.archive.org/web/20231022130632/https://jordantimes.com/node/370369](https://web.archive.org/web/20231022130632/https://jordantimes.com/node/370369). Possibly outdated.
-- <a id="n89"></a>N89. Jordan News, 8 Mar 2023. [291 female workers in Jordan filed complaints in 2022 - Tamkeen](https://www.jordannews.jo/Section-109/News/291-female-workers-in-Jordan-filed-complaints-in-2022-Tamkeen-27417). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n90"></a>N90. Al Mamlaka TV, 14 Jun 2026. [New facilities for the transfer of absent domestic workers and correcting their status (Arabic)](https://www.almamlakatv.com/news/201970-). Accessed 9 Nov 2026.
-- <a id="n91"></a>N91. PortuBangla (citing BSS), 8 Sep 2026. [30 labour welfare wings in 27 countries, parliament told (Bangla)](https://portubangla.com/bangladesh-labour-welfare-wings-27-countries/). Accessed 17 Dec 2026.
-- <a id="n92"></a>N92. Tamkeen for Legal Aid and Human Rights. [Contact us (Arabic)](https://tamkeen-jo.org/contact-us/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n93"></a>N93. The Jordan Times, 31 May 2019. [New labour regulation measures in coordination with interior ministry, police](https://jordantimes.com/news/local/new-labour-regulation-measures-coordination-interior-ministry-police). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 1 Jun 2019: [https://web.archive.org/web/20190601182923/http://jordantimes.com/news/local/new-labour-regulation-measures-coordination-interior-ministry-police](https://web.archive.org/web/20190601182923/http://jordantimes.com/news/local/new-labour-regulation-measures-coordination-interior-ministry-police). Possibly outdated.
-- <a id="n94"></a>N94. The Daily Star, 8 Dec 2011. [Jordan jobs made tough](https://www.thedailystar.net/news-detail-213421). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n95"></a>N95. BSS, 5 May 2025. [Asif Nazrul urges Jordan to recruit more manpower from Bangladesh](https://www.bssnews.net/news/269952). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n96"></a>N96. ARIJ, 8 Jul 2018. [Illegal Egypt-Jordan labor permits trade continues](https://en.arij.net/investigation/illegal-egypt-jordan-labor-permits-trade-continues/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n97"></a>N97. The Business Standard, 20 Oct 2025. [What to know about 'free visa' scam targeting migrant workers](https://www.tbsnews.net/node/1264896). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n98"></a>N98. The Jordan Times, 22 Nov 2017. [Labour ministry issues new measures to regulate foreign labour in agriculture sector](https://jordantimes.com/news/local/labour-ministry-issues-new-measures-regulate-foreign-labour-agriculture-sector). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 19 Mar 2025: [https://web.archive.org/web/20250319100201/https://jordantimes.com/news/local/labour-ministry-issues-new-measures-regulate-foreign-labour-agriculture-sector](https://web.archive.org/web/20250319100201/https://jordantimes.com/news/local/labour-ministry-issues-new-measures-regulate-foreign-labour-agriculture-sector). Possibly outdated.
-- <a id="n99"></a>N99. Jordan News (Petra), 8 May 2025. [PSD urges visitors to rectify residency status](https://www.jordannews.jo/Section-109/News/PSD-urges-visitors-to-rectify-residency-status-41711). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n100"></a>N100. Norwegian Refugee Council (Johnston, Baslan, Kvittingen), 1 Apr 2019. [Realizing the rights of asylum seekers and refugees in Jordan from countries other than Syria](https://data.unhcr.org/ar/documents/download/71975). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n101"></a>N101. Jo24, 4 Apr 2016. [Interior allows entry of restricted nationalities, with conditions (Arabic)](https://jo24.net/post.php?id=162358). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n102"></a>N102. United News of Bangladesh, 15 Jun 2026. [Three arrested in Jordan recruitment scam](https://unb.com.bd/category/bangladesh/three-arrested-in-jordan-recruitment-scam/188279). Accessed 9 Nov 2026.
-- <a id="n103"></a>N103. The Jordan Times, 25 Mar 2025. [Interior Ministry introduces 'streamlined' entry measures to boost tourism, investment](https://jordantimes.com/node/383331). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 25 Mar 2025: [https://web.archive.org/web/20250325194400/https://jordantimes.com/node/383331](https://web.archive.org/web/20250325194400/https://jordantimes.com/node/383331). Possibly outdated.
-- <a id="n104"></a>N104. Jordan News, 31 Oct 2021. [Interior Ministry relaxes visa restrictions for some nationalities to boost tourism](https://www.jordannews.jo/Section-109/News/Interior-Ministry-relaxes-visa-restrictions-for-some-nationalities-to-boost-tourism-9243). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n105"></a>N105. Jordan News, 9 Jul 2026. [1,600 International Students Apply to Jordanian Universities in One Month](https://www.jordannews.jo/Section-109/News/1-600-International-Students-Apply-to-Jordanian-Universities-in-One-Month-52901). Accessed 9 Nov 2026.
-- <a id="n106"></a>N106. Jordan News, 29 Dec 2024. [Unified e-portal launched to admit foreign students to study in Jordan](https://www.jordannews.jo/Section-109/News/Unified-e-portal-launched-to-admit-foreign-students-to-study-in-Jordan-38827). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n107"></a>N107. Jordan News, 16 Mar 2025. [Labor Ministry: Immediate Deportation for Any Non-Jordanian Student Found Working](https://www.jordannews.jo/Section-109/News/Labor-Ministry-Immediate-Deportation-for-Any-Non-Jordanian-Student-Found-Working-40351). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n108"></a>N108. Human Rights Watch, 16 Dec 2015. [Jordan: Deporting Sudanese Asylum Seekers](https://hrw.org/news/2015/12/16/jordan-deporting-sudanese-asylum-seekers). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n109"></a>N109. Refugee Law Initiative, University of London, 19 Dec 2025. [Ten years later: the impact of Sudanese deportations from Jordan](https://rli.blogs.sas.ac.uk/2025/12/19/ten-years-later-the-impact-of-sudanese-deportations-from-jordan/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n110"></a>N110. Jordan Lawyer (law firm guide), 31 Dec 2024. [Safe Haven for Your Savings: Jordan Citizenship by Investment](https://jordan-lawyer.com/2024/12/31/safe-haven-for-your-savings-jordan-citizenship-by-investment/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n111"></a>N111. UNHCR Jordan, 19 May 2026. [Registration - UNHCR Jordan](https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 18 Jun 2026: [https://web.archive.org/web/20260618150604/https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/](https://web.archive.org/web/20260618150604/https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/).
-- <a id="n112"></a>N112. Immigration and Refugee Board of Canada (via ecoi.net), 1 May 2016. [Jordan: Whether a child born abroad to a Jordanian father is a Jordanian citizen](https://www.ecoi.net/en/document/1007367.html). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n113"></a>N113. UK Home Office / HM Passport Office, 22 Sep 2026. [Jordan: knowledge base profile](https://www.gov.uk/government/publications/jordan-knowledge-base-profile/jordan-knowledge-base-profile). Accessed 9 Nov 2026.
-- <a id="n114"></a>N114. Pressenza, 1 Oct 2026. [Children of Returned Migrant Mothers: Birth Registration and Education Halted Without Paternal Identity](https://www.pressenza.com/2026/10/children-of-returned-migrant-mothers-birth-registration-and-education-halted-without-paternal-identity/). Accessed 9 Nov 2026.
-- <a id="n115"></a>N115. Tamkeen Fields for Aid. [Contact us](https://www.tamkeen-jo.org/en/contact-us). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n116"></a>N116. bdnews24.com, 17 Nov 2022. [Hundi in MFS: accounts of 480 agents suspended (Bangladesh Bank warning)](https://bangla.bdnews24.com/business/4m7x9zbdhw). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n117"></a>N117. Dutch-Bangla Bank PLC. [Remittance services for exchange houses (list of exchange companies and banks)](https://www.dutchbanglabank.com/services_company/remittance-exchange.html). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n118"></a>N118. Mutual Trust Bank PLC, 14 May 2025. [Government Incentive on Wage Earners' Remittance](https://www.mutualtrustbank.com/government-incentive-on-wage-earners-remittance/). Accessed 7 Nov 2026. Possibly outdated.
-- <a id="n119"></a>N119. Hala Akhbar, 3 Apr 2025. [صدور تعديلات قانون الإقامة وشؤون الأجانب لسنة 2025 (Residence and Foreigners' Affairs amendment law 2025 published in the Official Gazette)](https://www.hala.jo/2025/04/03/صدور-تعديلات-قانون-الإقامة-وشؤون-الأج/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n120"></a>N120. Al-Mamlaka TV, 8 Aug 2026. [Zyoud: 53 days left to regularise violating non-Jordanian workers, no extension](https://www.almamlakatv.com/news/206774-). Accessed 9 Nov 2026.
-- <a id="n121"></a>N121. Al-Mamlaka TV, 20 Aug 2026. [Ministry of Labour: 64,000 work permits issued and renewed since June 2026](https://www.almamlakatv.com/news/207764-). Accessed 9 Nov 2026.
-- <a id="n122"></a>N122. Al-Mamlaka TV, 11 Sep 2026. [17 days to regularise violating workers before deportation procedures begin](https://www.almamlakatv.com/news/209588-). Accessed 9 Nov 2026.
-- <a id="n123"></a>N123. Al-Mamlaka TV, 31 Aug 2026. [To avoid the deportation flag, Labour calls on violating workers to regularise](https://almamlakatv.com/news/208601-تجنبا-لإشارة-التسفير-العمل-تدعو-العمالة-المخالفة-لتصويب-أوضاعها). Accessed 9 Nov 2026.
-- <a id="n124"></a>N124. Bangla Tribune, 2 Jun 2026. [Jordan 'general amnesty announcement' a rumour: embassy](https://www.banglatribune.com/national/949558/%E0%A6%9C%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%A8%E0%A7%87-%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE%E2%80%99-%E0%A6%97%E0%A7%81%E0%A6%9C%E0%A6%AC-%E0%A6%A6%E0%A7%82%E0%A6%A4%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B8%C2%A0%C2%A0). Accessed 9 Nov 2026.
-- <a id="n125"></a>N125. New Age, 18 Jun 2026. [Jordan announces amnesty for undocumented Bangladeshis](https://www.newagebd.net/post/middle-east/303096/jordan-announces-amnesty-for-undocumented-bangladeshis). Accessed 9 Nov 2026.
-- <a id="n126"></a>N126. The Business Standard, 4 Jul 2020. [Embassy gift for detained Bangladeshis at Amman rehabilitation centre](https://www.tbsnews.net/bangladesh/embassy-gift-detained-bangladeshis-amman-rehabilitation-centre-101839). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n127"></a>N127. Jordan-Lawyer (legal information website), 20 Sep 2023. [قانون الضمان الاجتماعي مع كامل التعديلات (Social Security Law No. 1 of 2014)](https://jordan-lawyer.com/2013/09/08/jordan-social-welfare-law/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n128"></a>N128. Jordan Times, 25 Feb 2018. [Autopsy report confirms Bangladeshi worker committed suicide](https://jordantimes.com/news/local/autopsy-report-confirms-bangladeshi-worker-committed-suicide’). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 10 Oct 2018: [https://web.archive.org/web/20181010182444/http://www.jordantimes.com:80/news/local/autopsy-report-confirms-bangladeshi-worker-committed-suicide%E2%80%99](https://web.archive.org/web/20181010182444/http://www.jordantimes.com:80/news/local/autopsy-report-confirms-bangladeshi-worker-committed-suicide%E2%80%99). Possibly outdated.
-- <a id="n129"></a>N129. Jordan Times, 14 Mar 2016. [Bangladeshi embassy waiting for results of investigation into domestic helper's death](https://jordantimes.com/news/local/bangladeshi-embassy-waiting-results-investigation-domestic-helpers-death). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 14 Apr 2016: [https://web.archive.org/web/20160414183322/http://www.jordantimes.com/news/local/bangladeshi-embassy-waiting-results-investigation-domestic-helpers-death](https://web.archive.org/web/20160414183322/http://www.jordantimes.com/news/local/bangladeshi-embassy-waiting-results-investigation-domestic-helpers-death). Possibly outdated.
-- <a id="n130"></a>N130. Prothom Alo, 22 Jan 2024. [প্রবাসে কেবল মৃত্যু হলেই বিমার টাকা সহজে পায় অভিবাসী কর্মী (Migrant workers easily get insurance money only when they die abroad)](https://www.prothomalo.com/bangladesh/e5seget393). Accessed 7 Nov 2026. Possibly outdated.
-- <a id="n131"></a>N131. Prothom Alo, 30 May 2025. [গড়ে ৩৭ বছর বয়সে মারা যাচ্ছেন প্রবাসী কর্মীরা: রামরুর সংলাপ](https://www.prothomalo.com/bangladesh/lr4ijw2s4u). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n132"></a>N132. Fibre2Fashion, Feb 2024. [Embassy helps 454 Bangladeshi RMG workers in Jordan get their dues](https://fibre2fashion.com/news/apparel-news/embassy-helps-454-bangladeshi-rmg-workers-in-jordan-get-their-dues-292835-newsdetails.htm). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n133"></a>N133. Jordan News, 26 Sep 2021. [Cash over JD10,000 must be declared, says Customs Department](https://jordannews.jo/Section-109/News/Cash-over-JD10-000-must-be-declared-says-Customs-Department-7656). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n134"></a>N134. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 7 Nov 2026. Possibly outdated.
-- <a id="n135"></a>N135. Neel Official (YouTube), 13 Mar 2026. [প্রবাসীদের সন্তানের ভাতা দ্বিগুণ বাড়লো ⚡ ঈদের আগেই Probashi Disabled Child Allowance 2026 Vata](https://www.youtube.com/watch?v=8DcrGuhG2cw). Accessed 17 Dec 2026.
-- <a id="n136"></a>N136. UNHCR Jordan (Help site), 19 May 2026. [Working in Jordan](https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 15 Jun 2026: [https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/](https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/).
-- <a id="n137"></a>N137. Prothom Alo English (BSS), 20 Nov 2020. [Bangladesh urges Jordan to open embassy in Dhaka](https://en.prothomalo.com/bangladesh/bangladesh-urges-jordan-to-open-embassy-in-dhaka). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n138"></a>N138. OKUP. [Home page](https://okup.org.bd/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n139"></a>N139. OKUP, 2026. [Terms of reference (letterhead with contacts), 2026](https://hotjobs1.bdjobs.com/ovibashi-karmi-unnayan-program--okup-/ToR-52aa.pdf). Accessed 9 Nov 2026.
+- <a id="n22"></a>N22. The Business Standard, 18 Dec 2026. [Overseas employment falls 34.7% amid war, visa curbs; migrant deaths remain high](https://www.tbsnews.net/bangladesh/overseas-employment-falls-347-amid-war-visa-curbs-migrant-deaths-remain-high-1636361). Accessed 21 Dec 2026.
+- <a id="n23"></a>N23. Al Mamlaka TV, 9 Aug 2023. [More than 133,000 valid work permits for Egyptian workers in Jordan (Arabic)](https://www.almamlakatv.com/news/122671). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n24"></a>N24. Al Jazeera Net, 10 Jun 2026. [Jordan stops recruiting foreign workers: will unemployment fall? (Arabic)](https://www.aljazeera.net/ebusiness/2026/6/10/الأردن-يوقف-استقدام-العمالة-الوافدة-2). Accessed 9 Nov 2026.
+- <a id="n25"></a>N25. The Daily Star, 8 Dec 2011. [Jordan jobs made tough](https://www.thedailystar.net/news-detail-213421). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n26"></a>N26. Bangladesh Sangbad Sangstha (BSS), 5 May 2025. [Asif Nazrul urges Jordan to recruit more manpower from Bangladesh](https://www.bssnews.net/news/269952). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n27"></a>N27. Recruitment Advisor (ITUC). [Bangladesh: existing government-to-government agreements on the protection of migrant workers](https://www.recruitmentadvisor.org/law/bn/existing-government-government-agreement-protection-migrant-workers). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n28"></a>N28. New Age, 16 Jun 2026. [Three arrested over Jordan recruitment scam](https://www.newagebd.net/post/country/302896/three-arrested-over-jordan-recruitment-scam). Accessed 8 Nov 2026.
+- <a id="n29"></a>N29. Al Mamlaka TV, 14 Oct 2026. [Labour: JD 500 to regularise workers without permits for previous years (Arabic)](https://almamlakatv.com/news/212702-%D8%A7%D9%84%D8%B9%D9%85%D9%84-500-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%A8-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D8%A7%D8%B5%D9%84%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%AA%D8%B5%D8%A7%D8%B1%D9%8A%D8%AD-%D8%B9%D9%86-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9). Accessed 9 Nov 2026.
+- <a id="n30"></a>N30. Recruitment Advisor (ITUC). [Bangladesh Export Corporation: workers' reviews](https://www.recruitmentadvisor.org/agency/bangladesh-export-corporation). Accessed 8 Nov 2026. Undated: possibly outdated.
+- <a id="n31"></a>N31. Recruitment Advisor (ITUC). [Just Way Aviation Ltd: workers' reviews](https://www.recruitmentadvisor.org/agency/just-way-aviation-ltd). Accessed 8 Nov 2026. Undated: possibly outdated.
+- <a id="n32"></a>N32. IFPRI (CGIAR), 1 May 2023. [Bangladeshi Women's Experiences and Vulnerabilities in Jordan's Garment Sector, Discussion Paper 2186](https://cgspace.cgiar.org/server/api/core/bitstreams/6a485ee9-20b9-4d5c-ba0d-b15a12cfda24/content). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n33"></a>N33. Prothom Alo, 2 Jul 2026. [Government notice to recruit 131 women garment workers for Jordan (Bangla)](https://www.prothomalo.com/chakri/employment/j5a9eqekxw). Accessed 9 Nov 2026.
+- <a id="n34"></a>N34. Prothom Alo, 12 Mar 2024. [জর্ডান নেবে নারী কর্মী, মিলবে চিকিৎসা ও বিমানভাড়া](https://www.prothomalo.com/chakri/employment/8duicl4yhf). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n35"></a>N35. Prothom Alo, 3 Sep 2024. [জর্ডান নেবে ৩০০ নারী কর্মী, মিলবে চিকিৎসা ও বিমানভাড়া](https://www.prothomalo.com/chakri/employment/dxbhn47uzq). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n36"></a>N36. Prothom Alo, 16 Sep 2024. [Jordan to take 250 women workers through BOESL (Bangla)](https://www.prothomalo.com/chakri/employment/uqb38jbd90). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n37"></a>N37. Prothom Alo, 4 Mar 2025. [সরকারিভাবে ৩০০ নারী কর্মী নেবে জর্ডান, আসা-যাওয়ার বিমানভাড়াও মিলবে](https://www.prothomalo.com/chakri/employment/frqe1fs380). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n38"></a>N38. Prothom Alo, 23 Sep 2026. [সরকারিভাবে জর্ডান নেবে ৩০০ মেশিন অপারেটর, সরাসরি সাক্ষাৎকারে চাকরি](https://www.prothomalo.com/chakri/employment/ssx1lde4wc). Accessed 23 Nov 2026.
+- <a id="n39"></a>N39. Somota Global Vlogs (YouTube), 20 May 2024. [জর্ডানে ১ বছর কাজ করে কি বলে আপু? শুনুন আপুর কাছে কত বেতন পায় জর্ডানে?](https://www.youtube.com/watch?v=cXQNzoh0Eo4). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n40"></a>N40. Jordan News, 22 Jun 2026. [New mechanism to enable expatriate workers to receive social security benefits upon permanent departure](https://www.jordannews.jo/Section-109/News/New-Mechanism-Introduced-to-Enable-Expatriate-Workers-to-Receive-Social-Security-Benefits-Upon-Permanent-Departure-from-Jordan-52215). Accessed 9 Nov 2026.
+- <a id="n41"></a>N41. Al-Mamlaka TV, 14 Jun 2026. [Government grants exemptions to violating foreign workers; deportation after September (details of the Cabinet decision)](https://www.almamlakatv.com/news/201969-). Accessed 9 Nov 2026.
+- <a id="n42"></a>N42. Jo24, 6 Oct 2026. [مجلس الوزراء يقرر تمديد العمل بقرار قوننة وتوفيق أوضاع العمالة الوافدة (Cabinet extends the regularisation decision to 1 Dec 2026)](https://jo24.net/article/579089). Accessed 9 Nov 2026.
+- <a id="n43"></a>N43. US Department of State (via ecoi.net), 2025. [2025 Trafficking in Persons Report: Jordan](https://www.ecoi.net/de/dokument/2130633.html). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n44"></a>N44. Jordan News, 8 Mar 2023. [291 female workers in Jordan filed complaints in 2022 - Tamkeen](https://jordannews.jo/Section-109/News/291-female-workers-in-Jordan-filed-complaints-in-2022-Tamkeen-27417). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n45"></a>N45. Better Work (ILO and IFC). [Better Work Jordan](https://betterwork.org/jordan/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n46"></a>N46. International Labour Organization, 9 Jul 2026. [Government of Jordan and ILO sign letter of intent for immediate and long-term support to advance decent work in the garment sector](https://www.ilo.org/resource/news/government-jordan-and-ilo-sign-letter-intent-immediate-and-long-term). Accessed 9 Nov 2026.
+- <a id="n47"></a>N47. Jordan News, 31 Oct 2021. [Interior Ministry relaxes visa restrictions for some nationalities](https://www.jordannews.jo/Section-109/News/Interior-Ministry-relaxes-visa-restrictions-for-some-nationalities-9201). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n48"></a>N48. Jerash Holdings, filing to the US SEC (Exhibit 10.1), 1 May 2023. [Unified Work Contract for Migrant Workers (garment sector template, signed 1 May 2023)](https://www.sec.gov/Archives/edgar/data/1696558/000121390023052460/f10k2023ex10-1_jerash.htm). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n49"></a>N49. Deloitte Middle East, 16 Jul 2023. [The Ministry of Interior launches E-Visa Services for Visa and Residence Permits](https://www.deloitte.com/middle-east/en/services/tax/perspectives/ministry-of-Interior-launches-evisa-services-for-visa-and-residence-permits.html). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n50"></a>N50. ITBD.Canada (YouTube), 30 Oct 2025. [How to Check Jordan Visa Online | জর্ডান ভিসা চেক করার নিয়ম](https://www.youtube.com/watch?v=OHtz1oYp3MY). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n51"></a>N51. Atlys (a visa company). [How to Check Jordan Visa Status Online](https://www.atlys.com/tools/jordan-visa-status-checker). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n52"></a>N52. Ctq360 (YouTube), 25 Jan 2025. [Jordan visa check# জর্দানের  ভিসা চেক#  অনলাইন ভিসা চেক #বোয়েসেল  ভিসা চেক](https://www.youtube.com/watch?v=gswytV5oIhA). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n53"></a>N53. Better Than Cash Alliance, Better Work and GIZ, Oct 2021. [Promoting Decent Work by Digitizing Wages Responsibly in Jordan](https://btca-production-site.s3.amazonaws.com/document_files/561/document_files/Promoting_Decent_Work_by_Digitizing_Wages_Responsibly_in_Jordan.pdf). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n54"></a>N54. Al Mamlaka TV, 3 Aug 2019. [8 million mobile subscribers (TRC data)](https://www.almamlakatv.com/news/23376). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n55"></a>N55. Independent Television, 9 Oct 2026. [Money taken with the lure of jobs in Jordan, 20 detained (Bangla)](https://www.itvbd.com/country/dhaka/276301/%E0%A6%9C%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%8B%E0%A6%AD%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%B9%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%86%E0%A6%9F%E0%A6%95). Accessed 9 Nov 2026.
+- <a id="n56"></a>N56. The Business Standard, 15 Jun 2026. [3 arrested over fraud in sending workers to Jordan](https://www.tbsnews.net/bangladesh/crime/3-arrested-over-fraud-sending-workers-jordan-1464116). Accessed 8 Nov 2026.
+- <a id="n57"></a>N57. BSS (Bangladesh Sangbad Sangstha), 15 Jun 2026. [3 arrested over fraud in sending workers to Jordan (Bangla)](https://www.bssnews.net/bangla/news/315418). Accessed 9 Nov 2026.
+- <a id="n58"></a>N58. The Business Standard (Bangla), 15 Jun 2026. [Fraud in the name of sending workers to Jordan: 3 of a travel agency arrested (Bangla)](https://www.tbsnews.net/bangla/bangladesh/news-details-503241). Accessed 9 Nov 2026.
+- <a id="n59"></a>N59. Jordan Times, 16 Dec 2024. [Jordan to boost private sector minimum wage to JD290 in 2025](https://jordantimes.com/news/local/jordan-boost-private-sector-minimum-wage-jd290-2025). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 2 Jan 2025: [https://web.archive.org/web/20250102144432/https://jordantimes.com/news/local/jordan-boost-private-sector-minimum-wage-jd290-2025](https://web.archive.org/web/20250102144432/https://jordantimes.com/news/local/jordan-boost-private-sector-minimum-wage-jd290-2025). Possibly outdated.
+- <a id="n60"></a>N60. Jordan Times, 22 Dec 2024. [SSC to enforce minimum wage compliance across Kingdom, details exemptions](https://jordantimes.com/news/local/ssc-enforce-minimum-wage-compliance-across-kingdom-details-exemptions). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 2 Jan 2025: [https://web.archive.org/web/20250102142329/https://jordantimes.com/news/local/ssc-enforce-minimum-wage-compliance-across-kingdom-details-exemptions](https://web.archive.org/web/20250102142329/https://jordantimes.com/news/local/ssc-enforce-minimum-wage-compliance-across-kingdom-details-exemptions). Possibly outdated.
+- <a id="n61"></a>N61. Jadaliyya (K. Grüneisl and H. Zakarnah), 15 Mar 2025. [We Escape to the Roof to Breathe: Inhabiting Jordan's Dormitory Migrant Labor Regime](https://www.jadaliyya.com/Details/46539/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n62"></a>N62. Business and Human Rights Centre (citing iNews), Apr 2024. [Jordan: Abuse at Under Armour, Columbia and American Eagle supplier factory allegedly led to suicide of migrant worker](https://www.business-humanrights.org/en/latest-news/jordan-abuse-at-under-armour-columbia-and-american-eagle-supplier-factory-led-to-suicide-of-migrant-worker-incl-co-comments/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 15 Feb 2026: [https://web.archive.org/web/20260215100427/https://www.business-humanrights.org/en/latest-news/jordan-abuse-at-under-armour-columbia-and-american-eagle-supplier-factory-led-to-suicide-of-migrant-worker-incl-co-comments/](https://web.archive.org/web/20260215100427/https://www.business-humanrights.org/en/latest-news/jordan-abuse-at-under-armour-columbia-and-american-eagle-supplier-factory-led-to-suicide-of-migrant-worker-incl-co-comments/). Possibly outdated.
+- <a id="n63"></a>N63. Jordan Times, 17 Dec 2024. [Tamkeen calls for safe complaint mechanisms, expanded protections for migrant workers](https://jordantimes.com/news/local/tamkeen-calls-safe-complaint-mechanisms-expanded-protections-migrant-workers). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 7 Dec 2025: [https://web.archive.org/web/20251207015355/https://jordantimes.com/news/local/tamkeen-calls-safe-complaint-mechanisms-expanded-protections-migrant-workers](https://web.archive.org/web/20251207015355/https://jordantimes.com/news/local/tamkeen-calls-safe-complaint-mechanisms-expanded-protections-migrant-workers). Possibly outdated.
+- <a id="n64"></a>N64. International Labour Organization, 31 Aug 2021. [Frequently asked questions by migrant garment workers in qualified industrial zones](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40sro-new_delhi/documents/publication/wcms_818236.pdf). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n65"></a>N65. Jordan Times, 13 Sep 2018. [Migrant workers at factories file complaint, cite safety, rights violations](https://jordantimes.com/news/local/migrant-workers-factories-file-complaint-cite-safety-rights-violations). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 21 Jun 2025: [https://web.archive.org/web/20250621010844/http://jordantimes.com/news/local/migrant-workers-factories-file-complaint-cite-safety-rights-violations](https://web.archive.org/web/20250621010844/http://jordantimes.com/news/local/migrant-workers-factories-file-complaint-cite-safety-rights-violations). Possibly outdated.
+- <a id="n66"></a>N66. Better Work (ILO and IFC), 4 Jul 2025. [Statement on Better Work Jordan Operations](https://www.betterwork.org/?p=169819). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n67"></a>N67. Jordan News, 8 May 2025. [PSD urges visitors to rectify residency status](https://www.jordannews.jo/Section-109/News/PSD-urges-visitors-to-rectify-residency-status-41711). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n68"></a>N68. Fibre2Fashion, 6 Feb 2024. [Embassy helps 454 Bangladeshi RMG workers in Jordan get their dues](https://fibre2fashion.com/news/apparel-news/embassy-helps-454-bangladeshi-rmg-workers-in-jordan-get-their-dues-292835-newsdetails.htm). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n69"></a>N69. Amnesty International, 1 Oct 2019. [Imprisoned women, stolen children: policing sex, marriage and pregnancy in Jordan](https://www.amnesty.be/IMG/pdf/imprisoned_women_caged_children_jordan_report.pdf). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n70"></a>N70. Middle East Eye, 3 Jul 2022. [Jordan's 'other' refugees stuck in limbo with frozen asylum claims](https://www.middleeasteye.net/news/jordan-other-refugees-limbo-frozen-asylum-claims). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n71"></a>N71. Al Mamlaka TV, 28 Oct 2026. [About a month left in the regularisation period for violating non-Jordanian workers (Arabic)](https://almamlakatv.com/ar/news/قرابة-شهر-على-انتهاء-فترة-تصويب-أوضاع-العمالة-غير-الأردنية-المخالفة). Accessed 9 Nov 2026.
+- <a id="n72"></a>N72. Jordan News, 19 Feb 2025. [Jordan's House of Representatives Approves Amended Residency and Foreigners Law](https://www.jordannews.jo/Section-109/News/Jordan-s-House-of-Representatives-Approves-Amended-Residency-and-Foreigners-Law-39663). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n73"></a>N73. Jordan-Lawyer (legal information website). [قانون العقوبات الأردني مع كامل التعديلات حتى 2026 (Penal Code)](https://jordan-lawyer.com/2017/04/05/jordan-criminal-law/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n74"></a>N74. Jordan-Lawyer (legal information website). [قانون الجرائم الإلكترونية مع التعديلات حتى 2026 (Cybercrime Law No. 17 of 2023)](https://jordan-lawyer.com/2017/03/16/cyber-crime-law-jordan-with-last-amendments/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n75"></a>N75. The Jordan Times, 24 Dec 2022. [E-platform for labour complaints to come in 10 languages next year](https://jordantimes.com/news/local/e-platform-labour-complaints-come-10-languages-next-year). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 24 Jun 2025: [https://web.archive.org/web/20250624224208/https://jordantimes.com/news/local/e-platform-labour-complaints-come-10-languages-next-year](https://web.archive.org/web/20250624224208/https://jordantimes.com/news/local/e-platform-labour-complaints-come-10-languages-next-year). Possibly outdated.
+- <a id="n76"></a>N76. Tamkeen Fields for Aid. [Contact us](https://tamkeen-jo.org/en/contact-us). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n77"></a>N77. Prothom Alo, 4 Feb 2024. [জর্ডানে বকেয়া বেতন-ভাতা পেলেন ৪৫৪ বাংলাদেশি পোশাকশ্রমিক](https://nagorik.prothomalo.com/durporobash/vyp7o3q2b8). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n78"></a>N78. Jordan News, 22 Jun 2026. [New Mechanism Introduced to Enable Expatriate Workers to Receive Social Security Benefits Upon Permanent Departure from Jordan](https://www.jordannews.jo/Section-109/News/New-Mechanism-Introduced-to-Enable-Expatriate-Workers-to-Receive-Social-Security-Benefits-Upon-Permanent-Departure-from-Jordan-52215). Accessed 9 Nov 2026.
+- <a id="n79"></a>N79. The Jordan Times (via Zawya), 5 Jun 2026. [Government suspends recruitment of non-Jordanians across most sectors](https://www.zawya.com/en/economy/levant/government-suspends-recruitment-of-non-jordanians-across-most-sectors-kw9ufwik). Accessed 9 Nov 2026.
+- <a id="n80"></a>N80. The Jordan Times, 14 Jun 2022. [Report highlights struggles of undocumented female domestic workers](https://jordantimes.com/news/local/report-highlights-struggles-undocumented-female-domestic-workers). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 24 May 2025: [https://web.archive.org/web/20250524060946/https://www.jordantimes.com/news/local/report-highlights-struggles-undocumented-female-domestic-workers](https://web.archive.org/web/20250524060946/https://www.jordantimes.com/news/local/report-highlights-struggles-undocumented-female-domestic-workers). Possibly outdated.
+- <a id="n81"></a>N81. Roya News, 29 Nov 2018. [Cost of hiring a migrant domestic worker in Jordan](https://en.royanews.tv/news/16095/Cost-of-hiring-a-migrant-domestic-worker-in-Jordan). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n82"></a>N82. Al Mamlaka TV, 23 May 2024. [Jordan allows licensing of domestic-worker recruitment offices after a 12-year halt (Arabic)](https://www.almamlakatv.com/news/142945). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n83"></a>N83. The Daily Star, Oct 2020. [Nightmare in Jordan](https://www.thedailystar.net/frontpage/news/nightmare-jordan-1976461). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n84"></a>N84. Prothom Alo (Thomson Reuters Foundation), 2020. [Bangladesh's first female Middle East ambassador wants to help abused women workers](https://en.prothomalo.com/bangladesh/bangladesh-in-world-media/Nahida-Bangladesh-s-first-female-Middle-East). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n85"></a>N85. Dhaka Tribune, 27 Oct 2018. [No place to call home](https://www.dhakatribune.com/amp/bangladesh/nation/159360/no-place-to-call-home). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n86"></a>N86. The Jordan Times, 13 Apr 2023. [Tamkeen received 730 complaints from domestic workers between 2020-2022](https://jordantimes.com/news/local/tamkeen-received-730-complaints-domestic-workers-between-2020-2022). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 14 Feb 2025: [https://web.archive.org/web/20250214121940/https://jordantimes.com/news/local/tamkeen-received-730-complaints-domestic-workers-between-2020-2022](https://web.archive.org/web/20250214121940/https://jordantimes.com/news/local/tamkeen-received-730-complaints-domestic-workers-between-2020-2022). Possibly outdated.
+- <a id="n87"></a>N87. The Business Standard, 15 Jun 2026. [3 arrested over fraud in sending workers to Jordan](https://www.tbsnews.net/node/1464116). Accessed 9 Nov 2026.
+- <a id="n88"></a>N88. ILO Recruitment Advisor. [Common problems of migrant workers in Jordan](https://www.recruitmentadvisor.org/law/jo/common-problems-migrant-workers-jordan). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n89"></a>N89. The Jordan Times, 16 Oct 2023. [Egyptian day labourers and the work permit trade (Sponsorship or 'kafala' system...)](https://jordantimes.com/node/370369). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 22 Oct 2023: [https://web.archive.org/web/20231022130632/https://jordantimes.com/node/370369](https://web.archive.org/web/20231022130632/https://jordantimes.com/node/370369). Possibly outdated.
+- <a id="n90"></a>N90. Jordan News, 8 Mar 2023. [291 female workers in Jordan filed complaints in 2022 - Tamkeen](https://www.jordannews.jo/Section-109/News/291-female-workers-in-Jordan-filed-complaints-in-2022-Tamkeen-27417). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n91"></a>N91. Al Mamlaka TV, 14 Jun 2026. [New facilities for the transfer of absent domestic workers and correcting their status (Arabic)](https://www.almamlakatv.com/news/201970-). Accessed 9 Nov 2026.
+- <a id="n92"></a>N92. PortuBangla (citing BSS), 8 Sep 2026. [30 labour welfare wings in 27 countries, parliament told (Bangla)](https://portubangla.com/bangladesh-labour-welfare-wings-27-countries/). Accessed 17 Dec 2026.
+- <a id="n93"></a>N93. Tamkeen for Legal Aid and Human Rights. [Contact us (Arabic)](https://tamkeen-jo.org/contact-us/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n94"></a>N94. The Jordan Times, 31 May 2019. [New labour regulation measures in coordination with interior ministry, police](https://jordantimes.com/news/local/new-labour-regulation-measures-coordination-interior-ministry-police). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 1 Jun 2019: [https://web.archive.org/web/20190601182923/http://jordantimes.com/news/local/new-labour-regulation-measures-coordination-interior-ministry-police](https://web.archive.org/web/20190601182923/http://jordantimes.com/news/local/new-labour-regulation-measures-coordination-interior-ministry-police). Possibly outdated.
+- <a id="n95"></a>N95. The Daily Star, 8 Dec 2011. [Jordan jobs made tough](https://www.thedailystar.net/news-detail-213421). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n96"></a>N96. BSS, 5 May 2025. [Asif Nazrul urges Jordan to recruit more manpower from Bangladesh](https://www.bssnews.net/news/269952). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n97"></a>N97. ARIJ, 8 Jul 2018. [Illegal Egypt-Jordan labor permits trade continues](https://en.arij.net/investigation/illegal-egypt-jordan-labor-permits-trade-continues/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n98"></a>N98. The Business Standard, 20 Oct 2025. [What to know about 'free visa' scam targeting migrant workers](https://www.tbsnews.net/node/1264896). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n99"></a>N99. The Jordan Times, 22 Nov 2017. [Labour ministry issues new measures to regulate foreign labour in agriculture sector](https://jordantimes.com/news/local/labour-ministry-issues-new-measures-regulate-foreign-labour-agriculture-sector). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 19 Mar 2025: [https://web.archive.org/web/20250319100201/https://jordantimes.com/news/local/labour-ministry-issues-new-measures-regulate-foreign-labour-agriculture-sector](https://web.archive.org/web/20250319100201/https://jordantimes.com/news/local/labour-ministry-issues-new-measures-regulate-foreign-labour-agriculture-sector). Possibly outdated.
+- <a id="n100"></a>N100. Jordan News (Petra), 8 May 2025. [PSD urges visitors to rectify residency status](https://www.jordannews.jo/Section-109/News/PSD-urges-visitors-to-rectify-residency-status-41711). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n101"></a>N101. Norwegian Refugee Council (Johnston, Baslan, Kvittingen), 1 Apr 2019. [Realizing the rights of asylum seekers and refugees in Jordan from countries other than Syria](https://data.unhcr.org/ar/documents/download/71975). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n102"></a>N102. Jo24, 4 Apr 2016. [Interior allows entry of restricted nationalities, with conditions (Arabic)](https://jo24.net/post.php?id=162358). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n103"></a>N103. United News of Bangladesh, 15 Jun 2026. [Three arrested in Jordan recruitment scam](https://unb.com.bd/category/bangladesh/three-arrested-in-jordan-recruitment-scam/188279). Accessed 9 Nov 2026.
+- <a id="n104"></a>N104. The Jordan Times, 25 Mar 2025. [Interior Ministry introduces 'streamlined' entry measures to boost tourism, investment](https://jordantimes.com/node/383331). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 25 Mar 2025: [https://web.archive.org/web/20250325194400/https://jordantimes.com/node/383331](https://web.archive.org/web/20250325194400/https://jordantimes.com/node/383331). Possibly outdated.
+- <a id="n105"></a>N105. Jordan News, 31 Oct 2021. [Interior Ministry relaxes visa restrictions for some nationalities to boost tourism](https://www.jordannews.jo/Section-109/News/Interior-Ministry-relaxes-visa-restrictions-for-some-nationalities-to-boost-tourism-9243). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n106"></a>N106. Jordan News, 9 Jul 2026. [1,600 International Students Apply to Jordanian Universities in One Month](https://www.jordannews.jo/Section-109/News/1-600-International-Students-Apply-to-Jordanian-Universities-in-One-Month-52901). Accessed 9 Nov 2026.
+- <a id="n107"></a>N107. Jordan News, 29 Dec 2024. [Unified e-portal launched to admit foreign students to study in Jordan](https://www.jordannews.jo/Section-109/News/Unified-e-portal-launched-to-admit-foreign-students-to-study-in-Jordan-38827). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n108"></a>N108. Jordan News, 16 Mar 2025. [Labor Ministry: Immediate Deportation for Any Non-Jordanian Student Found Working](https://www.jordannews.jo/Section-109/News/Labor-Ministry-Immediate-Deportation-for-Any-Non-Jordanian-Student-Found-Working-40351). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n109"></a>N109. Human Rights Watch, 16 Dec 2015. [Jordan: Deporting Sudanese Asylum Seekers](https://hrw.org/news/2015/12/16/jordan-deporting-sudanese-asylum-seekers). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n110"></a>N110. Refugee Law Initiative, University of London, 19 Dec 2025. [Ten years later: the impact of Sudanese deportations from Jordan](https://rli.blogs.sas.ac.uk/2025/12/19/ten-years-later-the-impact-of-sudanese-deportations-from-jordan/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n111"></a>N111. Jordan Lawyer (law firm guide), 31 Dec 2024. [Safe Haven for Your Savings: Jordan Citizenship by Investment](https://jordan-lawyer.com/2024/12/31/safe-haven-for-your-savings-jordan-citizenship-by-investment/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n112"></a>N112. UNHCR Jordan, 19 May 2026. [Registration - UNHCR Jordan](https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 18 Jun 2026: [https://web.archive.org/web/20260618150604/https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/](https://web.archive.org/web/20260618150604/https://help.unhcr.org/jordan/en/helpful-services-unhcr/registration-unhcr/).
+- <a id="n113"></a>N113. Immigration and Refugee Board of Canada (via ecoi.net), 1 May 2016. [Jordan: Whether a child born abroad to a Jordanian father is a Jordanian citizen](https://www.ecoi.net/en/document/1007367.html). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n114"></a>N114. UK Home Office / HM Passport Office, 22 Sep 2026. [Jordan: knowledge base profile](https://www.gov.uk/government/publications/jordan-knowledge-base-profile/jordan-knowledge-base-profile). Accessed 9 Nov 2026.
+- <a id="n115"></a>N115. Pressenza, 1 Oct 2026. [Children of Returned Migrant Mothers: Birth Registration and Education Halted Without Paternal Identity](https://www.pressenza.com/2026/10/children-of-returned-migrant-mothers-birth-registration-and-education-halted-without-paternal-identity/). Accessed 9 Nov 2026.
+- <a id="n116"></a>N116. Tamkeen Fields for Aid. [Contact us](https://www.tamkeen-jo.org/en/contact-us). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n117"></a>N117. bdnews24.com, 17 Nov 2022. [Hundi in MFS: accounts of 480 agents suspended (Bangladesh Bank warning)](https://bangla.bdnews24.com/business/4m7x9zbdhw). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n118"></a>N118. Dutch-Bangla Bank PLC. [Remittance services for exchange houses (list of exchange companies and banks)](https://www.dutchbanglabank.com/services_company/remittance-exchange.html). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n119"></a>N119. Mutual Trust Bank PLC, 14 May 2025. [Government Incentive on Wage Earners' Remittance](https://www.mutualtrustbank.com/government-incentive-on-wage-earners-remittance/). Accessed 7 Nov 2026. Possibly outdated.
+- <a id="n120"></a>N120. Hala Akhbar, 3 Apr 2025. [صدور تعديلات قانون الإقامة وشؤون الأجانب لسنة 2025 (Residence and Foreigners' Affairs amendment law 2025 published in the Official Gazette)](https://www.hala.jo/2025/04/03/صدور-تعديلات-قانون-الإقامة-وشؤون-الأج/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n121"></a>N121. Al-Mamlaka TV, 8 Aug 2026. [Zyoud: 53 days left to regularise violating non-Jordanian workers, no extension](https://www.almamlakatv.com/news/206774-). Accessed 9 Nov 2026.
+- <a id="n122"></a>N122. Al-Mamlaka TV, 20 Aug 2026. [Ministry of Labour: 64,000 work permits issued and renewed since June 2026](https://www.almamlakatv.com/news/207764-). Accessed 9 Nov 2026.
+- <a id="n123"></a>N123. Al-Mamlaka TV, 11 Sep 2026. [17 days to regularise violating workers before deportation procedures begin](https://www.almamlakatv.com/news/209588-). Accessed 9 Nov 2026.
+- <a id="n124"></a>N124. Al-Mamlaka TV, 31 Aug 2026. [To avoid the deportation flag, Labour calls on violating workers to regularise](https://almamlakatv.com/news/208601-تجنبا-لإشارة-التسفير-العمل-تدعو-العمالة-المخالفة-لتصويب-أوضاعها). Accessed 9 Nov 2026.
+- <a id="n125"></a>N125. Bangla Tribune, 2 Jun 2026. [Jordan 'general amnesty announcement' a rumour: embassy](https://www.banglatribune.com/national/949558/%E0%A6%9C%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%A8%E0%A7%87-%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE%E2%80%99-%E0%A6%97%E0%A7%81%E0%A6%9C%E0%A6%AC-%E0%A6%A6%E0%A7%82%E0%A6%A4%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B8%C2%A0%C2%A0). Accessed 9 Nov 2026.
+- <a id="n126"></a>N126. New Age, 18 Jun 2026. [Jordan announces amnesty for undocumented Bangladeshis](https://www.newagebd.net/post/middle-east/303096/jordan-announces-amnesty-for-undocumented-bangladeshis). Accessed 9 Nov 2026.
+- <a id="n127"></a>N127. The Business Standard, 4 Jul 2020. [Embassy gift for detained Bangladeshis at Amman rehabilitation centre](https://www.tbsnews.net/bangladesh/embassy-gift-detained-bangladeshis-amman-rehabilitation-centre-101839). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n128"></a>N128. Jordan-Lawyer (legal information website), 20 Sep 2023. [قانون الضمان الاجتماعي مع كامل التعديلات (Social Security Law No. 1 of 2014)](https://jordan-lawyer.com/2013/09/08/jordan-social-welfare-law/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n129"></a>N129. Jordan Times, 25 Feb 2018. [Autopsy report confirms Bangladeshi worker committed suicide](https://jordantimes.com/news/local/autopsy-report-confirms-bangladeshi-worker-committed-suicide’). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 10 Oct 2018: [https://web.archive.org/web/20181010182444/http://www.jordantimes.com:80/news/local/autopsy-report-confirms-bangladeshi-worker-committed-suicide%E2%80%99](https://web.archive.org/web/20181010182444/http://www.jordantimes.com:80/news/local/autopsy-report-confirms-bangladeshi-worker-committed-suicide%E2%80%99). Possibly outdated.
+- <a id="n130"></a>N130. Jordan Times, 14 Mar 2016. [Bangladeshi embassy waiting for results of investigation into domestic helper's death](https://jordantimes.com/news/local/bangladeshi-embassy-waiting-results-investigation-domestic-helpers-death). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 14 Apr 2016: [https://web.archive.org/web/20160414183322/http://www.jordantimes.com/news/local/bangladeshi-embassy-waiting-results-investigation-domestic-helpers-death](https://web.archive.org/web/20160414183322/http://www.jordantimes.com/news/local/bangladeshi-embassy-waiting-results-investigation-domestic-helpers-death). Possibly outdated.
+- <a id="n131"></a>N131. Prothom Alo, 22 Jan 2024. [প্রবাসে কেবল মৃত্যু হলেই বিমার টাকা সহজে পায় অভিবাসী কর্মী (Migrant workers easily get insurance money only when they die abroad)](https://www.prothomalo.com/bangladesh/e5seget393). Accessed 7 Nov 2026. Possibly outdated.
+- <a id="n132"></a>N132. Prothom Alo, 30 May 2025. [গড়ে ৩৭ বছর বয়সে মারা যাচ্ছেন প্রবাসী কর্মীরা: রামরুর সংলাপ](https://www.prothomalo.com/bangladesh/lr4ijw2s4u). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n133"></a>N133. Fibre2Fashion, Feb 2024. [Embassy helps 454 Bangladeshi RMG workers in Jordan get their dues](https://fibre2fashion.com/news/apparel-news/embassy-helps-454-bangladeshi-rmg-workers-in-jordan-get-their-dues-292835-newsdetails.htm). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n134"></a>N134. Jordan News, 26 Sep 2021. [Cash over JD10,000 must be declared, says Customs Department](https://jordannews.jo/Section-109/News/Cash-over-JD10-000-must-be-declared-says-Customs-Department-7656). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n135"></a>N135. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 7 Nov 2026. Possibly outdated.
+- <a id="n136"></a>N136. Neel Official (YouTube), 13 Mar 2026. [প্রবাসীদের সন্তানের ভাতা দ্বিগুণ বাড়লো ⚡ ঈদের আগেই Probashi Disabled Child Allowance 2026 Vata](https://www.youtube.com/watch?v=8DcrGuhG2cw). Accessed 17 Dec 2026.
+- <a id="n137"></a>N137. UNHCR Jordan (Help site), 19 May 2026. [Working in Jordan](https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 15 Jun 2026: [https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/](https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/).
+- <a id="n138"></a>N138. Prothom Alo English (BSS), 20 Nov 2020. [Bangladesh urges Jordan to open embassy in Dhaka](https://en.prothomalo.com/bangladesh/bangladesh-urges-jordan-to-open-embassy-in-dhaka). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n139"></a>N139. OKUP. [Home page](https://okup.org.bd/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n140"></a>N140. OKUP, 2026. [Terms of reference (letterhead with contacts), 2026](https://hotjobs1.bdjobs.com/ovibashi-karmi-unnayan-program--okup-/ToR-52aa.pdf). Accessed 9 Nov 2026.
