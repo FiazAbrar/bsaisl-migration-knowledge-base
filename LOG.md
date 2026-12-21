@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-21 · Admin dashboard shows the Bangla logo · agent for Abrar
+
+- **Done:** the admin dashboard's logo is the Bangla প্রবাস (Abrar: Bangla everywhere); DESIGN.md's overrides note says so.
+- **Checked by:** npm run check.
+- **Open:** none.
+
 ## 2026-12-21 · Admin dashboard on the Probash design kit; Navigator renamed Probash where people read it · agent for Abrar
 
 - **Done:** rebuilt the look of `/admin` (overview, people, one person) on the design kit: links the kit's `tokens.css` and `components.css` and fonts, served from the web page's copy (`navigator-bot/web/src/design`) at `/admin/kit/` behind the same password; body `pb`; the kit's English flat logo (English page, as DESIGN.md says for staff screens; copied unchanged into `web/src/design/logo`); `pb-bar`, `pb-nav`, `pb-table`, `pb-chip`, `pb-facts`, `pb-you`/`pb-reply`, `pb-foot`; charts and bars in kit pink; chart labels in HTML so nothing is under 15 px; emoji ratings now "useful"/"not useful". People table turns into stacked rows under 700 px. Still server-rendered, script-free, read-only, no-store and noindex; every database value escaped. Title "Probash · admin", realm "Probash admin". Renamed user-visible "Navigator" to Probash: startup log line, OpenRouter app name ("BSAISL Probash"), check user agents ("BSAISL-Probash/1.0 (BRAC IT; ...)"), web page comment header, bot README title, privacy doc, prompts README, KB-STRUCTURE.md and CLAUDE.md's bot mention; fixed "The Probash answers" on the privacy page. Code identifiers, package and folder names, Render service and URLs unchanged. Dockerfile copies `web/src/design` into the image for the admin.
