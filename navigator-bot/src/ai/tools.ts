@@ -8,7 +8,7 @@
 
 import { type Tool, tool } from "ai";
 import { z } from "zod";
-import type { CheckStart } from "../conversation/answerer.ts";
+import type { CheckStart, EnabledChecks } from "../conversation/answerer.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import { type OpenedSource, openSource, openTranscript } from "../kb/open-source.ts";
 import type { PersonNote } from "../kb/people.ts";
@@ -22,7 +22,7 @@ import { isRare, whoHires } from "./who-hires.ts";
 
 export interface ToolSession {
   /** The checks switched on here (start_check is offered only then), and the one the AI asked to start. */
-  checks?: { company?: boolean; visa?: boolean };
+  checks?: EnabledChecks;
   startCheck?: CheckStart;
   /** Whether the model has decided, this answer, to open a source or that what it read is enough (answerer.ts). */
   sourcesDecided?: boolean;
@@ -543,40 +543,75 @@ function sourcesEnoughTool(session: ToolSession) {
 
 /**
  * Hands the message to the visa or employer check when the person wants one, in whatever words they use: "ei visa
- * ta ki asol?", "is this company real?", a permit number with "check it". The AI only understands the wish and
- * passes on the country and the company's name; the check then asks for what it needs and words every result
- * from fixed templates, or says at once that the country can't be checked. Calling it ends the AI's turn.
+ * ta ki asol?", "is this company real?", a permit number with "check it", a photo of a visa. The AI only understands
+ * the wish and passes on the country, the company's name and the numbers the check needs; the check then asks for
+ * anything missing and words every result from fixed templates, or says at once that the country can't be checked.
+ * Calling it ends the AI's turn. The description says where each check works (src/checks/chat/coverage.ts).
  */
 function startCheckTool(session: ToolSession) {
+  const visa = Boolean(session.checks?.visa);
+  const company = Boolean(session.checks?.company);
   const kinds = (["visa", "company"] as const).filter((k) => session.checks?.[k]);
+  const what = [
+    visa ? "a visa or work permit is real and valid" : "",
+    company ? "an employer, company or agency abroad is real and registered" : "",
+  ]
+    .filter(Boolean)
+    .join(", or whether ");
+  const when = [
+    visa ? "they give a visa, work permit or application number" : "",
+    company ? "they name an employer, company or agency abroad they were offered or are dealing with" : "",
+    `they send a photo or PDF of a ${[visa ? "visa or permit" : "", company ? "job offer" : ""].filter(Boolean).join(" or ")}`,
+    `they ask, in any words or language, whether ${visa && company ? "a visa, a job or a company" : visa ? "a visa or permit" : "a job or a company"} is real`,
+  ].filter(Boolean);
   return tool({
     description:
-      "Start the bot's official check when the person wants to know whether THEIR visa or work permit is real or " +
-      "valid" +
-      (session.checks?.company ? ", or whether an employer or company abroad is real or registered" : "") +
-      ": for example 'is this visa real?', 'ei company ta ki asol?', 'amar visa check kore den', a visa number with " +
-      "'check it'. Call it as your first and only step, before opening any guide, and write no reply: the check " +
-      "takes over, asks for what it needs, checks the official site, and says at once if that country can't be " +
-      "checked. Not for general questions about visas, costs or finding a job, and not when they only mention a " +
-      "visa or company in passing.",
+      `The bot's official check, which looks this person's own case up on the destination's official site: whether ${what}. ` +
+      `Call it, instead of answering yourself, whenever checking their own case is what helps them now: ${when.join("; ")}. ` +
+      "Call it for any destination, even one the check doesn't cover: the check then says so plainly and what to do " +
+      "instead. Call it as your first and only step, before opening any guide, and write no reply: the check takes " +
+      "over, asks for anything missing and gives a fixed result; afterwards you answer their next questions as usual. " +
+      "Don't call it for general questions (how visas work, what a visa costs, how checking works in general), when a " +
+      "visa or company is only mentioned in passing, or for a recruiting agency in Bangladesh (the guides cover " +
+      "checking those on OEP's agency list)." +
+      (session.checks?.coverage ? `\n${session.checks.coverage}` : ""),
     inputSchema: z.object({
-      kind: z.enum(kinds as unknown as [CheckStart["kind"], ...CheckStart["kind"][]]),
+      kind: z
+        .enum(kinds as unknown as [CheckStart["kind"], ...CheckStart["kind"][]])
+        .describe(
+          [visa ? "visa: a visa or work permit" : "", company ? "company: an employer or company abroad" : ""]
+            .filter(Boolean)
+            .join(". "),
+        ),
       country: z
         .string()
         .max(60)
         .optional()
-        .describe("The destination in English, if they named it or the conversation makes it clear."),
+        .describe(
+          "The destination in English, if they named it, the paper shows it, or the conversation makes it clear.",
+        ),
       company_name: z
         .string()
         .max(120)
         .optional()
-        .describe("The company's name, if they gave it (company checks only). Never a person's name."),
+        .describe(
+          "The company's name as they gave it or as the paper shows it (company checks only). Never a person's name.",
+        ),
+      numbers: z
+        .string()
+        .max(200)
+        .optional()
+        .describe(
+          "Visa, work permit, application or company registration numbers, copied exactly from their message or the " +
+            "paper they sent, if any. Not passport, phone or national ID numbers.",
+        ),
     }),
-    execute: async ({ kind, country, company_name }) => {
+    execute: async ({ kind, country, company_name, numbers }) => {
       session.startCheck = {
         kind,
         ...(country?.trim() ? { country: country.trim() } : {}),
         ...(kind === "company" && company_name?.trim() ? { company: company_name.trim() } : {}),
+        ...(numbers?.trim() ? { numbers: numbers.trim() } : {}),
       };
       return "The check has started. Write nothing.";
     },

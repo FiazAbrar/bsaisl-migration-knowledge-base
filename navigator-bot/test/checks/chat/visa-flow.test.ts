@@ -189,7 +189,9 @@ describe("visa check started by the AI, from what the person said", () => {
   it("asks for the fields of an automatic country, and the next message goes to the check, not the AI", async () => {
     const { c, answerer } = started({ kind: "visa", country: "Malaysia" });
     const r = await c.handle(msg("amar malaysia visa ta ki asol?"));
-    expect(answerer.inputs[0]?.checks).toEqual({ company: false, visa: true });
+    expect(answerer.inputs[0]?.checks).toMatchObject({ visa: true });
+    expect(answerer.inputs[0]?.checks?.company).toBeUndefined();
+    expect(answerer.inputs[0]?.checks?.coverage).toMatch(/checked on the official site by the bot: Malaysia/);
     expect(r?.text).toContain("Malaysia: I'll check it on the official site");
     await c.handle(msg(`${MY_EMPLOYER} ${MY_APPROVED}`));
     expect(answerer.inputs).toHaveLength(1);

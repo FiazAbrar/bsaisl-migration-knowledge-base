@@ -30,6 +30,7 @@ import {
 import { effectiveMode, lookup, notCoveredMessage } from "../company/lookup.ts";
 import { EVIDENCE_ASK, type Expected, evidenceState, openEvidence } from "../documents/evidence.ts";
 import { mentions, namedCountry } from "./countries.ts";
+import type { CheckModes } from "./coverage.ts";
 
 const EXPIRE_MS = 30 * 60_000;
 
@@ -263,6 +264,21 @@ export class CheckFlow {
     this.now = deps.now ?? Date.now;
   }
 
+  /** What the check does in each country it knows, for the AI (coverage.ts). */
+  modes(): CheckModes {
+    const { catalog, verifier } = this.deps;
+    const automatic = verifier.countries().map((c) => c.name.en);
+    const byMode = (mode: string) =>
+      (catalog ?? []).filter((e) => effectiveMode(e, verifier) === mode).map((e) => e.name.en);
+    return {
+      automatic,
+      guided: this.guidedCountries().map((e) => e.name.en),
+      // Built but not switched on yet: the check says what to do until then, as for a country with no register.
+      fallback: [...byMode("fallback"), ...byMode("coming_soon")].filter((n) => !automatic.includes(n)),
+      screenshots: Boolean(this.deps.readsScreenshots),
+    };
+  }
+
   /** Does this message belong to an employer check: a way to start one, or an answer to its question? */
   wants(text: string, user: UserRecord): boolean {
     if (this.state(user) !== undefined) return true;
@@ -288,6 +304,18 @@ export class CheckFlow {
       !state || isTrigger(text) || this.startsWithCountry(text) ? this.numberStart(text) : undefined;
     const country = started?.country.id ?? (state?.step === "number" ? state.country : undefined);
     return country ? numberSpans(text, this.formats(country)) : [];
+  }
+
+  /**
+   * For a check the AI starts (start): a company number for the country it understood, kept out of personal-number
+   * masking as keepSpans keeps one mid-check. Everything else in the message is still masked.
+   */
+  startSpans(text: string, country?: string): [number, number][] {
+    if (!country) return [];
+    const auto = this.deps.verifier.detectCountry(country);
+    if (auto) return numberSpans(text, this.formats(auto.id));
+    const guided = this.guidedCountry(country);
+    return guided?.companyNumbers ? numberSpans(text, guided.companyNumbers) : [];
   }
 
   /** A short message that starts a check and names a country it can check. */
@@ -698,6 +726,9 @@ export class CheckFlow {
     const auto = this.deps.verifier.detectCountry(country);
     const company = name?.trim().slice(0, 120);
     if (auto) {
+      // A company number already in the message, or read from their photo, is searched at once.
+      const number = findNumber(turn.text, this.formats(auto.id));
+      if (number) return this.run(turn, auto.id, number);
       const script = company && /[ঀ-৿]/.test(company) && !this.acceptsLocalScript(auto.id);
       if (company && !script && isSearchableName(company) && this.byName(auto.id))
         return this.run(turn, auto.id, undefined, company);

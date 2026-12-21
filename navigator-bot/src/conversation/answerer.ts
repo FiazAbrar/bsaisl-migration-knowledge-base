@@ -21,7 +21,15 @@ export interface AnswerInput {
   /** The web page's live view while the reply is worked out. */
   live?: LiveView;
   /** The checks switched on here: the AI may hand a message to one instead of answering (ai/tools.ts, start_check). */
-  checks?: { company?: boolean; visa?: boolean };
+  checks?: EnabledChecks;
+}
+
+/** The checks switched on, and where each works (src/checks/chat/coverage.ts), for the start_check tool. */
+export interface EnabledChecks {
+  company?: boolean;
+  visa?: boolean;
+  /** Which countries each check covers and how, a few lines; fixed while the bot runs (it is in the cached tools). */
+  coverage?: string;
 }
 
 /** A check the AI understood the person wants, handed to the check's own fixed conversation (src/checks/chat). */
@@ -31,6 +39,12 @@ export interface CheckStart {
   country?: string;
   /** The company's name, if they gave it (employer check only). */
   company?: string;
+  /**
+   * The visa, permit, application or company numbers the check needs, as they appear in the person's message or the
+   * photo they sent, so they needn't type them again. Handed only to the check, which sends them only to the official
+   * site; never stored or logged.
+   */
+  numbers?: string;
 }
 
 export interface AttachedFile {

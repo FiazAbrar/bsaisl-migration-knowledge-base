@@ -29,18 +29,6 @@ body.is-home .composer-meta { display: none; }
 .home-foot .pb-row { gap: var(--s5); }
 /* While the saved conversation loads (at most 1.5 s), the home screen isn't flashed before it. */
 body.restoring #feed { visibility: hidden; }
-.checks { display: grid; gap: var(--s5); }
-.checks h2 { font-size: var(--t-2); }
-.home .pb-note .note-date { display: block; margin-top: var(--s1); }
-@media (min-width: 900px) {
-  .start { max-width: var(--read); }
-  .checks { grid-template-columns: 2fr 3fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
-}
-
-/* tasks are actions on this page, so they are buttons shaped like the kit's .pb-task links */
-button.pb-task { width: 100%; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: start; }
-button.pb-task:disabled { cursor: not-allowed; }
-button.pb-task:disabled b { color: var(--muted); }
 
 /* ---------- the message box: tall on home (.pb-ask), one line in a chat (.pb-ask.line) ---------- */
 .composer { display: grid; gap: var(--s2); }
@@ -119,11 +107,6 @@ button.pb-task:disabled b { color: var(--muted); }
 .home { display: flex; flex-direction: column; align-items: center; gap: var(--s5); max-width: var(--read); margin: 0 auto; padding: clamp(32px, 12vh, 120px) 0 var(--s6); text-align: center; }
 .home .home-logo { width: min(260px, 70vw); height: auto; }
 .home .home-composer { width: 100%; text-align: start; }
-.home-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s4); margin: 0; padding: 0; list-style: none; }
-.home-action { display: flex; flex-direction: column; align-items: center; gap: var(--s2); min-width: 96px; min-height: var(--tap); padding: var(--s3) var(--s2); border: 0; border-radius: var(--r-control); background: transparent; color: var(--ink); font: 600 var(--t-small)/1.3 var(--body); cursor: pointer; }
-.home-action .pb-icon { width: 32px; height: 32px; color: var(--pink-text); }
-.home-action:hover { background: var(--surface); }
-.home-action:disabled { opacity: .5; cursor: default; }
 .home-note { margin: 0; color: var(--muted); font-size: var(--t-small); max-width: 52ch; }
 .home-foot { display: flex; gap: var(--s4); justify-content: center; align-items: baseline; margin: 0; font-size: var(--t-small); }
 .home-foot a, .home-foot .link-btn { font: inherit; line-height: 1.5; padding: 0; }

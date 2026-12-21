@@ -24,7 +24,7 @@ import {
   withoutSourceList,
 } from "./links.ts";
 import { readReply } from "./stream.ts";
-import { type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
+import { type Lang, STR, type StrKey } from "./strings.ts";
 import { type TypedView, typewriter } from "./typewriter.ts";
 
 const MIN_GAP_MS = 1500; // shortest time between two sends from this page
@@ -173,57 +173,7 @@ function formatDate(iso: string): string {
   }
 }
 
-// ---------- home screen: one message box in the middle, four tasks, a few example questions ----------
-
-/** The four tasks under the message box. "Ask" only puts the cursor in the box; "photo" needs file reading. */
-const TASKS = [
-  { id: "ask", icon: "i-ask", label: "task_ask" },
-  { id: "visa", icon: "i-visa", label: "check_visa" },
-  { id: "company", icon: "i-agency", label: "task_company" },
-  { id: "photo", icon: "i-camera", label: "task_photo" },
-] as const satisfies readonly { id: string; icon: string; label: StrKey }[];
-
-// Three topics as example questions, picked once per visit so they don't jump when the language changes.
-const EXAMPLES = [...TOPICS].sort(() => Math.random() - 0.5).slice(0, 3);
-
-/** One row of shortcuts under the message box, an icon over a short label, like a browser's new-tab page. */
-function renderTasks(container: HTMLElement): void {
-  container.replaceChildren();
-  for (const task of TASKS) {
-    if (task.id === "ask") continue; // the box itself is the way to ask
-    // The document check isn't offered on the home row until its answers have been checked (Abrar, 20 Dec 2026).
-    if (task.id === "photo") continue;
-    const li = document.createElement("li");
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "home-action";
-    b.disabled = busy;
-    const label = document.createElement("span");
-    label.textContent = t(task.label);
-    b.append(icon(task.icon), label);
-    b.addEventListener("click", () => {
-      void send(t(`check_${task.id}_cmd` as StrKey));
-    });
-    li.appendChild(b);
-    container.appendChild(li);
-  }
-}
-
-/** Kit .pb-chip: a short question on the chip; the full question is what is sent. */
-function renderExamples(container: HTMLElement): void {
-  container.replaceChildren();
-  for (const topic of EXAMPLES) {
-    const li = document.createElement("li");
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "pb-chip";
-    b.disabled = busy;
-    b.textContent = t(`topicc_${topic.id}` as StrKey);
-    b.addEventListener("click", () => void send(t(`topicq_${topic.id}` as StrKey)));
-    li.appendChild(b);
-    container.appendChild(li);
-  }
-}
+// ---------- home screen: the logo, the message box, the date line and the footer links ----------
 
 /** True while the home screen is up: before the first message, and again after "delete my data". */
 function atHome(): boolean {
@@ -263,10 +213,6 @@ function renderWelcome(): void {
   for (const w of node.querySelectorAll<HTMLElement>("[data-w]")) w.textContent = t(w.dataset.w as StrKey);
   const dateEl = node.querySelector("[data-note-date]");
   if (dateEl) dateEl.textContent = guidesUpdated ? t("noteDate", { date: formatDate(guidesUpdated) }) : "";
-  const tasks = node.querySelector<HTMLElement>("[data-tasks]");
-  if (tasks) renderTasks(tasks);
-  const examples = node.querySelector<HTMLElement>("[data-examples]");
-  if (examples) renderExamples(examples);
   for (const b of node.querySelectorAll<HTMLButtonElement>("[data-forget]"))
     b.addEventListener("click", () => forgetBtn.click());
   if (old) {
@@ -955,8 +901,6 @@ function refreshInput(): void {
 function setBusy(on: boolean): void {
   busy = on;
   form.setAttribute("aria-busy", on ? "true" : "false");
-  for (const b of document.querySelectorAll<HTMLButtonElement>(".home .pb-task, .home .pb-chip"))
-    b.disabled = on;
   attachBtn.disabled = on;
   micBtn.disabled = on;
   forgetBtn.disabled = on;

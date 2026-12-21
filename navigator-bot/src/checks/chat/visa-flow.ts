@@ -32,6 +32,7 @@ import {
 import type { VisaService } from "../visa/service.ts";
 import type { FieldSpec, Lang } from "../visa/types.ts";
 import { namedCountry } from "./countries.ts";
+import type { CheckModes } from "./coverage.ts";
 
 const EXPIRE_MS = 30 * 60_000;
 const MAX_LOOSE_WORDS = 10;
@@ -241,6 +242,18 @@ export class VisaFlow {
     this.now = deps.now ?? Date.now;
   }
 
+  /** What the check does in each country it knows, for the AI (coverage.ts). */
+  modes(): CheckModes {
+    const { catalog, service } = this.deps;
+    const by = (mode: string) => catalog.filter((c) => visaMode(c, service) === mode).map((c) => c.name.en);
+    return {
+      automatic: by("automatic"),
+      guided: by("guided"),
+      fallback: by("fallback"),
+      screenshots: this.readsScreenshots,
+    };
+  }
+
   get readsScreenshots(): boolean {
     return Boolean(this.deps.reader);
   }
@@ -257,6 +270,15 @@ export class VisaFlow {
     const state = this.state(user);
     if (state?.step !== "visa_fields" || !state.country || startsVisaCheck(text)) return [];
     return fieldSpans(this.deps.service.fieldsFor(state.country), text);
+  }
+
+  /**
+   * For a check the AI starts (start): the fields of the country it understood, kept out of personal-number masking as
+   * keepSpans keeps them mid-check. Everything else in the message is still masked.
+   */
+  startSpans(text: string, country?: string): [number, number][] {
+    const entry = country ? findVisaCountry(country, this.deps.catalog) : undefined;
+    return entry ? fieldSpans(this.deps.service.fieldsFor(entry.id), text) : [];
   }
 
   /** The reply, or null when the message isn't an answer (a new question): the check is dropped. */
@@ -316,8 +338,8 @@ export class VisaFlow {
 
   /**
    * A check the AI started, from what the person said ("is this Malaysia visa real?"): the country it understood,
-   * if any. `turn.text` is their message, masked as usual, so details already in it are used; they go only to
-   * the official site. A country no check covers is told so at once.
+   * if any. `turn.text` is their message, masked except for this country's fields (startSpans), with any numbers the
+   * AI read from a photo, so details already given are used; they go only to the official site. A country no check covers is told so at once.
    */
   async start(turn: VisaTurn, country?: string): Promise<VisaAnswer> {
     const entry = country ? findVisaCountry(country, this.deps.catalog) : undefined;

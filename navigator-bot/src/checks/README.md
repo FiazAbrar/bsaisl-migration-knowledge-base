@@ -12,9 +12,12 @@ Everything the bot does to check an employer or a visa against an official sourc
 | `chat/`      | The checks as a conversation in the bot (WhatsApp, Telegram, the web page), and the list of every destination a person may name (`countries.ts`).                                                                                               |
 | `api/`       | The checks as an HTTP API for other services (`/api/v1/...`), its keys, and `/api/v1/coverage`: what each check can do in each destination.                                                                                                     |
 
-How a check starts: from set words ("check visa", "কোম্পানি যাচাই"), or from the AI, which understands the wish
-in any words and calls `start_check` (`src/ai/tools.ts`) with the country and company name; the check then takes
-over. Either way it first looks at what can be done for that country, and says at once when nothing can.
+How a check starts: mainly from the AI, which calls `start_check` (`src/ai/tools.ts`) when a person names an
+employer or company abroad they were offered, gives a visa or permit number, sends a photo of a visa, permit or offer,
+or asks whether a visa, job or company is real. It passes the country, the company's name and any numbers it read;
+the tool's description lists where each check works (`chat/coverage.ts`, the same modes as `/api/v1/coverage`).
+The set words ("check visa", "কোম্পানি যাচাই") still work. Either way the check first looks at what can be done for
+that country, and says at once when nothing can. The web page has no shortcut buttons for the checks.
 
 Rules that hold for every check:
 
