@@ -170,7 +170,11 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
   const adminToken = config.adminToken;
   if (adminToken && deps.db) {
     if (adminToken.length >= ADMIN_TOKEN_MIN)
-      registerAdmin(app, { db: deps.db, token: adminToken, database: deps.database });
+      registerAdmin(app, {
+        db: deps.db,
+        token: adminToken,
+        database: config.databaseUrl?.includes(".neon.tech") ? "Neon (Postgres)" : deps.database,
+      });
     else logger.warn(`ADMIN_TOKEN is shorter than ${ADMIN_TOKEN_MIN} characters: the admin dashboard is off`);
   }
 

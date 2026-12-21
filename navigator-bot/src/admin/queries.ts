@@ -36,6 +36,8 @@ export interface Overview {
   destinations: { name: string; n: number }[];
   checks: { verdict: string; n: number }[];
   downRated: { turnId: number; userKey: string; question: string; answer: string; at: Date }[];
+  /** The newest questions people asked, with the country on their memory card. */
+  latestQuestions: { userKey: string; text: string; at: Date; destination: string }[];
 }
 
 export interface UserRow {
@@ -158,6 +160,16 @@ export class AdminQueries {
       from feedback f join turns b on b.id = f.turn_id
       where f.rating = 'down' order by f.created_at desc limit 20`);
 
+    const latest = await this.all<{
+      userKey: string;
+      text: string;
+      at: Date;
+      destination: string | null;
+    }>(sql`
+      select t.user_key as "userKey", t.text, t.created_at as at, u.profile->>'destination' as destination
+      from turns t join users u on u.user_key = t.user_key
+      where t.role = 'user' order by t.created_at desc limit 25`);
+
     return {
       totals: {
         users: n("users"),
@@ -183,6 +195,7 @@ export class AdminQueries {
       destinations: destinations.map((r) => ({ name: r.name, n: Number(r.n) })),
       checks: checks.map((r) => ({ verdict: r.verdict, n: Number(r.n) })),
       downRated: downRated.map((r) => ({ ...r, turnId: Number(r.turnId), at: new Date(r.at) })),
+      latestQuestions: latest.map((r) => ({ ...r, at: new Date(r.at), destination: r.destination ?? "" })),
     };
   }
 

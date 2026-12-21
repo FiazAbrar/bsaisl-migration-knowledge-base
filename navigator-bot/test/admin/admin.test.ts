@@ -50,6 +50,8 @@ describe("the admin dashboard", () => {
     expect(html).toContain("Qatar");
     expect(html).toContain("web: $0.05");
     expect(html).toContain("Here is how the Qatar driver visa works.");
+    expect(html).toContain("Latest questions");
+    expect(html).toContain("I want to go to Qatar as a driver &lt;script&gt;");
     expect(html).not.toContain("<script>alert(1)</script>");
   });
 

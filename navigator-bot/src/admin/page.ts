@@ -73,7 +73,7 @@ function dayChart(
           ? ""
           : `<rect class="bar-b" x="${(x + bw * 0.25).toFixed(1)}" y="${y(d.b).toFixed(1)}" width="${(bw * 0.5).toFixed(1)}" height="${(height - 18 - y(d.b)).toFixed(1)}" rx="1"><title>${esc(d.day)}: ${d.b} ${esc(labels.b ?? "")}</title></rect>`;
       const tick =
-        i % 7 === 0 || i === days.length - 1
+        (i % 7 === 0 && days.length - 1 - i >= 4) || i === days.length - 1
           ? `<text class="tick" x="${(x + bw / 2).toFixed(1)}" y="${height - 4}" text-anchor="middle">${esc(d.day.slice(5))}</text>`
           : "";
       return a + b + tick;
@@ -142,10 +142,24 @@ export function overviewPage(o: Overview, database: string): string {
         .join("")}</ul>`
     : `<p class="muted">No 👎 yet.</p>`;
 
+  const questions = o.latestQuestions.length
+    ? `<ul class="list">${o.latestQuestions
+        .map(
+          (q) =>
+            `<li><div class="meta"><a href="/admin/users/${esc(q.userKey)}">${esc(short(q.userKey))}</a> · ${esc(
+              fmtTime(q.at),
+            )}${q.destination ? ` · <span class="chip">${esc(q.destination)}</span>` : ""}</div><div class="q">${esc(
+              clip(q.text, 300),
+            )}</div></li>`,
+        )
+        .join("")}</ul>`
+    : `<p class="muted">No questions yet.</p>`;
+
   return layout(
     "Overview",
     `<h1>Overview <span class="muted small">database: ${esc(database)}</span></h1>
 <section class="tiles">${tiles}</section>
+<section class="card"><h2>Latest questions</h2>${questions}</section>
 <section class="card"><h2>People and questions, last 30 days</h2>${dayChart(
       o.days.map((d) => ({ day: d.day, a: d.questions, b: d.activeUsers })),
       { a: "questions", b: "people who asked" },
