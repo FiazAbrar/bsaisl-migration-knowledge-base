@@ -41,7 +41,9 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
    unless a company or visa check is waiting for a screenshot of its register search. Anything else (sticker, video) → "please send
    text" in Bangla and English.
 2. Commands: `help` (examples of what to ask, with buttons for the company and visa checks on WhatsApp and
-   Telegram), `reset`, `delete my data` (also in Bangla, and `/start`, `/help`, `/reset`, `/delete` on Telegram).
+   Telegram), `my info` (what the bot remembers, numbered; `remove 2` deletes one wrong fact), `reset` (a new
+   chat that keeps the profile card), `delete my data` (everything) (also in Bangla, and `/start`, `/help`,
+   `/memory`, `/reset`, `/delete` on Telegram).
    **Language:** answers are in Bangla unless the person asks for English ("English please", "reply in English",
    "english e bolen", "ইংরেজিতে বলুন"); the choice is kept (`users.reply_lang`) until they ask for Bangla or reset.
    A question about English ("do I need an English test?") changes nothing (`src/conversation/language.ts`).
@@ -61,7 +63,10 @@ the AI sees a short profile card about the person, a running summary of older me
 messages as fit `HISTORY_TOKENS` (`src/ai/models.ts`). After each reply, a small model updates the profile card and folds
 messages that no longer fit into the summary. Guide text is never kept in the history; it is read fresh
 for every question. Retention: messages 90 days, the person (profile, summary) 12 months after
-their last message, checked daily. "delete my data" removes everything at once. See `docs/PRIVACY.md`
+their last message, checked daily. "delete my data" removes everything at once; `reset` deletes the messages, the summary and the bot's notes of
+what it told them, but keeps the rest of the profile card. The person can see the card (`my info`, `আমার তথ্য`,
+`/memory`) and remove one wrong fact (`remove 2`, `মুছুন ২`), made by code with no AI call (`src/memory/view.ts`).
+See `docs/PRIVACY.md`
 (also served at `/privacy`).
 
 **Reliability.** Each message is written to an inbox before it is answered and removed once the reply is
@@ -214,6 +219,16 @@ the `/start`, `/help`, `/reset` and `/delete` menu in English and Bangla. Then o
 - Only private chats are answered; groups are ignored.
 - One token has one webhook address: whichever copy of the bot started last (a PC or the cloud) gets the
   messages. Use a second test bot on a PC if the cloud copy must keep running.
+
+## Admin dashboard
+
+`/admin`, read-only, on only when `ADMIN_TOKEN` is set (at least 16 characters); the browser asks for it, with
+the user name `admin` (`src/admin/`). It shows people, questions and new people per day, how many came back,
+what the memory cards hold (each field's fill rate, the countries asked about), company checks, AI spend per day
+and channel, and the answers rated 👎 with their question. Under **People**, each person (by scrambled code)
+has their memory card, the summary of older messages and every message kept. It reads the bot's own database,
+so set `DATABASE_URL` to a Neon test branch to try it without touching the live data. The privacy policy says
+the team can read these.
 
 ## Web chat
 
