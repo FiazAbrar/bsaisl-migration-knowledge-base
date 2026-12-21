@@ -25,6 +25,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Checked by:** `npm run check` (840 tests), `npm run kb:check`. No live test with the real model (Sonnet 5.5): not done, still to do by hand.
 - **Open:** live tests with the real model, to see whether Sonnet calls start_check reliably (it can't be forced). A check the AI starts with visa numbers in the message keeps them in the history (the message is saved before the answer, so a reloaded page shows it pending); the set-words path saves a note instead. Fixing it needs a change in `src/memory/`. A Bangladeshi recruiting agency is left to the guides (OEP list), not the check.
 
+## 2026-12-21 · Admin dashboard: side menu and one page per topic · agent for Abrar
+
+- **Done:** `/admin` now has the layout of a private dashboard: a fixed left side menu (the Bangla flat logo `probash-bn-flat.svg` with a small "admin" label, then groups Usage: Overview; People: People, Memory cards, Rated not useful; Bot: AI spend, Countries asked, Company checks; the open page highlighted) and the content on the right, under a breadcrumb ("Probash admin / Overview"), the title, and a line saying when it was read (Dhaka time) and from which database. The old single overview is split into six routes (`/admin`, `/admin/memory`, `/admin/rated`, `/admin/spend`, `/admin/countries`, `/admin/checks`), all reading the existing overview query; no new data. Tiles are compact outlined tiles. Under 800 px the side menu becomes a bar with the logo and a "Menu" that opens from a `<details>`, no script. New kit components `pb-shell`, `pb-side`, `pb-side-nav`, `pb-side-menu` and `pb-crumbs`, added to `design/components.css` and `components.html` (and copied to the web page's kit copy, which `/admin/kit/` serves). Still escaped, read-only, script-free, no-store, noindex, behind the password. The English logo is gone from the admin.
+- **Where:** branch admin-sidebar; `navigator-bot/src/admin/page.ts`, `routes.ts`, `test/admin/admin.test.ts`, `design/components.css`, `design/components.html`, `navigator-bot/web/src/design/components.css`.
+- **Checked by:** `npm run check` (lint, types, 831 tests: new routes behind the password, menu highlight, breadcrumb, read line, escaping on the split pages, Bangla logo served), `kb:check`; Playwright screenshots of all eight pages at 1280 and 390 px plus the open phone menu and a scrolled desktop page, on a local server with sample data (no AI key, no model call); no sideways scroll on any page.
+- **Open:** nothing.
+
 ## 2026-12-21 · Admin dashboard shows the Bangla logo · agent for Abrar
 
 - **Done:** the admin dashboard's logo is the Bangla প্রবাস (Abrar: Bangla everywhere); DESIGN.md's overrides note says so.
