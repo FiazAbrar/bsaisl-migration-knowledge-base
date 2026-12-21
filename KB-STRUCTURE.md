@@ -1,6 +1,6 @@
 # What the bot reads
 
-The Migration Navigator bot (WhatsApp, Telegram and the web chat, in `navigator-bot/`) reads the guides straight from `main` on GitHub. It checks for new commits every 15 minutes, so a merged change reaches people within about 15 minutes, with no redeploy. Keep to the structure below, and the bot picks up every change by itself.
+The Probash bot (WhatsApp, Telegram and the web chat, in `navigator-bot/`) reads the guides straight from `main` on GitHub. It checks for new commits every 15 minutes, so a merged change reaches people within about 15 minutes, with no redeploy. Keep to the structure below, and the bot picks up every change by itself.
 
 ## The files it reads
 

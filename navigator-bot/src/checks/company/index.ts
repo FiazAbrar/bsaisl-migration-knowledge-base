@@ -17,7 +17,7 @@ export type { CountryInfo } from "./sources.ts";
 export { detectCountry, SOURCES, supportedCountries } from "./sources.ts";
 export type { CheckRequest, CheckResult, Lang, RegisterStore, Source } from "./types.ts";
 
-export const USER_AGENT = "BSAISL-Migration-Navigator/1.0 (BRAC IT; employer check for migrant workers)";
+export const USER_AGENT = "BSAISL-Probash/1.0 (BRAC IT; employer check for migrant workers)";
 
 export interface VerifierOptions {
   sources?: readonly Source[];

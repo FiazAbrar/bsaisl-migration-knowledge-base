@@ -1,4 +1,4 @@
-# Navigator bot image: the bot code only. The guides are NOT in the image: at start, and then every
+# Probash bot image (navigator-bot): the bot code only. The guides are NOT in the image: at start, and then every
 # KB_SYNC_MINUTES, the bot pulls them from GitHub (KB_REPO), so guide updates go live without a redeploy.
 #   docker build -t navigator-bot navigator-bot
 #   docker run --env-file navigator-bot/.env -p 8000:8000 navigator-bot
@@ -31,6 +31,8 @@ COPY src ./src
 COPY drizzle ./drizzle
 COPY prompts ./prompts
 COPY --from=web /build/web/dist ./web/dist
+# The design kit's files, which the admin dashboard links at /admin/kit/.
+COPY web/src/design ./web/src/design
 # data/ holds the bot's copy of the guides (and, without DATABASE_URL, a local database).
 RUN mkdir -p data && chown node:node data
 USER node

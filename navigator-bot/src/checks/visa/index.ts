@@ -12,7 +12,7 @@ export { UnknownVisaCountryError, visaLookup, visaMode } from "./lookup.ts";
 export type { VisaService } from "./service.ts";
 export type { VisaCheckResult, VisaSource } from "./types.ts";
 
-export const VISA_USER_AGENT = "BSAISL-Migration-Navigator/1.0 (BRAC IT; visa check for migrant workers)";
+export const VISA_USER_AGENT = "BSAISL-Probash/1.0 (BRAC IT; visa check for migrant workers)";
 
 export interface VisaCheckerOptions {
   sources?: readonly VisaSource[];

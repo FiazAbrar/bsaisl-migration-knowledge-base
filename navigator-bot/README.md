@@ -1,4 +1,4 @@
-# Navigator bot
+# Probash bot (`navigator-bot`)
 
 WhatsApp, Telegram and web chat bot that answers questions about working abroad from the BSAISL knowledge base.
 One TypeScript app on [Chat SDK](https://chat-sdk.dev) (the channels) and the [AI SDK](https://ai-sdk.dev)
@@ -206,7 +206,7 @@ Bangla/English templates (no AI words a result). Plan, rules and what each count
 ### Create the bot (once, about 2 minutes)
 
 1. In Telegram, open a chat with **@BotFather** (the official one has a blue tick) and send `/newbot`.
-2. **Name** (shown in chats, can be changed later): e.g. `Migration Navigator`.
+2. **Name** (shown in chats, can be changed later): e.g. `Probash`.
 3. **Username** (permanent, must end in `bot`): e.g. `bsaisl_navigator_bot`.
 4. BotFather replies with a token like `123456789:AA...`. Paste it into `.env` after `TELEGRAM_BOT_TOKEN=`
    and nowhere else (never in chat, git or screenshots). If it leaks, send `/revoke` to @BotFather.
