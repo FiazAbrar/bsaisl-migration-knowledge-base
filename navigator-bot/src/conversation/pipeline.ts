@@ -27,7 +27,8 @@ import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
 import { removeMemoryItem, renderMemory } from "../memory/view.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import type { Answerer, AttachedFile, CheckStart, LiveView } from "./answerer.ts";
+import { coverageNote } from "../checks/chat/coverage.ts";
+import type { Answerer, AttachedFile, CheckStart, EnabledChecks, LiveView } from "./answerer.ts";
 import type { Buttons, MenuItem, RatingSampler } from "./buttons.ts";
 import { isGreeting, parseCommand, parseRemove } from "./commands.ts";
 import { buildContext } from "./context.ts";
@@ -99,6 +100,8 @@ export interface HandleOptions {
 
 export class Conversation {
   private readonly deps: ConversationDeps;
+  /** The checks switched on and where each works, worked out once: it is part of the AI's cached tools. */
+  private checksOn?: EnabledChecks | null;
 
   constructor(deps: ConversationDeps) {
     this.deps = deps;
@@ -335,6 +338,7 @@ export class Conversation {
         msg,
         user,
         text: safeText,
+        raw: text,
         saved: safeText,
         masked,
         lang,
@@ -354,6 +358,8 @@ export class Conversation {
     msg: IncomingMessage;
     user: UserRecord;
     text: string;
+    /** The message before personal numbers were removed: only a check the AI starts gets it (official site only). */
+    raw?: string;
     saved: string;
     masked: boolean;
     lang: Lang;
@@ -371,7 +377,7 @@ export class Conversation {
     await store.addTurn(msg.userKey, "user", a.saved);
     let answerText: string;
     let check: CheckStart | undefined;
-    const checks = { company: Boolean(this.deps.checkFlow), visa: Boolean(this.deps.visaFlow) };
+    const checks = this.enabledChecks();
     try {
       const answer = await this.deps.answerer.answer({
         channel: msg.channel,
@@ -380,7 +386,7 @@ export class Conversation {
         lang,
         kb,
         context,
-        ...(checks.company || checks.visa ? { checks } : {}),
+        ...(checks ? { checks } : {}),
         ...(a.file ? { file: a.file } : {}),
         ...(opts.live
           ? {
@@ -400,12 +406,14 @@ export class Conversation {
       return { text: m.error, lang };
     }
 
-    // The AI understood they want a visa or employer check: the check answers, in its own fixed words.
+    // The AI understood they want a visa or employer check: the check answers, in its own fixed words. It reads the
+    // message as sent (a visa or company number may look like a passport number and be removed for the AI) with the
+    // numbers the AI read from it or from the photo; they go only to the official site and are never stored.
     if (check) {
       const turn = {
         channel: msg.channel,
         userKey: msg.userKey,
-        text,
+        text: [a.raw ?? text, check.numbers].filter(Boolean).join("\n"),
         lang,
         user,
         ...(opts.progress ? { progress: opts.progress } : {}),
@@ -421,8 +429,7 @@ export class Conversation {
       }
       if (!started) return { text: m.error, lang };
       await store.addTurn(msg.userKey, "bot", maskBotReply(started));
-      const startedParts = [masked ? m.personalRemoved : "", started];
-      return { text: startedParts.filter(Boolean).join("\n\n"), lang };
+      return { text: started, lang };
     }
 
     // Saved with its source line (the bot reads it next time); sent without it.
@@ -449,6 +456,26 @@ export class Conversation {
     if (hasSourceLine(answer) && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey))
       return { kind: "rate", turnId };
     return undefined;
+  }
+
+  /** The checks switched on, with where each works, for the AI's start_check tool; undefined when none is. */
+  private enabledChecks(): EnabledChecks | undefined {
+    if (this.checksOn === undefined) {
+      const { checkFlow, visaFlow } = this.deps;
+      const coverage = coverageNote({
+        ...(checkFlow ? { company: checkFlow.modes() } : {}),
+        ...(visaFlow ? { visa: visaFlow.modes() } : {}),
+      });
+      this.checksOn =
+        checkFlow || visaFlow
+          ? {
+              ...(checkFlow ? { company: true } : {}),
+              ...(visaFlow ? { visa: true } : {}),
+              ...(coverage ? { coverage } : {}),
+            }
+          : null;
+    }
+    return this.checksOn ?? undefined;
   }
 
   /** What is switched on here, for the help text and the menu. */

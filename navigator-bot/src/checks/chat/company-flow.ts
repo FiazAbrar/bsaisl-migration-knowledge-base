@@ -30,6 +30,7 @@ import {
 import { effectiveMode, lookup, notCoveredMessage } from "../company/lookup.ts";
 import { EVIDENCE_ASK, type Expected, evidenceState, openEvidence } from "../documents/evidence.ts";
 import { mentions, namedCountry } from "./countries.ts";
+import type { CheckModes } from "./coverage.ts";
 
 const EXPIRE_MS = 30 * 60_000;
 
@@ -261,6 +262,21 @@ export class CheckFlow {
   constructor(deps: CheckFlowDeps) {
     this.deps = deps;
     this.now = deps.now ?? Date.now;
+  }
+
+  /** What the check does in each country it knows, for the AI (coverage.ts). */
+  modes(): CheckModes {
+    const { catalog, verifier } = this.deps;
+    const automatic = verifier.countries().map((c) => c.name.en);
+    const byMode = (mode: string) =>
+      (catalog ?? []).filter((e) => effectiveMode(e, verifier) === mode).map((e) => e.name.en);
+    return {
+      automatic,
+      guided: this.guidedCountries().map((e) => e.name.en),
+      // Built but not switched on yet: the check says what to do until then, as for a country with no register.
+      fallback: [...byMode("fallback"), ...byMode("coming_soon")].filter((n) => !automatic.includes(n)),
+      screenshots: Boolean(this.deps.readsScreenshots),
+    };
   }
 
   /** Does this message belong to an employer check: a way to start one, or an answer to its question? */

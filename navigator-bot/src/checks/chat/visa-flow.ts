@@ -32,6 +32,7 @@ import {
 import type { VisaService } from "../visa/service.ts";
 import type { FieldSpec, Lang } from "../visa/types.ts";
 import { namedCountry } from "./countries.ts";
+import type { CheckModes } from "./coverage.ts";
 
 const EXPIRE_MS = 30 * 60_000;
 const MAX_LOOSE_WORDS = 10;
@@ -239,6 +240,18 @@ export class VisaFlow {
   constructor(deps: VisaFlowDeps) {
     this.deps = deps;
     this.now = deps.now ?? Date.now;
+  }
+
+  /** What the check does in each country it knows, for the AI (coverage.ts). */
+  modes(): CheckModes {
+    const { catalog, service } = this.deps;
+    const by = (mode: string) => catalog.filter((c) => visaMode(c, service) === mode).map((c) => c.name.en);
+    return {
+      automatic: by("automatic"),
+      guided: by("guided"),
+      fallback: by("fallback"),
+      screenshots: this.readsScreenshots,
+    };
   }
 
   get readsScreenshots(): boolean {
