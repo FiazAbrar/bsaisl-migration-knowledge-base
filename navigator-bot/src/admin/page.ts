@@ -52,7 +52,7 @@ function layout(title: string, current: Current, body: string): string {
 </head>
 <body class="pb ad">
 <header class="pb-bar">
-<a href="/admin" class="pb-brand ad-brand"><img src="${KIT}/logo/probash-en-flat.svg" alt="Probash" width="157" height="38"><span>admin</span></a>
+<a href="/admin" class="pb-brand ad-brand"><img src="${KIT}/logo/probash-bn-flat.svg" alt="প্রবাস" width="112" height="38"><span>admin</span></a>
 <nav class="pb-nav" aria-label="Admin">${link("/admin", "Overview", current === "overview")}${link(
     "/admin/users",
     "People",
