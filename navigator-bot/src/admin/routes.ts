@@ -1,10 +1,12 @@
 /**
- * The admin dashboard at /admin: usage numbers, each person's memory card and their messages. Read-only.
+ * The admin dashboard at /admin (Probash · admin): usage numbers, each person's memory card and their messages. Read-only.
  * On only when ADMIN_TOKEN is set (at least 16 characters); the browser asks for it (user name "admin").
  *   GET /admin               overview: people, questions, memory fields, countries, spend, 👎 answers
  *   GET /admin/users         people, most recently seen first
  *   GET /admin/users/:key    one person's memory card, summary and messages
  */
+import path from "node:path";
+import { serveStatic } from "@hono/node-server/serve-static";
 import type { Hono } from "hono";
 import { basicAuth } from "hono/basic-auth";
 import type { Db } from "../db/client.ts";
@@ -13,14 +15,20 @@ import { AdminQueries } from "./queries.ts";
 
 export const ADMIN_TOKEN_MIN = 16;
 const PER_PAGE = 50;
+/** The design kit's copy that the web page uses (tokens.css, components.css, fonts, logo), served at /admin/kit/. */
+const KIT_DIR = path.resolve(import.meta.dirname, "../../web/src/design");
 
 export function registerAdmin(app: Hono, opts: { db: Db; token: string; database: string }): void {
   const q = new AdminQueries(opts.db);
-  app.use("/admin", basicAuth({ username: "admin", password: opts.token, realm: "Navigator admin" }));
-  app.use("/admin/*", basicAuth({ username: "admin", password: opts.token, realm: "Navigator admin" }));
+  app.use("/admin", basicAuth({ username: "admin", password: opts.token, realm: "Probash admin" }));
+  app.use("/admin/*", basicAuth({ username: "admin", password: opts.token, realm: "Probash admin" }));
   app.use("/admin", noStore);
   app.use("/admin/*", noStore);
 
+  app.get(
+    "/admin/kit/*",
+    serveStatic({ root: KIT_DIR, rewriteRequestPath: (p) => p.replace(/^\/admin\/kit/, "") }),
+  );
   app.get("/admin/admin.css", (c) => c.body(ADMIN_CSS, 200, { "content-type": "text/css; charset=utf-8" }));
   app.get("/admin", async (c) => c.html(overviewPage(await q.overview(), opts.database)));
   app.get("/admin/users", async (c) => {

@@ -61,7 +61,7 @@ export function searchesIn(steps: readonly SearchStep[]): number {
 
 /** The server tool: the same object every step, so the tool list, and the cached prompt, never change. */
 export function webSearchTool(apiKey: string, engine: string = WEB_SEARCH_ENGINE): Tool {
-  const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Migration Navigator" });
+  const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Probash" });
   // OpenRouter reads the settings from "parameters"; the provider passes this key through as written.
   return openrouter.tools.webSearch({ parameters: { engine, ...SEARCH_LIMITS } } as never) as Tool;
 }

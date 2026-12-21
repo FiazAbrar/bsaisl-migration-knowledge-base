@@ -34,7 +34,7 @@ async function main(): Promise<void> {
         channels: Object.keys(app.bot.webhooks),
         database: app.database.kind,
       },
-      "Navigator bot is listening",
+      "Probash bot is listening",
     );
   });
 

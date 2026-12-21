@@ -1,4 +1,4 @@
-/* Migration Navigator web chat.
+/* Probash web chat.
  *
  * Safety rules for this file:
  * - Text from the visitor or the server is only ever placed with textContent or createTextNode.

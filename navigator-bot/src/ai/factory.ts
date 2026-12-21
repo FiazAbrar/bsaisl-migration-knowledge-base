@@ -24,7 +24,7 @@ export interface AnswererSetup {
  * Models that cache on their own ignore it. https://openrouter.ai/docs/features/prompt-caching
  */
 export function openRouterModel(apiKey: string, model: string, reasoningTokens = 0): LanguageModel {
-  const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Migration Navigator" });
+  const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Probash" });
   return openrouter.chat(model, {
     usage: { include: true },
     cache_control: { type: "ephemeral" },
