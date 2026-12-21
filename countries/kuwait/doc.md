@@ -51,7 +51,7 @@ On 9 November 2026 Kuwait is issuing company work visas (Article 18) to Banglade
 
 - **Bangladeshis in Kuwait:** 333,100 at the end of June 2026 by PACI's count, the third-largest foreign community after Indians (1.06 million) and Egyptians (about 670,000) [N0076].
 - **At work:** Bangladeshis are 9.9% of Kuwait's workforce and 11.2% of private-sector employees, and 106,942 of them are domestic workers [N0078, N0079, N0028]. India has the most domestic workers in Kuwait (344,532), then Sri Lanka (157,901) and the Philippines (151,369) [N0030].
-- **Departures:** BMET cleared 36,445 workers for Kuwait in 2023, 33,015 in 2024, 42,746 in 2025 and 34,619 from 1 January to 16 December 2026 [B0001, B0002, B0003, YT0109]. Kuwait was Bangladesh's 7th destination in 2023, 6th in 2024, 4th in 2025 and 5th in 2026 [B0009, B0010, B0011, B0012]. Clearances reached 12,192 in August 2025, the month the Embassy's minimum salaries took effect [B0015, B0187].
+- **Departures:** BMET cleared 36,445 workers for Kuwait in 2023, 33,015 in 2024, 42,746 in 2025 and 34,619 from 1 January to 16 December 2026 [B0001, B0002, B0003, YT0109], 16.5% fewer than the 41,474 of the same period of 2025 [TB0001]. Kuwait was Bangladesh's 7th destination in 2023, 6th in 2024, 4th in 2025 and 5th in 2026 [B0009, B0010, B0011, B0012]. Clearances reached 12,192 in August 2025, the month the Embassy's minimum salaries took effect [B0015, B0187].
 
 > **Need to know**
 > - Which jobs in Kuwait (nursing, construction, oil services, cleaning contracts) are expected to take more Bangladeshis in 2027, and is Kuwaitisation or the domestic-worker list cutting jobs Bangladeshis now hold?
