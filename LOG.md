@@ -24,7 +24,8 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** branch tbs-oct-dec-2026; trace in `passes/2026-12-21-tbs-oct-dec/`; prefixes TA–TE registered in `passes/README.md`.
 - **Checked by:** two checker subagents that hadn't seen the research, every changed sentence against its saved quote and every number; about 25 fixes (mostly allegations stated as fact, one wrong title, one lost antecedent, one dropped figure restored). Builds and kb:check pass.
 - **Tried and dropped:** a full 2024–2026 harvest (the sample found 10% new, mostly statistics).
-- **Open:** dalal-scams carries three different 2025 BMET complaint figures (2,054 / 500 / 1,301 cases; about Tk 10 crore in all), noted in its notes.md; whether Malaysia's 9 Dec DHL group left is unknown.
+- **Conflict settled:** dalal-scams' three 2025 BMET complaint figures traced: 2,054 = complaints settled (of 4,900), 1,301 = cases with money recovered (Tk 9.84 crore), 500 = the Director General's offhand remark at the online module's launch, contradicted by BMET's data and dropped; reasoning in its notes.md.
+- **Open:** whether Malaysia's 9 Dec DHL group left is unknown.
 
 ## 2026-12-21 · Web home without the top bar · agent for Abrar
 
