@@ -1,6 +1,6 @@
 # Privacy Policy – Probash (test version)
 
-Last updated: 18 December 2026
+Last updated: 2 January 2027
 
 Probash answers questions about working abroad from Bangladesh, using guides researched by the BSAISL team. You can use it on WhatsApp, on Telegram and on its web page. It is a prototype under development. The same text is published on the bot's web page at `/privacy` (`web/privacy.html`); keep the two the same.
 
@@ -40,4 +40,4 @@ Using the bot means you agree to this. The bot's "help" message and the web page
 We do not sell your data or use it for advertising.
 
 ## Contact
-[Organisation name], [contact email]
+BSAISL, bs.aisl@brac.net
